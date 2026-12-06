@@ -1,0 +1,443 @@
+[
+  {
+    "name": "chair_back",
+    "holes": [],
+    "components_pixels": [
+      121452
+    ]
+  },
+  {
+    "name": "chair_seat",
+    "holes": [],
+    "components_pixels": [
+      11839
+    ]
+  },
+  {
+    "name": "chair_legs",
+    "holes": [],
+    "components_pixels": [
+      7007,
+      7007
+    ]
+  },
+  {
+    "name": "cardigan_back",
+    "holes": [],
+    "components_pixels": [
+      139612
+    ]
+  },
+  {
+    "name": "foot_r",
+    "holes": [],
+    "components_pixels": [
+      20392
+    ]
+  },
+  {
+    "name": "foot_l",
+    "holes": [],
+    "components_pixels": [
+      20451
+    ]
+  },
+  {
+    "name": "shin_r",
+    "holes": [],
+    "components_pixels": [
+      48508
+    ]
+  },
+  {
+    "name": "shin_l",
+    "holes": [],
+    "components_pixels": [
+      48609
+    ]
+  },
+  {
+    "name": "thigh_r",
+    "holes": [],
+    "components_pixels": [
+      32763
+    ]
+  },
+  {
+    "name": "thigh_l",
+    "holes": [],
+    "components_pixels": [
+      34303,
+      1
+    ]
+  },
+  {
+    "name": "axilla_wedge_r",
+    "holes": [],
+    "components_pixels": [
+      1090,
+      966,
+      940,
+      689
+    ]
+  },
+  {
+    "name": "axilla_wedge_l",
+    "holes": [],
+    "components_pixels": [
+      1090,
+      966,
+      689,
+      600
+    ]
+  },
+  {
+    "name": "hand_r",
+    "holes": [],
+    "components_pixels": [
+      12413
+    ]
+  },
+  {
+    "name": "hand_l",
+    "holes": [],
+    "components_pixels": [
+      11675
+    ]
+  },
+  {
+    "name": "pelvis",
+    "holes": [],
+    "components_pixels": [
+      20254
+    ]
+  },
+  {
+    "name": "forearm_r",
+    "holes": [],
+    "components_pixels": [
+      23999
+    ]
+  },
+  {
+    "name": "forearm_l",
+    "holes": [],
+    "components_pixels": [
+      22434
+    ]
+  },
+  {
+    "name": "upperarm_r",
+    "holes": [],
+    "components_pixels": [
+      23266
+    ]
+  },
+  {
+    "name": "upperarm_l",
+    "holes": [],
+    "components_pixels": [
+      18381
+    ]
+  },
+  {
+    "name": "shirt",
+    "holes": [],
+    "components_pixels": [
+      47799
+    ]
+  },
+  {
+    "name": "cardigan_front_r",
+    "holes": [],
+    "components_pixels": [
+      50787
+    ]
+  },
+  {
+    "name": "cardigan_front_l",
+    "holes": [],
+    "components_pixels": [
+      47999
+    ]
+  },
+  {
+    "name": "neck",
+    "holes": [],
+    "components_pixels": [
+      10977
+    ]
+  },
+  {
+    "name": "hair_back",
+    "holes": [],
+    "components_pixels": [
+      24447,
+      196,
+      8,
+      7,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "name": "ear_r",
+    "holes": [],
+    "components_pixels": [
+      2010
+    ]
+  },
+  {
+    "name": "ear_l",
+    "holes": [],
+    "components_pixels": [
+      1809
+    ]
+  },
+  {
+    "name": "face",
+    "holes": [],
+    "components_pixels": [
+      31798
+    ]
+  },
+  {
+    "name": "eye_white_r",
+    "holes": [],
+    "components_pixels": [
+      1423
+    ]
+  },
+  {
+    "name": "eye_white_l",
+    "holes": [],
+    "components_pixels": [
+      1374,
+      1
+    ]
+  },
+  {
+    "name": "iris_r",
+    "holes": [],
+    "components_pixels": [
+      425,
+      4,
+      2
+    ]
+  },
+  {
+    "name": "iris_l",
+    "holes": [],
+    "components_pixels": [
+      436,
+      4,
+      2
+    ]
+  },
+  {
+    "name": "nose",
+    "holes": [],
+    "components_pixels": [
+      580
+    ]
+  },
+  {
+    "name": "mouth_upper",
+    "holes": [],
+    "components_pixels": [
+      487
+    ]
+  },
+  {
+    "name": "mouth_lower",
+    "holes": [],
+    "components_pixels": [
+      483
+    ]
+  },
+  {
+    "name": "mouth_inside",
+    "holes": [],
+    "components_pixels": [
+      884
+    ]
+  },
+  {
+    "name": "eyelid_upper_r",
+    "holes": [
+      {
+        "pixels": 569,
+        "bbox": [
+          435,
+          188,
+          486,
+          208
+        ]
+      },
+      {
+        "pixels": 1,
+        "bbox": [
+          446,
+          192,
+          447,
+          193
+        ]
+      },
+      {
+        "pixels": 5,
+        "bbox": [
+          442,
+          193,
+          446,
+          195
+        ]
+      },
+      {
+        "pixels": 8,
+        "bbox": [
+          439,
+          195,
+          443,
+          199
+        ]
+      }
+    ],
+    "components_pixels": [
+      846,
+      1
+    ]
+  },
+  {
+    "name": "eyelid_upper_l",
+    "holes": [
+      {
+        "pixels": 1,
+        "bbox": [
+          538,
+          192,
+          539,
+          193
+        ]
+      }
+    ],
+    "components_pixels": [
+      791,
+      3,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "name": "eyelid_lower_r",
+    "holes": [],
+    "components_pixels": [
+      58,
+      35,
+      4,
+      1
+    ]
+  },
+  {
+    "name": "eyelid_lower_l",
+    "holes": [],
+    "components_pixels": [
+      56,
+      26,
+      16,
+      2
+    ]
+  },
+  {
+    "name": "eyelid_closed_r",
+    "holes": [],
+    "components_pixels": [
+      274
+    ]
+  },
+  {
+    "name": "eyelid_closed_l",
+    "holes": [],
+    "components_pixels": [
+      255
+    ]
+  },
+  {
+    "name": "brow_r",
+    "holes": [],
+    "components_pixels": [
+      368,
+      107,
+      8,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "name": "brow_l",
+    "holes": [],
+    "components_pixels": [
+      412,
+      1
+    ]
+  },
+  {
+    "name": "glasses",
+    "holes": [
+      {
+        "pixels": 1,
+        "bbox": [
+          475,
+          175,
+          476,
+          176
+        ]
+      },
+      {
+        "pixels": 2232,
+        "bbox": [
+          431,
+          180,
+          493,
+          228
+        ]
+      },
+      {
+        "pixels": 2206,
+        "bbox": [
+          525,
+          180,
+          587,
+          227
+        ]
+      }
+    ],
+    "components_pixels": [
+      3622,
+      6,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "name": "hair_front",
+    "holes": [],
+    "components_pixels": [
+      32814
+    ]
+  }
+]

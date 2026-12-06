@@ -1,0 +1,15 @@
+{
+  "logical_parts": 45,
+  "model_meshes": 47,
+  "canvas": [
+    1792,
+    1792
+  ],
+  "master_offset": [
+    384,
+    128
+  ],
+  "source_preservation": "Original L upperarm base/ext archived hidden; active L upperarm is an explicitly authored mirrored-R replacement drawing. Left forearm blue band and hand stay original. All other original base RGB retained.",
+  "left_cardigan_extension": "R same-cloth mirrored support, limited to original y<590; original L pixels and buttons in front",
+  "psd_is": "Input material; approved model also includes documented topology/keyform shaping and same-material shoulder mesh split. PSD alone is not the final posed model."
+}
