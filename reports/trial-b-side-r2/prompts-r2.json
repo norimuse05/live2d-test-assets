@@ -1,0 +1,17 @@
+{
+  "tool": "built-in image_gen",
+  "iterations": [
+    {
+      "name": "B floor r1",
+      "prompt": "Use case: precise-object-edit. Edit target: this exact elderly woman strict left-facing seated side-profile illustration. Change ONLY the FAR LEG / FAR SHOE floor alignment.\nPreserve the entire head, face, hair, glasses, expression, torso, cardigan, shirt, foreground right arm with RED band, hand position, visible purple hand-to-trouser gap, foreground right thigh/knee/shin/foot and their outlines. Do not make her younger or slimmer. Keep the near/right leg geometry exactly as it is.\nThe current far shoe behind the near shoe appears elevated. Correct the far lower leg and shoe so BOTH SOLES sit on one shared horizontal floor baseline at the bottom of the NEAR shoe. Extend/reposition the far lower leg only as needed for plausible anatomy. Keep the far shoe slightly posterior (image right) relative to the near shoe. Do NOT cover the near shoe, shin, knee, or thigh. Show a small recognizable far heel/shoe edge with its bottom level with the bottom of the near sole. This is an orthographic strict lateral view, with no perspective floor recession, not a three-quarter view. Both knees remain bent about90 degrees, thighs horizontal and shins vertical. Do not draw a visible floor line, cast shadow, chair, labels, annotations or guides.\nKeep the purple background and the foreground colors/line quality unchanged. One figure, complete head-to-toe portrait with margins.",
+      "output": "drafts/B-floor-r1.png",
+      "decision": "far sole remains elevated"
+    },
+    {
+      "name": "B floor r2",
+      "prompt": "Edit this exact image, preserving the character identity, face, clothing, foreground arm and red wrist band, and foreground leg. Correct ONLY the rear/far lower leg and rear shoe. BOTH soles must terminate at exactly the same horizontal baseline, y=1488 in this 1024x1536 image. Currently the far shoe bottom is too high. Move/extend the far shoe bottom down to the foreground sole baseline. Let the rear shin and rear shoe sit 25 pixels farther to the right, exposing a slender recognizable rear shin beside the foreground shin; keep both shins vertical. Foreground leg must remain fully visible. Two anatomically plausible knees at right angles, horizontal thighs, feet parallel pointing left, no perspective recession. Do not draw guides or chair. Retain head-to-toe framing, the purple gap between hand and trousers, colors, contours, age and rounded build. Background purple, strictly uniform flat fill without texture, gradient or lighting. Only one finished illustration.",
+      "output": "secchan_trialB_side_B_r2.png",
+      "decision": "provisional selected; background and identity pending"
+    }
+  ]
+}
