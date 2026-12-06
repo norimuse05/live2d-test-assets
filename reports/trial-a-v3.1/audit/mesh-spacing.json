@@ -1,0 +1,34 @@
+[
+  {
+    "mesh": "upperarm_r",
+    "version": "before",
+    "boundary_edges": 6,
+    "min": 34.36924789536718,
+    "median": 42.80609550017444,
+    "max": 82.02852278410784
+  },
+  {
+    "mesh": "torso_edge_r",
+    "version": "before",
+    "boundary_edges": 3,
+    "min": 50.9823150332436,
+    "median": 57.7478868360852,
+    "max": 107.6270465266515
+  },
+  {
+    "mesh": "upperarm_r",
+    "version": "after",
+    "boundary_edges": 30,
+    "min": 8.537130032628102,
+    "median": 9.091038508488754,
+    "max": 11.054728446022558
+  },
+  {
+    "mesh": "torso_edge_r",
+    "version": "after",
+    "boundary_edges": 15,
+    "min": 12.745565858117065,
+    "median": 13.453384671423814,
+    "max": 14.436975776474142
+  }
+]

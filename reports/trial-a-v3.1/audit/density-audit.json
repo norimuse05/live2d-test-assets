@@ -1,0 +1,94 @@
+[
+  {
+    "mesh": "upperarm_r",
+    "source_band": [
+      300,
+      385,
+      405,
+      620
+    ],
+    "target_spacing": 16,
+    "before_vertices": 26,
+    "after_vertices": 255,
+    "before_triangles": 36,
+    "after_triangles": 469
+  },
+  {
+    "mesh": "torso_edge_r",
+    "source_band": [
+      280,
+      385,
+      385,
+      560
+    ],
+    "target_spacing": 16,
+    "before_vertices": 36,
+    "after_vertices": 170,
+    "before_triangles": 51,
+    "after_triangles": 306
+  },
+  {
+    "mesh": "upperarm_r",
+    "key_shaping": [
+      {
+        "key": 30.0,
+        "angle": 150.0,
+        "affected_vertices": 31,
+        "max_slide": 14.068543223235043,
+        "preflight_scale": 0.75,
+        "min_triangle_area_ratio": 0.30162566551635317,
+        "flipped_triangles": 0
+      },
+      {
+        "key": 22.0,
+        "angle": 110.0,
+        "affected_vertices": 81,
+        "max_slide": 12.0,
+        "preflight_scale": 1,
+        "min_triangle_area_ratio": 0.621827922356904,
+        "flipped_triangles": 0
+      },
+      {
+        "key": 26.0,
+        "angle": 130.0,
+        "affected_vertices": 62,
+        "max_slide": 21.0,
+        "preflight_scale": 1,
+        "min_triangle_area_ratio": 0.3126707315268388,
+        "flipped_triangles": 0
+      }
+    ]
+  },
+  {
+    "mesh": "torso_edge_r",
+    "key_shaping": [
+      {
+        "key": 30.0,
+        "angle": 150.0,
+        "affected_vertices": 69,
+        "max_slide": 15.0,
+        "preflight_scale": 0.5,
+        "min_triangle_area_ratio": 0.32089811134031315,
+        "flipped_triangles": 0
+      },
+      {
+        "key": 22.0,
+        "angle": 110.0,
+        "affected_vertices": 69,
+        "max_slide": 12.0,
+        "preflight_scale": 1,
+        "min_triangle_area_ratio": 0.45671848907225177,
+        "flipped_triangles": 0
+      },
+      {
+        "key": 26.0,
+        "angle": 130.0,
+        "affected_vertices": 69,
+        "max_slide": 15.75,
+        "preflight_scale": 0.75,
+        "min_triangle_area_ratio": 0.28694301690732893,
+        "flipped_triangles": 0
+      }
+    ]
+  }
+]

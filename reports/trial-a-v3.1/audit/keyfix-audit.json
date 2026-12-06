@@ -1,0 +1,122 @@
+[
+  {
+    "mesh": "upperarm_r",
+    "key": 0.0,
+    "angle": 0.0,
+    "moves": [
+      {
+        "vertex": 4,
+        "dx": 0,
+        "dy": 0
+      }
+    ],
+    "min_triangle_area_ratio": 1.0,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "upperarm_r",
+    "key": 15.0,
+    "angle": 75.0,
+    "moves": [
+      {
+        "vertex": 4,
+        "dx": 0,
+        "dy": -20
+      }
+    ],
+    "min_triangle_area_ratio": 0.648723175158455,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "upperarm_r",
+    "key": 30.0,
+    "angle": 150.0,
+    "moves": [
+      {
+        "vertex": 4,
+        "dx": 0,
+        "dy": -30
+      }
+    ],
+    "min_triangle_area_ratio": 0.47308476273768274,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "upperarm_r",
+    "key": 22.0,
+    "angle": 110.0,
+    "moves": [
+      {
+        "vertex": 4,
+        "dx": 0,
+        "dy": -30
+      }
+    ],
+    "min_triangle_area_ratio": 0.47308476273768274,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "torso_edge_r",
+    "key": 0.0,
+    "angle": 0.0,
+    "moves": [],
+    "min_triangle_area_ratio": 1.0,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "torso_edge_r",
+    "key": 15.0,
+    "angle": 75.0,
+    "moves": [],
+    "min_triangle_area_ratio": 1.0,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "torso_edge_r",
+    "key": 30.0,
+    "angle": 150.0,
+    "moves": [
+      {
+        "vertex": 17,
+        "dx": 30,
+        "dy": 0
+      },
+      {
+        "vertex": 35,
+        "dx": 30,
+        "dy": 0
+      },
+      {
+        "vertex": 16,
+        "dx": 15.0,
+        "dy": 0
+      }
+    ],
+    "min_triangle_area_ratio": 0.6228634936073724,
+    "flipped_triangles": 0
+  },
+  {
+    "mesh": "torso_edge_r",
+    "key": 22.0,
+    "angle": 110.0,
+    "moves": [
+      {
+        "vertex": 17,
+        "dx": 20,
+        "dy": 0
+      },
+      {
+        "vertex": 35,
+        "dx": 20,
+        "dy": 0
+      },
+      {
+        "vertex": 16,
+        "dx": 10.0,
+        "dy": 0
+      }
+    ],
+    "min_triangle_area_ratio": 0.748575662404915,
+    "flipped_triangles": 0
+  }
+]

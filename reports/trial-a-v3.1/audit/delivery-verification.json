@@ -1,0 +1,196 @@
+{
+  "model_refs_exist": true,
+  "moc_magic": "MOC3",
+  "atlas_dimensions": [
+    1024,
+    1024
+  ],
+  "motion_duration": 5,
+  "motion_loop": false,
+  "sampled_frames": 151,
+  "timeline_max_error": 1.7763568394002505e-15,
+  "png_sequence_frames": 151,
+  "runtime_playback_tested": false,
+  "files": [
+    {
+      "path": "baseline-document.json",
+      "bytes": 2056,
+      "sha256": "39b032a871bed22ecf248356894c4081f9e09947b344c0d1572ecc25a68316a3"
+    },
+    {
+      "path": "baseline-geometry.json",
+      "bytes": 20293,
+      "sha256": "627d386dc90aac3068dc99103ecc26aca45c21e859b9d468e0627c2340eb5eed"
+    },
+    {
+      "path": "dense-geometry.json",
+      "bytes": 78530,
+      "sha256": "149e8f526330109389f627bd06d298e0ee9f747ac10565553d9414e17d36a686"
+    },
+    {
+      "path": "density-audit.json",
+      "bytes": 2157,
+      "sha256": "97ab779f0314d911f4f2d941ebf6da6f8ae51f64d934b91e040153c2be0a16ca"
+    },
+    {
+      "path": "final-geometry.json",
+      "bytes": 82416,
+      "sha256": "729f7e425f24f0e96bdc3ad22b99582c9b3213444cae204c311c020484331393"
+    },
+    {
+      "path": "full-frame-audit.json",
+      "bytes": 48775,
+      "sha256": "42427588e24d2e88c5b1e0fa7c5bad2e119cf9fa827baa53446947f58afbff62"
+    },
+    {
+      "path": "input.json",
+      "bytes": 261,
+      "sha256": "3ff342abd589056fb2bf20abf750bab6dc7b153f45c6d0c57e2dd4a02fd33fbc"
+    },
+    {
+      "path": "keyfix-audit.json",
+      "bytes": 2170,
+      "sha256": "26baa64d0bdf857f7ede89ed674f7bb89c0d7348b2973ef2e7867917aa799160"
+    },
+    {
+      "path": "motions\\secchan_trialA_v31.can3",
+      "bytes": 9064,
+      "sha256": "475d7de92a51422dc598c4432ff88576e574a78d552e0bb621d424238da156dd"
+    },
+    {
+      "path": "motions\\secchan_trialA_v31_5sec.mp4",
+      "bytes": 127477,
+      "sha256": "34e783069b0d0fcd1715f250d8cec358ca02162bd5d1cb407961ff4deb399d97"
+    },
+    {
+      "path": "refined-audit.json",
+      "bytes": 2153,
+      "sha256": "0d7490d970a565a5a6197ddab605ee52237615ef0aceff1c3840423e5cd54b9e"
+    },
+    {
+      "path": "refined-geometry.json",
+      "bytes": 82411,
+      "sha256": "dc243cccca7fe3a0ee7fbb0d790497fbc945f500dfb17cb87740265d79f2db1e"
+    },
+    {
+      "path": "renders\\densefix\\manifest.json",
+      "bytes": 13936,
+      "sha256": "1c98719a82ef1d68a357f99ad347b2bafd1f362111f0fb7c4b6d6d7c07161bb8"
+    },
+    {
+      "path": "renders\\densefix-poses\\manifest.json",
+      "bytes": 2142,
+      "sha256": "2bf0b5fd3dd8f97847efffca556a17664849fc8e2ff642ae4d1849bf7d0ab146"
+    },
+    {
+      "path": "renders\\final-poses\\manifest.json",
+      "bytes": 2142,
+      "sha256": "f845d23d686b19e0f49f899f8205c00bbb3766741d1cd47afe2eead2e3991c68"
+    },
+    {
+      "path": "renders\\keyfix\\manifest.json",
+      "bytes": 13936,
+      "sha256": "46ce8be9078ca4fb05b20c6472419611cf2a732dbf769b1268d4088c046639bc"
+    },
+    {
+      "path": "renders\\keyfix-poses\\manifest.json",
+      "bytes": 2142,
+      "sha256": "a5970e0c751679adcbf7c8968f7a5e8deea11ef335406d07b28336de861a440e"
+    },
+    {
+      "path": "renders\\refinedfix\\manifest.json",
+      "bytes": 13936,
+      "sha256": "81ffbd0e2181f7a7fedd850fe19b1e1aafc284c0f564fde6367540ee00b58493"
+    },
+    {
+      "path": "renders\\refinedfix-poses\\manifest.json",
+      "bytes": 2142,
+      "sha256": "f845d23d686b19e0f49f899f8205c00bbb3766741d1cd47afe2eead2e3991c68"
+    },
+    {
+      "path": "renders\\sequence\\manifest.json",
+      "bytes": 104683,
+      "sha256": "874d135520231382c8574a51e5e81c993f4e6a61685e2c198beda568fe8386f3"
+    },
+    {
+      "path": "renders\\wrist_-15\\manifest.json",
+      "bytes": 1455,
+      "sha256": "8855f92314ea902c739688f19019854c79bf642086290a87137fc85a2dca5d3e"
+    },
+    {
+      "path": "renders\\wrist_0\\manifest.json",
+      "bytes": 1455,
+      "sha256": "2f2e54650ea69ade6a59fa031d681c4159b9a71b57b246cacb3fb22bc116d4e1"
+    },
+    {
+      "path": "renders\\wrist_15\\manifest.json",
+      "bytes": 1455,
+      "sha256": "ebd4f9384bd67f09a8e424ca33c517aeaeae218f7caa6ab0c00d0f84ed65f10b"
+    },
+    {
+      "path": "rig.json",
+      "bytes": 639,
+      "sha256": "19869d65bebc8c50252b2539e8563919ac48b8f052a2bfc9c8ceb70d09003973"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31.cdi3.json",
+      "bytes": 2303,
+      "sha256": "03a69452849b46ad0d2556a7973686fbc73d1496a96f6bb02ff2d25916374054"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31.moc3",
+      "bytes": 41856,
+      "sha256": "154c5608dd91ce03201ec87798cb4e970f00d7ff4232d6c26e9f0eebb080c4e5"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31.model3.json",
+      "bytes": 602,
+      "sha256": "1169bdbfd0e1b55915f74830de03dc4138d6e882d4bd0137302a07dd8759b20d"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31.motion3.json",
+      "bytes": 432,
+      "sha256": "1899ffbb4bae5fb67ba87e23306e3a991d7977a0983abe75fb034365ea4fb1cd"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_5sec.motion3.json",
+      "bytes": 521,
+      "sha256": "7a262cf6785fb64da1477e2fa68b7987ba81293c4378f4b29afec2899b293b3a"
+    },
+    {
+      "path": "secchan_trialA_v31_step01_baseline.cmo3",
+      "bytes": 551373,
+      "sha256": "b9f110fed49a63ebf1677d3e31f6ddcb787cacc620aa6c38cf1103f68c9388a1"
+    },
+    {
+      "path": "secchan_trialA_v31_step02_key110.cmo3",
+      "bytes": 551948,
+      "sha256": "e4a4f94e11a873f898dc4c4dbf3d7e2165c62460834d5069ca1b832a8fc8d4c7"
+    },
+    {
+      "path": "secchan_trialA_v31_step03_dense.cmo3",
+      "bytes": 582521,
+      "sha256": "5b74734f190028a4c8904e712a98917d800cb9dacce8ab81e06954c6b3030cfc"
+    },
+    {
+      "path": "secchan_trialA_v31_step04_refined.cmo3",
+      "bytes": 583712,
+      "sha256": "32616c7c0a53ddc6606887cae498d8c7a6356b5c429d5763fcc661e97570728e"
+    },
+    {
+      "path": "secchan_trialA_v31_step05_review.cmo3",
+      "bytes": 583712,
+      "sha256": "2e0c4d0297fff208dd64b416200b1855b43bd315be94b8df2d97af2584a6a86e"
+    },
+    {
+      "path": "state.json",
+      "bytes": 43,
+      "sha256": "3eb4bcd8eb221aabae1eb5fed3afac3d8d5862c97cfed86b88d9310cd1c5f099"
+    },
+    {
+      "path": "timeline-samples.json",
+      "bytes": 8655,
+      "sha256": "3eed1cf7e7cf6621a0bb4b59c0fe6ddfa7611224e71326a7655b20ce3b000d01"
+    }
+  ]
+}
