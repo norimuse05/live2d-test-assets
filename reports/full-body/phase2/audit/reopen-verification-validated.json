@@ -1,0 +1,38 @@
+{
+  "saved_model": "secchan_fullbody_validated.cmo3",
+  "reopened": true,
+  "comparisons": [
+    {
+      "pose": "frame_000",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "frame_090",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "frame_159",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "frame_177",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "frame_252",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "frame_300",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "elbow_R",
+      "changed_rgba_pixels": 0
+    },
+    {
+      "pose": "elbow_L",
+      "changed_rgba_pixels": 0
+    }
+  ]
+}

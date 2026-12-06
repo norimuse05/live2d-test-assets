@@ -1,0 +1,33 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 5.0,
+    "Fps": 30.0,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "CurveCount": 1,
+    "TotalSegmentCount": 3,
+    "TotalPointCount": 4,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ExAnkleL",
+      "Segments": [
+        0,
+        0,
+        0,
+        2,
+        15,
+        0,
+        3,
+        15,
+        0,
+        5,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "mesh": "cardigan_front_r",
+    "displacement_factor": 0,
+    "min_area_ratio": 1.0,
+    "samples": 601,
+    "source_triangle_area_threshold_twice_px2": 0.05
+  },
+  {
+    "mesh": "cardigan_front_l",
+    "displacement_factor": 0,
+    "min_area_ratio": 1.0,
+    "samples": 601,
+    "source_triangle_area_threshold_twice_px2": 0.05
+  },
+  {
+    "mesh": "upperarm_l",
+    "displacement_factor": 0.55,
+    "min_area_ratio": 0.27835085642175655,
+    "samples": 601,
+    "source_triangle_area_threshold_twice_px2": 0.05
+  }
+]

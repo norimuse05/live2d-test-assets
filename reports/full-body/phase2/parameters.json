@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ParamAngleX",
+    "minimum": -30,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ParamEyeROpen",
+    "minimum": 0,
+    "maximum": 1,
+    "default": 1
+  },
+  {
+    "id": "ParamEyeLOpen",
+    "minimum": 0,
+    "maximum": 1,
+    "default": 1
+  },
+  {
+    "id": "ParamMouthOpenY",
+    "minimum": 0,
+    "maximum": 1,
+    "default": 0
+  },
+  {
+    "id": "ParamBodyAngleX",
+    "minimum": -10,
+    "maximum": 10,
+    "default": 0
+  },
+  {
+    "id": "ParamBreath",
+    "minimum": 0,
+    "maximum": 1,
+    "default": 0
+  },
+  {
+    "id": "ExArmRaiseR",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExArmRaiseL",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExArmFrontR",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExArmFrontL",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExElbowR",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExElbowL",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExKneeR",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExKneeL",
+    "minimum": 0,
+    "maximum": 30,
+    "default": 0
+  },
+  {
+    "id": "ExAnkleR",
+    "minimum": -15,
+    "maximum": 15,
+    "default": 0
+  },
+  {
+    "id": "ExAnkleL",
+    "minimum": -15,
+    "maximum": 15,
+    "default": 0
+  }
+]
