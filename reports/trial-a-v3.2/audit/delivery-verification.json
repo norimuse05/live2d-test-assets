@@ -1,0 +1,201 @@
+{
+  "model_refs_exist": true,
+  "moc_magic": "MOC3",
+  "atlas_dimensions": [
+    1024,
+    1024
+  ],
+  "motion_duration": 5,
+  "motion_loop": false,
+  "sampled_frames": 151,
+  "timeline_max_error": 1.7763568394002505e-15,
+  "png_sequence_frames": 151,
+  "runtime_playback_tested": false,
+  "files": [
+    {
+      "path": "boundary-audit.json",
+      "bytes": 569,
+      "sha256": "976af2bda1d412a4d0e2b28326975c1d53ae6acbdcf9805defa9fad4b172c7dd"
+    },
+    {
+      "path": "boundary-before.json",
+      "bytes": 82416,
+      "sha256": "729f7e425f24f0e96bdc3ad22b99582c9b3213444cae204c311c020484331393"
+    },
+    {
+      "path": "boundary-optimized-audit.json",
+      "bytes": 566,
+      "sha256": "13b0ca212475568e076414401c3a325da367c1ab7b59949ab0d4557f8bbafdde"
+    },
+    {
+      "path": "clean-optimized-audit.json",
+      "bytes": 326,
+      "sha256": "17506b40ae12f5ccff4f96541604bba65cf4ddd87cedc6fe231302dcef4a15f3"
+    },
+    {
+      "path": "clean-optimized-state.json",
+      "bytes": 43,
+      "sha256": "a1c316fde4848a3b04600e84da1137333a0b26c278926227ffda5fc2e3a889d8"
+    },
+    {
+      "path": "final-geometry.json",
+      "bytes": 602873,
+      "sha256": "d9a66af9f3014aa3174c1628ce9f87dff0a504793d4d42d5e691c017092f9f99"
+    },
+    {
+      "path": "full-frame-audit.json",
+      "bytes": 81306,
+      "sha256": "19ac054ec7c0be63bda3c12214ed545267b0aa9e51cc34c13a60f01167274661"
+    },
+    {
+      "path": "input.json",
+      "bytes": 261,
+      "sha256": "3ff342abd589056fb2bf20abf750bab6dc7b153f45c6d0c57e2dd4a02fd33fbc"
+    },
+    {
+      "path": "motions\\before-after_5sec.mp4",
+      "bytes": 237334,
+      "sha256": "ca2b914cce6be0451fd0ee3db2ee8c6f93a2fe25daf282f0e770871dcb4ec92b"
+    },
+    {
+      "path": "motions\\secchan_trialA_v31_r2.can3",
+      "bytes": 9061,
+      "sha256": "626777063c837a8da126df1b8020e89131b29b03a5ae1b8f85623e1789032db8"
+    },
+    {
+      "path": "motions\\secchan_trialA_v31_r2_5sec.mp4",
+      "bytes": 125067,
+      "sha256": "2842c28bc405f1e642da307b0176786effbc489f50f6f8eef429cfc9787451be"
+    },
+    {
+      "path": "motions\\shoulder-before-after_5sec.mp4",
+      "bytes": 293352,
+      "sha256": "7f832e1ba79221c2b0ca65aab4d24c57d22484a6152da2cf2b56752d798e0b3f"
+    },
+    {
+      "path": "renders\\final-poses\\manifest.json",
+      "bytes": 2142,
+      "sha256": "c2b8c1b3b668af49959a0d66f1e80f34934978a47749531251f1f7868dbf8d19"
+    },
+    {
+      "path": "renders\\owner_torso_edge_r\\manifest.json",
+      "bytes": 3523,
+      "sha256": "f202b48e9ab49aaf39b31b218d794b56a17a74acfa96fd616492ef693eb294aa"
+    },
+    {
+      "path": "renders\\owner_upperarm_r\\manifest.json",
+      "bytes": 3523,
+      "sha256": "2fc86d47789806b4b397114815d7b84121033818ec2c683cfbf164d37aee3d0a"
+    },
+    {
+      "path": "renders\\sequence\\manifest.json",
+      "bytes": 104683,
+      "sha256": "afafe81bd9259adf81f83c043c71bf0c164584d05393db70d3d1c6b077eb896d"
+    },
+    {
+      "path": "renders\\targetfit\\manifest.json",
+      "bytes": 4207,
+      "sha256": "98d845d6c9165799f0ba855442ae8ef6ebd89d5a6f98587ee237dc83de509599"
+    },
+    {
+      "path": "renders\\targetfit2\\manifest.json",
+      "bytes": 4207,
+      "sha256": "58bc152b06c12700658e04826f7043c05a4458f343333d684d02c603792a04d9"
+    },
+    {
+      "path": "renders\\targetfit3\\manifest.json",
+      "bytes": 4207,
+      "sha256": "58bc152b06c12700658e04826f7043c05a4458f343333d684d02c603792a04d9"
+    },
+    {
+      "path": "renders\\wrist_-15\\manifest.json",
+      "bytes": 1455,
+      "sha256": "a871f8a5b17fc5df409546596d2a2caf038b636b0428713d657d3e354b5bb667"
+    },
+    {
+      "path": "renders\\wrist_0\\manifest.json",
+      "bytes": 1455,
+      "sha256": "4f30cc20ea6dc7220f29ebac95541af28687f6ffc69cd8cc033afc1efb929f6a"
+    },
+    {
+      "path": "renders\\wrist_15\\manifest.json",
+      "bytes": 1455,
+      "sha256": "2427bc875bfd2fdcf481581301ef57be986d7f9d79fda106d15912f5eb75c9ea"
+    },
+    {
+      "path": "reopen-status.json",
+      "bytes": 32993,
+      "sha256": "2102211e51109a845ae8735f527595de7bae73c7a0571bc084d653e67a2663bc"
+    },
+    {
+      "path": "rig.json",
+      "bytes": 639,
+      "sha256": "19869d65bebc8c50252b2539e8563919ac48b8f052a2bfc9c8ceb70d09003973"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_r2.cdi3.json",
+      "bytes": 2303,
+      "sha256": "03a69452849b46ad0d2556a7973686fbc73d1496a96f6bb02ff2d25916374054"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_r2.moc3",
+      "bytes": 210432,
+      "sha256": "d80a8d61d7c3bb12e2d55f850640769799e5ecebfdb7166147785bf048026ad3"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_r2.model3.json",
+      "bytes": 614,
+      "sha256": "2e1f871c1e3c4d82058eaf26b5d665796c5815bc8c13162bce5d816d573ed175"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_r2.motion3.json",
+      "bytes": 432,
+      "sha256": "1899ffbb4bae5fb67ba87e23306e3a991d7977a0983abe75fb034365ea4fb1cd"
+    },
+    {
+      "path": "sdk\\secchan_trialA_v31_r2_5sec.motion3.json",
+      "bytes": 521,
+      "sha256": "7a262cf6785fb64da1477e2fa68b7987ba81293c4378f4b29afec2899b293b3a"
+    },
+    {
+      "path": "secchan_trialA_v31_r2_step01_start.cmo3",
+      "bytes": 583712,
+      "sha256": "185e793d2a02df78399b47cd1f46283f50a84c11b2b1c62588aee1dc879055c6"
+    },
+    {
+      "path": "secchan_trialA_v31_r2_step02_boundary.cmo3",
+      "bytes": 836104,
+      "sha256": "b2ff794ad138a439b9ac18468eeda9b2b8c6cdbc3506b46392e8596967c516c5"
+    },
+    {
+      "path": "secchan_trialA_v31_r2_step03_boundary_optimized.cmo3",
+      "bytes": 655570,
+      "sha256": "b45f55455281224e6983c80987a62c7b289c80aca1ef3ca1fb0f90f28ecfc1a6"
+    },
+    {
+      "path": "secchan_trialA_v31_r2_step05_review.cmo3",
+      "bytes": 836104,
+      "sha256": "d06e2b9b970609005ac8e6bdbc33efc22f213e639c1dd13f55636cd47ea8b675"
+    },
+    {
+      "path": "secchan_trialA_v31_r2_step06_clean_optimized.cmo3",
+      "bytes": 655570,
+      "sha256": "23baf4a172abe10d26c559b9e8edd62c937e30746f5903bee9d1bcc433985c30"
+    },
+    {
+      "path": "start-geometry.json",
+      "bytes": 87773,
+      "sha256": "9b9a0893aa7d57f423e6d4ffd78608dd74d58afd04ce56b859d6602504413945"
+    },
+    {
+      "path": "state.json",
+      "bytes": 43,
+      "sha256": "b7de64f70ffb9f6af13cdeed9c7850d8647cf206f0d540e2cc5f7280b2e21eb9"
+    },
+    {
+      "path": "timeline-samples.json",
+      "bytes": 8655,
+      "sha256": "5eb8c2eedada04e84f573318791b697f8aa10fca3c264a6431d58e0965a9b083"
+    }
+  ]
+}

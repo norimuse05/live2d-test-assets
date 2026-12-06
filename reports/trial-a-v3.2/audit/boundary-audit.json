@@ -1,0 +1,20 @@
+[
+  {
+    "mesh": "upperarm_r",
+    "before_vertices": 255,
+    "after_vertices": 1990,
+    "before_triangles": 469,
+    "after_triangles": 3781,
+    "texture_modified": false,
+    "operation": "source-coordinate boundary topology fitted to a smooth high-angle contour"
+  },
+  {
+    "mesh": "torso_edge_r",
+    "before_vertices": 170,
+    "after_vertices": 1279,
+    "before_triangles": 306,
+    "after_triangles": 2372,
+    "texture_modified": false,
+    "operation": "source-coordinate boundary topology fitted to a smooth high-angle contour"
+  }
+]
