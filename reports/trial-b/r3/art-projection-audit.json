@@ -1,0 +1,28 @@
+{
+  "poses": [
+    {
+      "name": "mid",
+      "changed_rgb_pixels": 50480,
+      "changed_alpha_pixels": 0,
+      "material_bbox": [
+        110,
+        820,
+        718,
+        1507
+      ]
+    },
+    {
+      "name": "extended",
+      "changed_rgb_pixels": 49424,
+      "changed_alpha_pixels": 0,
+      "material_bbox": [
+        110,
+        820,
+        718,
+        1507
+      ]
+    }
+  ],
+  "body_shoe_changed_pixels": 43972,
+  "background_master_file_changed": false
+}

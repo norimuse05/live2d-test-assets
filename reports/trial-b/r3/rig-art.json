@@ -1,0 +1,12 @@
+{
+  "uid": "d651b340fcbc4ae0bd6c24668021c31c",
+  "objects": {
+    "leg_r": "73884375-01e6-483d-83a1-45cfa23ef004",
+    "static_body": "f51909c1-75c3-44cb-b6e8-c9bf022e780c"
+  },
+  "drawings": {
+    "base": "73884375-01e6-483d-83a1-45cfa23ef004",
+    "mid": "5db592ff-104b-4203-8f63-7a6288a2d76f",
+    "extended": "3d490133-5cfe-4dc9-9643-168a8ec5a5d5"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "native_sdk_export_succeeded": true,
+  "sdk_version": "5.3",
+  "moc_header": "MOC3",
+  "moc_bytes": 1563264,
+  "model3_references_resolve": true,
+  "native_motion_duration_seconds": 5.033,
+  "motion_normalization": "removed redundant 5.033s hold after unchanged final key at5.0s; updated duration and segment/point counts",
+  "motion_duration_seconds": 5.0,
+  "motion_segments": [
+    0,
+    0,
+    0,
+    2,
+    30,
+    0,
+    3,
+    30,
+    0,
+    5,
+    0
+  ],
+  "files": [
+    {
+      "path": "secchan_trialB_r3.moc3",
+      "bytes": 1563264,
+      "sha256": "844558acd18a677c0fbde203a6127ecd037eb3337f07f9f16bce3eda5886ef76"
+    },
+    {
+      "path": "secchan_trialB_r3.4096/texture_00.png",
+      "bytes": 1188447,
+      "sha256": "a5a839087ccbe2ed8249f83dfc263efe9ea71a0ea35fc7f22b55d7f348510b10"
+    },
+    {
+      "path": "secchan_trialB_r3.motion3.json",
+      "bytes": 516,
+      "sha256": "2a1b9b4e5c76b7a44421902c36d7a518da5dcaf1422045b901f0c8f458cced33"
+    },
+    {
+      "path": "secchan_trialB_r3.cdi3.json",
+      "bytes": 2299,
+      "sha256": "dbcc142e3cd37422385c89102c45b3dd30230251af1d49a4f8b834a103beb1ba"
+    }
+  ],
+  "runtime_playback_test": "not performed in an independent SDK application; Editor native SDK export and file-reference checks passed"
+}

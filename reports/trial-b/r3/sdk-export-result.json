@@ -1,0 +1,31 @@
+{
+  "job_id": "65b03205-406d-4e68-984d-48c4e994c359",
+  "request_id": "trialb-r3-sdk",
+  "operation": "export_runtime_model",
+  "document_uid": "d651b340fcbc4ae0bd6c24668021c31c",
+  "state": "succeeded",
+  "result": {
+    "directory": "C:\\live2d-test\\trial-b-r3-results\\sdk",
+    "model3": "C:\\live2d-test\\trial-b-r3-results\\sdk\\secchan_trialB_r3.model3.json",
+    "files": [
+      {
+        "path": "secchan_trialB_r3.4096/texture_00.png",
+        "bytes": 1188447
+      },
+      {
+        "path": "secchan_trialB_r3.cdi3.json",
+        "bytes": 2299
+      },
+      {
+        "path": "secchan_trialB_r3.moc3",
+        "bytes": 1563264
+      },
+      {
+        "path": "secchan_trialB_r3.model3.json",
+        "bytes": 188
+      }
+    ],
+    "sdk_version": "5.3"
+  },
+  "error": null
+}

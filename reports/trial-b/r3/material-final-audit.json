@@ -1,0 +1,42 @@
+{
+  "layers": [
+    {
+      "name": "leg_r_original",
+      "alpha_components": 1,
+      "component_sizes": [
+        143177
+      ],
+      "closed_hole_pixels": 0
+    },
+    {
+      "name": "leg_r_mid",
+      "alpha_components": 1,
+      "component_sizes": [
+        143177
+      ],
+      "closed_hole_pixels": 0
+    },
+    {
+      "name": "leg_r_extended",
+      "alpha_components": 1,
+      "component_sizes": [
+        143177
+      ],
+      "closed_hole_pixels": 0
+    },
+    {
+      "name": "static_body_final",
+      "alpha_components": 2,
+      "component_sizes": [
+        227961,
+        92423
+      ],
+      "closed_hole_pixels": 236
+    }
+  ],
+  "upper_body_changed_pixels": 0,
+  "generated_whole_images_used_as_master": false,
+  "far_shin_alpha_changed_pixels": 0,
+  "source_paint_repair": true,
+  "mesh_paint_stretch_repair": false
+}

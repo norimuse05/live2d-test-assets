@@ -1,0 +1,214 @@
+[
+  {
+    "file": "secchan_trialB_r3_cubism.psd",
+    "canvas": [
+      1536,
+      1536
+    ],
+    "layers": [
+      {
+        "name": "static_body_final",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          589,
+          27,
+          1192,
+          1491
+        ]
+      },
+      {
+        "name": "leg_r_bent",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          510,
+          836,
+          1086,
+          1491
+        ]
+      },
+      {
+        "name": "leg_r_mid",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 0,
+        "bbox": [
+          510,
+          836,
+          1086,
+          1491
+        ]
+      },
+      {
+        "name": "leg_r_extended",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 0,
+        "bbox": [
+          510,
+          836,
+          1086,
+          1491
+        ]
+      }
+    ],
+    "sha256": "392e89af28e097afd965496204e97ee982a9bb278757378e59ba01393862a9bd"
+  },
+  {
+    "file": "secchan_trialB_r3_manuscript.psd",
+    "canvas": [
+      1536,
+      1536
+    ],
+    "layers": [
+      {
+        "name": "STATIC_BODY_SOURCE",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          589,
+          27,
+          1192,
+          1491
+        ]
+      },
+      {
+        "name": "static_body_base",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          732,
+          27,
+          1192,
+          1485
+        ]
+      },
+      {
+        "name": "static_body_ext_repaint",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          589,
+          890,
+          984,
+          1491
+        ]
+      },
+      {
+        "name": "RIGHT_LEG_ORIGINAL_BASE_EXT",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          510,
+          836,
+          1086,
+          1491
+        ]
+      },
+      {
+        "name": "foot_r_ext",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          642,
+          1316,
+          717,
+          1337
+        ]
+      },
+      {
+        "name": "foot_r_base",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          510,
+          1337,
+          743,
+          1491
+        ]
+      },
+      {
+        "name": "shin_r_ext",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          603,
+          876,
+          743,
+          1007
+        ]
+      },
+      {
+        "name": "shin_r_base",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          594,
+          943,
+          745,
+          1343
+        ]
+      },
+      {
+        "name": "thigh_r_base",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          595,
+          836,
+          1086,
+          1012
+        ]
+      },
+      {
+        "name": "POSE_CLOTH_DRAWINGS_CANONICAL",
+        "type": "group",
+        "visible": false,
+        "opacity": 255,
+        "bbox": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "cloth_mid_rgb_patch",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          595,
+          840,
+          857,
+          1143
+        ]
+      },
+      {
+        "name": "cloth_extended_rgb_patch",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": [
+          595,
+          840,
+          859,
+          1145
+        ]
+      }
+    ],
+    "sha256": "c3e6585cca8ef0f4786ed95799b50b1657ed1f18c0e7db2e9962a0e7f96c9a31"
+  }
+]

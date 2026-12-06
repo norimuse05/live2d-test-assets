@@ -1,0 +1,5752 @@
+{
+  "status": "visual target 95: final review pending",
+  "audited_frames": 151,
+  "fps": 30,
+  "video_frames": 150,
+  "video_duration_seconds": 5.0,
+  "triangle_inversions": 0,
+  "degenerate_triangles": 0,
+  "knee_roi_max_closed_hole_px": 0,
+  "hold_identical": true,
+  "raise_return_identical": true,
+  "frames": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "parameter": 0.0,
+      "extension_degrees": 0.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ca7d296e1947e043592f282392ad48927d58c10f86b5834328efd62385d2733e"
+    },
+    {
+      "frame": 1,
+      "time": 0.0333,
+      "parameter": 0.5,
+      "extension_degrees": 1.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f79771897bbc377901e1e8b03ccdb1c4c160af68cb8a31cca0a235cc3442da17"
+    },
+    {
+      "frame": 2,
+      "time": 0.0667,
+      "parameter": 1.0,
+      "extension_degrees": 3.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f08253028442f7bf375a943419fcd716c8923d8b13c86d27e796ab7f5e2df5ee"
+    },
+    {
+      "frame": 3,
+      "time": 0.1,
+      "parameter": 1.5,
+      "extension_degrees": 4.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "008164ee747ccdca75c7b7fe289ea28c7c430007296136ef74dc5165608a0f40"
+    },
+    {
+      "frame": 4,
+      "time": 0.1333,
+      "parameter": 2.0,
+      "extension_degrees": 6.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4d91cef830fcc2588e0c3270a998bb0abda7b309735271cd81805e4618fbd908"
+    },
+    {
+      "frame": 5,
+      "time": 0.1667,
+      "parameter": 2.5,
+      "extension_degrees": 7.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d01c8a6e2a79193c0bcfd4f8f411b0898dc251b2ec801bf0b93d67a9c849671a"
+    },
+    {
+      "frame": 6,
+      "time": 0.2,
+      "parameter": 3.0,
+      "extension_degrees": 9.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e53ab9e82a197d58330416b24bf5f3d1db7832802982ccb9064c5002dbd91622"
+    },
+    {
+      "frame": 7,
+      "time": 0.2333,
+      "parameter": 3.5,
+      "extension_degrees": 10.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "2dc3bf00b0a1109b937a35a6ce551cb24d42f4e169fb48bf761526e224d97719"
+    },
+    {
+      "frame": 8,
+      "time": 0.2667,
+      "parameter": 4.0,
+      "extension_degrees": 12.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f00e7d9763f2053eb119a8d646fd48c0fdf2a98e211b08d265757d911b8fc5a1"
+    },
+    {
+      "frame": 9,
+      "time": 0.3,
+      "parameter": 4.5,
+      "extension_degrees": 13.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "999edbf373c33f9e8aab58b1ccdfcf53ed16c8cde1054d417c6485ac14d05328"
+    },
+    {
+      "frame": 10,
+      "time": 0.3333,
+      "parameter": 5.0,
+      "extension_degrees": 15.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "8d8b0391917e1d1fbda8ca95b1eda302532dbac60f6f1be88776a0f9260b305d"
+    },
+    {
+      "frame": 11,
+      "time": 0.3667,
+      "parameter": 5.5,
+      "extension_degrees": 16.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "df67c7325bc8c6afedd319babd93ea22b2d50e8d140dbb03af5a9c5921d0e92a"
+    },
+    {
+      "frame": 12,
+      "time": 0.4,
+      "parameter": 6.0,
+      "extension_degrees": 18.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "90f518f51c82d376b443ef1741d282e6337980beeb34267928003892a24c00b9"
+    },
+    {
+      "frame": 13,
+      "time": 0.4333,
+      "parameter": 6.5,
+      "extension_degrees": 19.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "982c1808db58810c7e08b6c71c82d2e290d5cfb1be8381db107b1a9567518613"
+    },
+    {
+      "frame": 14,
+      "time": 0.4667,
+      "parameter": 7.0,
+      "extension_degrees": 21.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "081cacd77e25bb6542f8d2597b65cf02c5721c0b6892e4411f60943307486657"
+    },
+    {
+      "frame": 15,
+      "time": 0.5,
+      "parameter": 7.5,
+      "extension_degrees": 22.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1a38a541344f780523e768b1ee4d43cd37fecc2d65f99432dde7bea135176457"
+    },
+    {
+      "frame": 16,
+      "time": 0.5333,
+      "parameter": 8.0,
+      "extension_degrees": 24.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "dcc39bfd39219d0513451c433ff89d3082c0a93f5e5ec61f969c88517ea47fa0"
+    },
+    {
+      "frame": 17,
+      "time": 0.5667,
+      "parameter": 8.5,
+      "extension_degrees": 25.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e9b7f6c93425f86f523f90e9c703876f3851b60c23cd264e8c45fdd2300f924b"
+    },
+    {
+      "frame": 18,
+      "time": 0.6,
+      "parameter": 9.0,
+      "extension_degrees": 27.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "fb55ec323fe57d1811f039515edb8e9626ba165f587d8a979004a64bd34c6f38"
+    },
+    {
+      "frame": 19,
+      "time": 0.6333,
+      "parameter": 9.5,
+      "extension_degrees": 28.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e524b19dc8559a210ea4fbf5fa6f9bb5321fd1f27dfffc419e5c27bc40daf848"
+    },
+    {
+      "frame": 20,
+      "time": 0.6667,
+      "parameter": 10.0,
+      "extension_degrees": 30.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "73e26bfb556e1330b1415986d169c1325038654341f0e1badc8ec730299112f4"
+    },
+    {
+      "frame": 21,
+      "time": 0.7,
+      "parameter": 10.5,
+      "extension_degrees": 31.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "723aed2e0e96d4d65a881c9d9662fc49878d7a62cc8dbdb07d7ec9bc40610277"
+    },
+    {
+      "frame": 22,
+      "time": 0.7333,
+      "parameter": 11.0,
+      "extension_degrees": 33.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "0fce74b4f04b2ffd78f1ff8418935fee9bfca77437615649fede3c2679ba3789"
+    },
+    {
+      "frame": 23,
+      "time": 0.7667,
+      "parameter": 11.5,
+      "extension_degrees": 34.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ba08c5ae339df21ac3bd925909fc511b11f921b07b510c0ce8cecb8fd8ea6415"
+    },
+    {
+      "frame": 24,
+      "time": 0.8,
+      "parameter": 12.0,
+      "extension_degrees": 36.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "b2f2c8f49483af0fab8a3507159ecea2e575e974281af675c9e26359919d54d7"
+    },
+    {
+      "frame": 25,
+      "time": 0.8333,
+      "parameter": 12.5,
+      "extension_degrees": 37.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "47fc01ef85db9f4a6c0b71a27a2633c33ba8da8dbde7177096405a3e7343769d"
+    },
+    {
+      "frame": 26,
+      "time": 0.8667,
+      "parameter": 13.0,
+      "extension_degrees": 39.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ab80ffc569f0b0a626662b5c0c6502597246557e76e90e8c6e0c44899aac282a"
+    },
+    {
+      "frame": 27,
+      "time": 0.9,
+      "parameter": 13.5,
+      "extension_degrees": 40.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "a047ecc8480108bc13b8527b0ea39abb558166792fc9c2fddbc1cce6fd529b64"
+    },
+    {
+      "frame": 28,
+      "time": 0.9333,
+      "parameter": 14.0,
+      "extension_degrees": 42.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "6215cdf560cd27ea41258aec2a331b45907ee5861d509a8aa24d887ee8d2a144"
+    },
+    {
+      "frame": 29,
+      "time": 0.9667,
+      "parameter": 14.5,
+      "extension_degrees": 43.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1e94fa17490fc04a316f7c827da768d1ff2271a18f28fe2b612111fd562fec04"
+    },
+    {
+      "frame": 30,
+      "time": 1.0,
+      "parameter": 15.0,
+      "extension_degrees": 45.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "9c93d2ae8fed9232c9999b979fd7fc7a369cfb962e0c301c96babb6e97c0c23a"
+    },
+    {
+      "frame": 31,
+      "time": 1.0333,
+      "parameter": 15.5,
+      "extension_degrees": 46.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "177eb4ea73ba4162822aa7980fd65de119b7c414ee1c1144fab05cee3bc85372"
+    },
+    {
+      "frame": 32,
+      "time": 1.0667,
+      "parameter": 16.0,
+      "extension_degrees": 48.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "571b58f064264a1504b9de842b0a492c60717c66c469bdd2ae34b55109e8fe28"
+    },
+    {
+      "frame": 33,
+      "time": 1.1,
+      "parameter": 16.5,
+      "extension_degrees": 49.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4c012cda19cfbbf6ed65304fcb7623450a28e07484534bfa7a605b52408e1fe3"
+    },
+    {
+      "frame": 34,
+      "time": 1.1333,
+      "parameter": 17.0,
+      "extension_degrees": 51.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "a5e1a74466067ac0bd59dc5be63e574f477a7ec59e7247a0977b778ddcf000b4"
+    },
+    {
+      "frame": 35,
+      "time": 1.1667,
+      "parameter": 17.5,
+      "extension_degrees": 52.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "71379ed391c72ccf58be93df5b991a055a12ddcdedaf7e0c9d1e1e5c9a47450a"
+    },
+    {
+      "frame": 36,
+      "time": 1.2,
+      "parameter": 18.0,
+      "extension_degrees": 54.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "0feeba10c3fd0a74cacb4e5532394677d48b57d12d311420051eed1138f9fdc3"
+    },
+    {
+      "frame": 37,
+      "time": 1.2333,
+      "parameter": 18.5,
+      "extension_degrees": 55.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f06af15fa19879dd83e5f3e9443b444d1fcb10c57f80dd1987351bc89cfa9c63"
+    },
+    {
+      "frame": 38,
+      "time": 1.2667,
+      "parameter": 19.0,
+      "extension_degrees": 57.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d6f28caac5f4b130c3b91299a2ac1bafefb835e01d2aa9ba3468462c14308d95"
+    },
+    {
+      "frame": 39,
+      "time": 1.3,
+      "parameter": 19.5,
+      "extension_degrees": 58.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "92bd6341ef2a7d098901afe33f8f4e97c5c9a2302cfadc324520b666dd25f731"
+    },
+    {
+      "frame": 40,
+      "time": 1.3333,
+      "parameter": 20.0,
+      "extension_degrees": 60.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "bc7efa3d867069d5f02acc6b3ef4b872e35b19cd922f9cd8dda83d5fb846fd56"
+    },
+    {
+      "frame": 41,
+      "time": 1.3667,
+      "parameter": 20.5,
+      "extension_degrees": 61.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "60967e4f3e6063e70b54d58634d183a8b598b43124bc0e7d6a4cac76e7028369"
+    },
+    {
+      "frame": 42,
+      "time": 1.4,
+      "parameter": 21.0,
+      "extension_degrees": 63.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "6201b027c9dc526dce7ddfed6775f775ca5886086848f6f00b2c15e98c30c30b"
+    },
+    {
+      "frame": 43,
+      "time": 1.4333,
+      "parameter": 21.5,
+      "extension_degrees": 64.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1a4bf815fdbf094e3babda8fa682add68a0d5324d1c3266c56bb15728946f287"
+    },
+    {
+      "frame": 44,
+      "time": 1.4667,
+      "parameter": 22.0,
+      "extension_degrees": 66.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "faea72bc3277f105612f031b3af0bbdddd62b46953560859b3d05348241f1619"
+    },
+    {
+      "frame": 45,
+      "time": 1.5,
+      "parameter": 22.5,
+      "extension_degrees": 67.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "15dec7b485f7b8cf3c8ba29ebf62ef07464149318ea3ebccbced84a39ab01666"
+    },
+    {
+      "frame": 46,
+      "time": 1.5333,
+      "parameter": 23.0,
+      "extension_degrees": 69.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4fb84884ed1a81ba8508e7cdb02e0878fdc5ed478d279484e2c54c01f1dda89c"
+    },
+    {
+      "frame": 47,
+      "time": 1.5667,
+      "parameter": 23.5,
+      "extension_degrees": 70.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d1ddcafea5429bf25f854043eae6f4d9e87947494bb300264cbab284bad54990"
+    },
+    {
+      "frame": 48,
+      "time": 1.6,
+      "parameter": 24.0,
+      "extension_degrees": 72.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "cc9e2e3ac21a12e529c7714b7750213e8a6f68c5152b040c761878bb1e2563a1"
+    },
+    {
+      "frame": 49,
+      "time": 1.6333,
+      "parameter": 24.5,
+      "extension_degrees": 73.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "7454e7274b549340921fea25f3213c65af74d52e889081702f6ac94487b5a03d"
+    },
+    {
+      "frame": 50,
+      "time": 1.6667,
+      "parameter": 25.0,
+      "extension_degrees": 75.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f1de985be2e2bf6f842457d4cc25506f385cd82c6330ddee4219383d4aeeb6cb"
+    },
+    {
+      "frame": 51,
+      "time": 1.7,
+      "parameter": 25.5,
+      "extension_degrees": 76.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "fc26e3baf1f71f1575778a5a569e5741a407b2718fb60b0a92236a2768059d5b"
+    },
+    {
+      "frame": 52,
+      "time": 1.7333,
+      "parameter": 26.0,
+      "extension_degrees": 78.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "41c093805d64ee69126bbd44cd170a0bcb97e2d70666c093f2920f16268eabb6"
+    },
+    {
+      "frame": 53,
+      "time": 1.7667,
+      "parameter": 26.5,
+      "extension_degrees": 79.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4b602ed71e8694d0477d00800b4cc02f2c017e88a07fd118f56eeb4edaa01e2e"
+    },
+    {
+      "frame": 54,
+      "time": 1.8,
+      "parameter": 27.0,
+      "extension_degrees": 81.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "454e5c08ad669004ad02e16418d6a39b75e9bc30b8f51cb333dc70cb5e83f8a2"
+    },
+    {
+      "frame": 55,
+      "time": 1.8333,
+      "parameter": 27.5,
+      "extension_degrees": 82.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "54cb223d3a9e2f56c706f4903671b0fdf5eb576df90990a4fa8a493075419d83"
+    },
+    {
+      "frame": 56,
+      "time": 1.8667,
+      "parameter": 28.0,
+      "extension_degrees": 84.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "27f6c94683ff6de7cb0572cebf00292abb299041b285ff768e2c65b31b4cd2f5"
+    },
+    {
+      "frame": 57,
+      "time": 1.9,
+      "parameter": 28.5,
+      "extension_degrees": 85.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "78bf92e8ffe61476c6f76a9f348efc1f267f3a75e83931abbc7118c38837e14c"
+    },
+    {
+      "frame": 58,
+      "time": 1.9333,
+      "parameter": 29.0,
+      "extension_degrees": 87.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "3e3d57ecb3beb51372031b8989bc274c0d976e3acc243c5beb7d4290a82a2f3e"
+    },
+    {
+      "frame": 59,
+      "time": 1.9667,
+      "parameter": 29.5,
+      "extension_degrees": 88.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "acee279afdecb93d9f51daa740209d949274884e5c68b3f11dd8df320951637f"
+    },
+    {
+      "frame": 60,
+      "time": 2.0,
+      "parameter": 30.0,
+      "extension_degrees": 90.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 61,
+      "time": 2.0333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 62,
+      "time": 2.0667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 63,
+      "time": 2.1,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 64,
+      "time": 2.1333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 65,
+      "time": 2.1667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 66,
+      "time": 2.2,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 67,
+      "time": 2.2333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 68,
+      "time": 2.2667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 69,
+      "time": 2.3,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 70,
+      "time": 2.3333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 71,
+      "time": 2.3667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 72,
+      "time": 2.4,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 73,
+      "time": 2.4333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 74,
+      "time": 2.4667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 75,
+      "time": 2.5,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 76,
+      "time": 2.5333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 77,
+      "time": 2.5667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 78,
+      "time": 2.6,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 79,
+      "time": 2.6333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 80,
+      "time": 2.6667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 81,
+      "time": 2.7,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 82,
+      "time": 2.7333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 83,
+      "time": 2.7667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 84,
+      "time": 2.8,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 85,
+      "time": 2.8333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 86,
+      "time": 2.8667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 87,
+      "time": 2.9,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 88,
+      "time": 2.9333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 89,
+      "time": 2.9667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 90,
+      "time": 3.0,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f241a660cde33e4f5b49772ffec34b6fdbe26e8c075131d079aa3f8afdcd583e"
+    },
+    {
+      "frame": 91,
+      "time": 3.0333,
+      "parameter": 29.5,
+      "extension_degrees": 88.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "acee279afdecb93d9f51daa740209d949274884e5c68b3f11dd8df320951637f"
+    },
+    {
+      "frame": 92,
+      "time": 3.0667,
+      "parameter": 29.0,
+      "extension_degrees": 87.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "3e3d57ecb3beb51372031b8989bc274c0d976e3acc243c5beb7d4290a82a2f3e"
+    },
+    {
+      "frame": 93,
+      "time": 3.1,
+      "parameter": 28.5,
+      "extension_degrees": 85.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "78bf92e8ffe61476c6f76a9f348efc1f267f3a75e83931abbc7118c38837e14c"
+    },
+    {
+      "frame": 94,
+      "time": 3.1333,
+      "parameter": 28.0,
+      "extension_degrees": 84.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "27f6c94683ff6de7cb0572cebf00292abb299041b285ff768e2c65b31b4cd2f5"
+    },
+    {
+      "frame": 95,
+      "time": 3.1667,
+      "parameter": 27.5,
+      "extension_degrees": 82.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "54cb223d3a9e2f56c706f4903671b0fdf5eb576df90990a4fa8a493075419d83"
+    },
+    {
+      "frame": 96,
+      "time": 3.2,
+      "parameter": 27.0,
+      "extension_degrees": 81.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "454e5c08ad669004ad02e16418d6a39b75e9bc30b8f51cb333dc70cb5e83f8a2"
+    },
+    {
+      "frame": 97,
+      "time": 3.2333,
+      "parameter": 26.5,
+      "extension_degrees": 79.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4b602ed71e8694d0477d00800b4cc02f2c017e88a07fd118f56eeb4edaa01e2e"
+    },
+    {
+      "frame": 98,
+      "time": 3.2667,
+      "parameter": 26.0,
+      "extension_degrees": 78.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "41c093805d64ee69126bbd44cd170a0bcb97e2d70666c093f2920f16268eabb6"
+    },
+    {
+      "frame": 99,
+      "time": 3.3,
+      "parameter": 25.5,
+      "extension_degrees": 76.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "fc26e3baf1f71f1575778a5a569e5741a407b2718fb60b0a92236a2768059d5b"
+    },
+    {
+      "frame": 100,
+      "time": 3.3333,
+      "parameter": 25.0,
+      "extension_degrees": 75.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f1de985be2e2bf6f842457d4cc25506f385cd82c6330ddee4219383d4aeeb6cb"
+    },
+    {
+      "frame": 101,
+      "time": 3.3667,
+      "parameter": 24.5,
+      "extension_degrees": 73.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "7454e7274b549340921fea25f3213c65af74d52e889081702f6ac94487b5a03d"
+    },
+    {
+      "frame": 102,
+      "time": 3.4,
+      "parameter": 24.0,
+      "extension_degrees": 72.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "cc9e2e3ac21a12e529c7714b7750213e8a6f68c5152b040c761878bb1e2563a1"
+    },
+    {
+      "frame": 103,
+      "time": 3.4333,
+      "parameter": 23.5,
+      "extension_degrees": 70.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d1ddcafea5429bf25f854043eae6f4d9e87947494bb300264cbab284bad54990"
+    },
+    {
+      "frame": 104,
+      "time": 3.4667,
+      "parameter": 23.0,
+      "extension_degrees": 69.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4fb84884ed1a81ba8508e7cdb02e0878fdc5ed478d279484e2c54c01f1dda89c"
+    },
+    {
+      "frame": 105,
+      "time": 3.5,
+      "parameter": 22.5,
+      "extension_degrees": 67.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "15dec7b485f7b8cf3c8ba29ebf62ef07464149318ea3ebccbced84a39ab01666"
+    },
+    {
+      "frame": 106,
+      "time": 3.5333,
+      "parameter": 22.0,
+      "extension_degrees": 66.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "faea72bc3277f105612f031b3af0bbdddd62b46953560859b3d05348241f1619"
+    },
+    {
+      "frame": 107,
+      "time": 3.5667,
+      "parameter": 21.5,
+      "extension_degrees": 64.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1a4bf815fdbf094e3babda8fa682add68a0d5324d1c3266c56bb15728946f287"
+    },
+    {
+      "frame": 108,
+      "time": 3.6,
+      "parameter": 21.0,
+      "extension_degrees": 63.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "6201b027c9dc526dce7ddfed6775f775ca5886086848f6f00b2c15e98c30c30b"
+    },
+    {
+      "frame": 109,
+      "time": 3.6333,
+      "parameter": 20.5,
+      "extension_degrees": 61.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "60967e4f3e6063e70b54d58634d183a8b598b43124bc0e7d6a4cac76e7028369"
+    },
+    {
+      "frame": 110,
+      "time": 3.6667,
+      "parameter": 20.0,
+      "extension_degrees": 60.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "bc7efa3d867069d5f02acc6b3ef4b872e35b19cd922f9cd8dda83d5fb846fd56"
+    },
+    {
+      "frame": 111,
+      "time": 3.7,
+      "parameter": 19.5,
+      "extension_degrees": 58.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "92bd6341ef2a7d098901afe33f8f4e97c5c9a2302cfadc324520b666dd25f731"
+    },
+    {
+      "frame": 112,
+      "time": 3.7333,
+      "parameter": 19.0,
+      "extension_degrees": 57.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d6f28caac5f4b130c3b91299a2ac1bafefb835e01d2aa9ba3468462c14308d95"
+    },
+    {
+      "frame": 113,
+      "time": 3.7667,
+      "parameter": 18.5,
+      "extension_degrees": 55.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f06af15fa19879dd83e5f3e9443b444d1fcb10c57f80dd1987351bc89cfa9c63"
+    },
+    {
+      "frame": 114,
+      "time": 3.8,
+      "parameter": 18.0,
+      "extension_degrees": 54.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "0feeba10c3fd0a74cacb4e5532394677d48b57d12d311420051eed1138f9fdc3"
+    },
+    {
+      "frame": 115,
+      "time": 3.8333,
+      "parameter": 17.5,
+      "extension_degrees": 52.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "71379ed391c72ccf58be93df5b991a055a12ddcdedaf7e0c9d1e1e5c9a47450a"
+    },
+    {
+      "frame": 116,
+      "time": 3.8667,
+      "parameter": 17.0,
+      "extension_degrees": 51.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "a5e1a74466067ac0bd59dc5be63e574f477a7ec59e7247a0977b778ddcf000b4"
+    },
+    {
+      "frame": 117,
+      "time": 3.9,
+      "parameter": 16.5,
+      "extension_degrees": 49.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4c012cda19cfbbf6ed65304fcb7623450a28e07484534bfa7a605b52408e1fe3"
+    },
+    {
+      "frame": 118,
+      "time": 3.9333,
+      "parameter": 16.0,
+      "extension_degrees": 48.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "571b58f064264a1504b9de842b0a492c60717c66c469bdd2ae34b55109e8fe28"
+    },
+    {
+      "frame": 119,
+      "time": 3.9667,
+      "parameter": 15.5,
+      "extension_degrees": 46.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "177eb4ea73ba4162822aa7980fd65de119b7c414ee1c1144fab05cee3bc85372"
+    },
+    {
+      "frame": 120,
+      "time": 4.0,
+      "parameter": 15.0,
+      "extension_degrees": 45.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "9c93d2ae8fed9232c9999b979fd7fc7a369cfb962e0c301c96babb6e97c0c23a"
+    },
+    {
+      "frame": 121,
+      "time": 4.0333,
+      "parameter": 14.5,
+      "extension_degrees": 43.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1e94fa17490fc04a316f7c827da768d1ff2271a18f28fe2b612111fd562fec04"
+    },
+    {
+      "frame": 122,
+      "time": 4.0667,
+      "parameter": 14.0,
+      "extension_degrees": 42.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "6215cdf560cd27ea41258aec2a331b45907ee5861d509a8aa24d887ee8d2a144"
+    },
+    {
+      "frame": 123,
+      "time": 4.1,
+      "parameter": 13.5,
+      "extension_degrees": 40.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "a047ecc8480108bc13b8527b0ea39abb558166792fc9c2fddbc1cce6fd529b64"
+    },
+    {
+      "frame": 124,
+      "time": 4.1333,
+      "parameter": 13.0,
+      "extension_degrees": 39.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ab80ffc569f0b0a626662b5c0c6502597246557e76e90e8c6e0c44899aac282a"
+    },
+    {
+      "frame": 125,
+      "time": 4.1667,
+      "parameter": 12.5,
+      "extension_degrees": 37.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "47fc01ef85db9f4a6c0b71a27a2633c33ba8da8dbde7177096405a3e7343769d"
+    },
+    {
+      "frame": 126,
+      "time": 4.2,
+      "parameter": 12.0,
+      "extension_degrees": 36.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "b2f2c8f49483af0fab8a3507159ecea2e575e974281af675c9e26359919d54d7"
+    },
+    {
+      "frame": 127,
+      "time": 4.2333,
+      "parameter": 11.5,
+      "extension_degrees": 34.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ba08c5ae339df21ac3bd925909fc511b11f921b07b510c0ce8cecb8fd8ea6415"
+    },
+    {
+      "frame": 128,
+      "time": 4.2667,
+      "parameter": 11.0,
+      "extension_degrees": 33.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "0fce74b4f04b2ffd78f1ff8418935fee9bfca77437615649fede3c2679ba3789"
+    },
+    {
+      "frame": 129,
+      "time": 4.3,
+      "parameter": 10.5,
+      "extension_degrees": 31.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "723aed2e0e96d4d65a881c9d9662fc49878d7a62cc8dbdb07d7ec9bc40610277"
+    },
+    {
+      "frame": 130,
+      "time": 4.3333,
+      "parameter": 10.0,
+      "extension_degrees": 30.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "73e26bfb556e1330b1415986d169c1325038654341f0e1badc8ec730299112f4"
+    },
+    {
+      "frame": 131,
+      "time": 4.3667,
+      "parameter": 9.5,
+      "extension_degrees": 28.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e524b19dc8559a210ea4fbf5fa6f9bb5321fd1f27dfffc419e5c27bc40daf848"
+    },
+    {
+      "frame": 132,
+      "time": 4.4,
+      "parameter": 9.0,
+      "extension_degrees": 27.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "fb55ec323fe57d1811f039515edb8e9626ba165f587d8a979004a64bd34c6f38"
+    },
+    {
+      "frame": 133,
+      "time": 4.4333,
+      "parameter": 8.5,
+      "extension_degrees": 25.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e9b7f6c93425f86f523f90e9c703876f3851b60c23cd264e8c45fdd2300f924b"
+    },
+    {
+      "frame": 134,
+      "time": 4.4667,
+      "parameter": 8.0,
+      "extension_degrees": 24.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "dcc39bfd39219d0513451c433ff89d3082c0a93f5e5ec61f969c88517ea47fa0"
+    },
+    {
+      "frame": 135,
+      "time": 4.5,
+      "parameter": 7.5,
+      "extension_degrees": 22.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "1a38a541344f780523e768b1ee4d43cd37fecc2d65f99432dde7bea135176457"
+    },
+    {
+      "frame": 136,
+      "time": 4.5333,
+      "parameter": 7.0,
+      "extension_degrees": 21.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "081cacd77e25bb6542f8d2597b65cf02c5721c0b6892e4411f60943307486657"
+    },
+    {
+      "frame": 137,
+      "time": 4.5667,
+      "parameter": 6.5,
+      "extension_degrees": 19.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "982c1808db58810c7e08b6c71c82d2e290d5cfb1be8381db107b1a9567518613"
+    },
+    {
+      "frame": 138,
+      "time": 4.6,
+      "parameter": 6.0,
+      "extension_degrees": 18.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "90f518f51c82d376b443ef1741d282e6337980beeb34267928003892a24c00b9"
+    },
+    {
+      "frame": 139,
+      "time": 4.6333,
+      "parameter": 5.5,
+      "extension_degrees": 16.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "df67c7325bc8c6afedd319babd93ea22b2d50e8d140dbb03af5a9c5921d0e92a"
+    },
+    {
+      "frame": 140,
+      "time": 4.6667,
+      "parameter": 5.0,
+      "extension_degrees": 15.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "8d8b0391917e1d1fbda8ca95b1eda302532dbac60f6f1be88776a0f9260b305d"
+    },
+    {
+      "frame": 141,
+      "time": 4.7,
+      "parameter": 4.5,
+      "extension_degrees": 13.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "999edbf373c33f9e8aab58b1ccdfcf53ed16c8cde1054d417c6485ac14d05328"
+    },
+    {
+      "frame": 142,
+      "time": 4.7333,
+      "parameter": 4.0,
+      "extension_degrees": 12.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f00e7d9763f2053eb119a8d646fd48c0fdf2a98e211b08d265757d911b8fc5a1"
+    },
+    {
+      "frame": 143,
+      "time": 4.7667,
+      "parameter": 3.5,
+      "extension_degrees": 10.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "2dc3bf00b0a1109b937a35a6ce551cb24d42f4e169fb48bf761526e224d97719"
+    },
+    {
+      "frame": 144,
+      "time": 4.8,
+      "parameter": 3.0,
+      "extension_degrees": 9.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "e53ab9e82a197d58330416b24bf5f3d1db7832802982ccb9064c5002dbd91622"
+    },
+    {
+      "frame": 145,
+      "time": 4.8333,
+      "parameter": 2.5,
+      "extension_degrees": 7.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "d01c8a6e2a79193c0bcfd4f8f411b0898dc251b2ec801bf0b93d67a9c849671a"
+    },
+    {
+      "frame": 146,
+      "time": 4.8667,
+      "parameter": 2.0,
+      "extension_degrees": 6.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "4d91cef830fcc2588e0c3270a998bb0abda7b309735271cd81805e4618fbd908"
+    },
+    {
+      "frame": 147,
+      "time": 4.9,
+      "parameter": 1.5,
+      "extension_degrees": 4.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "008164ee747ccdca75c7b7fe289ea28c7c430007296136ef74dc5165608a0f40"
+    },
+    {
+      "frame": 148,
+      "time": 4.9333,
+      "parameter": 1.0,
+      "extension_degrees": 3.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f08253028442f7bf375a943419fcd716c8923d8b13c86d27e796ab7f5e2df5ee"
+    },
+    {
+      "frame": 149,
+      "time": 4.9667,
+      "parameter": 0.5,
+      "extension_degrees": 1.5,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "f79771897bbc377901e1e8b03ccdb1c4c160af68cb8a31cca0a235cc3442da17"
+    },
+    {
+      "frame": 150,
+      "time": 5.0,
+      "parameter": 0.0,
+      "extension_degrees": 0.0,
+      "meshes": {
+        "73884375-01e6-483d-83a1-45cfa23ef004": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "f51909c1-75c3-44cb-b6e8-c9bf022e780c": {
+          "name": "static_body",
+          "vertices": 67,
+          "triangles": 92,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "5db592ff-104b-4203-8f63-7a6288a2d76f": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        },
+        "3d490133-5cfe-4dc9-9643-168a8ec5a5d5": {
+          "name": "leg_r",
+          "vertices": 4182,
+          "triangles": 7840,
+          "inversions": 0,
+          "degenerate": 0
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "rgba_sha256": "ca7d296e1947e043592f282392ad48927d58c10f86b5834328efd62385d2733e"
+    }
+  ]
+}

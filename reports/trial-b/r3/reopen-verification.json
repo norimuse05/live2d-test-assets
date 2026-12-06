@@ -1,0 +1,21 @@
+{
+  "saved_model_reopened": true,
+  "editor_version": "5.3.04",
+  "comparisons": [
+    {
+      "parameter": 0,
+      "changed_rgba_pixels": 0,
+      "max_channel_difference": 0
+    },
+    {
+      "parameter": 15,
+      "changed_rgba_pixels": 0,
+      "max_channel_difference": 0
+    },
+    {
+      "parameter": 30,
+      "changed_rgba_pixels": 0,
+      "max_channel_difference": 0
+    }
+  ]
+}

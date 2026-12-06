@@ -1,0 +1,12 @@
+{
+  "vertices": 4182,
+  "triangles": 7840,
+  "keys": 13,
+  "uncovered_source_alpha_pixels": 11,
+  "pivot_master": [
+    286.0,
+    930.0
+  ],
+  "arc_length": 157.07963267948966,
+  "method": "single connected deforming right-leg material; exact original neutral texture; rounded-bend station grid and independently designed pose centerlines"
+}

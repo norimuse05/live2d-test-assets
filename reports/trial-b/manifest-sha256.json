@@ -1,5 +1,5 @@
 {
-  "status": "NOT_APPROVED",
+  "status": "latest report: r3 self-rating95; v1 artifacts retained as historical evidence",
   "hash_basis": "Git blob content: text normalized to LF, binary files unchanged; manifest itself excluded",
   "files": [
     {
@@ -203,7 +203,7 @@
       "sha256": "220e146aff4fbe990c5e1d6e40e104798d5ce5bd2979c43da8f4cb8bf0ef653d"
     },
     {
-      "path": "report.md",
+      "path": "report-v1.md",
       "git_blob_bytes": 12452,
       "sha256": "71f70d0f25d7c166f4a69a1abc04b63f9773da69f0f3c7d5c7db4f9f410e3ffd"
     },
@@ -231,6 +231,14 @@
       "path": "video-decode-verification.txt",
       "git_blob_bytes": 2862,
       "sha256": "8172e4dc7e5cc743e13f02ce36858d6e2e66f95e1aa686f39a28d9549be107e3"
+    },
+    {
+      "path": "report.md",
+      "git_blob_bytes": 12803,
+      "sha256": "13826197b8a8ea6934b8f8036df231bdbe065ac5840333d128581b588a369b75"
     }
-  ]
+  ],
+  "latest_report": "r3/report.md",
+  "latest_manifest": "r3/manifest-sha256.json",
+  "current_self_rating": 95
 }

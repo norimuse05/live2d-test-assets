@@ -1,0 +1,15 @@
+{
+  "distal_marker_source": [
+    296.0,
+    1356.0
+  ],
+  "knee_axis": [
+    286.0,
+    930.0
+  ],
+  "nominal_radius_px": 426.1173547275445,
+  "min_interpolated_radius_px": 425.24153634308703,
+  "max_interpolated_radius_px": 426.1173547275445,
+  "max_chord_shortening_px": 0.8758183844574887,
+  "max_chord_shortening_percent": 0.20553454928337261
+}

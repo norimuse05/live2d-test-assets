@@ -1,0 +1,29 @@
+{
+  "self_rating": 95,
+  "threshold_requested": 95,
+  "scope": "side right knee extension only, 1920x1080 video with ~857px character and 640x360 derivative",
+  "independent_human_approval": false,
+  "criteria": {
+    "joint_continuity": 20,
+    "motion_continuity": 19,
+    "silhouette": 19,
+    "cloth_line_shading": 18,
+    "real_display_readability": 19
+  },
+  "reviewed_encoded_unique_poses": 61,
+  "decoded_video_frames": 150,
+  "structurally_audited_samples": 151,
+  "prior_visible_defects_resolved": [
+    "long black knee split",
+    "missing far knee connection",
+    "far shin rectangular/vertical material seam",
+    "far shoe color seam and sole step"
+  ],
+  "residuals": [
+    "subpixel antialias / purple edge at magnification",
+    "faint overlap of cloth creases during source-drawing blend at magnification",
+    "0.876 original-pixel distal chord shortening between keys; ~0.51 display px",
+    "11 original-canvas outer shoe-edge alpha pixels outside mesh, not a closed hole"
+  ],
+  "independent_sdk_app_playback": false
+}

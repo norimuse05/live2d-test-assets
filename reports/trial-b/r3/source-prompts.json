@@ -1,0 +1,30 @@
+{
+  "tool": "built-in image_gen",
+  "cli_or_paid_api_used": false,
+  "items": [
+    {
+      "name": "mid",
+      "prompt": "Use case: precise-object-edit. Edit this exact cropped flat cel illustration, keep its framing and ALL outlines in their exact positions. This is a grey trouser leg during seated knee extension, knee about45 degrees. Fix ONLY the foreground knee's cloth drawing at the center of the image: the deep long black U-shaped slit and the pointed double flap look like torn fabric. Replace that with a CONTINUOUS CLOSED grey cloth surface and one broad coherent cel shadow. At most one SHORT subtle crease on the inner bend, never a long U, hole, torn flap, wedge or separate kneecap. Make the folds plausible for a knee halfway straight, with relaxed fabric tension. Match the existing grey colors and stable line style. Preserve the silhouette, leg thickness, angle, upper thigh, lower shin, the far vertical leg, small cardigan/shirt fragments, off-white background and canvas crop. No labels, no new items. Do not change the pose or redraw the whole character.",
+      "source_output_file": "mid.png",
+      "use": "localized source-art repair only; original full master is not replaced"
+    },
+    {
+      "name": "extended",
+      "prompt": "Use case: precise-object-edit. Edit this exact cropped cel illustration of a fully extended horizontal GREY TROUSER LEG. Keep the framing and outer contours exactly where they are. Correct ONLY the knee region near the center: remove the long black U-shaped crease and pointed double flap. A straight knee must read as one continuous tapered cylinder of fabric, no split, stitched-on kneecap, deep notch, tear or U-shaped fold. The central foreground trouser leg is fully straight, shin extending left and thigh continuing right; make their base-grey and broad single shadow flow smoothly across the knee. Only a tiny shallow cloth crease is permitted, no heavy black internal line. Preserve the existing grey palette, stable contours, exact leg dimensions and all surrounding parts, including the far downward shin. Keep the off-white background. No labels or new items. This will be used as localized source art, so preserve all unchanged areas as closely as possible.",
+      "source_output_file": "extended.png",
+      "use": "localized source-art repair only; original full master is not replaced"
+    },
+    {
+      "name": "farshoe",
+      "prompt": "Use case: precise-object-edit. This is a close crop of an elderly woman's cream slip-on shoe and ankle, cel-shaded with stable dark outlines. Repair the visible editing seam down the middle of the vamp and the step in the grey-lilac sole. Make this ONE continuous naturally constructed shoe: smoothly continuous cream upper, continuous level gently curved sole, one coherent collar around the ankle. Remove the extra triangular skin sliver and detached stroke in front of the ankle. Preserve shoe size, left-facing side profile, toe and heel placement, ankle width and height, trouser cuff, cream/skin/sole colors, existing line weight, off-white background and crop. Do not add laces or decoration. The sole must have no abrupt vertical step or hole. Keep everything outside the small shoe repair unchanged.",
+      "source_output_file": "farshoe.png",
+      "use": "localized source-art repair only; original full master is not replaced"
+    },
+    {
+      "name": "farshin",
+      "prompt": "Use case: precise-object-edit. Retouch this exact narrow vertical crop of a grey trouser lower leg for a flat cel animation. Preserve the leg outline, knee position, hem, ankle fragment, colors, framing and pixel layout. Remove the artificial CENTRAL VERTICAL JOIN: the thin black vertical dash, abrupt straight color division, and rectangular lighter patch near the knee are editing artifacts. Make the whole lower-leg fabric one coherent grey surface with a single broad smooth cel shadow toward the side, and at most one subtle natural cloth crease. Preserve the existing bent knee's gentle folds at the top but integrate their shading into the shin. No torn seam, no added stripes, no vertical stitched-on panel. Do not change shape or add objects. Off-white background unchanged.",
+      "source_output_file": "farshin.png",
+      "use": "localized source-art repair only; original full master is not replaced"
+    }
+  ]
+}
