@@ -1,0 +1,27 @@
+{
+  "scope": "far-knee source only; original right-leg source textures and keyed positions unchanged",
+  "right_leg": {
+    "thigh_r": {
+      "texture_byte_identical": true,
+      "indices_identical": true,
+      "keyform_positions_identical": true
+    },
+    "shin_r": {
+      "texture_byte_identical": true,
+      "indices_identical": true,
+      "keyform_positions_identical": true
+    },
+    "foot_r": {
+      "texture_byte_identical": true,
+      "indices_identical": true,
+      "keyform_positions_identical": true
+    }
+  },
+  "neutral_source_composite_changed_pixels": 0,
+  "neutral_render_changed_rgba_pixels": 1198,
+  "neutral_render_changed_gt16_in_eroded_opaque_interior": 0,
+  "static_layer_components": 2,
+  "static_layer_hole_candidates": 2,
+  "static_layer_hole_pixels": 236,
+  "static_holes_note": "same intentional original-background gaps near glasses/waist; numerical candidates require visual inspection"
+}

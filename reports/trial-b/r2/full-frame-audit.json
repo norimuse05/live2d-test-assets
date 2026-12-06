@@ -1,0 +1,5921 @@
+{
+  "status": "NOT_APPROVED_SOURCE_AND_POSE_SHAPE_DEFECTS",
+  "fps": 30,
+  "video_frames": 150,
+  "audited_samples": 151,
+  "includes_terminal_pose_at_t5": true,
+  "parameter_schedule": [
+    [
+      0,
+      0
+    ],
+    [
+      60,
+      30
+    ],
+    [
+      90,
+      30
+    ],
+    [
+      150,
+      0
+    ]
+  ],
+  "triangle_inversions_total": 0,
+  "degenerate_triangles_total": 0,
+  "hold_samples_equal": true,
+  "return_samples_equal": true,
+  "limit": "Numerical alpha holes/inversions do not detect open knee notches, old bent crease lines, or color seams. Those fail visual inspection.",
+  "frames": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "parameter": 0.0,
+      "extension_degrees": 0.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 610.5932112640005
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 247.36034403227268
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "db9b38079827f37c190313928760107851d2d5827036142da126cf546860f21c"
+    },
+    {
+      "frame": 1,
+      "time_seconds": 0.0333,
+      "parameter": 0.5,
+      "extension_degrees": 1.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 610.0705257582692
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.9480766552481
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "8249d16a7173f8c5dbdc0a61bf694534e6af3fc4b1e6028cf509d3f907bb8956"
+    },
+    {
+      "frame": 2,
+      "time_seconds": 0.0667,
+      "parameter": 1.0,
+      "extension_degrees": 3.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 609.5478403523678
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.53580927822293
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "aabf6356207b4dc790c446223b8b5501b6f35b4591fa2ef652550fb4368a666c"
+    },
+    {
+      "frame": 3,
+      "time_seconds": 0.1,
+      "parameter": 1.5,
+      "extension_degrees": 4.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 609.025155046302
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.12354190119828
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f01a723eee9608618ea69f1c736d85cc67ee289bdc2c65f7230220b6df1ba34e"
+    },
+    {
+      "frame": 4,
+      "time_seconds": 0.1333,
+      "parameter": 2.0,
+      "extension_degrees": 6.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 608.5024698400553
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 245.7112745241734
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "09f5e008784cb6911dd25df61021bb6b7132b41aaa5705acd707e75c37d62391"
+    },
+    {
+      "frame": 5,
+      "time_seconds": 0.1667,
+      "parameter": 2.5,
+      "extension_degrees": 7.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 607.9797847336556
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 245.29900714714887
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "2d4ae400ff9c07370da8a87b6ca60ac27510865fc846b35844e40777cddd83d0"
+    },
+    {
+      "frame": 6,
+      "time_seconds": 0.2,
+      "parameter": 3.0,
+      "extension_degrees": 9.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 607.4570997270733
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.88673977012354
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "78068f87fd482014822febe8696a53ded8b75a987c5091af9160362eaaeeb35f"
+    },
+    {
+      "frame": 7,
+      "time_seconds": 0.2333,
+      "parameter": 3.5,
+      "extension_degrees": 10.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 606.9344148203313
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.47447239309906
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "fc84ac6a523e6d742cf89a544faebe27b0f3608d7224a15297553c7372a9f153"
+    },
+    {
+      "frame": 8,
+      "time_seconds": 0.2667,
+      "parameter": 4.0,
+      "extension_degrees": 12.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 606.4117300134213
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.06220501607436
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f1c893d17e833b6acbe62375e4d002459e471426702f3e1dfd91feed038e3be8"
+    },
+    {
+      "frame": 9,
+      "time_seconds": 0.3,
+      "parameter": 4.5,
+      "extension_degrees": 13.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 605.8890453063314
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 243.6499376390496
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "e2df3ae83d3e03359e8c8719e2fbe5542f4d28f74af622433c2d86ed6f3b577e"
+    },
+    {
+      "frame": 10,
+      "time_seconds": 0.3333,
+      "parameter": 5.0,
+      "extension_degrees": 15.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 605.3663606990735
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 243.23767026202466
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "418278909db33f0f5afd13970e0688f9d5ffa4c21ed1348a1ff266c2949faa43"
+    },
+    {
+      "frame": 11,
+      "time_seconds": 0.3667,
+      "parameter": 5.5,
+      "extension_degrees": 16.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 604.8436761916497
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.8254028849999
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "c8522bad88879b1248e1b120ee326d3a245fa1f4d39a967ec65c7bd77bcc5cee"
+    },
+    {
+      "frame": 12,
+      "time_seconds": 0.4,
+      "parameter": 6.0,
+      "extension_degrees": 18.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 604.3209917840643
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.41313550797514
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5f1778a55f5af74ffb1b5925d3e70d1a6b749125144db2d46cdd31aa75d76853"
+    },
+    {
+      "frame": 13,
+      "time_seconds": 0.4333,
+      "parameter": 6.5,
+      "extension_degrees": 19.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 603.7983074763097
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.00086813094998
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6be0bf5a2aeef71d4d324a4f8594cbf88c6cc5876ff9ee08de5a53c1e917e7b0"
+    },
+    {
+      "frame": 14,
+      "time_seconds": 0.4667,
+      "parameter": 7.0,
+      "extension_degrees": 21.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 603.2756232683715
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 241.58860075392568
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5a3dbf54081f9d871db1f2d4c345db06b95fb4ccd95c3d109e345e7c6d1358e1"
+    },
+    {
+      "frame": 15,
+      "time_seconds": 0.5,
+      "parameter": 7.5,
+      "extension_degrees": 22.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 602.7529391602744
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 241.17633337690074
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "346a1bd43045aba60868d331f5cd892d43c2c869da45a21f8412c30dadd99947"
+    },
+    {
+      "frame": 16,
+      "time_seconds": 0.5333,
+      "parameter": 8.0,
+      "extension_degrees": 24.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 602.2302551520073
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 240.7640659998757
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "1d630ff2ba5eddeca3a153be91b61205742cbdfd238e501982290e2e337eb7a3"
+    },
+    {
+      "frame": 17,
+      "time_seconds": 0.5667,
+      "parameter": 8.5,
+      "extension_degrees": 25.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 601.7075712435712
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 240.35179862285128
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "345b0e20a7979ad995063758dbd3333b2ee28cca9c86b6c9e82a1bb1358a79b6"
+    },
+    {
+      "frame": 18,
+      "time_seconds": 0.6,
+      "parameter": 9.0,
+      "extension_degrees": 27.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 601.1848874349631
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.93953124582634
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "714f0e281ccaa618d45bdef5bbcc68eab16eccf1ecce9f51697e4bb8fbd724c3"
+    },
+    {
+      "frame": 19,
+      "time_seconds": 0.6333,
+      "parameter": 9.5,
+      "extension_degrees": 28.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 600.6622037261861
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.52726386880153
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "bd81763fbe1bf00d00324e982ebd838b400590358477562a9fddef2216c6b1ff"
+    },
+    {
+      "frame": 20,
+      "time_seconds": 0.6667,
+      "parameter": 10.0,
+      "extension_degrees": 30.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 600.1395201172464
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.11499649177682
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "b55e5cfd00c3d5190a36b2759280f61247b3253a53718c643337a74e1533c26d"
+    },
+    {
+      "frame": 21,
+      "time_seconds": 0.7,
+      "parameter": 10.5,
+      "extension_degrees": 31.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 599.61683660813
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 238.70272911475183
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 2,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "40a6c5d0556d7fb9512c1ad0f7cf78d246981bbc5c2b0ee4e217238b12b7e443"
+    },
+    {
+      "frame": 22,
+      "time_seconds": 0.7333,
+      "parameter": 11.0,
+      "extension_degrees": 33.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 599.0941531988493
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 238.29046173772724
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6dd5b7eb3d07c455c02b9d03e59c0cbb1328381b702ad000989456edaa05c86a"
+    },
+    {
+      "frame": 23,
+      "time_seconds": 0.7667,
+      "parameter": 11.5,
+      "extension_degrees": 34.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 598.5714698893925
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.8781943607022
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "be5ff648e22a1eab643505cceabd28531be2c139354fc9c7227c16470ed892fc"
+    },
+    {
+      "frame": 24,
+      "time_seconds": 0.8,
+      "parameter": 12.0,
+      "extension_degrees": 36.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 598.0487866797758
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.46592698367755
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "47f59c8e5db4cceed2bdef9ad3c6d470ebf27df9fa78261435930817f0b3e770"
+    },
+    {
+      "frame": 25,
+      "time_seconds": 0.8333,
+      "parameter": 12.5,
+      "extension_degrees": 37.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 597.5261035699829
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.0536596066528
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "79ebb7291d9ba4b9b5dca69f42a4593e71a4679c500e661abce55802bc9a86e2"
+    },
+    {
+      "frame": 26,
+      "time_seconds": 0.8667,
+      "parameter": 13.0,
+      "extension_degrees": 39.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 597.0034205600316
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 236.6413922296279
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "ee6a203ff55832d3350e1ab86eb95f43e54139245203d4a6accfc42db01ef5d9"
+    },
+    {
+      "frame": 27,
+      "time_seconds": 0.9,
+      "parameter": 13.5,
+      "extension_degrees": 40.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 596.480737649893
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 236.22912485260315
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "dc767f845eab347cb1f07abf11b96f3a800c9bf097a1161b6471f8daf5e74d69"
+    },
+    {
+      "frame": 28,
+      "time_seconds": 0.9333,
+      "parameter": 14.0,
+      "extension_degrees": 42.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 595.9580548396019
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 235.8168574755784
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "72318f7b5b0725b27e9c3b545fb06193a661b555be006b693d686f575ce00e16"
+    },
+    {
+      "frame": 29,
+      "time_seconds": 0.9667,
+      "parameter": 14.5,
+      "extension_degrees": 43.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 595.4353721291266
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 235.40459009855329
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "42e858b8485c92c3eeda62769904d57f7313495aab5fd44cc3771922bfbb6491"
+    },
+    {
+      "frame": 30,
+      "time_seconds": 1.0,
+      "parameter": 15.0,
+      "extension_degrees": 45.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 594.912689518499
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.9923227215288
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f2535d7bffdf28cc9608bf5761d01c28f8df24d7cd9a17cf686d5285920073a7"
+    },
+    {
+      "frame": 31,
+      "time_seconds": 1.0333,
+      "parameter": 15.5,
+      "extension_degrees": 46.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 593.0658746210843
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.58005581323192
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "a23cb2829a26f843d7d069c1c0047b77a0db83a826cea0d489f73dc44fa5b560"
+    },
+    {
+      "frame": 32,
+      "time_seconds": 1.0667,
+      "parameter": 16.0,
+      "extension_degrees": 48.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 587.5519997500712
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.16778890493578
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "70d11cd8aa76e1db21611855f35b47df595f8c5e560e7b1008517f49a6ec8c08"
+    },
+    {
+      "frame": 33,
+      "time_seconds": 1.1,
+      "parameter": 16.5,
+      "extension_degrees": 49.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 582.0381238969594
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 233.75552199663906
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "9349a31eaf635050fd9f95c9d11f585ea17410fdf109fe9ffe11333212bc4963"
+    },
+    {
+      "frame": 34,
+      "time_seconds": 1.1333,
+      "parameter": 17.0,
+      "extension_degrees": 51.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 576.5242470617486
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 233.34325508834252
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6a9bfcf805b722675b64b24c535ef9f6cda9656e4ed64af711a69b49400dc8b9"
+    },
+    {
+      "frame": 35,
+      "time_seconds": 1.1667,
+      "parameter": 17.5,
+      "extension_degrees": 52.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 571.0103692444507
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.93098818004614
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "79bbc8fb864ccf71e3de7abc7da9582a8a1e13961fd41395d0f43d28dd35bb90"
+    },
+    {
+      "frame": 36,
+      "time_seconds": 1.2,
+      "parameter": 18.0,
+      "extension_degrees": 54.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 565.4964904450393
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.51872127174914
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "928ff33fa97edc98d6536edd31b0f7ac436d70b2e3add79feda0282da5595ab0"
+    },
+    {
+      "frame": 37,
+      "time_seconds": 1.2333,
+      "parameter": 18.5,
+      "extension_degrees": 55.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 559.9826106635377
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.10645436345266
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "28bea4c882ea229672b0e1ec35bcc3c84f539f08be2fe83c54989507cec9f878"
+    },
+    {
+      "frame": 38,
+      "time_seconds": 1.2667,
+      "parameter": 19.0,
+      "extension_degrees": 57.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 554.4687298999378
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 231.69418745515628
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "63d512ac95593e5ed7f6a7c7dac4b326c5d13a0b66a2c7794ddb35a7fe695c4c"
+    },
+    {
+      "frame": 39,
+      "time_seconds": 1.3,
+      "parameter": 19.5,
+      "extension_degrees": 58.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 548.9548481542413
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 231.28192054685974
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "80c8d8f8f28a19751fbe5496e87a17e432606f5f50fb8c7631cf9061cf658e01"
+    },
+    {
+      "frame": 40,
+      "time_seconds": 1.3333,
+      "parameter": 20.0,
+      "extension_degrees": 60.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 543.4409654264425
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.86965363856302
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "8ebe75429f283ebadf68837c2b93981ae5ac2c78e967a3a1730647cace4c2bb8"
+    },
+    {
+      "frame": 41,
+      "time_seconds": 1.3667,
+      "parameter": 20.5,
+      "extension_degrees": 61.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 537.9270817165518
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.45738673026648
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "bad92a1519455c14e294cb4ae74ff7426faee9f4b0888d08746db2ca220c95d6"
+    },
+    {
+      "frame": 42,
+      "time_seconds": 1.4,
+      "parameter": 21.0,
+      "extension_degrees": 63.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 532.4131970245594
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.04511982196993
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "008c04a120a24cfcc84583a79bdf0fe3f987d77e13b87605cd5a01ddf731d4c0"
+    },
+    {
+      "frame": 43,
+      "time_seconds": 1.4333,
+      "parameter": 21.5,
+      "extension_degrees": 64.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 526.8993113504736
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 229.63285291367345
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "63cce916473ee73f99b66e0fd3e3b324816c595f40c8366d3cc476cc1a11dd90"
+    },
+    {
+      "frame": 44,
+      "time_seconds": 1.4667,
+      "parameter": 22.0,
+      "extension_degrees": 66.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 521.385424694284
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 229.22058600537662
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "02e4919e38c6132cfc85cf46e4f964d406859f4d6f481c2249d6d058d7af774e"
+    },
+    {
+      "frame": 45,
+      "time_seconds": 1.5,
+      "parameter": 22.5,
+      "extension_degrees": 67.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 515.8715370560019
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 228.80831909708024
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "23a194bb9d199be5512cd45c5eb79937ff605768b833ae02a19419a4b298044b"
+    },
+    {
+      "frame": 46,
+      "time_seconds": 1.5333,
+      "parameter": 23.0,
+      "extension_degrees": 69.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 510.35764843561816
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 228.39605218878376
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6804257c845c37a85059fb0d100a39ad930fd2c63dad31ee094a7f5c070080bd"
+    },
+    {
+      "frame": 47,
+      "time_seconds": 1.5667,
+      "parameter": 23.5,
+      "extension_degrees": 70.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 504.8437588331374
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.98378528048704
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "7e4f9b28de594ac713650b71ff0a504cbcf11719415abbc73784c7e6106d1e66"
+    },
+    {
+      "frame": 48,
+      "time_seconds": 1.6,
+      "parameter": 24.0,
+      "extension_degrees": 72.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 499.3298682485597
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.57151837219055
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "d881bb55f3d9045df858c1a0cab02bd63240418298ac456e391d1b1b05505ae3"
+    },
+    {
+      "frame": 49,
+      "time_seconds": 1.6333,
+      "parameter": 24.5,
+      "extension_degrees": 73.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 493.8159766818864
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.15925146389398
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "e7bc84c09da66625dc815b2463cb362aa9737d26a0e867d3ef09f3a461a68d00"
+    },
+    {
+      "frame": 50,
+      "time_seconds": 1.6667,
+      "parameter": 25.0,
+      "extension_degrees": 75.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 488.3020841331101
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 226.74698455559752
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "099a0f94cae334a6f9a1c0fff20d495dfbc24ae7c90fea1f04edbb71d200fe94"
+    },
+    {
+      "frame": 51,
+      "time_seconds": 1.7,
+      "parameter": 25.5,
+      "extension_degrees": 76.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 482.7881906022416
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 226.33471764730086
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5945912961b0e65e5cfac9a0e6425f23d5c08f0bf2c92b08c3df92e86c1133ad"
+    },
+    {
+      "frame": 52,
+      "time_seconds": 1.7333,
+      "parameter": 26.0,
+      "extension_degrees": 78.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 477.27429608927196
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.92245073900438
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3449f498a7243daf10a542edf9b96773fcbe77780544596d2dc6201ff5ab9eb0"
+    },
+    {
+      "frame": 53,
+      "time_seconds": 1.7667,
+      "parameter": 26.5,
+      "extension_degrees": 79.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 471.760400594207
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.51018383070755
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3a4c782f55a8edb9040ad0d568d40ce3944993a15833a8af82f5da61b22b6d2c"
+    },
+    {
+      "frame": 54,
+      "time_seconds": 1.8,
+      "parameter": 27.0,
+      "extension_degrees": 81.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 466.246504117038
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.09791692241114
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "dd68b464a9519e6f046b516b5a27c63f48efe1ef0c1ee9921cdc9f88bc99c09e"
+    },
+    {
+      "frame": 55,
+      "time_seconds": 1.8333,
+      "parameter": 27.5,
+      "extension_degrees": 82.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 460.73260665777553
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 224.68565001411454
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "57c75bddfdc75aca9399a780b43ca7c5d7f10379725576bc29e51c1846c0901f"
+    },
+    {
+      "frame": 56,
+      "time_seconds": 1.8667,
+      "parameter": 28.0,
+      "extension_degrees": 84.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 455.2187082164187
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 224.27338310581797
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "68aa89d5765ade790660f7ca81dcfc2a3515f46cc2e90e7edbe0a606dd6a4c01"
+    },
+    {
+      "frame": 57,
+      "time_seconds": 1.9,
+      "parameter": 28.5,
+      "extension_degrees": 85.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 449.70480879296025
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.86111619752143
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f5c1ff1f9393912b52a8539e860cb8ee71bbabbf41917f91b42a18cf2f52b903"
+    },
+    {
+      "frame": 58,
+      "time_seconds": 1.9333,
+      "parameter": 29.0,
+      "extension_degrees": 87.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 444.1909083874065
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.44884928922482
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "0e55cbcb5e1d096417d896ba160466ccc59e7231cf9707eca3ce4836c85db6f0"
+    },
+    {
+      "frame": 59,
+      "time_seconds": 1.9667,
+      "parameter": 29.5,
+      "extension_degrees": 88.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 438.6770069997504
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.0365823809282
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3b8d46c72bd3c05b5293cee45e2a94a64866af61fb51a419b300c5a51e27d971"
+    },
+    {
+      "frame": 60,
+      "time_seconds": 2.0,
+      "parameter": 30.0,
+      "extension_degrees": 90.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 61,
+      "time_seconds": 2.0333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 62,
+      "time_seconds": 2.0667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 63,
+      "time_seconds": 2.1,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 64,
+      "time_seconds": 2.1333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 65,
+      "time_seconds": 2.1667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 66,
+      "time_seconds": 2.2,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 67,
+      "time_seconds": 2.2333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 68,
+      "time_seconds": 2.2667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 69,
+      "time_seconds": 2.3,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 70,
+      "time_seconds": 2.3333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 71,
+      "time_seconds": 2.3667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 72,
+      "time_seconds": 2.4,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 73,
+      "time_seconds": 2.4333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 74,
+      "time_seconds": 2.4667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 75,
+      "time_seconds": 2.5,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 76,
+      "time_seconds": 2.5333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 77,
+      "time_seconds": 2.5667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 78,
+      "time_seconds": 2.6,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 79,
+      "time_seconds": 2.6333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 80,
+      "time_seconds": 2.6667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 81,
+      "time_seconds": 2.7,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 82,
+      "time_seconds": 2.7333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 83,
+      "time_seconds": 2.7667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 84,
+      "time_seconds": 2.8,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 85,
+      "time_seconds": 2.8333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 86,
+      "time_seconds": 2.8667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 87,
+      "time_seconds": 2.9,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 88,
+      "time_seconds": 2.9333,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 89,
+      "time_seconds": 2.9667,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 90,
+      "time_seconds": 3.0,
+      "parameter": 30,
+      "extension_degrees": 90,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 433.16310463000116
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 222.62431547263176
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "13949492a1c8669c20ba518033beca17dcbbfb02a57475005c9ca4a27b08f4da"
+    },
+    {
+      "frame": 91,
+      "time_seconds": 3.0333,
+      "parameter": 29.5,
+      "extension_degrees": 88.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 438.6770069997504
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.0365823809282
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3b8d46c72bd3c05b5293cee45e2a94a64866af61fb51a419b300c5a51e27d971"
+    },
+    {
+      "frame": 92,
+      "time_seconds": 3.0667,
+      "parameter": 29.0,
+      "extension_degrees": 87.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 444.1909083874065
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.44884928922482
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "0e55cbcb5e1d096417d896ba160466ccc59e7231cf9707eca3ce4836c85db6f0"
+    },
+    {
+      "frame": 93,
+      "time_seconds": 3.1,
+      "parameter": 28.5,
+      "extension_degrees": 85.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 449.70480879296025
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 223.86111619752143
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f5c1ff1f9393912b52a8539e860cb8ee71bbabbf41917f91b42a18cf2f52b903"
+    },
+    {
+      "frame": 94,
+      "time_seconds": 3.1333,
+      "parameter": 28.0,
+      "extension_degrees": 84.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 455.2187082164187
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 224.27338310581797
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "68aa89d5765ade790660f7ca81dcfc2a3515f46cc2e90e7edbe0a606dd6a4c01"
+    },
+    {
+      "frame": 95,
+      "time_seconds": 3.1667,
+      "parameter": 27.5,
+      "extension_degrees": 82.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 460.73260665777553
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 224.68565001411454
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "57c75bddfdc75aca9399a780b43ca7c5d7f10379725576bc29e51c1846c0901f"
+    },
+    {
+      "frame": 96,
+      "time_seconds": 3.2,
+      "parameter": 27.0,
+      "extension_degrees": 81.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 466.246504117038
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.09791692241114
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "dd68b464a9519e6f046b516b5a27c63f48efe1ef0c1ee9921cdc9f88bc99c09e"
+    },
+    {
+      "frame": 97,
+      "time_seconds": 3.2333,
+      "parameter": 26.5,
+      "extension_degrees": 79.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 471.760400594207
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.51018383070755
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3a4c782f55a8edb9040ad0d568d40ce3944993a15833a8af82f5da61b22b6d2c"
+    },
+    {
+      "frame": 98,
+      "time_seconds": 3.2667,
+      "parameter": 26.0,
+      "extension_degrees": 78.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 477.27429608927196
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 225.92245073900438
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "3449f498a7243daf10a542edf9b96773fcbe77780544596d2dc6201ff5ab9eb0"
+    },
+    {
+      "frame": 99,
+      "time_seconds": 3.3,
+      "parameter": 25.5,
+      "extension_degrees": 76.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 482.7881906022416
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 226.33471764730086
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5945912961b0e65e5cfac9a0e6425f23d5c08f0bf2c92b08c3df92e86c1133ad"
+    },
+    {
+      "frame": 100,
+      "time_seconds": 3.3333,
+      "parameter": 25.0,
+      "extension_degrees": 75.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 488.3020841331101
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 226.74698455559752
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "099a0f94cae334a6f9a1c0fff20d495dfbc24ae7c90fea1f04edbb71d200fe94"
+    },
+    {
+      "frame": 101,
+      "time_seconds": 3.3667,
+      "parameter": 24.5,
+      "extension_degrees": 73.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 493.8159766818864
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.15925146389398
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "e7bc84c09da66625dc815b2463cb362aa9737d26a0e867d3ef09f3a461a68d00"
+    },
+    {
+      "frame": 102,
+      "time_seconds": 3.4,
+      "parameter": 24.0,
+      "extension_degrees": 72.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 499.3298682485597
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.57151837219055
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "d881bb55f3d9045df858c1a0cab02bd63240418298ac456e391d1b1b05505ae3"
+    },
+    {
+      "frame": 103,
+      "time_seconds": 3.4333,
+      "parameter": 23.5,
+      "extension_degrees": 70.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 504.8437588331374
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 227.98378528048704
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "7e4f9b28de594ac713650b71ff0a504cbcf11719415abbc73784c7e6106d1e66"
+    },
+    {
+      "frame": 104,
+      "time_seconds": 3.4667,
+      "parameter": 23.0,
+      "extension_degrees": 69.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 510.35764843561816
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 228.39605218878376
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6804257c845c37a85059fb0d100a39ad930fd2c63dad31ee094a7f5c070080bd"
+    },
+    {
+      "frame": 105,
+      "time_seconds": 3.5,
+      "parameter": 22.5,
+      "extension_degrees": 67.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 515.8715370560019
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 228.80831909708024
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "23a194bb9d199be5512cd45c5eb79937ff605768b833ae02a19419a4b298044b"
+    },
+    {
+      "frame": 106,
+      "time_seconds": 3.5333,
+      "parameter": 22.0,
+      "extension_degrees": 66.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 521.385424694284
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 229.22058600537662
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "02e4919e38c6132cfc85cf46e4f964d406859f4d6f481c2249d6d058d7af774e"
+    },
+    {
+      "frame": 107,
+      "time_seconds": 3.5667,
+      "parameter": 21.5,
+      "extension_degrees": 64.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 526.8993113504736
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 229.63285291367345
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "63cce916473ee73f99b66e0fd3e3b324816c595f40c8366d3cc476cc1a11dd90"
+    },
+    {
+      "frame": 108,
+      "time_seconds": 3.6,
+      "parameter": 21.0,
+      "extension_degrees": 63.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 532.4131970245594
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.04511982196993
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "008c04a120a24cfcc84583a79bdf0fe3f987d77e13b87605cd5a01ddf731d4c0"
+    },
+    {
+      "frame": 109,
+      "time_seconds": 3.6333,
+      "parameter": 20.5,
+      "extension_degrees": 61.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 537.9270817165518
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.45738673026648
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "bad92a1519455c14e294cb4ae74ff7426faee9f4b0888d08746db2ca220c95d6"
+    },
+    {
+      "frame": 110,
+      "time_seconds": 3.6667,
+      "parameter": 20.0,
+      "extension_degrees": 60.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 543.4409654264425
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 230.86965363856302
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "8ebe75429f283ebadf68837c2b93981ae5ac2c78e967a3a1730647cace4c2bb8"
+    },
+    {
+      "frame": 111,
+      "time_seconds": 3.7,
+      "parameter": 19.5,
+      "extension_degrees": 58.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 548.9548481542413
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 231.28192054685974
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "80c8d8f8f28a19751fbe5496e87a17e432606f5f50fb8c7631cf9061cf658e01"
+    },
+    {
+      "frame": 112,
+      "time_seconds": 3.7333,
+      "parameter": 19.0,
+      "extension_degrees": 57.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 554.4687298999378
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 231.69418745515628
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "63d512ac95593e5ed7f6a7c7dac4b326c5d13a0b66a2c7794ddb35a7fe695c4c"
+    },
+    {
+      "frame": 113,
+      "time_seconds": 3.7667,
+      "parameter": 18.5,
+      "extension_degrees": 55.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 559.9826106635377
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.10645436345266
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "28bea4c882ea229672b0e1ec35bcc3c84f539f08be2fe83c54989507cec9f878"
+    },
+    {
+      "frame": 114,
+      "time_seconds": 3.8,
+      "parameter": 18.0,
+      "extension_degrees": 54.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 565.4964904450393
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.51872127174914
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "928ff33fa97edc98d6536edd31b0f7ac436d70b2e3add79feda0282da5595ab0"
+    },
+    {
+      "frame": 115,
+      "time_seconds": 3.8333,
+      "parameter": 17.5,
+      "extension_degrees": 52.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 571.0103692444507
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 232.93098818004614
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "79bbc8fb864ccf71e3de7abc7da9582a8a1e13961fd41395d0f43d28dd35bb90"
+    },
+    {
+      "frame": 116,
+      "time_seconds": 3.8667,
+      "parameter": 17.0,
+      "extension_degrees": 51.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 576.5242470617486
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 233.34325508834252
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6a9bfcf805b722675b64b24c535ef9f6cda9656e4ed64af711a69b49400dc8b9"
+    },
+    {
+      "frame": 117,
+      "time_seconds": 3.9,
+      "parameter": 16.5,
+      "extension_degrees": 49.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 582.0381238969594
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 233.75552199663906
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "9349a31eaf635050fd9f95c9d11f585ea17410fdf109fe9ffe11333212bc4963"
+    },
+    {
+      "frame": 118,
+      "time_seconds": 3.9333,
+      "parameter": 16.0,
+      "extension_degrees": 48.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 587.5519997500712
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.16778890493578
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "70d11cd8aa76e1db21611855f35b47df595f8c5e560e7b1008517f49a6ec8c08"
+    },
+    {
+      "frame": 119,
+      "time_seconds": 3.9667,
+      "parameter": 15.5,
+      "extension_degrees": 46.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 593.0658746210843
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.58005581323192
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "a23cb2829a26f843d7d069c1c0047b77a0db83a826cea0d489f73dc44fa5b560"
+    },
+    {
+      "frame": 120,
+      "time_seconds": 4.0,
+      "parameter": 15.0,
+      "extension_degrees": 45.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 594.912689518499
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 234.9923227215288
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f2535d7bffdf28cc9608bf5761d01c28f8df24d7cd9a17cf686d5285920073a7"
+    },
+    {
+      "frame": 121,
+      "time_seconds": 4.0333,
+      "parameter": 14.5,
+      "extension_degrees": 43.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 595.4353721291266
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 235.40459009855329
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "42e858b8485c92c3eeda62769904d57f7313495aab5fd44cc3771922bfbb6491"
+    },
+    {
+      "frame": 122,
+      "time_seconds": 4.0667,
+      "parameter": 14.0,
+      "extension_degrees": 42.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 595.9580548396019
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 235.8168574755784
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "72318f7b5b0725b27e9c3b545fb06193a661b555be006b693d686f575ce00e16"
+    },
+    {
+      "frame": 123,
+      "time_seconds": 4.1,
+      "parameter": 13.5,
+      "extension_degrees": 40.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 596.480737649893
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 236.22912485260315
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "dc767f845eab347cb1f07abf11b96f3a800c9bf097a1161b6471f8daf5e74d69"
+    },
+    {
+      "frame": 124,
+      "time_seconds": 4.1333,
+      "parameter": 13.0,
+      "extension_degrees": 39.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 597.0034205600316
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 236.6413922296279
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "ee6a203ff55832d3350e1ab86eb95f43e54139245203d4a6accfc42db01ef5d9"
+    },
+    {
+      "frame": 125,
+      "time_seconds": 4.1667,
+      "parameter": 12.5,
+      "extension_degrees": 37.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 597.5261035699829
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.0536596066528
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "79ebb7291d9ba4b9b5dca69f42a4593e71a4679c500e661abce55802bc9a86e2"
+    },
+    {
+      "frame": 126,
+      "time_seconds": 4.2,
+      "parameter": 12.0,
+      "extension_degrees": 36.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 598.0487866797758
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.46592698367755
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "47f59c8e5db4cceed2bdef9ad3c6d470ebf27df9fa78261435930817f0b3e770"
+    },
+    {
+      "frame": 127,
+      "time_seconds": 4.2333,
+      "parameter": 11.5,
+      "extension_degrees": 34.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 598.5714698893925
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 237.8781943607022
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "be5ff648e22a1eab643505cceabd28531be2c139354fc9c7227c16470ed892fc"
+    },
+    {
+      "frame": 128,
+      "time_seconds": 4.2667,
+      "parameter": 11.0,
+      "extension_degrees": 33.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 599.0941531988493
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 238.29046173772724
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6dd5b7eb3d07c455c02b9d03e59c0cbb1328381b702ad000989456edaa05c86a"
+    },
+    {
+      "frame": 129,
+      "time_seconds": 4.3,
+      "parameter": 10.5,
+      "extension_degrees": 31.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 599.61683660813
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 238.70272911475183
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 2,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "40a6c5d0556d7fb9512c1ad0f7cf78d246981bbc5c2b0ee4e217238b12b7e443"
+    },
+    {
+      "frame": 130,
+      "time_seconds": 4.3333,
+      "parameter": 10.0,
+      "extension_degrees": 30.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 600.1395201172464
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.11499649177682
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "b55e5cfd00c3d5190a36b2759280f61247b3253a53718c643337a74e1533c26d"
+    },
+    {
+      "frame": 131,
+      "time_seconds": 4.3667,
+      "parameter": 9.5,
+      "extension_degrees": 28.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 600.6622037261861
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.52726386880153
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "bd81763fbe1bf00d00324e982ebd838b400590358477562a9fddef2216c6b1ff"
+    },
+    {
+      "frame": 132,
+      "time_seconds": 4.4,
+      "parameter": 9.0,
+      "extension_degrees": 27.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 601.1848874349631
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 239.93953124582634
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "714f0e281ccaa618d45bdef5bbcc68eab16eccf1ecce9f51697e4bb8fbd724c3"
+    },
+    {
+      "frame": 133,
+      "time_seconds": 4.4333,
+      "parameter": 8.5,
+      "extension_degrees": 25.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 601.7075712435712
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 240.35179862285128
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "345b0e20a7979ad995063758dbd3333b2ee28cca9c86b6c9e82a1bb1358a79b6"
+    },
+    {
+      "frame": 134,
+      "time_seconds": 4.4667,
+      "parameter": 8.0,
+      "extension_degrees": 24.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 602.2302551520073
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 240.7640659998757
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "1d630ff2ba5eddeca3a153be91b61205742cbdfd238e501982290e2e337eb7a3"
+    },
+    {
+      "frame": 135,
+      "time_seconds": 4.5,
+      "parameter": 7.5,
+      "extension_degrees": 22.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 602.7529391602744
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 241.17633337690074
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "346a1bd43045aba60868d331f5cd892d43c2c869da45a21f8412c30dadd99947"
+    },
+    {
+      "frame": 136,
+      "time_seconds": 4.5333,
+      "parameter": 7.0,
+      "extension_degrees": 21.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 603.2756232683715
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 241.58860075392568
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5a3dbf54081f9d871db1f2d4c345db06b95fb4ccd95c3d109e345e7c6d1358e1"
+    },
+    {
+      "frame": 137,
+      "time_seconds": 4.5667,
+      "parameter": 6.5,
+      "extension_degrees": 19.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 603.7983074763097
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.00086813094998
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "6be0bf5a2aeef71d4d324a4f8594cbf88c6cc5876ff9ee08de5a53c1e917e7b0"
+    },
+    {
+      "frame": 138,
+      "time_seconds": 4.6,
+      "parameter": 6.0,
+      "extension_degrees": 18.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 604.3209917840643
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.41313550797514
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "5f1778a55f5af74ffb1b5925d3e70d1a6b749125144db2d46cdd31aa75d76853"
+    },
+    {
+      "frame": 139,
+      "time_seconds": 4.6333,
+      "parameter": 5.5,
+      "extension_degrees": 16.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 604.8436761916497
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 242.8254028849999
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "c8522bad88879b1248e1b120ee326d3a245fa1f4d39a967ec65c7bd77bcc5cee"
+    },
+    {
+      "frame": 140,
+      "time_seconds": 4.6667,
+      "parameter": 5.0,
+      "extension_degrees": 15.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 605.3663606990735
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 243.23767026202466
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "418278909db33f0f5afd13970e0688f9d5ffa4c21ed1348a1ff266c2949faa43"
+    },
+    {
+      "frame": 141,
+      "time_seconds": 4.7,
+      "parameter": 4.5,
+      "extension_degrees": 13.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 605.8890453063314
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 243.6499376390496
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "e2df3ae83d3e03359e8c8719e2fbe5542f4d28f74af622433c2d86ed6f3b577e"
+    },
+    {
+      "frame": 142,
+      "time_seconds": 4.7333,
+      "parameter": 4.0,
+      "extension_degrees": 12.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 606.4117300134213
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.06220501607436
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f1c893d17e833b6acbe62375e4d002459e471426702f3e1dfd91feed038e3be8"
+    },
+    {
+      "frame": 143,
+      "time_seconds": 4.7667,
+      "parameter": 3.5,
+      "extension_degrees": 10.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 606.9344148203313
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.47447239309906
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "fc84ac6a523e6d742cf89a544faebe27b0f3608d7224a15297553c7372a9f153"
+    },
+    {
+      "frame": 144,
+      "time_seconds": 4.8,
+      "parameter": 3.0,
+      "extension_degrees": 9.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 607.4570997270733
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 244.88673977012354
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "78068f87fd482014822febe8696a53ded8b75a987c5091af9160362eaaeeb35f"
+    },
+    {
+      "frame": 145,
+      "time_seconds": 4.8333,
+      "parameter": 2.5,
+      "extension_degrees": 7.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 607.9797847336556
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 245.29900714714887
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "2d4ae400ff9c07370da8a87b6ca60ac27510865fc846b35844e40777cddd83d0"
+    },
+    {
+      "frame": 146,
+      "time_seconds": 4.8667,
+      "parameter": 2.0,
+      "extension_degrees": 6.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 608.5024698400553
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 245.7112745241734
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "09f5e008784cb6911dd25df61021bb6b7132b41aaa5705acd707e75c37d62391"
+    },
+    {
+      "frame": 147,
+      "time_seconds": 4.9,
+      "parameter": 1.5,
+      "extension_degrees": 4.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 609.025155046302
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.12354190119828
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "f01a723eee9608618ea69f1c736d85cc67ee289bdc2c65f7230220b6df1ba34e"
+    },
+    {
+      "frame": 148,
+      "time_seconds": 4.9333,
+      "parameter": 1.0,
+      "extension_degrees": 3.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 609.5478403523678
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.53580927822293
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "aabf6356207b4dc790c446223b8b5501b6f35b4591fa2ef652550fb4368a666c"
+    },
+    {
+      "frame": 149,
+      "time_seconds": 4.9667,
+      "parameter": 0.5,
+      "extension_degrees": 1.5,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 610.0705257582692
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 246.9480766552481
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "8249d16a7173f8c5dbdc0a61bf694534e6af3fc4b1e6028cf509d3f907bb8956"
+    },
+    {
+      "frame": 150,
+      "time_seconds": 5.0,
+      "parameter": 0.0,
+      "extension_degrees": 0.0,
+      "meshes": {
+        "thigh_r": {
+          "vertices": 45,
+          "triangles": 67,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 610.5932112640005
+        },
+        "shin_r": {
+          "vertices": 43,
+          "triangles": 64,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 247.36034403227268
+        },
+        "foot_r": {
+          "vertices": 29,
+          "triangles": 40,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 342.34161782599995
+        },
+        "static_body": {
+          "vertices": 72,
+          "triangles": 98,
+          "inverted_triangles": 0,
+          "degenerate_triangles": 0,
+          "min_abs_twice_triangle_area": 1832.385206112798
+        }
+      },
+      "knee_roi_closed_hole_pixels": 0,
+      "alpha_connected_components": 1,
+      "rgba_sha256": "db9b38079827f37c190313928760107851d2d5827036142da126cf546860f21c"
+    }
+  ]
+}

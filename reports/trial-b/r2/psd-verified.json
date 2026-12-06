@@ -1,0 +1,143 @@
+[
+  {
+    "file": "secchan_trialB_r2_cubism.psd",
+    "width": 1536,
+    "height": 1536,
+    "layers": [
+      {
+        "name": "static_body",
+        "bbox": [
+          590,
+          27,
+          1192,
+          1488
+        ],
+        "width": 602,
+        "height": 1461
+      },
+      {
+        "name": "foot_r",
+        "bbox": [
+          510,
+          1316,
+          743,
+          1491
+        ],
+        "width": 233,
+        "height": 175
+      },
+      {
+        "name": "shin_r",
+        "bbox": [
+          594,
+          876,
+          745,
+          1343
+        ],
+        "width": 151,
+        "height": 467
+      },
+      {
+        "name": "thigh_r",
+        "bbox": [
+          595,
+          836,
+          1086,
+          1012
+        ],
+        "width": 491,
+        "height": 176
+      }
+    ],
+    "sha256": "9fd0eb6a682ad3d53e1c86eb20d0893e944af5a14e9e02dd076acbbe2c890f8e",
+    "bytes": 11070238,
+    "writer": "psd-tools 1.27.0"
+  },
+  {
+    "file": "secchan_trialB_r2_manuscript.psd",
+    "width": 1536,
+    "height": 1536,
+    "layers": [
+      {
+        "name": "static_body_ext",
+        "bbox": [
+          590,
+          890,
+          984,
+          1488
+        ],
+        "width": 394,
+        "height": 598
+      },
+      {
+        "name": "static_body_base",
+        "bbox": [
+          728,
+          27,
+          1192,
+          1487
+        ],
+        "width": 464,
+        "height": 1460
+      },
+      {
+        "name": "foot_r_ext",
+        "bbox": [
+          642,
+          1316,
+          717,
+          1337
+        ],
+        "width": 75,
+        "height": 21
+      },
+      {
+        "name": "foot_r_base",
+        "bbox": [
+          510,
+          1337,
+          743,
+          1491
+        ],
+        "width": 233,
+        "height": 154
+      },
+      {
+        "name": "shin_r_ext",
+        "bbox": [
+          603,
+          876,
+          743,
+          1007
+        ],
+        "width": 140,
+        "height": 131
+      },
+      {
+        "name": "shin_r_base",
+        "bbox": [
+          594,
+          943,
+          745,
+          1343
+        ],
+        "width": 151,
+        "height": 400
+      },
+      {
+        "name": "thigh_r_base",
+        "bbox": [
+          595,
+          836,
+          1086,
+          1012
+        ],
+        "width": 491,
+        "height": 176
+      }
+    ],
+    "sha256": "02cda5a39013ae6bb43b357db76bc422a668e1339f10b859e7825bd285e258ee",
+    "bytes": 11713010,
+    "writer": "psd-tools 1.27.0"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "change": "restore previously omitted static far knee from same generated far-leg source; original near-leg textures untouched",
+  "added_knee_pixels": 38348,
+  "same_far_leg_join_gap_filled_px": 50,
+  "original_pixel_claims_changed": 0,
+  "neutral_changed_pixels": 0,
+  "source_region_y": [
+    890,
+    1042
+  ],
+  "far_knee_reveal_offset_y": 30,
+  "previous_reveal_start_y": 1008,
+  "original_master_changed": false,
+  "remaining_defects": "Existing near knee fold/cut appearance and far shoe seam are not corrected by this narrowly scoped change"
+}

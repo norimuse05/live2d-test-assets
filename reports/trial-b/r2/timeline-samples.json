@@ -1,0 +1,611 @@
+{
+  "document_uid": "dc5dfd0ec62b4997817ee0847433079c",
+  "track_guid": "641df0d1-94c4-4792-ad74-94b35068f64b",
+  "parameter_id": "ExKneeR",
+  "samples": [
+    {
+      "frame": 0,
+      "value": 0.0
+    },
+    {
+      "frame": 1,
+      "value": 0.5
+    },
+    {
+      "frame": 2,
+      "value": 1.0
+    },
+    {
+      "frame": 3,
+      "value": 1.5
+    },
+    {
+      "frame": 4,
+      "value": 2.0
+    },
+    {
+      "frame": 5,
+      "value": 2.5
+    },
+    {
+      "frame": 6,
+      "value": 3.0
+    },
+    {
+      "frame": 7,
+      "value": 3.5
+    },
+    {
+      "frame": 8,
+      "value": 4.0
+    },
+    {
+      "frame": 9,
+      "value": 4.5
+    },
+    {
+      "frame": 10,
+      "value": 5.0
+    },
+    {
+      "frame": 11,
+      "value": 5.5
+    },
+    {
+      "frame": 12,
+      "value": 6.0
+    },
+    {
+      "frame": 13,
+      "value": 6.5
+    },
+    {
+      "frame": 14,
+      "value": 7.0
+    },
+    {
+      "frame": 15,
+      "value": 7.5
+    },
+    {
+      "frame": 16,
+      "value": 8.0
+    },
+    {
+      "frame": 17,
+      "value": 8.5
+    },
+    {
+      "frame": 18,
+      "value": 9.0
+    },
+    {
+      "frame": 19,
+      "value": 9.5
+    },
+    {
+      "frame": 20,
+      "value": 10.0
+    },
+    {
+      "frame": 21,
+      "value": 10.5
+    },
+    {
+      "frame": 22,
+      "value": 11.0
+    },
+    {
+      "frame": 23,
+      "value": 11.5
+    },
+    {
+      "frame": 24,
+      "value": 12.0
+    },
+    {
+      "frame": 25,
+      "value": 12.5
+    },
+    {
+      "frame": 26,
+      "value": 13.0
+    },
+    {
+      "frame": 27,
+      "value": 13.5
+    },
+    {
+      "frame": 28,
+      "value": 14.0
+    },
+    {
+      "frame": 29,
+      "value": 14.5
+    },
+    {
+      "frame": 30,
+      "value": 15.0
+    },
+    {
+      "frame": 31,
+      "value": 15.500000000000002
+    },
+    {
+      "frame": 32,
+      "value": 16.0
+    },
+    {
+      "frame": 33,
+      "value": 16.5
+    },
+    {
+      "frame": 34,
+      "value": 17.0
+    },
+    {
+      "frame": 35,
+      "value": 17.5
+    },
+    {
+      "frame": 36,
+      "value": 18.0
+    },
+    {
+      "frame": 37,
+      "value": 18.5
+    },
+    {
+      "frame": 38,
+      "value": 19.0
+    },
+    {
+      "frame": 39,
+      "value": 19.5
+    },
+    {
+      "frame": 40,
+      "value": 20.0
+    },
+    {
+      "frame": 41,
+      "value": 20.5
+    },
+    {
+      "frame": 42,
+      "value": 21.0
+    },
+    {
+      "frame": 43,
+      "value": 21.5
+    },
+    {
+      "frame": 44,
+      "value": 22.0
+    },
+    {
+      "frame": 45,
+      "value": 22.5
+    },
+    {
+      "frame": 46,
+      "value": 23.0
+    },
+    {
+      "frame": 47,
+      "value": 23.5
+    },
+    {
+      "frame": 48,
+      "value": 24.0
+    },
+    {
+      "frame": 49,
+      "value": 24.5
+    },
+    {
+      "frame": 50,
+      "value": 25.0
+    },
+    {
+      "frame": 51,
+      "value": 25.5
+    },
+    {
+      "frame": 52,
+      "value": 26.0
+    },
+    {
+      "frame": 53,
+      "value": 26.5
+    },
+    {
+      "frame": 54,
+      "value": 27.0
+    },
+    {
+      "frame": 55,
+      "value": 27.5
+    },
+    {
+      "frame": 56,
+      "value": 28.0
+    },
+    {
+      "frame": 57,
+      "value": 28.5
+    },
+    {
+      "frame": 58,
+      "value": 29.0
+    },
+    {
+      "frame": 59,
+      "value": 29.5
+    },
+    {
+      "frame": 60,
+      "value": 30.0
+    },
+    {
+      "frame": 61,
+      "value": 30.0
+    },
+    {
+      "frame": 62,
+      "value": 30.0
+    },
+    {
+      "frame": 63,
+      "value": 30.0
+    },
+    {
+      "frame": 64,
+      "value": 30.0
+    },
+    {
+      "frame": 65,
+      "value": 30.0
+    },
+    {
+      "frame": 66,
+      "value": 30.0
+    },
+    {
+      "frame": 67,
+      "value": 30.0
+    },
+    {
+      "frame": 68,
+      "value": 30.0
+    },
+    {
+      "frame": 69,
+      "value": 30.0
+    },
+    {
+      "frame": 70,
+      "value": 30.0
+    },
+    {
+      "frame": 71,
+      "value": 30.0
+    },
+    {
+      "frame": 72,
+      "value": 30.0
+    },
+    {
+      "frame": 73,
+      "value": 30.0
+    },
+    {
+      "frame": 74,
+      "value": 30.0
+    },
+    {
+      "frame": 75,
+      "value": 30.0
+    },
+    {
+      "frame": 76,
+      "value": 30.0
+    },
+    {
+      "frame": 77,
+      "value": 30.0
+    },
+    {
+      "frame": 78,
+      "value": 30.0
+    },
+    {
+      "frame": 79,
+      "value": 30.0
+    },
+    {
+      "frame": 80,
+      "value": 30.0
+    },
+    {
+      "frame": 81,
+      "value": 30.0
+    },
+    {
+      "frame": 82,
+      "value": 30.0
+    },
+    {
+      "frame": 83,
+      "value": 30.0
+    },
+    {
+      "frame": 84,
+      "value": 30.0
+    },
+    {
+      "frame": 85,
+      "value": 30.0
+    },
+    {
+      "frame": 86,
+      "value": 30.0
+    },
+    {
+      "frame": 87,
+      "value": 30.0
+    },
+    {
+      "frame": 88,
+      "value": 30.0
+    },
+    {
+      "frame": 89,
+      "value": 30.0
+    },
+    {
+      "frame": 90,
+      "value": 30.0
+    },
+    {
+      "frame": 91,
+      "value": 29.5
+    },
+    {
+      "frame": 92,
+      "value": 29.0
+    },
+    {
+      "frame": 93,
+      "value": 28.5
+    },
+    {
+      "frame": 94,
+      "value": 28.0
+    },
+    {
+      "frame": 95,
+      "value": 27.5
+    },
+    {
+      "frame": 96,
+      "value": 27.0
+    },
+    {
+      "frame": 97,
+      "value": 26.5
+    },
+    {
+      "frame": 98,
+      "value": 26.0
+    },
+    {
+      "frame": 99,
+      "value": 25.5
+    },
+    {
+      "frame": 100,
+      "value": 25.0
+    },
+    {
+      "frame": 101,
+      "value": 24.5
+    },
+    {
+      "frame": 102,
+      "value": 24.0
+    },
+    {
+      "frame": 103,
+      "value": 23.5
+    },
+    {
+      "frame": 104,
+      "value": 23.0
+    },
+    {
+      "frame": 105,
+      "value": 22.5
+    },
+    {
+      "frame": 106,
+      "value": 22.0
+    },
+    {
+      "frame": 107,
+      "value": 21.5
+    },
+    {
+      "frame": 108,
+      "value": 21.0
+    },
+    {
+      "frame": 109,
+      "value": 20.5
+    },
+    {
+      "frame": 110,
+      "value": 20.0
+    },
+    {
+      "frame": 111,
+      "value": 19.5
+    },
+    {
+      "frame": 112,
+      "value": 19.0
+    },
+    {
+      "frame": 113,
+      "value": 18.5
+    },
+    {
+      "frame": 114,
+      "value": 18.0
+    },
+    {
+      "frame": 115,
+      "value": 17.5
+    },
+    {
+      "frame": 116,
+      "value": 17.0
+    },
+    {
+      "frame": 117,
+      "value": 16.5
+    },
+    {
+      "frame": 118,
+      "value": 16.0
+    },
+    {
+      "frame": 119,
+      "value": 15.5
+    },
+    {
+      "frame": 120,
+      "value": 15.0
+    },
+    {
+      "frame": 121,
+      "value": 14.499999999999998
+    },
+    {
+      "frame": 122,
+      "value": 14.0
+    },
+    {
+      "frame": 123,
+      "value": 13.5
+    },
+    {
+      "frame": 124,
+      "value": 13.0
+    },
+    {
+      "frame": 125,
+      "value": 12.5
+    },
+    {
+      "frame": 126,
+      "value": 12.0
+    },
+    {
+      "frame": 127,
+      "value": 11.5
+    },
+    {
+      "frame": 128,
+      "value": 11.0
+    },
+    {
+      "frame": 129,
+      "value": 10.5
+    },
+    {
+      "frame": 130,
+      "value": 10.0
+    },
+    {
+      "frame": 131,
+      "value": 9.5
+    },
+    {
+      "frame": 132,
+      "value": 9.0
+    },
+    {
+      "frame": 133,
+      "value": 8.5
+    },
+    {
+      "frame": 134,
+      "value": 8.0
+    },
+    {
+      "frame": 135,
+      "value": 7.5
+    },
+    {
+      "frame": 136,
+      "value": 7.0
+    },
+    {
+      "frame": 137,
+      "value": 6.5
+    },
+    {
+      "frame": 138,
+      "value": 6.0
+    },
+    {
+      "frame": 139,
+      "value": 5.5
+    },
+    {
+      "frame": 140,
+      "value": 5.0
+    },
+    {
+      "frame": 141,
+      "value": 4.5
+    },
+    {
+      "frame": 142,
+      "value": 4.0
+    },
+    {
+      "frame": 143,
+      "value": 3.5
+    },
+    {
+      "frame": 144,
+      "value": 3.0
+    },
+    {
+      "frame": 145,
+      "value": 2.5
+    },
+    {
+      "frame": 146,
+      "value": 2.0
+    },
+    {
+      "frame": 147,
+      "value": 1.5
+    },
+    {
+      "frame": 148,
+      "value": 1.0
+    },
+    {
+      "frame": 149,
+      "value": 0.5
+    },
+    {
+      "frame": 150,
+      "value": 0.0
+    }
+  ]
+}

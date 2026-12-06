@@ -1,0 +1,186 @@
+{
+  "status": "far-knee missing-connection corrected; overall visual approval pending",
+  "hash_basis": "Git blob content: text LF; binary unchanged",
+  "files": [
+    {
+      "path": "code/trial-b-r2-compare.py",
+      "git_blob_bytes": 1105,
+      "sha256": "fe7ce1e79533d9b3b7f948744e71c9d1527948f1b09fc0906ed8e1e004958c52"
+    },
+    {
+      "path": "code/trial-b-r2-far-knee.py",
+      "git_blob_bytes": 4516,
+      "sha256": "63ab8c0f0c1b9f6df711e212c73fc3b5bc6c324f7b6e1e5938cf6c470ea4ca51"
+    },
+    {
+      "path": "code/trial-b-r2-final-diagnostic.py",
+      "git_blob_bytes": 1886,
+      "sha256": "0ad85937c373eb9d418d1f731514fe3b52f10aeb9073a0851b7eecfd7c5450cc"
+    },
+    {
+      "path": "code/trial-b-r2-final-evidence.py",
+      "git_blob_bytes": 5089,
+      "sha256": "4e1584e5d90ee6e37e7feb92a9eb99c89bfb58538febf790535587aff0993cdd"
+    },
+    {
+      "path": "code/trial-b-r2-final-material.py",
+      "git_blob_bytes": 1000,
+      "sha256": "aa9ffaac75bdc7781496bfa90bb7ed15a4f4d4cd1848b34e6bcc662fcc76517f"
+    },
+    {
+      "path": "code/trial-b-r2-final-regression.py",
+      "git_blob_bytes": 2022,
+      "sha256": "e5e7e7cc9ecb7819d442c59d84e0b087d2f70718ffcda519d21fdab6c25f9b1f"
+    },
+    {
+      "path": "code/trial-b-r2-final-verify-delivery.py",
+      "git_blob_bytes": 2918,
+      "sha256": "a8ca5136b563e51c3c9321d29de964cae08f4c52ba8d4208da9803bfde9a5c88"
+    },
+    {
+      "path": "code/trial-b-r2-import.py",
+      "git_blob_bytes": 1632,
+      "sha256": "6154b41cd77d212dcff07ff4935290973c0e683a7c59bef436ec3519e02b19d4"
+    },
+    {
+      "path": "code/trial-b-r2-rig.py",
+      "git_blob_bytes": 3282,
+      "sha256": "175610b7185409a54803ade792bf7dd7e1dfe372d1d771ddfb9125c10a940cd5"
+    },
+    {
+      "path": "evidence/encoded-farshoe-frame060-actual-pixels.png",
+      "git_blob_bytes": 12695,
+      "sha256": "cb06f599ab0977a6a9aa7ac506fd7d496713114f859afe88f90702be167a2e94"
+    },
+    {
+      "path": "evidence/encoded-knee-frame060-actual-pixels.png",
+      "git_blob_bytes": 15052,
+      "sha256": "f616379c27321f3bfc7c0036efc139d1e8f499f30df07fbcac669d2943982841"
+    },
+    {
+      "path": "evidence/encoded-video-frame060.png",
+      "git_blob_bytes": 210304,
+      "sha256": "286477a12914dec0242dde3f9cc644af18d7ce2c02f5762edbee026082170ee0"
+    },
+    {
+      "path": "evidence/every10-full.png",
+      "git_blob_bytes": 246174,
+      "sha256": "a4b65386f5bc6fc08476586a3ea847806e92092b7ddecac2c0fd584da78314dc"
+    },
+    {
+      "path": "evidence/far-knee-render-before-after.png",
+      "git_blob_bytes": 131709,
+      "sha256": "196736edb7a03ce2fcf90c4f338b83a303e82a8e4354fe1aaeff8b290eafe941"
+    },
+    {
+      "path": "evidence/far-shoe-seam.png",
+      "git_blob_bytes": 30473,
+      "sha256": "39dfa40f70bd6bd077eb7fb22fce2b04edc74e1cacd40737a1c72826ce0475e6"
+    },
+    {
+      "path": "evidence/full-extension-after.png",
+      "git_blob_bytes": 202716,
+      "sha256": "f06d614797f3aee3c14c578561f9a06c1bd904bdace89b56c88db274a21b3575"
+    },
+    {
+      "path": "evidence/knee-defect-detail.png",
+      "git_blob_bytes": 68978,
+      "sha256": "af2e023d561fd68a4f3a98229dfad59153995554101faadc8b69b1debcf5d6eb"
+    },
+    {
+      "path": "evidence/knee-gallery-00-19.png",
+      "git_blob_bytes": 259970,
+      "sha256": "31465b7768b7902d2084f4de92b462c47257446b137bd4e310ddcb7c712bca6d"
+    },
+    {
+      "path": "evidence/knee-gallery-20-39.png",
+      "git_blob_bytes": 306278,
+      "sha256": "14ecc69176438b33c2d957190ee48ba59f80e142e4e286cb6380b97693880365"
+    },
+    {
+      "path": "evidence/knee-gallery-40-60.png",
+      "git_blob_bytes": 336837,
+      "sha256": "639ff07e97327862b0634202c7df4635f9a1a72f9c06c36159583f5d2c0886a7"
+    },
+    {
+      "path": "evidence/manuscript-base-ext-contact-sheet.png",
+      "git_blob_bytes": 266050,
+      "sha256": "489723091da653d6448e94d4d651af3f0510b1765a78672e9ea10f89fba6796e"
+    },
+    {
+      "path": "evidence/poses-0-45-90.png",
+      "git_blob_bytes": 104544,
+      "sha256": "f6ef895a036e8730c488ab4eeb766f99029780efe9b6d23e22b6fec7992894fb"
+    },
+    {
+      "path": "evidence/secchan_trialB_DIAGNOSTIC_5sec_1080p.mp4",
+      "git_blob_bytes": 208463,
+      "sha256": "22a1f3eb21e93a35ab4bd75024c7573b5cb5dbcb56eca790e52827dee01b820b"
+    },
+    {
+      "path": "evidence/secchan_trialB_DIAGNOSTIC_5sec_640.mp4",
+      "git_blob_bytes": 56650,
+      "sha256": "1fc79a8f079a2d9b9664fcac56a977165a799cf8b6953471ad10f72312cb412e"
+    },
+    {
+      "path": "evidence/small-frame-000.png",
+      "git_blob_bytes": 31933,
+      "sha256": "c456ca23a94a6f8b7cd24dc736e214abff4707a89147b9a34a79df01744f015c"
+    },
+    {
+      "path": "evidence/small-frame-030.png",
+      "git_blob_bytes": 35988,
+      "sha256": "6b7d2730cf6280f9f24c8ab5180f962aa67f6aafd800c7fc8146f573912af603"
+    },
+    {
+      "path": "evidence/small-frame-060.png",
+      "git_blob_bytes": 34258,
+      "sha256": "c7451a07d86eb293d82dced28a01cbb7593b18781553852f86313e509cb83f9e"
+    },
+    {
+      "path": "evidence/source-and-model-backups-NOT-APPROVED.zip",
+      "git_blob_bytes": 13254203,
+      "sha256": "c87485d62516d0d8740b7895e9586b5b8467124f42fd211aa2d1eec5e15503b4"
+    },
+    {
+      "path": "far-knee-source-audit.json",
+      "git_blob_bytes": 556,
+      "sha256": "1e12edf40b73bd598ab3f728ce2a4a360db3f9858618705074b40bb1c5b09da7"
+    },
+    {
+      "path": "full-frame-audit.json",
+      "git_blob_bytes": 178662,
+      "sha256": "da9e1e93984a5e176ff38ac820ee4af1d853d7b161c8610a3f4f2094f54d4bd7"
+    },
+    {
+      "path": "inspection/far-knee-before-after.png",
+      "git_blob_bytes": 88400,
+      "sha256": "67f3d727e000e382008c0c9163435d22b61e4e26a766a31e63b454f5eab25a2e"
+    },
+    {
+      "path": "psd-verified.json",
+      "git_blob_bytes": 2500,
+      "sha256": "9742ef4550c4638a7281f3348ab214f2ccd486d8df28a384063149a92bf53527"
+    },
+    {
+      "path": "regression-audit.json",
+      "git_blob_bytes": 928,
+      "sha256": "b259a4cafc1e4fefcd1ee1effe927c367829cc032e02ceddad765ea16d8070df"
+    },
+    {
+      "path": "report.md",
+      "git_blob_bytes": 5880,
+      "sha256": "7878226dc4a3bf730fbe53562becd99f2889e808bc3164f654db93766958dbf6"
+    },
+    {
+      "path": "rig.json",
+      "git_blob_bytes": 1474,
+      "sha256": "5f25e2905b4a9ea952cd6c8bdd507f5a581d1bee9d96aae2455bdb7c8b4d32fe"
+    },
+    {
+      "path": "timeline-samples.json",
+      "git_blob_bytes": 8041,
+      "sha256": "2adcf75db67e6aeed8f7383db3e5c67444d60172a81513ae7e5724b83a90af50"
+    }
+  ]
+}
