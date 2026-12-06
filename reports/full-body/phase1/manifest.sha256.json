@@ -1,0 +1,320 @@
+{
+  "phase1_gate": "FAIL_STOP_BEFORE_RIG",
+  "files": [
+    {
+      "path": "art-inputs/face-edit.png",
+      "bytes": 602776,
+      "sha256": "4bb6ec146d9f7beec0dc45660a661cf4c5127768e4f03de56b7c678b0b9c60f3"
+    },
+    {
+      "path": "art-output/face_expression.png",
+      "bytes": 1788088,
+      "sha256": "c518c2c79dee11dd1c1b565ba1de51ec82cb129aef329087f17ea610d4edf9ee"
+    },
+    {
+      "path": "art-output/face_underlay.png",
+      "bytes": 1593130,
+      "sha256": "6c9b195a9caebac68c97ac44b8dfaf70a271b10be3fcf785e4c00f47fea483a4"
+    },
+    {
+      "path": "audit/assembly-audit.json",
+      "bytes": 12978,
+      "sha256": "059e27469cf621a9bac5e36dcd6ed4271d9a599e54f37e5e2d0ba65044c2e47a"
+    },
+    {
+      "path": "audit/base-claim-audit.json",
+      "bytes": 11254,
+      "sha256": "b8c6377fbea743debf330636df2e7e2db63aeab1a77efa9b3dc258cab594d046"
+    },
+    {
+      "path": "audit/gate-status.json",
+      "bytes": 2658,
+      "sha256": "2faef9aa5679079f9ce2f9750de6918fca06e57fbf20e1fd3414dbc1906a79c3"
+    },
+    {
+      "path": "audit/hole-candidates.json",
+      "bytes": 7283,
+      "sha256": "a8f3f001772bc8a8493fb6b484db251ec88fb479af19b54f991e04d92e3d4980"
+    },
+    {
+      "path": "audit/original-foreground-mask.png",
+      "bytes": 10682,
+      "sha256": "48d55ff2cb9ac1e8cc8f6374c2004018ea35e2e1af47a553823d29e430b62a3b"
+    },
+    {
+      "path": "audit/psd-validation.json",
+      "bytes": 694,
+      "sha256": "713fbacd6d01aa253d0c5ae9954529f9e6e3ab86634d285af80d58f0ae2843ed"
+    },
+    {
+      "path": "history/pass01/assembly-audit.json",
+      "bytes": 13393,
+      "sha256": "3814c84f886c65390ab87b4e3f04aa859cf2d794164ac45c575ede1558846589"
+    },
+    {
+      "path": "history/pass01/single-layers-01.png",
+      "bytes": 216014,
+      "sha256": "9ffbf1a35a6642642eddc6160a3d24901a4273a68f3920bb6a463a22926766f0"
+    },
+    {
+      "path": "history/pass01/single-layers-02.png",
+      "bytes": 40118,
+      "sha256": "f0ca1f9bd7514f346491105a37cf40b7c616820462254c282743ff68fb9cfc41"
+    },
+    {
+      "path": "history/pass01/single-layers-03.png",
+      "bytes": 32717,
+      "sha256": "023bca857831e8cdd387abc94b7c275b84e126ca7a093c7d11e84a8b39f90ac6"
+    },
+    {
+      "path": "history/pass01/single-layers-04.png",
+      "bytes": 109623,
+      "sha256": "4d137005aa3be83825f3fe54c52b6e3e5e95659832438264ec20e7a199fe2e23"
+    },
+    {
+      "path": "history/pass01/single-layers-05.png",
+      "bytes": 268283,
+      "sha256": "01857731a2717b71c8f75ad4fe64d361b5d950382f5605bd1bd19cf343da79c5"
+    },
+    {
+      "path": "history/pass01/single-layers-06.png",
+      "bytes": 315554,
+      "sha256": "dae30aa399e03148c4f4daf638caa938d136a8a117cefafe128f6a154166b743"
+    },
+    {
+      "path": "history/pass01/single-layers-07.png",
+      "bytes": 68143,
+      "sha256": "09bd5397d32f7cdb2af17a4325c606da4ba19de2d37d6792059fd2f4c0a6bdda"
+    },
+    {
+      "path": "history/pass01/single-layers-08.png",
+      "bytes": 20077,
+      "sha256": "7f1f0fff4f362a75a62e77dab98b57e6167deb2575176007bf726c6621545009"
+    },
+    {
+      "path": "history/pass02/assembly-audit.json",
+      "bytes": 13316,
+      "sha256": "e22cd0f360cb5db699bef189ad580c58e1c4916405c03ce8f4cf993d34bac9f7"
+    },
+    {
+      "path": "history/pass02/single-layers-01.png",
+      "bytes": 213967,
+      "sha256": "a101bbb4437c9021fd12a5daebd502a0a7eb3b2946e84f5f0a0ebedda56b9f7d"
+    },
+    {
+      "path": "history/pass02/single-layers-02.png",
+      "bytes": 49299,
+      "sha256": "fa82801c896d6aa01c8cacd9f9ffffd63cff332c6cfd23d0648eed7e146605fa"
+    },
+    {
+      "path": "history/pass02/single-layers-03.png",
+      "bytes": 33073,
+      "sha256": "40e9a6d7109865e021766be7754cc5986cba376171f034610065e25fb7895b0c"
+    },
+    {
+      "path": "history/pass02/single-layers-04.png",
+      "bytes": 104419,
+      "sha256": "5c068d3f7710dc1f3af9cca967a75e7f42fc91449fec73bd39e1b4b9073930b0"
+    },
+    {
+      "path": "history/pass02/single-layers-05.png",
+      "bytes": 267497,
+      "sha256": "5fa37f7ab40d2d4d83d8ba22eff6a79a159411b4be1bc608c00dfc35567874ec"
+    },
+    {
+      "path": "history/pass02/single-layers-06.png",
+      "bytes": 283009,
+      "sha256": "ec27d7709fed1df49c7a7b2ec39107fa071e758eaa2b7c17765b3ad0822ae3cf"
+    },
+    {
+      "path": "history/pass02/single-layers-07.png",
+      "bytes": 68114,
+      "sha256": "f06006db0b19d484950a3c5e58d8576a49af8b12e654e4b1fc38732cfc728d5f"
+    },
+    {
+      "path": "history/pass02/single-layers-08.png",
+      "bytes": 20077,
+      "sha256": "7f1f0fff4f362a75a62e77dab98b57e6167deb2575176007bf726c6621545009"
+    },
+    {
+      "path": "inspection/face-gate-failure.png",
+      "bytes": 164442,
+      "sha256": "a5fa80b71b86d4638af844a706065e4ab56d9e7c3fec2ac60f391ab1a7987689"
+    },
+    {
+      "path": "inspection/neutral-composite.png",
+      "bytes": 704867,
+      "sha256": "30750842bbbf5818feaf82074ad6c88bf8c0688471d071a3b7b2dc711eb03404"
+    },
+    {
+      "path": "inspection/neutral-difference.png",
+      "bytes": 1606,
+      "sha256": "0807909bd58a9f929118935c505dde213e4d14ca6a4f9460b3cd408c6d1a6517"
+    },
+    {
+      "path": "inspection/neutral-with-chair.png",
+      "bytes": 705459,
+      "sha256": "b2967a37ed40a6fe3814fa3b90b4c6020799c10e7fcdf67d45d920593af46d1b"
+    },
+    {
+      "path": "inspection/single-layers-01.png",
+      "bytes": 214114,
+      "sha256": "8aa7a43a66b2fda4f99bdb3f1c1a752c1daf1d4e413dc1fb0c6157469b29dfdd"
+    },
+    {
+      "path": "inspection/single-layers-02.png",
+      "bytes": 49299,
+      "sha256": "fa82801c896d6aa01c8cacd9f9ffffd63cff332c6cfd23d0648eed7e146605fa"
+    },
+    {
+      "path": "inspection/single-layers-03.png",
+      "bytes": 33073,
+      "sha256": "40e9a6d7109865e021766be7754cc5986cba376171f034610065e25fb7895b0c"
+    },
+    {
+      "path": "inspection/single-layers-04.png",
+      "bytes": 104419,
+      "sha256": "5c068d3f7710dc1f3af9cca967a75e7f42fc91449fec73bd39e1b4b9073930b0"
+    },
+    {
+      "path": "inspection/single-layers-05.png",
+      "bytes": 267245,
+      "sha256": "f75ced21540e2070e78765420f2ece1d2c342269b0cd307595fb196e66c68d8c"
+    },
+    {
+      "path": "inspection/single-layers-06.png",
+      "bytes": 230442,
+      "sha256": "cac147a5625dc56f57ec5230e60d4a4619c0d07b16499880b264cdb8d7148567"
+    },
+    {
+      "path": "inspection/single-layers-07.png",
+      "bytes": 68114,
+      "sha256": "f06006db0b19d484950a3c5e58d8576a49af8b12e654e4b1fc38732cfc728d5f"
+    },
+    {
+      "path": "inspection/single-layers-08.png",
+      "bytes": 20077,
+      "sha256": "7f1f0fff4f362a75a62e77dab98b57e6167deb2575176007bf726c6621545009"
+    },
+    {
+      "path": "inspection/source-face-grid.png",
+      "bytes": 583403,
+      "sha256": "0cf14296a44dddfd7c127da7d88fb38ff6650748cd9608c556e3390bedb78fac"
+    },
+    {
+      "path": "materials/chair_back.svg",
+      "bytes": 202,
+      "sha256": "c19533f1c98047fe52158b919430c075956670ea36b1acd19820f37bb2111fea"
+    },
+    {
+      "path": "materials/chair_legs.svg",
+      "bytes": 235,
+      "sha256": "0fa92a0aa3a38d334e72913675c4f5058a83fec6dece06c8ab6d236ec721ea75"
+    },
+    {
+      "path": "materials/chair_seat.svg",
+      "bytes": 200,
+      "sha256": "cd9cc3206951e430e08c4cd44daa20b75e87e608bbf291d21b05293f389ad22c"
+    },
+    {
+      "path": "materials/DRAFT_NOT_APPROVED_secchan_fullbody_cubism.psd",
+      "bytes": 14502498,
+      "sha256": "cc87febb8be49104f2796fdafec497044fbf5f8245dabdff87e92cf259ca6396"
+    },
+    {
+      "path": "materials/DRAFT_NOT_APPROVED_secchan_fullbody_manuscript.psd",
+      "bytes": 16181950,
+      "sha256": "f4b10fe5b372eaace7e1599fea26835f31061bbebe9e8be85907c083d442ca11"
+    },
+    {
+      "path": "report.md",
+      "bytes": 9031,
+      "sha256": "dae9aac1e8b3c7fceeb2e5532a389b155eedcb2f18747f9b1728ba73cbc1ab48"
+    },
+    {
+      "path": "scripts/fullbody-inspect.py",
+      "bytes": 2040,
+      "sha256": "07091e7ef598b995bfc54c30d0dc3ede527c1b4eea7dc1bf15a4a401f8bd0d2c"
+    },
+    {
+      "path": "scripts/fullbody-phase1-assemble.py",
+      "bytes": 9990,
+      "sha256": "831b95392bd302bbb43f0bf6157e1dceb60ac7989f7458f4eb80725cfd84a320"
+    },
+    {
+      "path": "scripts/fullbody-phase1-base.py",
+      "bytes": 9234,
+      "sha256": "b5bd80d212964d88ec39c0536837ba47abb33b66c105d1a3f916089537c11941"
+    },
+    {
+      "path": "scripts/fullbody-phase1-package.py",
+      "bytes": 5868,
+      "sha256": "8308cf0fe25dc46a21419b54f8f7cd84355424a3fbc757ffe4229559b05c8860"
+    },
+    {
+      "path": "scripts/fullbody-publish-phase1.py",
+      "bytes": 3604,
+      "sha256": "7cb93a7baf3439e63c61709c552da6c310e14bd97237b33193714bc970d88af9"
+    },
+    {
+      "path": "source-a/forearm_r.png",
+      "bytes": 40748,
+      "sha256": "65b48a63e7532abacf404d7e7e4346412b5969c6296a930ddb41e4b948a076a6"
+    },
+    {
+      "path": "source-a/forearm_r_base.png",
+      "bytes": 40748,
+      "sha256": "65b48a63e7532abacf404d7e7e4346412b5969c6296a930ddb41e4b948a076a6"
+    },
+    {
+      "path": "source-a/forearm_r_ext.png",
+      "bytes": 7188,
+      "sha256": "6ab68271adb2527917580ee34fc9cb05b0c53cd749936c97fb2fbc12ebad5bfd"
+    },
+    {
+      "path": "source-a/hand_r.png",
+      "bytes": 28372,
+      "sha256": "f5fdb471c9027a917362bf64937f8f83778cc53988aa931f78a92c0051dde4f1"
+    },
+    {
+      "path": "source-a/hand_r_base.png",
+      "bytes": 28372,
+      "sha256": "f5fdb471c9027a917362bf64937f8f83778cc53988aa931f78a92c0051dde4f1"
+    },
+    {
+      "path": "source-a/hand_r_ext.png",
+      "bytes": 7205,
+      "sha256": "3fecea0f0be795b9e30e41f1a3ab404930a622c700a2a615c1a0975d78b8a498"
+    },
+    {
+      "path": "source-a/torso_edge_r.png",
+      "bytes": 138237,
+      "sha256": "2f323edcfcc0b29211a389d87eeb1ef0cb40559fa986ecbe12cf5381e4186fbd"
+    },
+    {
+      "path": "source-a/torso_edge_r_base.png",
+      "bytes": 138237,
+      "sha256": "2f323edcfcc0b29211a389d87eeb1ef0cb40559fa986ecbe12cf5381e4186fbd"
+    },
+    {
+      "path": "source-a/torso_edge_r_ext.png",
+      "bytes": 14934,
+      "sha256": "ca27f22e2f0cedf65dacdff643811e3506e7d7adb6007440973847f2fdcb3e11"
+    },
+    {
+      "path": "source-a/upperarm_r.png",
+      "bytes": 36294,
+      "sha256": "21167f9b2e11ca93aa1fdd644df824ade0c0e536b5a7a2da91a1a917c149201d"
+    },
+    {
+      "path": "source-a/upperarm_r_base.png",
+      "bytes": 36294,
+      "sha256": "21167f9b2e11ca93aa1fdd644df824ade0c0e536b5a7a2da91a1a917c149201d"
+    },
+    {
+      "path": "source-a/upperarm_r_ext.png",
+      "bytes": 7433,
+      "sha256": "a71b49e38c082d0021c2d1d2c1bf1b86c9abca75c240eb0983c05dff5f5c3ee7"
+    }
+  ]
+}

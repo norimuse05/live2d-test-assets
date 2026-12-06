@@ -1,0 +1,86 @@
+{
+  "phase": 1,
+  "gate": "FAIL_STOP_BEFORE_RIG",
+  "material_origin": "Codex-generated separation draft; this is not a finding that the approved source master is defective",
+  "inspection_passes": 3,
+  "parts_inspected": 45,
+  "backgrounds": [
+    "checker",
+    "white",
+    "black"
+  ],
+  "contact_sheets": [
+    "inspection/single-layers-01.png",
+    "inspection/single-layers-02.png",
+    "inspection/single-layers-03.png",
+    "inspection/single-layers-04.png",
+    "inspection/single-layers-05.png",
+    "inspection/single-layers-06.png",
+    "inspection/single-layers-07.png",
+    "inspection/single-layers-08.png"
+  ],
+  "blocking_findings": [
+    {
+      "layers": [
+        "face"
+      ],
+      "issue": "Eye/glasses footprint seams and residual temple fragments remain in the hidden facial surface. Neutral reconstruction is exact but removing eye layers exposes seams.",
+      "evidence": "inspection/face-gate-failure.png"
+    },
+    {
+      "layers": [
+        "shirt",
+        "thigh_r",
+        "thigh_l"
+      ],
+      "issue": "Nearest-pixel extension produces striped/stretch-like underpaint at boundaries; motion-ready same-part repaint has not been established.",
+      "evidence": "inspection/single-layers-05.png / inspection/single-layers-06.png"
+    },
+    {
+      "layers": [
+        "brow_r",
+        "brow_l",
+        "eyelid_upper_r",
+        "eyelid_upper_l",
+        "eyelid_lower_r",
+        "eyelid_lower_l",
+        "iris_r",
+        "iris_l",
+        "hair_back"
+      ],
+      "issue": "Small fragments / holes remain; complete classification as intentional vs defect is not established, so global holes=0 or mixing=0 cannot be asserted.",
+      "evidence": "inspection/hole-candidates.json"
+    }
+  ],
+  "intentional_candidates": [
+    {
+      "layers": [
+        "glasses"
+      ],
+      "description": "Two lens apertures are intentional; 2239 + 2224 pixels at alpha>=128."
+    },
+    {
+      "layers": [
+        "eyelid_upper_r"
+      ],
+      "description": "Main 569-pixel opening is an eye aperture candidate; small holes are still unclassified."
+    },
+    {
+      "layers": [
+        "chair_legs"
+      ],
+      "description": "Two independent chair legs are intentional."
+    },
+    {
+      "layers": [
+        "axilla_wedge_r",
+        "axilla_wedge_l"
+      ],
+      "description": "Four components inherited from adopted A authored underlay. Kept independent, not claimed to be a new defect; shoulder motion validation is deferred."
+    }
+  ],
+  "phase2": "NOT_STARTED",
+  "phase3": "NOT_STARTED",
+  "source_or_texture_modification_in_rig": false,
+  "sdk_export": "NOT_ATTEMPTED: phase1 gate did not pass"
+}

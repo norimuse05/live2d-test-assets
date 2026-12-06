@@ -1,0 +1,26 @@
+[
+  {
+    "file": "DRAFT_NOT_APPROVED_secchan_fullbody_cubism.psd",
+    "size": [
+      1792,
+      1792
+    ],
+    "top_level_layers": 45,
+    "sha256": "cc87febb8be49104f2796fdafec497044fbf5f8245dabdff87e92cf259ca6396",
+    "bytes": 14502498,
+    "reopened_order_matches": true,
+    "pixel_roundtrip_errors": []
+  },
+  {
+    "file": "DRAFT_NOT_APPROVED_secchan_fullbody_manuscript.psd",
+    "size": [
+      1792,
+      1792
+    ],
+    "top_level_layers": 45,
+    "sha256": "f4b10fe5b372eaace7e1599fea26835f31061bbebe9e8be85907c083d442ca11",
+    "bytes": 16181950,
+    "reopened_order_matches": true,
+    "pixel_roundtrip_errors": "not individually compared; base/ext structure reopened"
+  }
+]

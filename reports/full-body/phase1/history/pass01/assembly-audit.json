@@ -1,0 +1,699 @@
+{
+  "stage": "ASSEMBLED DRAFT: manual single-layer inspection required",
+  "original_claim_pixels": 522124,
+  "unassigned_before": 1431,
+  "max_unassigned_distance_to_known_part": 2.8284271247461903,
+  "unassigned_after": 0,
+  "original_rgb_modified_pixels": 0,
+  "multiply_owned_original_pixels": 0,
+  "neutral": {
+    "foreground_changed_pixels": 0,
+    "foreground_gt16_delta_pixels": 0,
+    "foreground_max_delta": 0,
+    "background_opaque_pixels": 0
+  },
+  "layers": [
+    {
+      "name": "hand_r",
+      "z": 400,
+      "default_visible": true,
+      "base_pixels": 10274,
+      "extension_pixels": 2141,
+      "components": 1,
+      "components_pixels": [
+        12415
+      ],
+      "hole_pixels": 50
+    },
+    {
+      "name": "forearm_r",
+      "z": 410,
+      "default_visible": true,
+      "base_pixels": 19006,
+      "extension_pixels": 5145,
+      "components": 1,
+      "components_pixels": [
+        24112
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "upperarm_r",
+      "z": 420,
+      "default_visible": true,
+      "base_pixels": 19419,
+      "extension_pixels": 3955,
+      "components": 1,
+      "components_pixels": [
+        23372
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "hand_l",
+      "z": 400,
+      "default_visible": true,
+      "base_pixels": 10440,
+      "extension_pixels": 1495,
+      "components": 7,
+      "components_pixels": [
+        11782,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "forearm_l",
+      "z": 410,
+      "default_visible": true,
+      "base_pixels": 20448,
+      "extension_pixels": 4174,
+      "components": 1,
+      "components_pixels": [
+        22576
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "upperarm_l",
+      "z": 420,
+      "default_visible": true,
+      "base_pixels": 17368,
+      "extension_pixels": 3802,
+      "components": 1,
+      "components_pixels": [
+        18458
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "glasses",
+      "z": 660,
+      "default_visible": true,
+      "base_pixels": 1237,
+      "extension_pixels": 0,
+      "components": 22,
+      "components_pixels": [
+        825,
+        169,
+        102,
+        92,
+        16,
+        9,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hole_pixels": 2631
+    },
+    {
+      "name": "brow_r",
+      "z": 650,
+      "default_visible": true,
+      "base_pixels": 254,
+      "extension_pixels": 0,
+      "components": 2,
+      "components_pixels": [
+        242,
+        12
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "brow_l",
+      "z": 650,
+      "default_visible": true,
+      "base_pixels": 225,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        225
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "eyelid_upper_r",
+      "z": 640,
+      "default_visible": true,
+      "base_pixels": 250,
+      "extension_pixels": 0,
+      "components": 5,
+      "components_pixels": [
+        195,
+        52,
+        1,
+        1,
+        1
+      ],
+      "hole_pixels": 11
+    },
+    {
+      "name": "eyelid_lower_r",
+      "z": 641,
+      "default_visible": true,
+      "base_pixels": 98,
+      "extension_pixels": 0,
+      "components": 4,
+      "components_pixels": [
+        58,
+        35,
+        4,
+        1
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "iris_r",
+      "z": 630,
+      "default_visible": true,
+      "base_pixels": 278,
+      "extension_pixels": 116,
+      "components": 1,
+      "components_pixels": [
+        394
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "eye_white_r",
+      "z": 620,
+      "default_visible": true,
+      "base_pixels": 304,
+      "extension_pixels": 930,
+      "components": 2,
+      "components_pixels": [
+        929,
+        1
+      ],
+      "hole_pixels": 25
+    },
+    {
+      "name": "eyelid_upper_l",
+      "z": 640,
+      "default_visible": true,
+      "base_pixels": 289,
+      "extension_pixels": 0,
+      "components": 6,
+      "components_pixels": [
+        239,
+        44,
+        2,
+        2,
+        1,
+        1
+      ],
+      "hole_pixels": 11
+    },
+    {
+      "name": "eyelid_lower_l",
+      "z": 641,
+      "default_visible": true,
+      "base_pixels": 101,
+      "extension_pixels": 0,
+      "components": 4,
+      "components_pixels": [
+        56,
+        27,
+        16,
+        2
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "iris_l",
+      "z": 630,
+      "default_visible": true,
+      "base_pixels": 282,
+      "extension_pixels": 108,
+      "components": 2,
+      "components_pixels": [
+        389,
+        1
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "eye_white_l",
+      "z": 620,
+      "default_visible": true,
+      "base_pixels": 298,
+      "extension_pixels": 970,
+      "components": 3,
+      "components_pixels": [
+        968,
+        1,
+        1
+      ],
+      "hole_pixels": 25
+    },
+    {
+      "name": "nose",
+      "z": 630,
+      "default_visible": true,
+      "base_pixels": 580,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        580
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "mouth_upper",
+      "z": 635,
+      "default_visible": true,
+      "base_pixels": 487,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        487
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "mouth_lower",
+      "z": 635,
+      "default_visible": true,
+      "base_pixels": 483,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        483
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "ear_r",
+      "z": 600,
+      "default_visible": true,
+      "base_pixels": 1599,
+      "extension_pixels": 411,
+      "components": 1,
+      "components_pixels": [
+        2010
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "ear_l",
+      "z": 600,
+      "default_visible": true,
+      "base_pixels": 1346,
+      "extension_pixels": 463,
+      "components": 1,
+      "components_pixels": [
+        1809
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "face",
+      "z": 610,
+      "default_visible": true,
+      "base_pixels": 26804,
+      "extension_pixels": 5001,
+      "components": 1,
+      "components_pixels": [
+        31805
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "hair_back",
+      "z": 580,
+      "default_visible": true,
+      "base_pixels": 857,
+      "extension_pixels": 23962,
+      "components": 9,
+      "components_pixels": [
+        24503,
+        205,
+        11,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "hole_pixels": 6
+    },
+    {
+      "name": "hair_front",
+      "z": 680,
+      "default_visible": true,
+      "base_pixels": 32965,
+      "extension_pixels": 0,
+      "components": 2,
+      "components_pixels": [
+        32964,
+        1
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "neck",
+      "z": 460,
+      "default_visible": true,
+      "base_pixels": 9599,
+      "extension_pixels": 1422,
+      "components": 1,
+      "components_pixels": [
+        11021
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "shirt",
+      "z": 430,
+      "default_visible": true,
+      "base_pixels": 36364,
+      "extension_pixels": 11359,
+      "components": 1,
+      "components_pixels": [
+        47723
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "cardigan_front_r",
+      "z": 450,
+      "default_visible": true,
+      "base_pixels": 50876,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        50876
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "cardigan_front_l",
+      "z": 450,
+      "default_visible": true,
+      "base_pixels": 48124,
+      "extension_pixels": 0,
+      "components": 1,
+      "components_pixels": [
+        48124
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "pelvis",
+      "z": 400,
+      "default_visible": true,
+      "base_pixels": 20106,
+      "extension_pixels": 0,
+      "components": 11,
+      "components_pixels": [
+        20076,
+        6,
+        6,
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "foot_r",
+      "z": 370,
+      "default_visible": true,
+      "base_pixels": 18654,
+      "extension_pixels": 1859,
+      "components": 1,
+      "components_pixels": [
+        20513
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "foot_l",
+      "z": 370,
+      "default_visible": true,
+      "base_pixels": 18708,
+      "extension_pixels": 1859,
+      "components": 1,
+      "components_pixels": [
+        20567
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "shin_r",
+      "z": 380,
+      "default_visible": true,
+      "base_pixels": 46253,
+      "extension_pixels": 4344,
+      "components": 3,
+      "components_pixels": [
+        48604,
+        1723,
+        270
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "shin_l",
+      "z": 380,
+      "default_visible": true,
+      "base_pixels": 46353,
+      "extension_pixels": 2608,
+      "components": 2,
+      "components_pixels": [
+        48706,
+        255
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "thigh_r",
+      "z": 390,
+      "default_visible": true,
+      "base_pixels": 30030,
+      "extension_pixels": 10784,
+      "components": 4,
+      "components_pixels": [
+        33157,
+        3236,
+        2467,
+        1954
+      ],
+      "hole_pixels": 5
+    },
+    {
+      "name": "thigh_l",
+      "z": 390,
+      "default_visible": true,
+      "base_pixels": 31365,
+      "extension_pixels": 5295,
+      "components": 4,
+      "components_pixels": [
+        34359,
+        1834,
+        283,
+        184
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "axilla_wedge_r",
+      "z": 390,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 3687,
+      "components": 4,
+      "components_pixels": [
+        1090,
+        966,
+        943,
+        688
+      ],
+      "hole_pixels": 1
+    },
+    {
+      "name": "axilla_wedge_l",
+      "z": 390,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 3349,
+      "components": 4,
+      "components_pixels": [
+        1090,
+        966,
+        688,
+        605
+      ],
+      "hole_pixels": 1
+    },
+    {
+      "name": "cardigan_back",
+      "z": 360,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 139645,
+      "components": 1,
+      "components_pixels": [
+        139645
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "eyelid_closed_r",
+      "z": 645,
+      "default_visible": false,
+      "base_pixels": 0,
+      "extension_pixels": 274,
+      "components": 1,
+      "components_pixels": [
+        274
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "eyelid_closed_l",
+      "z": 645,
+      "default_visible": false,
+      "base_pixels": 0,
+      "extension_pixels": 255,
+      "components": 1,
+      "components_pixels": [
+        255
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "mouth_inside",
+      "z": 636,
+      "default_visible": false,
+      "base_pixels": 0,
+      "extension_pixels": 884,
+      "components": 1,
+      "components_pixels": [
+        884
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "chair_back",
+      "z": 100,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 121452,
+      "components": 1,
+      "components_pixels": [
+        121452
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "chair_seat",
+      "z": 100,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 11839,
+      "components": 1,
+      "components_pixels": [
+        11839
+      ],
+      "hole_pixels": 0
+    },
+    {
+      "name": "chair_legs",
+      "z": 100,
+      "default_visible": true,
+      "base_pixels": 0,
+      "extension_pixels": 14014,
+      "components": 2,
+      "components_pixels": [
+        7007,
+        7007
+      ],
+      "hole_pixels": 0
+    }
+  ],
+  "render_order": [
+    "chair_back",
+    "chair_seat",
+    "chair_legs",
+    "cardigan_back",
+    "foot_r",
+    "foot_l",
+    "shin_r",
+    "shin_l",
+    "thigh_r",
+    "thigh_l",
+    "axilla_wedge_r",
+    "axilla_wedge_l",
+    "hand_r",
+    "hand_l",
+    "pelvis",
+    "forearm_r",
+    "forearm_l",
+    "upperarm_r",
+    "upperarm_l",
+    "shirt",
+    "cardigan_front_r",
+    "cardigan_front_l",
+    "neck",
+    "hair_back",
+    "ear_r",
+    "ear_l",
+    "face",
+    "eye_white_r",
+    "eye_white_l",
+    "iris_r",
+    "iris_l",
+    "nose",
+    "mouth_upper",
+    "mouth_lower",
+    "mouth_inside",
+    "eyelid_upper_r",
+    "eyelid_upper_l",
+    "eyelid_lower_r",
+    "eyelid_lower_l",
+    "eyelid_closed_r",
+    "eyelid_closed_l",
+    "brow_r",
+    "brow_l",
+    "glasses",
+    "hair_front"
+  ],
+  "canvas": [
+    1792,
+    1792
+  ],
+  "master_offset": [
+    384,
+    128
+  ],
+  "independent_wedges": [
+    "axilla_wedge_r",
+    "axilla_wedge_l"
+  ],
+  "band_ownership": "right red and left blue original bands assigned to forearms; no mirrored band RGB"
+}
