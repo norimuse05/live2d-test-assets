@@ -1,0 +1,13 @@
+{
+  "input_sha256": "b95abf936f4195440b0c933a495cde352e3bb21c56305b8f97c80374fa449902",
+  "input_width": 1024,
+  "input_height": 1536,
+  "background_color": "#7063A8",
+  "method": "purple hue mask, including enclosed background gaps; all non-purple content + 2px conservative edge guard protected",
+  "protected_pixels": 404941,
+  "protected_changed_pixels": 0,
+  "safe_background_pixels": 1167923,
+  "background_changed_pixels": 1167923,
+  "safe_background_unique_colors": 1,
+  "edge_guard_note": "2px boundary guard retains original RGB to avoid modifying character antialias pixels; this guard is intentionally excluded from safe background fill"
+}

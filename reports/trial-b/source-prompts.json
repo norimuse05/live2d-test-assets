@@ -1,0 +1,7 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. This seated lateral illustration is the edit target. For a Live2D source cleanup, reveal the FAR LEFT LOWER LEG behind the foreground right leg. Remove only the foreground right lower leg and its shoe (the image-left larger shin and shoe), keeping the horizontal right thigh above the knee unchanged. Draw the now-exposed far LEFT lower leg fully, from its knee below the thigh at approximately x350 y1000 to its ankle at y1340, and its off-white shoe at ground y1488. The far shin must be anatomically full width about120 pixels, occupying approximately x295..415, vertical, and continuous with the visible original far shin at x360..415. Match grey trouser color, stable dark contours and broad single cel shadow. Far shoe points LEFT like the original, not toward camera. No stump, transparent hole or duplicate detached part. Preserve head/torso/cardigan/hand/redband and horizontal seated thigh. This edited full image is a source for ONLY the newly revealed far-leg pixels; it will not replace the master. Purple backdrop. No chair, text or guides.",
+  "generated_file": "exec-5d43189d-b9a0-482d-9b70-f7db58392cb8.png",
+  "used_region": "new far-leg pixels hidden behind original right shin/shoe; not a replacement for master",
+  "result": "not approved: far shoe seam remains"
+}

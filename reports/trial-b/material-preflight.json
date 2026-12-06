@@ -1,0 +1,85 @@
+{
+  "base_original_pixel_claims_duplicated": 0,
+  "base_rgb_changes": 0,
+  "new_extension_pixels": {
+    "foot_r": 1575,
+    "shin_r": 10492,
+    "thigh_r": 0,
+    "static_body": 26975
+  },
+  "neutral_protected_foreground_changed": 0,
+  "neutral_foreground_color_delta_max": 0,
+  "neutral_difference_gt16_pixels": 0,
+  "method": "same-part source extensions kept separately from exclusive original pixel base; new far-leg reveal comes from generated source, not copied near leg",
+  "knee_pivot_original_canvas": [
+    286,
+    930
+  ],
+  "pivot_reason": "intersection of horizontal thigh centreline (~y930) and near tibia axis (~x286); not the visible crease tip",
+  "layers": [
+    {
+      "name": "foot_r",
+      "opaque_pixels": 24974,
+      "components": 1,
+      "component_sizes": [
+        24974
+      ],
+      "hole_candidates": 0,
+      "hole_pixels": 0,
+      "hole_boxes": []
+    },
+    {
+      "name": "shin_r",
+      "opaque_pixels": 61355,
+      "components": 1,
+      "component_sizes": [
+        61355
+      ],
+      "hole_candidates": 0,
+      "hole_pixels": 0,
+      "hole_boxes": []
+    },
+    {
+      "name": "thigh_r",
+      "opaque_pixels": 68915,
+      "components": 1,
+      "component_sizes": [
+        68915
+      ],
+      "hole_candidates": 0,
+      "hole_pixels": 0,
+      "hole_boxes": []
+    },
+    {
+      "name": "static_body",
+      "opaque_pixels": 283909,
+      "components": 2,
+      "component_sizes": [
+        227961,
+        55948
+      ],
+      "hole_candidates": 2,
+      "hole_pixels": 236,
+      "hole_boxes": [
+        {
+          "pixels": 234,
+          "bbox": [
+            457,
+            195,
+            466,
+            232
+          ]
+        },
+        {
+          "pixels": 2,
+          "bbox": [
+            697,
+            849,
+            698,
+            851
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "status": "NOT_APPROVED",
+  "hash_basis": "Git blob content: text normalized to LF, binary files unchanged; manifest itself excluded",
+  "files": [
+    {
+      "path": "background-audit.json",
+      "git_blob_bytes": 651,
+      "sha256": "ded0d2c8d51768c345ba92b89e2c8a163ae3c4ef1a2b0f516c0ca297af3acac5"
+    },
+    {
+      "path": "claim-audit.json",
+      "git_blob_bytes": 641,
+      "sha256": "9eb49e7fc0bac1d8d072137bcaf994d5ce448474b466c3fa88d90715d521d43d"
+    },
+    {
+      "path": "code/trial-b-diagnostic.py",
+      "git_blob_bytes": 1880,
+      "sha256": "ff7a6ac8969b29323fc59953997ad654dfa419bb63a35949595750873df7324f"
+    },
+    {
+      "path": "code/trial-b-evidence.py",
+      "git_blob_bytes": 5068,
+      "sha256": "4c8920541e1530eabd1044273f32bec8f50642771f8526fd4bd3ca91baf2d0c0"
+    },
+    {
+      "path": "code/trial-b-extensions.py",
+      "git_blob_bytes": 5591,
+      "sha256": "cfd8c2d821f1a8eaa3addebf345ba5b597d78643fa1d4fccf51b3955f49bfe39"
+    },
+    {
+      "path": "code/trial-b-import.py",
+      "git_blob_bytes": 1521,
+      "sha256": "e19e98484316697a8d7b9023329a80b44b3333ee6a44b8ede694dee9f1aa4f83"
+    },
+    {
+      "path": "code/trial-b-materials.py",
+      "git_blob_bytes": 4852,
+      "sha256": "9758d5921d7c93bec82adfc4037423ff461ff65d04e0c33950c7d4e9116acd39"
+    },
+    {
+      "path": "code/trial-b-psdtools.py",
+      "git_blob_bytes": 1460,
+      "sha256": "c5c260715611efa8479817d9e2daf3a86aa802f4ef357b219b9d3141d1526121"
+    },
+    {
+      "path": "code/trial-b-render.py",
+      "git_blob_bytes": 523,
+      "sha256": "e72add6becf65cbe1a3befa5f3c69650a944d5479d0bc76334cc982b7b6cef39"
+    },
+    {
+      "path": "code/trial-b-rig.py",
+      "git_blob_bytes": 3253,
+      "sha256": "a4062aeb928c23fa7a5bc67df2a16cbcff02dcb91810978a60466a032cbfcfb5"
+    },
+    {
+      "path": "code/trial-b-verify-delivery.py",
+      "git_blob_bytes": 2867,
+      "sha256": "7266a8305b2e94e2a2f7397bc3b3ba615bcefc03abc868a3ab8ff935ecd3088f"
+    },
+    {
+      "path": "code/verified-downloads.json",
+      "git_blob_bytes": 575,
+      "sha256": "766d37b0394e079ff9217e011f47c19c2f56f61000036ee40a573ee4a24b1c05"
+    },
+    {
+      "path": "evidence/all-151-renders.zip",
+      "git_blob_bytes": 40809677,
+      "sha256": "c45b1672ca8bb820f6e26f52d10d8be6c3a0455055bc4380fca1462715024cb3"
+    },
+    {
+      "path": "evidence/encoded-farshoe-frame060-actual-pixels.png",
+      "git_blob_bytes": 12674,
+      "sha256": "9bcb9654dd8c45ce31de06df0a02060d7c7f8c136f4b9bf38d4c1125a13d4c8c"
+    },
+    {
+      "path": "evidence/encoded-knee-frame060-actual-pixels.png",
+      "git_blob_bytes": 14146,
+      "sha256": "73b41ea290be45023f6f6ca83f0d0d6d8b972a1b514b018a5dbc25954af94c4d"
+    },
+    {
+      "path": "evidence/encoded-video-frame060.png",
+      "git_blob_bytes": 209649,
+      "sha256": "33c38af881a5ca23ab11cf9f116afc6e4a8e1207d2d2ddd0bdbac02b377777bb"
+    },
+    {
+      "path": "evidence/every10-full.png",
+      "git_blob_bytes": 245853,
+      "sha256": "84b46300fe615e15e03f5d501454419374fd754fbc46808e1a6ab60d32959d5a"
+    },
+    {
+      "path": "evidence/far-shoe-seam.png",
+      "git_blob_bytes": 30490,
+      "sha256": "315269113143c6339a1d99ff5e14451f42e3bac67f627184366f47c4341ce844"
+    },
+    {
+      "path": "evidence/knee-defect-detail.png",
+      "git_blob_bytes": 68006,
+      "sha256": "f1095b967219a606cb12455fbb79973330308634a62c1feb33d613de1b92700b"
+    },
+    {
+      "path": "evidence/knee-gallery-00-19.png",
+      "git_blob_bytes": 258091,
+      "sha256": "7ba42fb9ce458a2e1b06864ad9c246ad75a8d41d7a7df07372069b8b8c7e0996"
+    },
+    {
+      "path": "evidence/knee-gallery-20-39.png",
+      "git_blob_bytes": 303788,
+      "sha256": "8ae839daff206b4eb05589fd1cf518dc91f5737225378e1e00d4a6d265101e17"
+    },
+    {
+      "path": "evidence/knee-gallery-40-60.png",
+      "git_blob_bytes": 332123,
+      "sha256": "ab22a79c79db2c3644583da931cce106f7d8203f106f687ca3d30a7a04d07565"
+    },
+    {
+      "path": "evidence/manuscript-base-ext-contact-sheet.png",
+      "git_blob_bytes": 252526,
+      "sha256": "d22479caeee57bf7b73ef7beea38aa54d01e7cf95fa27147e3da50dbf4fed7e4"
+    },
+    {
+      "path": "evidence/poses-0-45-90.png",
+      "git_blob_bytes": 104233,
+      "sha256": "77ff797e421527a5f92585b751a2b8e917d01856b4607de52724eaf8d131495b"
+    },
+    {
+      "path": "evidence/secchan_trialB_DIAGNOSTIC_5sec_1080p.mp4",
+      "git_blob_bytes": 209268,
+      "sha256": "363f80730a98dc1966eedc24bd61de50c7413a480daa0ca79688cae96a406bfe"
+    },
+    {
+      "path": "evidence/secchan_trialB_DIAGNOSTIC_5sec_640.mp4",
+      "git_blob_bytes": 56257,
+      "sha256": "28adc585165c4aeaeca011b5e900abd5f0f803cd92064e5c671ccaf4924d1dea"
+    },
+    {
+      "path": "evidence/small-frame-000.png",
+      "git_blob_bytes": 31927,
+      "sha256": "176dc51b3c00dc315a4ef15568521e1438641d7359c4a72ecbe7893964738309"
+    },
+    {
+      "path": "evidence/small-frame-030.png",
+      "git_blob_bytes": 35918,
+      "sha256": "179d8135edeaf9b64156b0e0065d60fec59156947f75ac9964ff9556ab09370c"
+    },
+    {
+      "path": "evidence/small-frame-060.png",
+      "git_blob_bytes": 34122,
+      "sha256": "006e693162bbe3024d39d09aa82887862085502c33f67c29db027710dcd97180"
+    },
+    {
+      "path": "evidence/source-and-model-backups-NOT-APPROVED.zip",
+      "git_blob_bytes": 11384527,
+      "sha256": "6f4382ea0a5f456aa2b1ca531baea86d3a929a6d413ce04f8b264773048bdf22"
+    },
+    {
+      "path": "full-frame-audit.json",
+      "git_blob_bytes": 178740,
+      "sha256": "7df38147e3eb8bac669943fc37ffa6bef147ad86d9973e36441122b147a0da61"
+    },
+    {
+      "path": "inspection/contact-sheet.png",
+      "git_blob_bytes": 248306,
+      "sha256": "564a87fcdb578171e81334c06d637c9bb91656e723bceea90f878333a5462dae"
+    },
+    {
+      "path": "inspection/neutral-difference.png",
+      "git_blob_bytes": 9175,
+      "sha256": "f4edd9e48578701d30b99cf5b0a91e08b19dc521add3f418b977d4095ccced79"
+    },
+    {
+      "path": "inspection/neutral-source-composite.png",
+      "git_blob_bytes": 471970,
+      "sha256": "a493d62463ff3feceaebd0fbb7f4ca694b7e0a2ba44216f0ddfdb3ad86719147"
+    },
+    {
+      "path": "material-preflight.json",
+      "git_blob_bytes": 1862,
+      "sha256": "326253fe35e274811ea2687256faddd716c362359ea9e2b423e7782d4c7d1baa"
+    },
+    {
+      "path": "materials/master-flat.png",
+      "git_blob_bytes": 480096,
+      "sha256": "57ad9cd89e8f425fa6a3eb930fc54deed0f9202d5216e7a733f0df2447b6a50e"
+    },
+    {
+      "path": "materials/person-protected-mask.png",
+      "git_blob_bytes": 8291,
+      "sha256": "500782da748f0dc5d0b8f950855605bfbbb312ac06882fa844174eaf6a1ff6d7"
+    },
+    {
+      "path": "materials/safe-background-mask.png",
+      "git_blob_bytes": 8502,
+      "sha256": "998856267fe376aa56cc04a2c2b6f00fbc32efa904e1657dd36b4fcfcb49a459"
+    },
+    {
+      "path": "materials/secchan-master-v1.png",
+      "git_blob_bytes": 1433770,
+      "sha256": "91a678ead7ad010970d5fb0f3c429725a84c4dd2bcd0c5bc358feb12debb187c"
+    },
+    {
+      "path": "psd-verified.json",
+      "git_blob_bytes": 2495,
+      "sha256": "220e146aff4fbe990c5e1d6e40e104798d5ce5bd2979c43da8f4cb8bf0ef653d"
+    },
+    {
+      "path": "report.md",
+      "git_blob_bytes": 12452,
+      "sha256": "71f70d0f25d7c166f4a69a1abc04b63f9773da69f0f3c7d5c7db4f9f410e3ffd"
+    },
+    {
+      "path": "rig.json",
+      "git_blob_bytes": 1474,
+      "sha256": "65b68943398b6bc9e737721d744c0bbf4209525a61db4994ceda78a97dff3a16"
+    },
+    {
+      "path": "source-prompts.json",
+      "git_blob_bytes": 1364,
+      "sha256": "35aa77c84ac15b9335e5d578cd9998f86cde4b444cff4b888e1a9ea5856bdacc"
+    },
+    {
+      "path": "sources/farleg-reveal-generated.png",
+      "git_blob_bytes": 1550021,
+      "sha256": "77b9a38be7120ea7f13686a7b46e83767dd62d3230ea2781891d1a6be55b5287"
+    },
+    {
+      "path": "timeline-samples.json",
+      "git_blob_bytes": 8041,
+      "sha256": "8e27db89f2b89c3918e207d4f0eb52ce7e8f93a7c9cd6cdc885d933ff54aa61c"
+    },
+    {
+      "path": "video-decode-verification.txt",
+      "git_blob_bytes": 2862,
+      "sha256": "8172e4dc7e5cc743e13f02ce36858d6e2e66f95e1aa686f39a28d9549be107e3"
+    }
+  ]
+}

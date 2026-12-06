@@ -1,0 +1,34 @@
+{
+  "method": "exclusive original-pixel claims, original RGB retained",
+  "foreground_pixels": 400111,
+  "owned_pixels": [
+    {
+      "name": "foot_r",
+      "pixels": 23399
+    },
+    {
+      "name": "shin_r",
+      "pixels": 50863
+    },
+    {
+      "name": "thigh_r",
+      "pixels": 68915
+    },
+    {
+      "name": "static_body",
+      "pixels": 256934
+    }
+  ],
+  "unclaimed_foreground_pixels": 0,
+  "multiply_owned_original_pixels": 0,
+  "canvas_padding_left": 384,
+  "original_canvas": [
+    1024,
+    1536
+  ],
+  "planned_psd_canvas": [
+    1536,
+    1536
+  ],
+  "stage": "base separation only; extensions and preflight pending"
+}

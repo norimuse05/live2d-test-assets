@@ -1,0 +1,56 @@
+{
+  "uid": "2cc73c0be4b3447aad201636ce01befc",
+  "knee": "4f8f8573-3870-4e9e-92c0-a4729fbfe5c4",
+  "objects": {
+    "thigh_r": "8bd509bb-dba2-480b-b5db-3dd9404c9f0d",
+    "shin_r": "a2bf8e10-e5cf-4e36-9467-ffc3b8a89c56",
+    "foot_r": "284de356-5d7b-4051-aaa3-de1d8245b0dc",
+    "static_body": "2ff4d5f7-658a-4e67-a926-655c5315d6cb"
+  },
+  "pivot_master": [
+    286,
+    930
+  ],
+  "pivot_canvas": [
+    670,
+    930
+  ],
+  "modifications": [
+    {
+      "mesh": "thigh_r",
+      "value": 0.0,
+      "max_vertex_displacement_px": 0,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    },
+    {
+      "mesh": "thigh_r",
+      "value": 15.0,
+      "max_vertex_displacement_px": 10.845,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    },
+    {
+      "mesh": "thigh_r",
+      "value": 30.0,
+      "max_vertex_displacement_px": 21.69,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    },
+    {
+      "mesh": "shin_r",
+      "value": 0.0,
+      "max_vertex_displacement_px": 0,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    },
+    {
+      "mesh": "shin_r",
+      "value": 15.0,
+      "max_vertex_displacement_px": 6.461,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    },
+    {
+      "mesh": "shin_r",
+      "value": 30.0,
+      "max_vertex_displacement_px": 12.922,
+      "purpose": "drawn-pose silhouette/fold shaping, not hole repair"
+    }
+  ]
+}
