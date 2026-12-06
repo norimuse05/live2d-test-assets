@@ -1,0 +1,11 @@
+{
+  "decoded_frames": 300,
+  "fps": 30,
+  "duration_seconds": 10.0,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "decoded_review_frame": 232,
+  "video_sha256": "3f1433a3e63c1bed88d72ea41696ad9ba13597ba2836f071203002d16241d937"
+}

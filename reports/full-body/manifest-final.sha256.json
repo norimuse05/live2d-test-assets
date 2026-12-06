@@ -1,0 +1,545 @@
+{
+  "scope": "Final basic fullbody verification; self-assessed95 for delivered10sec clip",
+  "files": [
+    {
+      "path": "phase1/r2/inspection/hole-candidates.json",
+      "bytes": 5798,
+      "sha256": "a4118eec9face1c2f1ab637c7cdbb9fe450d393ccf6cab1b654ef49f9fc6544e"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-01.png",
+      "bytes": 108016,
+      "sha256": "5b9510b93566045f012de2f12d4ac3a99663ae5365411b55e7a2037cdc6656bc"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-02.png",
+      "bytes": 191460,
+      "sha256": "f66423c47dd87602ffc81cf49f82272d3d66b18b8317a52c26a9a99318653f53"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-03.png",
+      "bytes": 221818,
+      "sha256": "b3d7b8db6a73ddd6a541d053618c12b725852ab80c31c470a71113119e2d96ee"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-04.png",
+      "bytes": 203333,
+      "sha256": "284e82c3d60d2841f6da76e8f12b9254c373b0fd529a625ac5e8c72531c0e59d"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-05.png",
+      "bytes": 95969,
+      "sha256": "8053d138662c99e16874f0f2accde61489342caa702cd975b33917e799136d51"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-06.png",
+      "bytes": 36878,
+      "sha256": "cba197782d484345ae0473a3f0cc1ac99d754771107ef32599d7885a2216458d"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-07.png",
+      "bytes": 35333,
+      "sha256": "d87adabb5f8e107a367837f877854015040be3ba601d6bb2c5e232fe73e460fc"
+    },
+    {
+      "path": "phase1/r2/inspection/single-layers-08.png",
+      "bytes": 95900,
+      "sha256": "3473c76e78b860223e3aba122b3918d9959f9c88610f144a3de665f63b7822ec"
+    },
+    {
+      "path": "phase1/r2/materials/secchan_fullbody_final_cubism.psd",
+      "bytes": 14521418,
+      "sha256": "bccfd29d598c63dddbc090fcaab4df262fcbdab0a6bac307538e6f95f580121e"
+    },
+    {
+      "path": "phase1/r2/materials/secchan_fullbody_final_manuscript.psd",
+      "bytes": 16362686,
+      "sha256": "273219581cc0c330bd33d4aacbee754e087ffa8578b493f678f403e997b5475b"
+    },
+    {
+      "path": "phase1/r2/materials/source-revisions.json",
+      "bytes": 667,
+      "sha256": "21aa6cbf2323f1509df3d72a13bbb96d4bc2e35903112af8bb90bfb385069acd"
+    },
+    {
+      "path": "phase1/r2/report.md",
+      "bytes": 1656,
+      "sha256": "7369f855135900d3797583bef7857e7a196db699a45c2c12996464c76b244349"
+    },
+    {
+      "path": "phase1/r2/scripts/fullbody-final-inspect.py",
+      "bytes": 2048,
+      "sha256": "b5aeff3b1d3b4c3771ed907f95c5dd0a7ac8bc91a428c61739378585660412ee"
+    },
+    {
+      "path": "phase1/r2/scripts/fullbody-final-sources.py",
+      "bytes": 2687,
+      "sha256": "89bf783d44305373b5506044334d6129b20ea6cbe3e6717cb0eaff26f1c4bd76"
+    },
+    {
+      "path": "phase1/r2/scripts/fullbody-r2-materials.py",
+      "bytes": 6353,
+      "sha256": "eb3798e6a487bbd8e63b5d2b5f44c4096c6fc21c647d5af3c0d799360d4aaa56"
+    },
+    {
+      "path": "phase2/audit/reopen-verification-validated.json",
+      "bytes": 661,
+      "sha256": "c26b1596932c71ebe8ed90be9e02e02178af927b0ecfa1864ffccd3269eb45c4"
+    },
+    {
+      "path": "phase2/audit/stability-correction-r3.json",
+      "bytes": 528,
+      "sha256": "08190455b56d4e78f020959c9168d2d88fcfe3cfcedd51eba7b02c14e12ee7f3"
+    },
+    {
+      "path": "phase2/evidence/elbow_L.png",
+      "bytes": 240076,
+      "sha256": "73e8d3039b990104c1daab1c0aa5e562beaeca02c6b71b9d57865b6557c15581"
+    },
+    {
+      "path": "phase2/evidence/elbow_R.png",
+      "bytes": 240704,
+      "sha256": "b6a9a4ab6bfcbbdad53b7b7022c87986cd3b5e6feb07ce39d52ab169c2192b1c"
+    },
+    {
+      "path": "phase2/motions/secchan_fullbody_check_10sec.can3",
+      "bytes": 13568,
+      "sha256": "e67b13725232c9afed1f70efcd926729df681fd4859238c4fa223f6805ca062b"
+    },
+    {
+      "path": "phase2/motions/test_ExAnkleL.can3",
+      "bytes": 10138,
+      "sha256": "023660d301321e28bc5e1c43b7a2f519d5074ed3b844bc57aeb8e0db9e176a33"
+    },
+    {
+      "path": "phase2/motions/test_ExAnkleR.can3",
+      "bytes": 10184,
+      "sha256": "dcbc026d7f911d230b9bbc54b7c35bb9aec6ed0b1dab02af5dba4cadf4428f9c"
+    },
+    {
+      "path": "phase2/motions/test_ExArmFrontL.can3",
+      "bytes": 10179,
+      "sha256": "d0c1af6e486f7b95e7132fc9d667c142e73d25e7a08bfb399e42b858ed5cb4a4"
+    },
+    {
+      "path": "phase2/motions/test_ExArmFrontR.can3",
+      "bytes": 10207,
+      "sha256": "27e9543551b8bc7542c05aa341d5e4ba672692c54925fbecdf94800dd0357c81"
+    },
+    {
+      "path": "phase2/motions/test_ExArmRaiseL.can3",
+      "bytes": 10213,
+      "sha256": "cfea677b1c6fd036a6954fff594f14572673e75f0e674e4a1de64b3c2548864d"
+    },
+    {
+      "path": "phase2/motions/test_ExArmRaiseR.can3",
+      "bytes": 10190,
+      "sha256": "659874e7db3b81202c9be0440b8b534fbd866724f6114034b932272a82eec1f2"
+    },
+    {
+      "path": "phase2/motions/test_ExElbowL.can3",
+      "bytes": 10203,
+      "sha256": "a077c479f139946728fda2d9d29f02cb7ee85b326b24d62d276f1b330c0fc859"
+    },
+    {
+      "path": "phase2/motions/test_ExElbowR.can3",
+      "bytes": 10188,
+      "sha256": "e9c58ac395eb2e5b443ff6325b9e87ae5ff2bb14d5026bef98e0ac48910c705a"
+    },
+    {
+      "path": "phase2/motions/test_ExKneeL.can3",
+      "bytes": 10179,
+      "sha256": "b21f84368cc96fbe45f6238fe7a4599d8fdcad69682d7621515f6b11f54af661"
+    },
+    {
+      "path": "phase2/motions/test_ExKneeR.can3",
+      "bytes": 10193,
+      "sha256": "ce65217cc72201f862a360e99af82ec924748308e7cbf51e7f3fbe1b1ca27199"
+    },
+    {
+      "path": "phase2/motions/test_ParamAngleX.can3",
+      "bytes": 10004,
+      "sha256": "be597a9130b872ddf3d1b4851628fdcad97ebea05839a321b18e40fb73ff30ee"
+    },
+    {
+      "path": "phase2/motions/test_ParamBodyAngleX.can3",
+      "bytes": 10111,
+      "sha256": "e3fad4b5e3b99b06bd3b8f2c46b6868442e4e9fd0737e4a4f027deb9f657fe62"
+    },
+    {
+      "path": "phase2/motions/test_ParamBreath.can3",
+      "bytes": 10154,
+      "sha256": "d332e47db08f1ced4fb56c357eb315758ad006659864aed8d2b1cc5ac4d97eb8"
+    },
+    {
+      "path": "phase2/motions/test_ParamEyeLOpen.can3",
+      "bytes": 10083,
+      "sha256": "af223cb440f81f1ca8ff3e3ea971e1d5e289ce215a93bf459f8b4c1841458626"
+    },
+    {
+      "path": "phase2/motions/test_ParamEyeROpen.can3",
+      "bytes": 9980,
+      "sha256": "b31c79d88994a8648ea54e269c0e51aef281321b77a10b2ccc9471b93f87582f"
+    },
+    {
+      "path": "phase2/motions/test_ParamMouthOpenY.can3",
+      "bytes": 10117,
+      "sha256": "b0d67f23802d8c5c47132f1dbc4b81c9a9ccdf0f3ee08c6542314b6408e09dc5"
+    },
+    {
+      "path": "phase2/parameters.json",
+      "bytes": 1406,
+      "sha256": "c0045f96faffa9499933ed4586f3e31cbedb863312cf526de31212c0f7fb94b9"
+    },
+    {
+      "path": "phase2/report.md",
+      "bytes": 2041,
+      "sha256": "7c782c2a63165479b03c084cef5704fe9616e61d167ea31f77e7035ebbef4af2"
+    },
+    {
+      "path": "phase2/rig.json",
+      "bytes": 3628,
+      "sha256": "7eb63f123f52d6aa0b6cf82e992a7c4030beabd7065517e0954d85e9e96bb514"
+    },
+    {
+      "path": "phase2/sdk/secchan_fullbody.4096/texture_00.png",
+      "bytes": 1635134,
+      "sha256": "71011966ad5f971cf0c7010c84f3fe6ed3d1c3950cb3736dc249802c26d4fb27"
+    },
+    {
+      "path": "phase2/sdk/secchan_fullbody.cdi3.json",
+      "bytes": 2946,
+      "sha256": "0415bd46bc59f45a9c0ec05dbef4e91063094ff84cf2d3dd77acf3bc46089c8c"
+    },
+    {
+      "path": "phase2/sdk/secchan_fullbody.moc3",
+      "bytes": 636096,
+      "sha256": "ddb1c782d2ec94c941e31cd50730c24a94648d5fb98935641f6bd2997f1877af"
+    },
+    {
+      "path": "phase2/sdk/secchan_fullbody.model3.json",
+      "bytes": 2597,
+      "sha256": "88acd7481ccdf5021cf45817cf8ebfc00bea28ca0915eed2f81d02f207620812"
+    },
+    {
+      "path": "phase2/sdk/secchan_fullbody_check.motion3.json",
+      "bytes": 4942,
+      "sha256": "e21af1543743dc0ae4e51e0e856e9d5d9c06c1acbd99d5296e85e1882e74944e"
+    },
+    {
+      "path": "phase2/sdk/test_ExAnkleL.motion3.json",
+      "bytes": 485,
+      "sha256": "77f8e1748d77d867b2d506435b54a6f7fc26bc121dc171cfc974192a5f70a762"
+    },
+    {
+      "path": "phase2/sdk/test_ExAnkleR.motion3.json",
+      "bytes": 485,
+      "sha256": "bedac5aa7fe4f4a43f42e8ce7697ec72a0943ed292da980730b14a7fe4e05849"
+    },
+    {
+      "path": "phase2/sdk/test_ExArmFrontL.motion3.json",
+      "bytes": 488,
+      "sha256": "ea7e3adabdfe0772a65b6b152012c5157debecc53e0bf8849003c2273bb08efc"
+    },
+    {
+      "path": "phase2/sdk/test_ExArmFrontR.motion3.json",
+      "bytes": 488,
+      "sha256": "a55949f3d782250eaef4c28f019a1422aac6705f0f4ac00667956b1e615d1878"
+    },
+    {
+      "path": "phase2/sdk/test_ExArmRaiseL.motion3.json",
+      "bytes": 488,
+      "sha256": "1731215be2043de5a27d542188e95aa94472deea76fc654369e3d700b057fa4b"
+    },
+    {
+      "path": "phase2/sdk/test_ExArmRaiseR.motion3.json",
+      "bytes": 488,
+      "sha256": "2f4c79a085bd60cf82667d7d7e964594bbc30f0e14da7f63fdd6f9b9ba4a77bc"
+    },
+    {
+      "path": "phase2/sdk/test_ExElbowL.motion3.json",
+      "bytes": 485,
+      "sha256": "52a7a84b4db80de6ea648647301571daabf700890609632b2e4464eb5e475913"
+    },
+    {
+      "path": "phase2/sdk/test_ExElbowR.motion3.json",
+      "bytes": 485,
+      "sha256": "79de2a4b248358521fb30ea02a3dcfd0898b2b3b00587c10262cd469e1db6cc9"
+    },
+    {
+      "path": "phase2/sdk/test_ExKneeL.motion3.json",
+      "bytes": 484,
+      "sha256": "aee13f8e325a89f1b554fa001b41996848e7e795bc8b0c3b3265742a44270478"
+    },
+    {
+      "path": "phase2/sdk/test_ExKneeR.motion3.json",
+      "bytes": 484,
+      "sha256": "8886dac74ba5ca304a0c304384ff75b09c8241f466f053b2d6dc531e4e60dcad"
+    },
+    {
+      "path": "phase2/sdk/test_ParamAngleX.motion3.json",
+      "bytes": 488,
+      "sha256": "ad010d75fd830295ad2eb89d6bd79bb0257d1ff210c2ece2d9424230d9378a08"
+    },
+    {
+      "path": "phase2/sdk/test_ParamBodyAngleX.motion3.json",
+      "bytes": 492,
+      "sha256": "7e3e6fa5b9f1f0eca028ea5cd166c7a44b4a0cd27d28c5c7bcd348ec50b7128f"
+    },
+    {
+      "path": "phase2/sdk/test_ParamBreath.motion3.json",
+      "bytes": 486,
+      "sha256": "91438fc430236b726a88e745e96033a4be61ee4cbf97226a9eb0beef30ed0777"
+    },
+    {
+      "path": "phase2/sdk/test_ParamEyeLOpen.motion3.json",
+      "bytes": 488,
+      "sha256": "50c434fb9225cd21b8800e868dadb943991dec0d698e385af862714d543bc08c"
+    },
+    {
+      "path": "phase2/sdk/test_ParamEyeROpen.motion3.json",
+      "bytes": 488,
+      "sha256": "1aeb9ad66616c7487bb7653042f64ba1dbab1fcbc7f6ab54ae02461242d40e11"
+    },
+    {
+      "path": "phase2/sdk/test_ParamMouthOpenY.motion3.json",
+      "bytes": 490,
+      "sha256": "9054ec427d248ec7f3004f8aca4fff00bd9374e3a1951f92910f121fafbb135d"
+    },
+    {
+      "path": "phase2/secchan_fullbody_sdk_validated.zip",
+      "bytes": 1770293,
+      "sha256": "43c998779eaed6da08573bb77e04cf3e8c0b2921efa4d066f787f530df4bb53c"
+    },
+    {
+      "path": "phase2/secchan_fullbody_validated.cmo3",
+      "bytes": 3835385,
+      "sha256": "ef1cf51c72350672a58a4d4bf0938f3a60276917203d1fcabba5bbd8064eb6b3"
+    },
+    {
+      "path": "phase3/audit/native-all-frame-audit-validated.json",
+      "bytes": 128547,
+      "sha256": "ace1bce9d3aec928d75c359574130c564fb6905d2435629f6b5c857b249030f2"
+    },
+    {
+      "path": "phase3/audit/raster-all-frame-audit-final.json",
+      "bytes": 284024,
+      "sha256": "c481fea4f1c2b1a34060b94f7a0aaf02a62f8387c7593a0d6856b806613433a1"
+    },
+    {
+      "path": "phase3/audit/reopen-verification-validated.json",
+      "bytes": 661,
+      "sha256": "c26b1596932c71ebe8ed90be9e02e02178af927b0ecfa1864ffccd3269eb45c4"
+    },
+    {
+      "path": "phase3/audit/sdk-verification-final.json",
+      "bytes": 2279,
+      "sha256": "42ce50b06ea31b15d7c6388c0875956aa5469e4bd6091d1555d9022e350ac296"
+    },
+    {
+      "path": "phase3/audit/sequence-final-parameters.json",
+      "bytes": 94328,
+      "sha256": "8ec754dc2f2a3c6731ba4fa097b015148699b772ef693259521424c0bfa6ea0a"
+    },
+    {
+      "path": "phase3/audit/video-verification.json",
+      "bytes": 258,
+      "sha256": "f0c31201cfe16e6eb39d4c3c5a4ea8f13100117dc28eb1e86090f61bba22e225"
+    },
+    {
+      "path": "phase3/audit/visual-review-final.json",
+      "bytes": 363205,
+      "sha256": "78be9a0c3604d569b06d204c671a7345b4ceb4c2bcf6982bf830784094de667b"
+    },
+    {
+      "path": "phase3/evidence/after-frame-232.png",
+      "bytes": 252897,
+      "sha256": "cc6a5dc75f567770fec98b4830dfa71f1d0469e8ebcc938c50a8d26285e177aa"
+    },
+    {
+      "path": "phase3/evidence/before-frame-232.png",
+      "bytes": 252516,
+      "sha256": "c77fbd62c5fa2f10b76d78e059daa97ef083af433877db822dcc0a621c69d15c"
+    },
+    {
+      "path": "phase3/evidence/decoded-worst-frame.png",
+      "bytes": 333451,
+      "sha256": "b18558e6fe32334e0731ebbf88f20936189add720e103f01967cccbb33f0392a"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-01.png",
+      "bytes": 90177,
+      "sha256": "ffba10522e1f0c3c401dd1ecd734ba221b45c2c203368d522ac5e53a0ef8554a"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-02.png",
+      "bytes": 95409,
+      "sha256": "8f1292f26b45fba2aee3b8abd0cbfa48df17c98a78a90b1e4bc00b65a430ca3a"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-03.png",
+      "bytes": 94386,
+      "sha256": "b55e7f731db1bdad8c785ef886c21ab11ab4f086bc8fd6542445223afc9388a3"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-04.png",
+      "bytes": 97217,
+      "sha256": "924a2b13d09b3c4ff854490e00b1a45cbffe4e2d5a4faf32fcbc344ad6c0ebd2"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-05.png",
+      "bytes": 157955,
+      "sha256": "036dc13a20b51c5eca220bf5d59f897f729fa59bd55d011d2faa014d361a381d"
+    },
+    {
+      "path": "phase3/evidence/parameter-contact-06.png",
+      "bytes": 85636,
+      "sha256": "06ca02cb89b29eeae27c193858d8b3cda0523eec470f2cc33843635c88707848"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-01.png",
+      "bytes": 167136,
+      "sha256": "73675b89d0fdf4bfab0ebbfbff03c3bd133b46a1865ec85b0fe004ba2373836e"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-02.png",
+      "bytes": 158898,
+      "sha256": "c86bffe021f1485864c453ffbef5afffd8b9a04b077cefd9d8e854fbab313b17"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-03.png",
+      "bytes": 162454,
+      "sha256": "ebb387d9c959563eb14addf4ce8ec60f3471f4c988ae6414c1175d0e169ea090"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-04.png",
+      "bytes": 162099,
+      "sha256": "7f6bc8d28c0bcd684c1cd0fb404c2e14dc6961b5ace86ad4cbc13eb57a19990e"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-05.png",
+      "bytes": 159969,
+      "sha256": "d14e95ffb5e4c8ebf196cb7da91db1fefc51c7c03eb9eab84e13698a47eb8d11"
+    },
+    {
+      "path": "phase3/evidence/sequence-contact-06.png",
+      "bytes": 41750,
+      "sha256": "e542777b7baeeb259a348c7c10743f1dc1fb88153ae19482c2abfd90aa66ded2"
+    },
+    {
+      "path": "phase3/evidence/video-frame-000.png",
+      "bytes": 299591,
+      "sha256": "abe63735e3026317ac72b26443b13339eab7d28194680dd4d932b78d7812209a"
+    },
+    {
+      "path": "phase3/evidence/video-frame-018.png",
+      "bytes": 296113,
+      "sha256": "f3c31b74e7a98358b5edf9d1f2c87f5c65deb24b32649739339d553d4ba7be56"
+    },
+    {
+      "path": "phase3/evidence/video-frame-075.png",
+      "bytes": 294349,
+      "sha256": "6b0a2b5855fba4a5ee69c7d2147df4d7f2a47af48320a1a4359887036c5469c6"
+    },
+    {
+      "path": "phase3/evidence/video-frame-090.png",
+      "bytes": 290898,
+      "sha256": "467fcec12b986ac8b7cb84af0c989cef4056bc736443c7d5f04129af676dec60"
+    },
+    {
+      "path": "phase3/evidence/video-frame-159.png",
+      "bytes": 295891,
+      "sha256": "484fb77301b847105bb79573a69162d580c55f71a4f0fce935da530264fb946d"
+    },
+    {
+      "path": "phase3/evidence/video-frame-177.png",
+      "bytes": 290952,
+      "sha256": "5e71e79906dc45a89ad0019e8026d9b1207e07c240ef691fa1e13a84c8e7d027"
+    },
+    {
+      "path": "phase3/evidence/video-frame-240.png",
+      "bytes": 291348,
+      "sha256": "91aac0ada0ecf0e96e4bc2918647692a106863d0eec30b6227d3ffbbed6216f3"
+    },
+    {
+      "path": "phase3/evidence/video-frame-252.png",
+      "bytes": 283406,
+      "sha256": "edfc7a84140c635acbf4cbcbd2e66e4d0d0f214c860c3b0cacaf1fb063c4b6f4"
+    },
+    {
+      "path": "phase3/evidence/video-frame-283.png",
+      "bytes": 294923,
+      "sha256": "f6a77ba30e4a9b151b38f8e537cae796b358a02b20f7ed8c9e749e6f00f93cbc"
+    },
+    {
+      "path": "phase3/evidence/video-frame-299.png",
+      "bytes": 292154,
+      "sha256": "754c94fa05dfdcd34362b3bacb80cd4de7a7a7fac0ef01769f9987fa7ce4da1c"
+    },
+    {
+      "path": "phase3/evidence/worst-before-after.png",
+      "bytes": 49206,
+      "sha256": "914d13d3cfdb7dc91b2e162181efa59377e5b67d995147b8de098d66fd15b365"
+    },
+    {
+      "path": "phase3/native_frames_301.zip",
+      "bytes": 76935722,
+      "sha256": "4e4fe3b185c621426990a45381108ce23cf240065f2c44fba84fe59fa30a04d4"
+    },
+    {
+      "path": "phase3/report.md",
+      "bytes": 1773,
+      "sha256": "986ac934802799e639aa83472fe9c3becc1e265d25f071a81accfa80b9eafab7"
+    },
+    {
+      "path": "phase3/scripts/fullbody-elbow-fix.py",
+      "bytes": 1560,
+      "sha256": "c8c20216c2af6e1d655bae913ac261fca3e1ca1f278275defc2f1bd581722197"
+    },
+    {
+      "path": "phase3/scripts/fullbody-final-motion.py",
+      "bytes": 1486,
+      "sha256": "0554fa96aff191c20680e875b888b3c78041c6d1d99fdf2096c8745763841233"
+    },
+    {
+      "path": "phase3/scripts/fullbody-final-review.py",
+      "bytes": 4495,
+      "sha256": "0472a4114322e050f9f69872b0c3ba6e891d5d00ea41fdb0d760f784316575bd"
+    },
+    {
+      "path": "phase3/scripts/fullbody-final-video.py",
+      "bytes": 5512,
+      "sha256": "6eb270d6ea3284a236c5c24547a6d3c0a652f9f2eb8945a4e95c8df8a4b908ee"
+    },
+    {
+      "path": "phase3/scripts/fullbody-r2-rig.py",
+      "bytes": 9232,
+      "sha256": "5d16284c78bba378deb4dc193a61fb97ba5c964d2c9acfa7b323e7549826b449"
+    },
+    {
+      "path": "phase3/scripts/fullbody-r2-shoulder-fix.py",
+      "bytes": 6207,
+      "sha256": "1aa7b6fb5186c94fedccbbc8c2f7ff0a20c6884ae3fc58b939deb209aacd1c7a"
+    },
+    {
+      "path": "phase3/scripts/fullbody-r3-stabilize.py",
+      "bytes": 2059,
+      "sha256": "c0da00475ecbcc7e521e11de7cc993b94b65ee8ae57b9d897c29f72277767c9a"
+    },
+    {
+      "path": "phase3/scripts/fullbody-validated-evaluate.py",
+      "bytes": 2177,
+      "sha256": "ff4a23afeed28fe423b93d0171e420a341962796b3117f8c9314403fe4c6c939"
+    },
+    {
+      "path": "phase3/scripts/fullbody-validated-export.py",
+      "bytes": 3161,
+      "sha256": "1e34193f94a4b33f3ed7b7818156c1788bee544e9821e72e590f527d7fcc4641"
+    },
+    {
+      "path": "phase3/secchan_fullbody_check_10sec.mp4",
+      "bytes": 886072,
+      "sha256": "3f1433a3e63c1bed88d72ea41696ad9ba13597ba2836f071203002d16241d937"
+    }
+  ]
+}

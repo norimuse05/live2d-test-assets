@@ -1,0 +1,93 @@
+{
+  "native_sdk_export": true,
+  "moc_header": "MOC3",
+  "references_resolve": true,
+  "normalization": [
+    {
+      "file": "secchan_fullbody_check.motion3.json",
+      "removed_redundant_terminal_holds": 8,
+      "duration": 10
+    },
+    {
+      "file": "test_ExAnkleL.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExAnkleR.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExArmFrontL.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExArmFrontR.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExArmRaiseL.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExArmRaiseR.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExElbowL.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExElbowR.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExKneeL.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ExKneeR.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamAngleX.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamBodyAngleX.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamBreath.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamEyeLOpen.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamEyeROpen.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    },
+    {
+      "file": "test_ParamMouthOpenY.motion3.json",
+      "removed_redundant_terminal_holds": 1,
+      "duration": 5
+    }
+  ],
+  "independent_sdk_runtime_playback": false
+}

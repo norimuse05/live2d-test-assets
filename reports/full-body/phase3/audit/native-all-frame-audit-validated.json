@@ -1,0 +1,6643 @@
+{
+  "frames": 603,
+  "native_interpolation": true,
+  "source_area_threshold_twice_px2": 0.05,
+  "total_meshes": 47,
+  "inverted_triangles": 0,
+  "degenerate_triangles": 0,
+  "rows": [
+    {
+      "frame": 0,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 1,
+      "minimum_area_ratio": 0.20500574122370102,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.6298,
+        126.226425,
+        1250.075,
+        1664.0
+      ]
+    },
+    {
+      "frame": 2,
+      "minimum_area_ratio": 0.3500213955878024,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.2564,
+        126.463715,
+        1249.6895,
+        1664.0
+      ]
+    },
+    {
+      "frame": 3,
+      "minimum_area_ratio": 0.5250524178606842,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.88855,
+        126.72809,
+        1249.3046,
+        1664.0
+      ]
+    },
+    {
+      "frame": 4,
+      "minimum_area_ratio": 0.6500415219158453,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.5232,
+        126.97543,
+        1248.9214,
+        1664.0
+      ]
+    },
+    {
+      "frame": 5,
+      "minimum_area_ratio": 0.5600938266252053,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.16064,
+        127.228,
+        1248.536,
+        1664.0
+      ]
+    },
+    {
+      "frame": 6,
+      "minimum_area_ratio": 0.4200837524899184,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.8015,
+        127.50189,
+        1248.1462,
+        1664.0
+      ]
+    },
+    {
+      "frame": 7,
+      "minimum_area_ratio": 0.2800643541320672,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.44403,
+        127.76425,
+        1247.7501,
+        1664.0
+      ]
+    },
+    {
+      "frame": 8,
+      "minimum_area_ratio": 0.1840502712362255,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.08923,
+        128.03171,
+        1247.3575,
+        1664.0
+      ]
+    },
+    {
+      "frame": 9,
+      "minimum_area_ratio": 0.65014024462691,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.737,
+        128.31485,
+        1246.9565,
+        1664.0
+      ]
+    },
+    {
+      "frame": 10,
+      "minimum_area_ratio": 0.23507969483463811,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.38464,
+        128.59225,
+        1246.5533,
+        1664.0
+      ]
+    },
+    {
+      "frame": 11,
+      "minimum_area_ratio": 0.45019586916792526,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.0262,
+        128.86078,
+        1246.1593,
+        1664.0
+      ]
+    },
+    {
+      "frame": 12,
+      "minimum_area_ratio": 0.6502990198810091,
+      "issues": [],
+      "visible_vertex_bounds": [
+        514.671,
+        129.12823,
+        1245.7667,
+        1664.0
+      ]
+    },
+    {
+      "frame": 13,
+      "minimum_area_ratio": 0.6503614288424383,
+      "issues": [],
+      "visible_vertex_bounds": [
+        514.9874,
+        128.51459,
+        1246.2007,
+        1664.0
+      ]
+    },
+    {
+      "frame": 14,
+      "minimum_area_ratio": 0.65042797074716,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.3126,
+        127.92096,
+        1246.6243,
+        1664.0
+      ]
+    },
+    {
+      "frame": 15,
+      "minimum_area_ratio": 0.6004983079771936,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.63745,
+        127.3201,
+        1247.0458,
+        1664.0
+      ]
+    },
+    {
+      "frame": 16,
+      "minimum_area_ratio": 0.45041790308651786,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.9622,
+        126.734344,
+        1247.4702,
+        1664.0
+      ]
+    },
+    {
+      "frame": 17,
+      "minimum_area_ratio": 0.3003071955794051,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.29224,
+        126.15265,
+        1247.8865,
+        1664.0
+      ]
+    },
+    {
+      "frame": 18,
+      "minimum_area_ratio": 0.19021244644270682,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.6275,
+        125.574615,
+        1248.3059,
+        1664.0
+      ]
+    },
+    {
+      "frame": 19,
+      "minimum_area_ratio": 0.33373351620000397,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.9616,
+        124.98419,
+        1248.7229,
+        1664.0
+      ]
+    },
+    {
+      "frame": 20,
+      "minimum_area_ratio": 0.1602106331796998,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.29895,
+        124.40317,
+        1249.1277,
+        1664.0
+      ]
+    },
+    {
+      "frame": 21,
+      "minimum_area_ratio": 0.22032145550076446,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.6304,
+        123.8183,
+        1249.5481,
+        1664.0
+      ]
+    },
+    {
+      "frame": 22,
+      "minimum_area_ratio": 0.3004814434825321,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.96606,
+        123.23709,
+        1249.9656,
+        1664.0
+      ]
+    },
+    {
+      "frame": 23,
+      "minimum_area_ratio": 0.40069933024206233,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.3004,
+        122.65982,
+        1250.375,
+        1664.0
+      ]
+    },
+    {
+      "frame": 24,
+      "minimum_area_ratio": 0.5009461765709105,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.64185,
+        122.0753,
+        1250.7875,
+        1664.0
+      ]
+    },
+    {
+      "frame": 25,
+      "minimum_area_ratio": 0.6012223333418284,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.61475,
+        122.2773,
+        1250.813,
+        1664.0
+      ]
+    },
+    {
+      "frame": 26,
+      "minimum_area_ratio": 0.5010908486541714,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5876,
+        122.47937,
+        1250.8385,
+        1664.0
+      ]
+    },
+    {
+      "frame": 27,
+      "minimum_area_ratio": 0.40093143560477584,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5604,
+        122.68141,
+        1250.864,
+        1664.0
+      ]
+    },
+    {
+      "frame": 28,
+      "minimum_area_ratio": 0.3007417252035235,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5334,
+        122.883575,
+        1250.8894,
+        1664.0
+      ]
+    },
+    {
+      "frame": 29,
+      "minimum_area_ratio": 0.22057551795028976,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5061,
+        123.085754,
+        1250.915,
+        1664.0
+      ]
+    },
+    {
+      "frame": 30,
+      "minimum_area_ratio": 0.1604406929763775,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.47906,
+        123.28804,
+        1250.9407,
+        1664.0
+      ]
+    },
+    {
+      "frame": 31,
+      "minimum_area_ratio": 0.6518555670978806,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.44775,
+        123.48151,
+        1250.97,
+        1664.0
+      ]
+    },
+    {
+      "frame": 32,
+      "minimum_area_ratio": 0.14544745808796,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.4167,
+        123.675095,
+        1250.9993,
+        1664.0
+      ]
+    },
+    {
+      "frame": 33,
+      "minimum_area_ratio": 0.19061823076282583,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.38544,
+        123.86868,
+        1251.0287,
+        1664.0
+      ]
+    },
+    {
+      "frame": 34,
+      "minimum_area_ratio": 0.23580357527938414,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.35425,
+        124.06236,
+        1251.0579,
+        1664.0
+      ]
+    },
+    {
+      "frame": 35,
+      "minimum_area_ratio": 0.3010764661994374,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.3231,
+        124.25615,
+        1251.0873,
+        1664.0
+      ]
+    },
+    {
+      "frame": 36,
+      "minimum_area_ratio": 0.3764080251417629,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.2919,
+        124.44992,
+        1251.1165,
+        1664.0
+      ]
+    },
+    {
+      "frame": 37,
+      "minimum_area_ratio": 0.4517648111261431,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.2607,
+        124.38194,
+        1251.1459,
+        1664.0
+      ]
+    },
+    {
+      "frame": 38,
+      "minimum_area_ratio": 0.5271460883397326,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.22955,
+        124.31401,
+        1251.175,
+        1664.0
+      ]
+    },
+    {
+      "frame": 39,
+      "minimum_area_ratio": 0.6025518742601055,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.19836,
+        124.24599,
+        1251.2045,
+        1664.0
+      ]
+    },
+    {
+      "frame": 40,
+      "minimum_area_ratio": 0.48212097782022173,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.16724,
+        124.17801,
+        1251.2339,
+        1664.0
+      ]
+    },
+    {
+      "frame": 41,
+      "minimum_area_ratio": 0.36164721366551605,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.1374,
+        124.11305,
+        1251.2618,
+        1664.0
+      ]
+    },
+    {
+      "frame": 42,
+      "minimum_area_ratio": 0.24515522105841078,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.1075,
+        124.04794,
+        1251.2898,
+        1664.0
+      ]
+    },
+    {
+      "frame": 43,
+      "minimum_area_ratio": 0.1728403722275427,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.07776,
+        123.98297,
+        1251.3179,
+        1664.0
+      ]
+    },
+    {
+      "frame": 44,
+      "minimum_area_ratio": 0.6532626667646894,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.0479,
+        123.91792,
+        1251.346,
+        1664.0
+      ]
+    },
+    {
+      "frame": 45,
+      "minimum_area_ratio": 0.12690693967940134,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.0181,
+        123.85297,
+        1251.3739,
+        1664.0
+      ]
+    },
+    {
+      "frame": 46,
+      "minimum_area_ratio": 0.15331863964861683,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9882,
+        123.7879,
+        1251.402,
+        1664.0
+      ]
+    },
+    {
+      "frame": 47,
+      "minimum_area_ratio": 0.1797379256180349,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9585,
+        123.722946,
+        1251.43,
+        1664.0
+      ]
+    },
+    {
+      "frame": 48,
+      "minimum_area_ratio": 0.20616452094952203,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9287,
+        123.65799,
+        1251.4581,
+        1664.0
+      ]
+    },
+    {
+      "frame": 49,
+      "minimum_area_ratio": 0.2326011443133571,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.8988,
+        123.59288,
+        1251.4862,
+        1664.0
+      ]
+    },
+    {
+      "frame": 50,
+      "minimum_area_ratio": 0.26407556103768975,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.8689,
+        123.52782,
+        1251.514,
+        1664.0
+      ]
+    },
+    {
+      "frame": 51,
+      "minimum_area_ratio": 0.30812611267806467,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.84576,
+        123.477036,
+        1251.536,
+        1664.0
+      ]
+    },
+    {
+      "frame": 52,
+      "minimum_area_ratio": 0.35218600286505763,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.82245,
+        123.42633,
+        1251.558,
+        1664.0
+      ]
+    },
+    {
+      "frame": 53,
+      "minimum_area_ratio": 0.39625937017901314,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.7991,
+        123.37546,
+        1251.58,
+        1664.0
+      ]
+    },
+    {
+      "frame": 54,
+      "minimum_area_ratio": 0.44034297778145803,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.7758,
+        123.32468,
+        1251.6018,
+        1664.0
+      ]
+    },
+    {
+      "frame": 55,
+      "minimum_area_ratio": 0.48443761408977787,
+      "issues": [],
+      "visible_vertex_bounds": [
+        485.15845,
+        123.273865,
+        1251.6237,
+        1664.0
+      ]
+    },
+    {
+      "frame": 56,
+      "minimum_area_ratio": 0.5285430634178255,
+      "issues": [],
+      "visible_vertex_bounds": [
+        451.78098,
+        123.22308,
+        1251.6456,
+        1664.0
+      ]
+    },
+    {
+      "frame": 57,
+      "minimum_area_ratio": 0.5726585152863871,
+      "issues": [],
+      "visible_vertex_bounds": [
+        419.028,
+        123.1723,
+        1251.6674,
+        1664.0
+      ]
+    },
+    {
+      "frame": 58,
+      "minimum_area_ratio": 0.6167864385791053,
+      "issues": [],
+      "visible_vertex_bounds": [
+        388.00754,
+        123.121445,
+        1251.6893,
+        1664.0
+      ]
+    },
+    {
+      "frame": 59,
+      "minimum_area_ratio": 0.6545857138142083,
+      "issues": [],
+      "visible_vertex_bounds": [
+        358.89142,
+        123.07063,
+        1251.7113,
+        1664.0
+      ]
+    },
+    {
+      "frame": 60,
+      "minimum_area_ratio": 0.6546848042072217,
+      "issues": [],
+      "visible_vertex_bounds": [
+        331.83054,
+        123.01985,
+        1251.7332,
+        1664.0
+      ]
+    },
+    {
+      "frame": 61,
+      "minimum_area_ratio": 0.5640948692197524,
+      "issues": [],
+      "visible_vertex_bounds": [
+        303.9558,
+        122.992035,
+        1251.7452,
+        1664.0
+      ]
+    },
+    {
+      "frame": 62,
+      "minimum_area_ratio": 0.4230999467505204,
+      "issues": [],
+      "visible_vertex_bounds": [
+        278.0525,
+        122.96422,
+        1251.7572,
+        1664.0
+      ]
+    },
+    {
+      "frame": 63,
+      "minimum_area_ratio": 0.2820841649465959,
+      "issues": [],
+      "visible_vertex_bounds": [
+        254.63452,
+        122.93649,
+        1251.7692,
+        1664.0
+      ]
+    },
+    {
+      "frame": 64,
+      "minimum_area_ratio": 0.18538162061699495,
+      "issues": [],
+      "visible_vertex_bounds": [
+        233.82483,
+        122.9086,
+        1251.7811,
+        1664.0
+      ]
+    },
+    {
+      "frame": 65,
+      "minimum_area_ratio": 0.6548773371431644,
+      "issues": [],
+      "visible_vertex_bounds": [
+        215.73373,
+        122.88078,
+        1251.7932,
+        1664.0
+      ]
+    },
+    {
+      "frame": 66,
+      "minimum_area_ratio": 0.10605428819607185,
+      "issues": [],
+      "visible_vertex_bounds": [
+        199.87149,
+        122.85297,
+        1251.8052,
+        1664.0
+      ]
+    },
+    {
+      "frame": 67,
+      "minimum_area_ratio": 0.11135245453078425,
+      "issues": [],
+      "visible_vertex_bounds": [
+        183.44183,
+        122.82524,
+        1251.8171,
+        1664.0
+      ]
+    },
+    {
+      "frame": 68,
+      "minimum_area_ratio": 0.11665121746312751,
+      "issues": [],
+      "visible_vertex_bounds": [
+        169.99696,
+        122.797424,
+        1251.8292,
+        1664.0
+      ]
+    },
+    {
+      "frame": 69,
+      "minimum_area_ratio": 0.12194901463926108,
+      "issues": [],
+      "visible_vertex_bounds": [
+        159.60948,
+        122.76961,
+        1251.8412,
+        1664.0
+      ]
+    },
+    {
+      "frame": 70,
+      "minimum_area_ratio": 0.12724900785462595,
+      "issues": [],
+      "visible_vertex_bounds": [
+        152.33417,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 71,
+      "minimum_area_ratio": 0.1325404533310683,
+      "issues": [],
+      "visible_vertex_bounds": [
+        148.23468,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 72,
+      "minimum_area_ratio": 0.13783057439235402,
+      "issues": [],
+      "visible_vertex_bounds": [
+        147.30804,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 73,
+      "minimum_area_ratio": 0.14312501782084514,
+      "issues": [],
+      "visible_vertex_bounds": [
+        149.5586,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 74,
+      "minimum_area_ratio": 0.1484147673061228,
+      "issues": [],
+      "visible_vertex_bounds": [
+        154.97481,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 75,
+      "minimum_area_ratio": 0.1537075589028677,
+      "issues": [],
+      "visible_vertex_bounds": [
+        163.52812,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 76,
+      "minimum_area_ratio": 0.15899887271918717,
+      "issues": [],
+      "visible_vertex_bounds": [
+        175.17331,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 77,
+      "minimum_area_ratio": 0.16429145329692807,
+      "issues": [],
+      "visible_vertex_bounds": [
+        189.84822,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 78,
+      "minimum_area_ratio": 0.16958296178989016,
+      "issues": [],
+      "visible_vertex_bounds": [
+        207.47684,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 79,
+      "minimum_area_ratio": 0.17487324371024265,
+      "issues": [],
+      "visible_vertex_bounds": [
+        227.96404,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 80,
+      "minimum_area_ratio": 0.18016639715425864,
+      "issues": [],
+      "visible_vertex_bounds": [
+        251.20241,
+        122.74173,
+        1251.8531,
+        1664.0
+      ]
+    },
+    {
+      "frame": 81,
+      "minimum_area_ratio": 0.18544531734824216,
+      "issues": [],
+      "visible_vertex_bounds": [
+        277.09113,
+        122.76961,
+        1251.8412,
+        1664.0
+      ]
+    },
+    {
+      "frame": 82,
+      "minimum_area_ratio": 0.19072374743272974,
+      "issues": [],
+      "visible_vertex_bounds": [
+        305.4694,
+        122.797424,
+        1251.8292,
+        1664.0
+      ]
+    },
+    {
+      "frame": 83,
+      "minimum_area_ratio": 0.1959995497543757,
+      "issues": [],
+      "visible_vertex_bounds": [
+        336.18732,
+        122.82524,
+        1251.8171,
+        1664.0
+      ]
+    },
+    {
+      "frame": 84,
+      "minimum_area_ratio": 0.2012772754286068,
+      "issues": [],
+      "visible_vertex_bounds": [
+        369.08038,
+        122.85297,
+        1251.8052,
+        1664.0
+      ]
+    },
+    {
+      "frame": 85,
+      "minimum_area_ratio": 0.1942793767984462,
+      "issues": [],
+      "visible_vertex_bounds": [
+        403.97803,
+        122.88078,
+        1251.7932,
+        1664.0
+      ]
+    },
+    {
+      "frame": 86,
+      "minimum_area_ratio": 0.16960563669189385,
+      "issues": [],
+      "visible_vertex_bounds": [
+        440.69403,
+        109.63428,
+        1251.7811,
+        1664.0
+      ]
+    },
+    {
+      "frame": 87,
+      "minimum_area_ratio": 0.1572886557237905,
+      "issues": [],
+      "visible_vertex_bounds": [
+        478.6563,
+        92.71004,
+        1251.7692,
+        1664.0
+      ]
+    },
+    {
+      "frame": 88,
+      "minimum_area_ratio": 0.14495337295281485,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.4135,
+        76.43153,
+        1251.7572,
+        1664.0
+      ]
+    },
+    {
+      "frame": 89,
+      "minimum_area_ratio": 0.132633355100525,
+      "issues": [],
+      "visible_vertex_bounds": [
+        553.40076,
+        61.242813,
+        1251.7452,
+        1664.0
+      ]
+    },
+    {
+      "frame": 90,
+      "minimum_area_ratio": 0.12030523655317536,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.41785,
+        49.070694,
+        1251.7332,
+        1664.0
+      ]
+    },
+    {
+      "frame": 91,
+      "minimum_area_ratio": 0.12029177405221629,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.43604,
+        49.12619,
+        1251.7113,
+        1664.0
+      ]
+    },
+    {
+      "frame": 92,
+      "minimum_area_ratio": 0.12027087046562573,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.4525,
+        49.182693,
+        1251.6893,
+        1664.0
+      ]
+    },
+    {
+      "frame": 93,
+      "minimum_area_ratio": 0.12024205847554083,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.47125,
+        49.238068,
+        1251.6674,
+        1664.0
+      ]
+    },
+    {
+      "frame": 94,
+      "minimum_area_ratio": 0.12021726439202723,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.4901,
+        49.29335,
+        1251.6456,
+        1664.0
+      ]
+    },
+    {
+      "frame": 95,
+      "minimum_area_ratio": 0.12023434942299142,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.5103,
+        49.347916,
+        1251.6237,
+        1664.0
+      ]
+    },
+    {
+      "frame": 96,
+      "minimum_area_ratio": 0.12018919823117637,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.52924,
+        49.40332,
+        1251.6018,
+        1664.0
+      ]
+    },
+    {
+      "frame": 97,
+      "minimum_area_ratio": 0.12019527402157518,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.5476,
+        49.45865,
+        1251.58,
+        1664.0
+      ]
+    },
+    {
+      "frame": 98,
+      "minimum_area_ratio": 0.12017251314135234,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.5665,
+        49.514023,
+        1251.558,
+        1664.0
+      ]
+    },
+    {
+      "frame": 99,
+      "minimum_area_ratio": 0.12014359702725577,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.58484,
+        49.569443,
+        1251.536,
+        1664.0
+      ]
+    },
+    {
+      "frame": 100,
+      "minimum_area_ratio": 0.13245529179026483,
+      "issues": [],
+      "visible_vertex_bounds": [
+        553.62305,
+        61.818893,
+        1251.514,
+        1664.0
+      ]
+    },
+    {
+      "frame": 101,
+      "minimum_area_ratio": 0.1447334734586079,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.7031,
+        77.09628,
+        1251.4862,
+        1664.0
+      ]
+    },
+    {
+      "frame": 102,
+      "minimum_area_ratio": 0.15699415792242838,
+      "issues": [],
+      "visible_vertex_bounds": [
+        479.01935,
+        93.45914,
+        1251.4581,
+        1664.0
+      ]
+    },
+    {
+      "frame": 103,
+      "minimum_area_ratio": 0.16928030105052924,
+      "issues": [],
+      "visible_vertex_bounds": [
+        441.14413,
+        110.461105,
+        1251.43,
+        1664.0
+      ]
+    },
+    {
+      "frame": 104,
+      "minimum_area_ratio": 0.19383798758752513,
+      "issues": [],
+      "visible_vertex_bounds": [
+        404.51993,
+        123.7879,
+        1251.402,
+        1664.0
+      ]
+    },
+    {
+      "frame": 105,
+      "minimum_area_ratio": 0.2675786900415009,
+      "issues": [],
+      "visible_vertex_bounds": [
+        369.72052,
+        123.85297,
+        1251.3739,
+        1664.0
+      ]
+    },
+    {
+      "frame": 106,
+      "minimum_area_ratio": 0.3412962060622243,
+      "issues": [],
+      "visible_vertex_bounds": [
+        336.9281,
+        123.91792,
+        1251.346,
+        1664.0
+      ]
+    },
+    {
+      "frame": 107,
+      "minimum_area_ratio": 0.36929901943349264,
+      "issues": [],
+      "visible_vertex_bounds": [
+        306.31903,
+        123.98297,
+        1251.3179,
+        1664.0
+      ]
+    },
+    {
+      "frame": 108,
+      "minimum_area_ratio": 0.3780325325786684,
+      "issues": [],
+      "visible_vertex_bounds": [
+        278.04996,
+        124.04794,
+        1251.2898,
+        1664.0
+      ]
+    },
+    {
+      "frame": 109,
+      "minimum_area_ratio": 0.3867617069852015,
+      "issues": [],
+      "visible_vertex_bounds": [
+        252.27492,
+        124.11305,
+        1251.2618,
+        1664.0
+      ]
+    },
+    {
+      "frame": 110,
+      "minimum_area_ratio": 0.39548997895302485,
+      "issues": [],
+      "visible_vertex_bounds": [
+        229.12688,
+        124.17801,
+        1251.2339,
+        1664.0
+      ]
+    },
+    {
+      "frame": 111,
+      "minimum_area_ratio": 0.4042103112776007,
+      "issues": [],
+      "visible_vertex_bounds": [
+        208.73224,
+        124.24599,
+        1251.2045,
+        1664.0
+      ]
+    },
+    {
+      "frame": 112,
+      "minimum_area_ratio": 0.4129297030122014,
+      "issues": [],
+      "visible_vertex_bounds": [
+        191.19409,
+        124.31401,
+        1251.175,
+        1664.0
+      ]
+    },
+    {
+      "frame": 113,
+      "minimum_area_ratio": 0.4216462903894826,
+      "issues": [],
+      "visible_vertex_bounds": [
+        176.60564,
+        124.38194,
+        1251.1459,
+        1664.0
+      ]
+    },
+    {
+      "frame": 114,
+      "minimum_area_ratio": 0.4303598856945777,
+      "issues": [],
+      "visible_vertex_bounds": [
+        165.04428,
+        124.44992,
+        1251.1165,
+        1664.0
+      ]
+    },
+    {
+      "frame": 115,
+      "minimum_area_ratio": 0.43906891919624896,
+      "issues": [],
+      "visible_vertex_bounds": [
+        156.56984,
+        124.517944,
+        1251.0873,
+        1664.0
+      ]
+    },
+    {
+      "frame": 116,
+      "minimum_area_ratio": 0.44777526571726195,
+      "issues": [],
+      "visible_vertex_bounds": [
+        151.22656,
+        124.58591,
+        1251.0579,
+        1664.0
+      ]
+    },
+    {
+      "frame": 117,
+      "minimum_area_ratio": 0.45648030405320367,
+      "issues": [],
+      "visible_vertex_bounds": [
+        149.04266,
+        124.653946,
+        1251.0287,
+        1664.0
+      ]
+    },
+    {
+      "frame": 118,
+      "minimum_area_ratio": 0.46518500000666935,
+      "issues": [],
+      "visible_vertex_bounds": [
+        150.0292,
+        124.72197,
+        1250.9993,
+        1664.0
+      ]
+    },
+    {
+      "frame": 119,
+      "minimum_area_ratio": 0.4738831791157955,
+      "issues": [],
+      "visible_vertex_bounds": [
+        154.18044,
+        124.78993,
+        1250.97,
+        1664.0
+      ]
+    },
+    {
+      "frame": 120,
+      "minimum_area_ratio": 0.4825795673184457,
+      "issues": [],
+      "visible_vertex_bounds": [
+        161.47429,
+        124.85797,
+        1250.9407,
+        1664.0
+      ]
+    },
+    {
+      "frame": 121,
+      "minimum_area_ratio": 0.49128256956128347,
+      "issues": [],
+      "visible_vertex_bounds": [
+        171.86223,
+        124.91713,
+        1250.915,
+        1664.0
+      ]
+    },
+    {
+      "frame": 122,
+      "minimum_area_ratio": 0.4999820692972327,
+      "issues": [],
+      "visible_vertex_bounds": [
+        185.29854,
+        124.97635,
+        1250.8894,
+        1664.0
+      ]
+    },
+    {
+      "frame": 123,
+      "minimum_area_ratio": 0.5086819721648791,
+      "issues": [],
+      "visible_vertex_bounds": [
+        201.71213,
+        125.03551,
+        1250.864,
+        1664.0
+      ]
+    },
+    {
+      "frame": 124,
+      "minimum_area_ratio": 0.5173783585344617,
+      "issues": [],
+      "visible_vertex_bounds": [
+        217.55746,
+        125.09473,
+        1250.8385,
+        1664.0
+      ]
+    },
+    {
+      "frame": 125,
+      "minimum_area_ratio": 0.5260698859283455,
+      "issues": [],
+      "visible_vertex_bounds": [
+        235.62575,
+        125.153885,
+        1250.813,
+        1664.0
+      ]
+    },
+    {
+      "frame": 126,
+      "minimum_area_ratio": 0.5347624937613618,
+      "issues": [],
+      "visible_vertex_bounds": [
+        256.40344,
+        125.21306,
+        1250.7875,
+        1664.0
+      ]
+    },
+    {
+      "frame": 127,
+      "minimum_area_ratio": 0.5434504216863681,
+      "issues": [],
+      "visible_vertex_bounds": [
+        279.7824,
+        125.27228,
+        1250.762,
+        1664.0
+      ]
+    },
+    {
+      "frame": 128,
+      "minimum_area_ratio": 0.5521356910093991,
+      "issues": [],
+      "visible_vertex_bounds": [
+        305.63443,
+        125.33153,
+        1250.7365,
+        1664.0
+      ]
+    },
+    {
+      "frame": 129,
+      "minimum_area_ratio": 0.5608170236590538,
+      "issues": [],
+      "visible_vertex_bounds": [
+        333.45093,
+        125.39075,
+        1250.7109,
+        1664.0
+      ]
+    },
+    {
+      "frame": 130,
+      "minimum_area_ratio": 0.5694997939710709,
+      "issues": [],
+      "visible_vertex_bounds": [
+        360.44052,
+        125.449905,
+        1250.6853,
+        1664.0
+      ]
+    },
+    {
+      "frame": 131,
+      "minimum_area_ratio": 0.5782047504160563,
+      "issues": [],
+      "visible_vertex_bounds": [
+        389.46674,
+        125.49011,
+        1250.668,
+        1664.0
+      ]
+    },
+    {
+      "frame": 132,
+      "minimum_area_ratio": 0.586908320241233,
+      "issues": [],
+      "visible_vertex_bounds": [
+        420.3883,
+        125.53027,
+        1250.6506,
+        1664.0
+      ]
+    },
+    {
+      "frame": 133,
+      "minimum_area_ratio": 0.5956107118799037,
+      "issues": [],
+      "visible_vertex_bounds": [
+        453.04572,
+        125.57048,
+        1250.6334,
+        1664.0
+      ]
+    },
+    {
+      "frame": 134,
+      "minimum_area_ratio": 0.6043096148695075,
+      "issues": [],
+      "visible_vertex_bounds": [
+        486.32098,
+        125.61063,
+        1250.6161,
+        1664.0
+      ]
+    },
+    {
+      "frame": 135,
+      "minimum_area_ratio": 0.6130086028506931,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.84265,
+        125.65077,
+        1250.5986,
+        1664.0
+      ]
+    },
+    {
+      "frame": 136,
+      "minimum_area_ratio": 0.6217011267756619,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.86115,
+        125.69107,
+        1250.5814,
+        1664.0
+      ]
+    },
+    {
+      "frame": 137,
+      "minimum_area_ratio": 0.6303971379002118,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.8795,
+        125.73123,
+        1250.5641,
+        1664.0
+      ]
+    },
+    {
+      "frame": 138,
+      "minimum_area_ratio": 0.6390929152611702,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.89795,
+        125.77144,
+        1250.5468,
+        1664.0
+      ]
+    },
+    {
+      "frame": 139,
+      "minimum_area_ratio": 0.6477825799458198,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9164,
+        125.811584,
+        1250.5293,
+        1664.0
+      ]
+    },
+    {
+      "frame": 140,
+      "minimum_area_ratio": 0.6501850798109841,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9348,
+        125.8517,
+        1250.5121,
+        1664.0
+      ]
+    },
+    {
+      "frame": 141,
+      "minimum_area_ratio": 0.650171605589518,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9413,
+        125.86598,
+        1250.5059,
+        1664.0
+      ]
+    },
+    {
+      "frame": 142,
+      "minimum_area_ratio": 0.6501214821014244,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.94794,
+        125.88022,
+        1283.487,
+        1664.0
+      ]
+    },
+    {
+      "frame": 143,
+      "minimum_area_ratio": 0.6500998142482589,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.95435,
+        125.89441,
+        1317.3276,
+        1664.0
+      ]
+    },
+    {
+      "frame": 144,
+      "minimum_area_ratio": 0.650086505614368,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9609,
+        125.908585,
+        1350.6533,
+        1664.0
+      ]
+    },
+    {
+      "frame": 145,
+      "minimum_area_ratio": 0.6500576463386684,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9674,
+        125.92284,
+        1382.3501,
+        1664.0
+      ]
+    },
+    {
+      "frame": 146,
+      "minimum_area_ratio": 0.5600716204716014,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.97394,
+        125.93701,
+        1412.2444,
+        1664.0
+      ]
+    },
+    {
+      "frame": 147,
+      "minimum_area_ratio": 0.42004112708560903,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.98047,
+        125.95126,
+        1440.1813,
+        1664.0
+      ]
+    },
+    {
+      "frame": 148,
+      "minimum_area_ratio": 0.280017595636594,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.987,
+        125.96544,
+        1466.0127,
+        1664.0
+      ]
+    },
+    {
+      "frame": 149,
+      "minimum_area_ratio": 0.18400493832007409,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9935,
+        125.97969,
+        1492.6407,
+        1664.0
+      ]
+    },
+    {
+      "frame": 150,
+      "minimum_area_ratio": 0.6499458799421883,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1517.3749,
+        1664.0
+      ]
+    },
+    {
+      "frame": 151,
+      "minimum_area_ratio": 0.10608917699798723,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9935,
+        125.97969,
+        1539.6182,
+        1664.0
+      ]
+    },
+    {
+      "frame": 152,
+      "minimum_area_ratio": 0.11217988347771929,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.987,
+        125.96544,
+        1559.2338,
+        1664.0
+      ]
+    },
+    {
+      "frame": 153,
+      "minimum_area_ratio": 0.11827209837711546,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.98047,
+        125.95126,
+        1576.1138,
+        1664.0
+      ]
+    },
+    {
+      "frame": 154,
+      "minimum_area_ratio": 0.12436295627909402,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.97394,
+        125.93701,
+        1590.1702,
+        1664.0
+      ]
+    },
+    {
+      "frame": 155,
+      "minimum_area_ratio": 0.13045630520079887,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9674,
+        125.92284,
+        1604.8323,
+        1664.0
+      ]
+    },
+    {
+      "frame": 156,
+      "minimum_area_ratio": 0.13654848667245978,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9609,
+        125.908585,
+        1616.783,
+        1664.0
+      ]
+    },
+    {
+      "frame": 157,
+      "minimum_area_ratio": 0.14264165108106172,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.95435,
+        125.89441,
+        1625.6968,
+        1664.0
+      ]
+    },
+    {
+      "frame": 158,
+      "minimum_area_ratio": 0.14873561112448797,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.94794,
+        125.88022,
+        1631.526,
+        1664.0
+      ]
+    },
+    {
+      "frame": 159,
+      "minimum_area_ratio": 0.15482941921803559,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9413,
+        125.86598,
+        1634.24,
+        1664.0
+      ]
+    },
+    {
+      "frame": 160,
+      "minimum_area_ratio": 0.16092459826524205,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9348,
+        125.8517,
+        1633.8225,
+        1664.0
+      ]
+    },
+    {
+      "frame": 161,
+      "minimum_area_ratio": 0.16702959955639674,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9164,
+        125.811584,
+        1630.2998,
+        1664.0
+      ]
+    },
+    {
+      "frame": 162,
+      "minimum_area_ratio": 0.17313559520486285,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.89795,
+        125.77144,
+        1623.6671,
+        1664.0
+      ]
+    },
+    {
+      "frame": 163,
+      "minimum_area_ratio": 0.1792421371491901,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.8795,
+        125.73123,
+        1613.9592,
+        1664.0
+      ]
+    },
+    {
+      "frame": 164,
+      "minimum_area_ratio": 0.18535222048873642,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.86115,
+        125.69107,
+        1601.2267,
+        1664.0
+      ]
+    },
+    {
+      "frame": 165,
+      "minimum_area_ratio": 0.19146086521059433,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.84265,
+        125.65077,
+        1585.5367,
+        1664.0
+      ]
+    },
+    {
+      "frame": 166,
+      "minimum_area_ratio": 0.19757350368335838,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.8242,
+        125.61063,
+        1566.9733,
+        1664.0
+      ]
+    },
+    {
+      "frame": 167,
+      "minimum_area_ratio": 0.2036860602013204,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.8059,
+        125.57048,
+        1545.6317,
+        1664.0
+      ]
+    },
+    {
+      "frame": 168,
+      "minimum_area_ratio": 0.20979924960225793,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.78735,
+        125.53027,
+        1521.6265,
+        1664.0
+      ]
+    },
+    {
+      "frame": 169,
+      "minimum_area_ratio": 0.21591508928468522,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.769,
+        125.49011,
+        1495.0847,
+        1664.0
+      ]
+    },
+    {
+      "frame": 170,
+      "minimum_area_ratio": 0.22203163008270232,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.7505,
+        125.449905,
+        1466.1443,
+        1664.0
+      ]
+    },
+    {
+      "frame": 171,
+      "minimum_area_ratio": 0.22815911063187824,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.7234,
+        125.39075,
+        1434.9725,
+        1664.0
+      ]
+    },
+    {
+      "frame": 172,
+      "minimum_area_ratio": 0.1931108409577546,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.6962,
+        125.33153,
+        1401.7192,
+        1664.0
+      ]
+    },
+    {
+      "frame": 173,
+      "minimum_area_ratio": 0.1686195017863026,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.6691,
+        125.27228,
+        1366.5612,
+        1664.0
+      ]
+    },
+    {
+      "frame": 174,
+      "minimum_area_ratio": 0.15643131679314917,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.64185,
+        107.91295,
+        1329.6812,
+        1664.0
+      ]
+    },
+    {
+      "frame": 175,
+      "minimum_area_ratio": 0.14420092622754602,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.61475,
+        92.088196,
+        1292.7444,
+        1664.0
+      ]
+    },
+    {
+      "frame": 176,
+      "minimum_area_ratio": 0.13193537366021868,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5876,
+        77.87688,
+        1255.7043,
+        1664.0
+      ]
+    },
+    {
+      "frame": 177,
+      "minimum_area_ratio": 0.11971616187330984,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5604,
+        64.06563,
+        1217.5303,
+        1664.0
+      ]
+    },
+    {
+      "frame": 178,
+      "minimum_area_ratio": 0.11970596030730082,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5334,
+        64.00079,
+        1217.5518,
+        1664.0
+      ]
+    },
+    {
+      "frame": 179,
+      "minimum_area_ratio": 0.11973835015354406,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.5061,
+        63.938736,
+        1217.5768,
+        1664.0
+      ]
+    },
+    {
+      "frame": 180,
+      "minimum_area_ratio": 0.11972594833592863,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.47906,
+        63.872864,
+        1217.5958,
+        1664.0
+      ]
+    },
+    {
+      "frame": 181,
+      "minimum_area_ratio": 0.11978033811876085,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.44775,
+        63.8013,
+        1217.6252,
+        1664.0
+      ]
+    },
+    {
+      "frame": 182,
+      "minimum_area_ratio": 0.11974547649523792,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.4167,
+        63.72789,
+        1217.6516,
+        1664.0
+      ]
+    },
+    {
+      "frame": 183,
+      "minimum_area_ratio": 0.11981371499495383,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.38544,
+        63.655807,
+        1217.6794,
+        1664.0
+      ]
+    },
+    {
+      "frame": 184,
+      "minimum_area_ratio": 0.11984353312301575,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.35425,
+        63.581924,
+        1217.7041,
+        1664.0
+      ]
+    },
+    {
+      "frame": 185,
+      "minimum_area_ratio": 0.11983245520129734,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.3231,
+        63.50963,
+        1217.7318,
+        1664.0
+      ]
+    },
+    {
+      "frame": 186,
+      "minimum_area_ratio": 0.11985876639634264,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.2919,
+        63.436234,
+        1217.7583,
+        1664.0
+      ]
+    },
+    {
+      "frame": 187,
+      "minimum_area_ratio": 0.1345961401702191,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.2607,
+        80.230545,
+        1263.5336,
+        1664.0
+      ]
+    },
+    {
+      "frame": 188,
+      "minimum_area_ratio": 0.1494130859006489,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.22955,
+        97.18773,
+        1307.6296,
+        1664.0
+      ]
+    },
+    {
+      "frame": 189,
+      "minimum_area_ratio": 0.16414903364256264,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.19836,
+        117.73312,
+        1352.5587,
+        1664.0
+      ]
+    },
+    {
+      "frame": 190,
+      "minimum_area_ratio": 0.178923454255084,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.16724,
+        124.17801,
+        1395.5265,
+        1664.0
+      ]
+    },
+    {
+      "frame": 191,
+      "minimum_area_ratio": 0.26734137165554955,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.1374,
+        124.11305,
+        1435.8102,
+        1664.0
+      ]
+    },
+    {
+      "frame": 192,
+      "minimum_area_ratio": 0.3559396486425083,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.1075,
+        124.04794,
+        1473.1047,
+        1664.0
+      ]
+    },
+    {
+      "frame": 193,
+      "minimum_area_ratio": 0.43836478737649315,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.07776,
+        123.98297,
+        1507.1256,
+        1664.0
+      ]
+    },
+    {
+      "frame": 194,
+      "minimum_area_ratio": 0.44863188414468336,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.0479,
+        123.91792,
+        1537.6168,
+        1664.0
+      ]
+    },
+    {
+      "frame": 195,
+      "minimum_area_ratio": 0.45889903702688173,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.0181,
+        123.85297,
+        1564.3414,
+        1664.0
+      ]
+    },
+    {
+      "frame": 196,
+      "minimum_area_ratio": 0.46917249436127134,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9882,
+        123.7879,
+        1587.099,
+        1664.0
+      ]
+    },
+    {
+      "frame": 197,
+      "minimum_area_ratio": 0.47944672765988894,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9585,
+        123.722946,
+        1605.714,
+        1664.0
+      ]
+    },
+    {
+      "frame": 198,
+      "minimum_area_ratio": 0.48972533520416145,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.9287,
+        123.65799,
+        1620.0436,
+        1664.0
+      ]
+    },
+    {
+      "frame": 199,
+      "minimum_area_ratio": 0.5000057946293135,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.8988,
+        123.59288,
+        1629.9794,
+        1664.0
+      ]
+    },
+    {
+      "frame": 200,
+      "minimum_area_ratio": 0.5102926500387482,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.8689,
+        123.52782,
+        1635.4447,
+        1664.0
+      ]
+    },
+    {
+      "frame": 201,
+      "minimum_area_ratio": 0.5205618659959702,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.84576,
+        123.477036,
+        1636.3848,
+        1664.0
+      ]
+    },
+    {
+      "frame": 202,
+      "minimum_area_ratio": 0.5308353220686196,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.82245,
+        123.42633,
+        1632.8042,
+        1664.0
+      ]
+    },
+    {
+      "frame": 203,
+      "minimum_area_ratio": 0.5411105534981265,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.7991,
+        123.37546,
+        1624.7299,
+        1664.0
+      ]
+    },
+    {
+      "frame": 204,
+      "minimum_area_ratio": 0.5513871216760723,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.7758,
+        123.32468,
+        1612.2235,
+        1664.0
+      ]
+    },
+    {
+      "frame": 205,
+      "minimum_area_ratio": 0.5616663050802646,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.7525,
+        123.273865,
+        1595.3799,
+        1664.0
+      ]
+    },
+    {
+      "frame": 206,
+      "minimum_area_ratio": 0.5719486388344267,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.72925,
+        123.22308,
+        1578.3705,
+        1664.0
+      ]
+    },
+    {
+      "frame": 207,
+      "minimum_area_ratio": 0.5822339647057303,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.70593,
+        123.1723,
+        1557.7667,
+        1664.0
+      ]
+    },
+    {
+      "frame": 208,
+      "minimum_area_ratio": 0.5925202687447928,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.6826,
+        123.121445,
+        1533.2421,
+        1664.0
+      ]
+    },
+    {
+      "frame": 209,
+      "minimum_area_ratio": 0.6028111937125719,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.65936,
+        123.07063,
+        1504.9769,
+        1664.0
+      ]
+    },
+    {
+      "frame": 210,
+      "minimum_area_ratio": 0.6131006554122933,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.636,
+        123.01985,
+        1473.1902,
+        1664.0
+      ]
+    },
+    {
+      "frame": 211,
+      "minimum_area_ratio": 0.6233667894551917,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.6233,
+        122.992035,
+        1442.1417,
+        1664.0
+      ]
+    },
+    {
+      "frame": 212,
+      "minimum_area_ratio": 0.633628836015483,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.6105,
+        122.96422,
+        1408.2627,
+        1664.0
+      ]
+    },
+    {
+      "frame": 213,
+      "minimum_area_ratio": 0.6438908305589485,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.5977,
+        122.93649,
+        1371.5944,
+        1664.0
+      ]
+    },
+    {
+      "frame": 214,
+      "minimum_area_ratio": 0.6541536719706943,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.58496,
+        122.9086,
+        1332.428,
+        1664.0
+      ]
+    },
+    {
+      "frame": 215,
+      "minimum_area_ratio": 0.6548807955955447,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.57227,
+        122.88078,
+        1291.3745,
+        1664.0
+      ]
+    },
+    {
+      "frame": 216,
+      "minimum_area_ratio": 0.6549371004138724,
+      "issues": [],
+      "visible_vertex_bounds": [
+        517.55945,
+        122.85297,
+        1251.8052,
+        1664.0
+      ]
+    },
+    {
+      "frame": 217,
+      "minimum_area_ratio": 0.654974718460391,
+      "issues": [],
+      "visible_vertex_bounds": [
+        484.93402,
+        122.82524,
+        1284.9302,
+        1664.0
+      ]
+    },
+    {
+      "frame": 218,
+      "minimum_area_ratio": 0.6550190238317612,
+      "issues": [],
+      "visible_vertex_bounds": [
+        451.5523,
+        122.797424,
+        1318.9159,
+        1664.0
+      ]
+    },
+    {
+      "frame": 219,
+      "minimum_area_ratio": 0.6550514401198051,
+      "issues": [],
+      "visible_vertex_bounds": [
+        418.79382,
+        122.76961,
+        1352.3926,
+        1664.0
+      ]
+    },
+    {
+      "frame": 220,
+      "minimum_area_ratio": 0.5644353606257475,
+      "issues": [],
+      "visible_vertex_bounds": [
+        387.77274,
+        122.74173,
+        1384.2327,
+        1664.0
+      ]
+    },
+    {
+      "frame": 221,
+      "minimum_area_ratio": 0.42332643592225033,
+      "issues": [],
+      "visible_vertex_bounds": [
+        358.67734,
+        122.74173,
+        1414.2522,
+        1664.0
+      ]
+    },
+    {
+      "frame": 222,
+      "minimum_area_ratio": 0.28221723014415634,
+      "issues": [],
+      "visible_vertex_bounds": [
+        331.63965,
+        122.74173,
+        1442.3053,
+        1664.0
+      ]
+    },
+    {
+      "frame": 223,
+      "minimum_area_ratio": 0.1854577766654401,
+      "issues": [],
+      "visible_vertex_bounds": [
+        303.77832,
+        122.74173,
+        1468.2465,
+        1664.0
+      ]
+    },
+    {
+      "frame": 224,
+      "minimum_area_ratio": 0.6550973767475078,
+      "issues": [],
+      "visible_vertex_bounds": [
+        277.886,
+        122.74173,
+        1494.9897,
+        1664.0
+      ]
+    },
+    {
+      "frame": 225,
+      "minimum_area_ratio": 0.6550989118889334,
+      "issues": [],
+      "visible_vertex_bounds": [
+        254.48279,
+        122.74173,
+        1519.8328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 226,
+      "minimum_area_ratio": 0.6551004448382534,
+      "issues": [],
+      "visible_vertex_bounds": [
+        233.68996,
+        122.74173,
+        1542.1512,
+        1664.0
+      ]
+    },
+    {
+      "frame": 227,
+      "minimum_area_ratio": 0.33596350125001023,
+      "issues": [],
+      "visible_vertex_bounds": [
+        215.61746,
+        122.74173,
+        1561.834,
+        1664.0
+      ]
+    },
+    {
+      "frame": 228,
+      "minimum_area_ratio": 0.6550787446516508,
+      "issues": [],
+      "visible_vertex_bounds": [
+        199.77968,
+        122.74173,
+        1578.7664,
+        1664.0
+      ]
+    },
+    {
+      "frame": 229,
+      "minimum_area_ratio": 0.33596350125001023,
+      "issues": [],
+      "visible_vertex_bounds": [
+        183.36989,
+        122.74173,
+        1592.8699,
+        1664.0
+      ]
+    },
+    {
+      "frame": 230,
+      "minimum_area_ratio": 0.6550976467547007,
+      "issues": [],
+      "visible_vertex_bounds": [
+        169.94804,
+        122.74173,
+        1607.5732,
+        1664.0
+      ]
+    },
+    {
+      "frame": 231,
+      "minimum_area_ratio": 0.6550574890389834,
+      "issues": [],
+      "visible_vertex_bounds": [
+        159.60948,
+        122.76961,
+        1619.5364,
+        1664.0
+      ]
+    },
+    {
+      "frame": 232,
+      "minimum_area_ratio": 0.6550038697906647,
+      "issues": [],
+      "visible_vertex_bounds": [
+        152.38457,
+        122.797424,
+        1628.4463,
+        1664.0
+      ]
+    },
+    {
+      "frame": 233,
+      "minimum_area_ratio": 0.6549675979437182,
+      "issues": [],
+      "visible_vertex_bounds": [
+        148.31058,
+        122.82524,
+        1634.2598,
+        1664.0
+      ]
+    },
+    {
+      "frame": 234,
+      "minimum_area_ratio": 0.6534622300704382,
+      "issues": [],
+      "visible_vertex_bounds": [
+        147.4085,
+        122.85297,
+        1636.946,
+        1664.0
+      ]
+    },
+    {
+      "frame": 235,
+      "minimum_area_ratio": 0.6524089606789817,
+      "issues": [],
+      "visible_vertex_bounds": [
+        149.6843,
+        122.88078,
+        1636.4886,
+        1664.0
+      ]
+    },
+    {
+      "frame": 236,
+      "minimum_area_ratio": 0.6498378376009961,
+      "issues": [],
+      "visible_vertex_bounds": [
+        155.12463,
+        122.9086,
+        1632.8925,
+        1664.0
+      ]
+    },
+    {
+      "frame": 237,
+      "minimum_area_ratio": 0.6472703459192768,
+      "issues": [],
+      "visible_vertex_bounds": [
+        163.70076,
+        122.93649,
+        1626.176,
+        1664.0
+      ]
+    },
+    {
+      "frame": 238,
+      "minimum_area_ratio": 0.6447171916317668,
+      "issues": [],
+      "visible_vertex_bounds": [
+        175.36765,
+        122.96422,
+        1616.3749,
+        1664.0
+      ]
+    },
+    {
+      "frame": 239,
+      "minimum_area_ratio": 0.6421389266687887,
+      "issues": [],
+      "visible_vertex_bounds": [
+        190.06299,
+        122.992035,
+        1603.5411,
+        1664.0
+      ]
+    },
+    {
+      "frame": 240,
+      "minimum_area_ratio": 0.6395647851210815,
+      "issues": [],
+      "visible_vertex_bounds": [
+        207.70845,
+        123.01985,
+        1587.7435,
+        1664.0
+      ]
+    },
+    {
+      "frame": 241,
+      "minimum_area_ratio": 0.585441924034123,
+      "issues": [],
+      "visible_vertex_bounds": [
+        228.23035,
+        123.07063,
+        1569.0457,
+        1664.0
+      ]
+    },
+    {
+      "frame": 242,
+      "minimum_area_ratio": 0.5251446652075612,
+      "issues": [],
+      "visible_vertex_bounds": [
+        251.49994,
+        123.121445,
+        1547.5664,
+        1664.0
+      ]
+    },
+    {
+      "frame": 243,
+      "minimum_area_ratio": 0.4754532482100196,
+      "issues": [],
+      "visible_vertex_bounds": [
+        277.39392,
+        123.1723,
+        1523.4197,
+        1664.0
+      ]
+    },
+    {
+      "frame": 244,
+      "minimum_area_ratio": 0.4156836466965374,
+      "issues": [],
+      "visible_vertex_bounds": [
+        305.7738,
+        123.22308,
+        1496.7354,
+        1664.0
+      ]
+    },
+    {
+      "frame": 245,
+      "minimum_area_ratio": 0.3418017373460733,
+      "issues": [],
+      "visible_vertex_bounds": [
+        336.49075,
+        123.273865,
+        1467.6519,
+        1664.0
+      ]
+    },
+    {
+      "frame": 246,
+      "minimum_area_ratio": 0.26789459417901235,
+      "issues": [],
+      "visible_vertex_bounds": [
+        369.38275,
+        123.32468,
+        1436.3267,
+        1664.0
+      ]
+    },
+    {
+      "frame": 247,
+      "minimum_area_ratio": 0.19403700752061456,
+      "issues": [],
+      "visible_vertex_bounds": [
+        404.2717,
+        123.37546,
+        1402.9225,
+        1664.0
+      ]
+    },
+    {
+      "frame": 248,
+      "minimum_area_ratio": 0.16937374458047863,
+      "issues": [],
+      "visible_vertex_bounds": [
+        440.98016,
+        110.16,
+        1367.6143,
+        1664.0
+      ]
+    },
+    {
+      "frame": 249,
+      "minimum_area_ratio": 0.15703837675742033,
+      "issues": [],
+      "visible_vertex_bounds": [
+        478.92822,
+        93.27136,
+        1330.5967,
+        1664.0
+      ]
+    },
+    {
+      "frame": 250,
+      "minimum_area_ratio": 0.14475606970812516,
+      "issues": [],
+      "visible_vertex_bounds": [
+        515.6745,
+        77.026215,
+        1293.526,
+        1664.0
+      ]
+    },
+    {
+      "frame": 251,
+      "minimum_area_ratio": 0.13239573636651947,
+      "issues": [],
+      "visible_vertex_bounds": [
+        553.6504,
+        61.88864,
+        1256.3599,
+        1664.0
+      ]
+    },
+    {
+      "frame": 252,
+      "minimum_area_ratio": 0.12007195136138248,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.65137,
+        49.766632,
+        1218.07,
+        1664.0
+      ]
+    },
+    {
+      "frame": 253,
+      "minimum_area_ratio": 0.12002615898312446,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.6761,
+        49.8369,
+        1218.0447,
+        1664.0
+      ]
+    },
+    {
+      "frame": 254,
+      "minimum_area_ratio": 0.1200191030678374,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.699,
+        49.908234,
+        1218.0161,
+        1664.0
+      ]
+    },
+    {
+      "frame": 255,
+      "minimum_area_ratio": 0.12004467095082184,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.72217,
+        49.97946,
+        1217.99,
+        1664.0
+      ]
+    },
+    {
+      "frame": 256,
+      "minimum_area_ratio": 0.12002171831233684,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.74945,
+        50.04869,
+        1217.9639,
+        1664.0
+      ]
+    },
+    {
+      "frame": 257,
+      "minimum_area_ratio": 0.11998982941929807,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.77203,
+        50.120285,
+        1217.94,
+        1664.0
+      ]
+    },
+    {
+      "frame": 258,
+      "minimum_area_ratio": 0.11997985453918611,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.7947,
+        50.191605,
+        1217.9158,
+        1664.0
+      ]
+    },
+    {
+      "frame": 259,
+      "minimum_area_ratio": 0.1199486174045762,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.818,
+        50.262802,
+        1217.891,
+        1664.0
+      ]
+    },
+    {
+      "frame": 260,
+      "minimum_area_ratio": 0.11996063976974375,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.8431,
+        50.3331,
+        1217.8666,
+        1664.0
+      ]
+    },
+    {
+      "frame": 261,
+      "minimum_area_ratio": 0.11993006520650362,
+      "issues": [],
+      "visible_vertex_bounds": [
+        592.8684,
+        50.406967,
+        1217.8374,
+        1664.0
+      ]
+    },
+    {
+      "frame": 262,
+      "minimum_area_ratio": 0.13218259857909162,
+      "issues": [],
+      "visible_vertex_bounds": [
+        553.9497,
+        62.663834,
+        1256.0442,
+        1664.0
+      ]
+    },
+    {
+      "frame": 263,
+      "minimum_area_ratio": 0.1444474817418388,
+      "issues": [],
+      "visible_vertex_bounds": [
+        516.0686,
+        77.92851,
+        1293.1177,
+        1664.0
+      ]
+    },
+    {
+      "frame": 264,
+      "minimum_area_ratio": 0.15667701055424785,
+      "issues": [],
+      "visible_vertex_bounds": [
+        479.42004,
+        94.28003,
+        1330.0824,
+        1664.0
+      ]
+    },
+    {
+      "frame": 265,
+      "minimum_area_ratio": 0.16895168803123364,
+      "issues": [],
+      "visible_vertex_bounds": [
+        441.58365,
+        111.26851,
+        1366.9897,
+        1664.0
+      ]
+    },
+    {
+      "frame": 266,
+      "minimum_area_ratio": 0.19342512257396108,
+      "issues": [],
+      "visible_vertex_bounds": [
+        404.99536,
+        124.58591,
+        1402.1782,
+        1664.0
+      ]
+    },
+    {
+      "frame": 267,
+      "minimum_area_ratio": 0.2670167519975233,
+      "issues": [],
+      "visible_vertex_bounds": [
+        370.23148,
+        124.653946,
+        1435.4542,
+        1664.0
+      ]
+    },
+    {
+      "frame": 268,
+      "minimum_area_ratio": 0.3406187180621512,
+      "issues": [],
+      "visible_vertex_bounds": [
+        337.4733,
+        124.72197,
+        1466.6486,
+        1664.0
+      ]
+    },
+    {
+      "frame": 269,
+      "minimum_area_ratio": 0.4141232576709038,
+      "issues": [],
+      "visible_vertex_bounds": [
+        306.89423,
+        124.78993,
+        1495.5948,
+        1664.0
+      ]
+    },
+    {
+      "frame": 270,
+      "minimum_area_ratio": 0.47350540247938294,
+      "issues": [],
+      "visible_vertex_bounds": [
+        278.65768,
+        124.85797,
+        1522.138,
+        1664.0
+      ]
+    },
+    {
+      "frame": 271,
+      "minimum_area_ratio": 0.5228059264093363,
+      "issues": [],
+      "visible_vertex_bounds": [
+        252.9031,
+        124.91713,
+        1546.148,
+        1664.0
+      ]
+    },
+    {
+      "frame": 272,
+      "minimum_area_ratio": 0.5827612969447965,
+      "issues": [],
+      "visible_vertex_bounds": [
+        229.77298,
+        124.97635,
+        1567.4905,
+        1664.0
+      ]
+    },
+    {
+      "frame": 273,
+      "minimum_area_ratio": 0.6364708379925547,
+      "issues": [],
+      "visible_vertex_bounds": [
+        209.39055,
+        125.03551,
+        1586.0529,
+        1664.0
+      ]
+    },
+    {
+      "frame": 274,
+      "minimum_area_ratio": 0.6388949868442729,
+      "issues": [],
+      "visible_vertex_bounds": [
+        191.86198,
+        125.09473,
+        1601.738,
+        1664.0
+      ]
+    },
+    {
+      "frame": 275,
+      "minimum_area_ratio": 0.6412787419936277,
+      "issues": [],
+      "visible_vertex_bounds": [
+        177.28014,
+        125.153885,
+        1614.4631,
+        1664.0
+      ]
+    },
+    {
+      "frame": 276,
+      "minimum_area_ratio": 0.6437079451802353,
+      "issues": [],
+      "visible_vertex_bounds": [
+        165.72165,
+        125.21306,
+        1624.1611,
+        1664.0
+      ]
+    },
+    {
+      "frame": 277,
+      "minimum_area_ratio": 0.6461178645606425,
+      "issues": [],
+      "visible_vertex_bounds": [
+        157.247,
+        125.27228,
+        1630.7815,
+        1664.0
+      ]
+    },
+    {
+      "frame": 278,
+      "minimum_area_ratio": 0.6485475856930345,
+      "issues": [],
+      "visible_vertex_bounds": [
+        151.90106,
+        125.33153,
+        1634.2892,
+        1664.0
+      ]
+    },
+    {
+      "frame": 279,
+      "minimum_area_ratio": 0.6494166582096514,
+      "issues": [],
+      "visible_vertex_bounds": [
+        149.71114,
+        125.39075,
+        1634.6666,
+        1664.0
+      ]
+    },
+    {
+      "frame": 280,
+      "minimum_area_ratio": 0.6508028281564103,
+      "issues": [],
+      "visible_vertex_bounds": [
+        150.68912,
+        125.449905,
+        1631.9109,
+        1664.0
+      ]
+    },
+    {
+      "frame": 281,
+      "minimum_area_ratio": 0.6507435898083295,
+      "issues": [],
+      "visible_vertex_bounds": [
+        154.8115,
+        125.49011,
+        1626.0554,
+        1664.0
+      ]
+    },
+    {
+      "frame": 282,
+      "minimum_area_ratio": 0.3337056781114915,
+      "issues": [],
+      "visible_vertex_bounds": [
+        162.07404,
+        125.53027,
+        1617.1141,
+        1664.0
+      ]
+    },
+    {
+      "frame": 283,
+      "minimum_area_ratio": 0.6505950280756259,
+      "issues": [],
+      "visible_vertex_bounds": [
+        172.4366,
+        125.57048,
+        1605.1362,
+        1664.0
+      ]
+    },
+    {
+      "frame": 284,
+      "minimum_area_ratio": 0.3336382869540333,
+      "issues": [],
+      "visible_vertex_bounds": [
+        185.84737,
+        125.61063,
+        1590.4448,
+        1664.0
+      ]
+    },
+    {
+      "frame": 285,
+      "minimum_area_ratio": 0.6504984289149884,
+      "issues": [],
+      "visible_vertex_bounds": [
+        202.2331,
+        125.65077,
+        1576.3608,
+        1664.0
+      ]
+    },
+    {
+      "frame": 286,
+      "minimum_area_ratio": 0.6504212496977752,
+      "issues": [],
+      "visible_vertex_bounds": [
+        218.04984,
+        125.69107,
+        1559.4535,
+        1664.0
+      ]
+    },
+    {
+      "frame": 287,
+      "minimum_area_ratio": 0.6503541934094181,
+      "issues": [],
+      "visible_vertex_bounds": [
+        236.08957,
+        125.73123,
+        1539.8112,
+        1664.0
+      ]
+    },
+    {
+      "frame": 288,
+      "minimum_area_ratio": 0.6502961341558091,
+      "issues": [],
+      "visible_vertex_bounds": [
+        256.8372,
+        125.77144,
+        1517.5417,
+        1664.0
+      ]
+    },
+    {
+      "frame": 289,
+      "minimum_area_ratio": 0.6502308057228052,
+      "issues": [],
+      "visible_vertex_bounds": [
+        280.18475,
+        125.811584,
+        1492.7615,
+        1664.0
+      ]
+    },
+    {
+      "frame": 290,
+      "minimum_area_ratio": 0.6501755930957311,
+      "issues": [],
+      "visible_vertex_bounds": [
+        306.00894,
+        125.8517,
+        1466.0898,
+        1664.0
+      ]
+    },
+    {
+      "frame": 291,
+      "minimum_area_ratio": 0.6501405001325542,
+      "issues": [],
+      "visible_vertex_bounds": [
+        333.77618,
+        125.86598,
+        1440.2354,
+        1664.0
+      ]
+    },
+    {
+      "frame": 292,
+      "minimum_area_ratio": 0.6501054211650438,
+      "issues": [],
+      "visible_vertex_bounds": [
+        360.71997,
+        125.88022,
+        1412.2798,
+        1664.0
+      ]
+    },
+    {
+      "frame": 293,
+      "minimum_area_ratio": 0.6500994093428669,
+      "issues": [],
+      "visible_vertex_bounds": [
+        389.71576,
+        125.89441,
+        1382.3679,
+        1664.0
+      ]
+    },
+    {
+      "frame": 294,
+      "minimum_area_ratio": 0.650086505614368,
+      "issues": [],
+      "visible_vertex_bounds": [
+        420.60815,
+        125.908585,
+        1350.6533,
+        1664.0
+      ]
+    },
+    {
+      "frame": 295,
+      "minimum_area_ratio": 0.6500535998566821,
+      "issues": [],
+      "visible_vertex_bounds": [
+        453.23492,
+        125.92284,
+        1317.3146,
+        1664.0
+      ]
+    },
+    {
+      "frame": 296,
+      "minimum_area_ratio": 0.6500397291189022,
+      "issues": [],
+      "visible_vertex_bounds": [
+        486.4841,
+        125.93701,
+        1283.4581,
+        1664.0
+      ]
+    },
+    {
+      "frame": 297,
+      "minimum_area_ratio": 0.6500188356235018,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.98047,
+        125.95126,
+        1250.4692,
+        1664.0
+      ]
+    },
+    {
+      "frame": 298,
+      "minimum_area_ratio": 0.6500094048488687,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.987,
+        125.96544,
+        1250.4629,
+        1664.0
+      ]
+    },
+    {
+      "frame": 299,
+      "minimum_area_ratio": 0.6499809827276325,
+      "issues": [],
+      "visible_vertex_bounds": [
+        518.9935,
+        125.97969,
+        1250.457,
+        1664.0
+      ]
+    },
+    {
+      "frame": 300,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 301,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 302,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        528.8069,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 303,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        538.7334,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 304,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        548.7695,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 305,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        558.9058,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 306,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        569.1309,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 307,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        579.4347,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 308,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.4849,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 309,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.4084,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 310,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        588.3939,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 311,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 312,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 313,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 314,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 315,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 316,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 317,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 318,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 319,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 320,
+      "minimum_area_ratio": 0.646857970375615,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 321,
+      "minimum_area_ratio": 0.629632099330673,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 322,
+      "minimum_area_ratio": 0.6125396662956859,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 323,
+      "minimum_area_ratio": 0.5955806285373729,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 324,
+      "minimum_area_ratio": 0.5787622797754508,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.7939,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 325,
+      "minimum_area_ratio": 0.5620757375133295,
+      "issues": [],
+      "visible_vertex_bounds": [
+        588.679,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 326,
+      "minimum_area_ratio": 0.5455279916388331,
+      "issues": [],
+      "visible_vertex_bounds": [
+        587.6334,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 327,
+      "minimum_area_ratio": 0.5291146705727496,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.6577,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 328,
+      "minimum_area_ratio": 0.5128376105316301,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.7523,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 329,
+      "minimum_area_ratio": 0.49669604123505645,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.9177,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 330,
+      "minimum_area_ratio": 0.4806879615562774,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.15424,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 331,
+      "minimum_area_ratio": 0.4648180572592769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.46216,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 332,
+      "minimum_area_ratio": 0.44908331650181393,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.8417,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 333,
+      "minimum_area_ratio": 0.4334857656898941,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.29285,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 334,
+      "minimum_area_ratio": 0.4180235516369491,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.81573,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 335,
+      "minimum_area_ratio": 0.40269684322448873,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.4102,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 336,
+      "minimum_area_ratio": 0.3875067069645766,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.0763,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 337,
+      "minimum_area_ratio": 0.37245130520577624,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.8136,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 338,
+      "minimum_area_ratio": 0.3575304486657514,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.6219,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 339,
+      "minimum_area_ratio": 0.3427492641055956,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.50085,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 340,
+      "minimum_area_ratio": 0.328100942479838,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.44995,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 341,
+      "minimum_area_ratio": 0.31358943994114835,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.46875,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 342,
+      "minimum_area_ratio": 0.2992138876118041,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.5566,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 343,
+      "minimum_area_ratio": 0.2849743571965308,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.71277,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 344,
+      "minimum_area_ratio": 0.27086714269637713,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.93665,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 345,
+      "minimum_area_ratio": 0.2568996144132815,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.22736,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 346,
+      "minimum_area_ratio": 0.24306517434354064,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.58405,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 347,
+      "minimum_area_ratio": 0.22936890226130194,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.00574,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 348,
+      "minimum_area_ratio": 0.21580933476963185,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.49146,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 349,
+      "minimum_area_ratio": 0.2023848907142223,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.04004,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 350,
+      "minimum_area_ratio": 0.18909492082246637,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.65045,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 351,
+      "minimum_area_ratio": 0.17594000949204028,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.3215,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 352,
+      "minimum_area_ratio": 0.16292120514515265,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.0518,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 353,
+      "minimum_area_ratio": 0.15004205263413542,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.8402,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 354,
+      "minimum_area_ratio": 0.13729175268927382,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.6852,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 355,
+      "minimum_area_ratio": 0.1246828112913034,
+      "issues": [],
+      "visible_vertex_bounds": [
+        587.07623,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 356,
+      "minimum_area_ratio": 0.11220662009299312,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.74146,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 357,
+      "minimum_area_ratio": 0.09987070233992451,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.4735,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 358,
+      "minimum_area_ratio": 0.08766770731914782,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.2721,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 359,
+      "minimum_area_ratio": 0.07560031415845435,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.1367,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 360,
+      "minimum_area_ratio": 0.06366850161990249,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0669,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 361,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 362,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 363,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 364,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 365,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 366,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 367,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 368,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 369,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 370,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 371,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 372,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 373,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 374,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 375,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 376,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 377,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 378,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 379,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 380,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 381,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 382,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 383,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 384,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 385,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 386,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 387,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 388,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 389,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 390,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 391,
+      "minimum_area_ratio": 0.05187265921807606,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0621,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 392,
+      "minimum_area_ratio": 0.06366850161990249,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.0669,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 393,
+      "minimum_area_ratio": 0.07560031415845435,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.1367,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 394,
+      "minimum_area_ratio": 0.08766770731914782,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.2721,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 395,
+      "minimum_area_ratio": 0.09987070233992451,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.4735,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 396,
+      "minimum_area_ratio": 0.11220662009299312,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.74146,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 397,
+      "minimum_area_ratio": 0.1246828112913034,
+      "issues": [],
+      "visible_vertex_bounds": [
+        587.07623,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 398,
+      "minimum_area_ratio": 0.13729175268927382,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.6852,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 399,
+      "minimum_area_ratio": 0.15004205263413542,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.8402,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 400,
+      "minimum_area_ratio": 0.16292120514515265,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.0518,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 401,
+      "minimum_area_ratio": 0.17594000949204028,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.3215,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 402,
+      "minimum_area_ratio": 0.18909492082246637,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.65045,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 403,
+      "minimum_area_ratio": 0.2023848907142223,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.04004,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 404,
+      "minimum_area_ratio": 0.21580933476963185,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.49146,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 405,
+      "minimum_area_ratio": 0.22936890226130194,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.00574,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 406,
+      "minimum_area_ratio": 0.24306517434354064,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.58405,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 407,
+      "minimum_area_ratio": 0.2568996144132815,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.22736,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 408,
+      "minimum_area_ratio": 0.27086714269637713,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.93665,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 409,
+      "minimum_area_ratio": 0.2849743571965308,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.71277,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 410,
+      "minimum_area_ratio": 0.2992138876118041,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.5566,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 411,
+      "minimum_area_ratio": 0.31358943994114835,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.46875,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 412,
+      "minimum_area_ratio": 0.328100942479838,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.44995,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 413,
+      "minimum_area_ratio": 0.3427492641055956,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.50085,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 414,
+      "minimum_area_ratio": 0.3575304486657514,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.6219,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 415,
+      "minimum_area_ratio": 0.37245130520577624,
+      "issues": [],
+      "visible_vertex_bounds": [
+        580.8136,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 416,
+      "minimum_area_ratio": 0.3875067069645766,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.0763,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 417,
+      "minimum_area_ratio": 0.40269684322448873,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.4102,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 418,
+      "minimum_area_ratio": 0.4180235516369491,
+      "issues": [],
+      "visible_vertex_bounds": [
+        581.81573,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 419,
+      "minimum_area_ratio": 0.4334857656898941,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.29285,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 420,
+      "minimum_area_ratio": 0.44908331650181393,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.8417,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 421,
+      "minimum_area_ratio": 0.4648180572592769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        583.46216,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 422,
+      "minimum_area_ratio": 0.4806879615562774,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.15424,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 423,
+      "minimum_area_ratio": 0.49669604123505645,
+      "issues": [],
+      "visible_vertex_bounds": [
+        584.9177,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 424,
+      "minimum_area_ratio": 0.5128376105316301,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.7523,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 425,
+      "minimum_area_ratio": 0.5291146705727496,
+      "issues": [],
+      "visible_vertex_bounds": [
+        586.6577,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 426,
+      "minimum_area_ratio": 0.5455279916388331,
+      "issues": [],
+      "visible_vertex_bounds": [
+        587.6334,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 427,
+      "minimum_area_ratio": 0.5620757375133295,
+      "issues": [],
+      "visible_vertex_bounds": [
+        588.679,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 428,
+      "minimum_area_ratio": 0.5787622797754508,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.7939,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 429,
+      "minimum_area_ratio": 0.5955806285373729,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 430,
+      "minimum_area_ratio": 0.6125396662956859,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 431,
+      "minimum_area_ratio": 0.629632099330673,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 432,
+      "minimum_area_ratio": 0.646857970375615,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 433,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 434,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 435,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 436,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 437,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 438,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 439,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 440,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 441,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        589.937,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 442,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        588.3939,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 443,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        585.4084,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 444,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        582.4849,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 445,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        579.4347,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 446,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        569.1309,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 447,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        558.9058,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 448,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        548.7695,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 449,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        538.7334,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 450,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        528.8069,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 451,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 452,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    },
+    {
+      "frame": 453,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1240.4622,
+        1664.0
+      ]
+    },
+    {
+      "frame": 454,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1230.3762,
+        1664.0
+      ]
+    },
+    {
+      "frame": 455,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1220.204,
+        1664.0
+      ]
+    },
+    {
+      "frame": 456,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1209.953,
+        1664.0
+      ]
+    },
+    {
+      "frame": 457,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1199.6361,
+        1664.0
+      ]
+    },
+    {
+      "frame": 458,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 459,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 460,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 461,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 462,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 463,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 464,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 465,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 466,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 467,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 468,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 469,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 470,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 471,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 472,
+      "minimum_area_ratio": 0.6342882779985476,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 473,
+      "minimum_area_ratio": 0.6174212823013638,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 474,
+      "minimum_area_ratio": 0.6006864118015436,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 475,
+      "minimum_area_ratio": 0.5840839842667898,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 476,
+      "minimum_area_ratio": 0.5676225408391854,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 477,
+      "minimum_area_ratio": 0.5512926821738765,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 478,
+      "minimum_area_ratio": 0.5350993412555087,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 479,
+      "minimum_area_ratio": 0.519040455801693,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.7158,
+        1664.0
+      ]
+    },
+    {
+      "frame": 480,
+      "minimum_area_ratio": 0.503113005135616,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1197.8256,
+        1664.0
+      ]
+    },
+    {
+      "frame": 481,
+      "minimum_area_ratio": 0.48732341182349753,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1198.8737,
+        1664.0
+      ]
+    },
+    {
+      "frame": 482,
+      "minimum_area_ratio": 0.4716714542763771,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1199.8595,
+        1664.0
+      ]
+    },
+    {
+      "frame": 483,
+      "minimum_area_ratio": 0.4561479271576135,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1200.7822,
+        1664.0
+      ]
+    },
+    {
+      "frame": 484,
+      "minimum_area_ratio": 0.4407648808231595,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1201.6415,
+        1664.0
+      ]
+    },
+    {
+      "frame": 485,
+      "minimum_area_ratio": 0.42551182952164973,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1202.4365,
+        1664.0
+      ]
+    },
+    {
+      "frame": 486,
+      "minimum_area_ratio": 0.4103983681831898,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.167,
+        1664.0
+      ]
+    },
+    {
+      "frame": 487,
+      "minimum_area_ratio": 0.39541723066532364,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.8325,
+        1664.0
+      ]
+    },
+    {
+      "frame": 488,
+      "minimum_area_ratio": 0.3805702256778041,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.4327,
+        1664.0
+      ]
+    },
+    {
+      "frame": 489,
+      "minimum_area_ratio": 0.36586158121004997,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.9674,
+        1664.0
+      ]
+    },
+    {
+      "frame": 490,
+      "minimum_area_ratio": 0.3512850305714717,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.4364,
+        1664.0
+      ]
+    },
+    {
+      "frame": 491,
+      "minimum_area_ratio": 0.3368431676908043,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.8396,
+        1664.0
+      ]
+    },
+    {
+      "frame": 492,
+      "minimum_area_ratio": 0.32253589046514536,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.1771,
+        1664.0
+      ]
+    },
+    {
+      "frame": 493,
+      "minimum_area_ratio": 0.308367396231692,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.4487,
+        1664.0
+      ]
+    },
+    {
+      "frame": 494,
+      "minimum_area_ratio": 0.2943317805909194,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.6548,
+        1664.0
+      ]
+    },
+    {
+      "frame": 495,
+      "minimum_area_ratio": 0.2804297016532114,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.7953,
+        1664.0
+      ]
+    },
+    {
+      "frame": 496,
+      "minimum_area_ratio": 0.26666344108548806,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8707,
+        1664.0
+      ]
+    },
+    {
+      "frame": 497,
+      "minimum_area_ratio": 0.2530308218920873,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8812,
+        1664.0
+      ]
+    },
+    {
+      "frame": 498,
+      "minimum_area_ratio": 0.2395341357112253,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8273,
+        1664.0
+      ]
+    },
+    {
+      "frame": 499,
+      "minimum_area_ratio": 0.22616966277268521,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.7092,
+        1664.0
+      ]
+    },
+    {
+      "frame": 500,
+      "minimum_area_ratio": 0.212943982593742,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.5277,
+        1664.0
+      ]
+    },
+    {
+      "frame": 501,
+      "minimum_area_ratio": 0.19985273421701424,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.2833,
+        1664.0
+      ]
+    },
+    {
+      "frame": 502,
+      "minimum_area_ratio": 0.1868975666222224,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.9768,
+        1664.0
+      ]
+    },
+    {
+      "frame": 503,
+      "minimum_area_ratio": 0.17407421922823083,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.6086,
+        1664.0
+      ]
+    },
+    {
+      "frame": 504,
+      "minimum_area_ratio": 0.16138529761929507,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.1797,
+        1664.0
+      ]
+    },
+    {
+      "frame": 505,
+      "minimum_area_ratio": 0.1488334485390401,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6909,
+        1664.0
+      ]
+    },
+    {
+      "frame": 506,
+      "minimum_area_ratio": 0.1364145912621092,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.1432,
+        1664.0
+      ]
+    },
+    {
+      "frame": 507,
+      "minimum_area_ratio": 0.12413465036138331,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.6066,
+        1664.0
+      ]
+    },
+    {
+      "frame": 508,
+      "minimum_area_ratio": 0.11198495083148066,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.9447,
+        1664.0
+      ]
+    },
+    {
+      "frame": 509,
+      "minimum_area_ratio": 0.0999719869683723,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.216,
+        1664.0
+      ]
+    },
+    {
+      "frame": 510,
+      "minimum_area_ratio": 0.08809476992783444,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.4208,
+        1664.0
+      ]
+    },
+    {
+      "frame": 511,
+      "minimum_area_ratio": 0.07635178526920688,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.5596,
+        1664.0
+      ]
+    },
+    {
+      "frame": 512,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 513,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 514,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 515,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 516,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 517,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 518,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 519,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 520,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 521,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 522,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 523,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 524,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 525,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 526,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 527,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 528,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 529,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 530,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 531,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 532,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 533,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 534,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 535,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 536,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 537,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 538,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 539,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 540,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 541,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 542,
+      "minimum_area_ratio": 0.06473994993132769,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6328,
+        1664.0
+      ]
+    },
+    {
+      "frame": 543,
+      "minimum_area_ratio": 0.07635178526920688,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.5596,
+        1664.0
+      ]
+    },
+    {
+      "frame": 544,
+      "minimum_area_ratio": 0.08809476992783444,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.4208,
+        1664.0
+      ]
+    },
+    {
+      "frame": 545,
+      "minimum_area_ratio": 0.0999719869683723,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.216,
+        1664.0
+      ]
+    },
+    {
+      "frame": 546,
+      "minimum_area_ratio": 0.11198495083148066,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.9447,
+        1664.0
+      ]
+    },
+    {
+      "frame": 547,
+      "minimum_area_ratio": 0.12413465036138331,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.6066,
+        1664.0
+      ]
+    },
+    {
+      "frame": 548,
+      "minimum_area_ratio": 0.1364145912621092,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.1432,
+        1664.0
+      ]
+    },
+    {
+      "frame": 549,
+      "minimum_area_ratio": 0.1488334485390401,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.6909,
+        1664.0
+      ]
+    },
+    {
+      "frame": 550,
+      "minimum_area_ratio": 0.16138529761929507,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.1797,
+        1664.0
+      ]
+    },
+    {
+      "frame": 551,
+      "minimum_area_ratio": 0.17407421922823083,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.6086,
+        1664.0
+      ]
+    },
+    {
+      "frame": 552,
+      "minimum_area_ratio": 0.1868975666222224,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.9768,
+        1664.0
+      ]
+    },
+    {
+      "frame": 553,
+      "minimum_area_ratio": 0.19985273421701424,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.2833,
+        1664.0
+      ]
+    },
+    {
+      "frame": 554,
+      "minimum_area_ratio": 0.212943982593742,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.5277,
+        1664.0
+      ]
+    },
+    {
+      "frame": 555,
+      "minimum_area_ratio": 0.22616966277268521,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.7092,
+        1664.0
+      ]
+    },
+    {
+      "frame": 556,
+      "minimum_area_ratio": 0.2395341357112253,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8273,
+        1664.0
+      ]
+    },
+    {
+      "frame": 557,
+      "minimum_area_ratio": 0.2530308218920873,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8812,
+        1664.0
+      ]
+    },
+    {
+      "frame": 558,
+      "minimum_area_ratio": 0.26666344108548806,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.8707,
+        1664.0
+      ]
+    },
+    {
+      "frame": 559,
+      "minimum_area_ratio": 0.2804297016532114,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.7953,
+        1664.0
+      ]
+    },
+    {
+      "frame": 560,
+      "minimum_area_ratio": 0.2943317805909194,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.6548,
+        1664.0
+      ]
+    },
+    {
+      "frame": 561,
+      "minimum_area_ratio": 0.308367396231692,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.4487,
+        1664.0
+      ]
+    },
+    {
+      "frame": 562,
+      "minimum_area_ratio": 0.32253589046514536,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1206.1771,
+        1664.0
+      ]
+    },
+    {
+      "frame": 563,
+      "minimum_area_ratio": 0.3368431676908043,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.8396,
+        1664.0
+      ]
+    },
+    {
+      "frame": 564,
+      "minimum_area_ratio": 0.3512850305714717,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1205.4364,
+        1664.0
+      ]
+    },
+    {
+      "frame": 565,
+      "minimum_area_ratio": 0.36586158121004997,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.9674,
+        1664.0
+      ]
+    },
+    {
+      "frame": 566,
+      "minimum_area_ratio": 0.3805702256778041,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1204.4327,
+        1664.0
+      ]
+    },
+    {
+      "frame": 567,
+      "minimum_area_ratio": 0.39541723066532364,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.8325,
+        1664.0
+      ]
+    },
+    {
+      "frame": 568,
+      "minimum_area_ratio": 0.4103983681831898,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1203.167,
+        1664.0
+      ]
+    },
+    {
+      "frame": 569,
+      "minimum_area_ratio": 0.42551182952164973,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1202.4365,
+        1664.0
+      ]
+    },
+    {
+      "frame": 570,
+      "minimum_area_ratio": 0.4407648808231595,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1201.6415,
+        1664.0
+      ]
+    },
+    {
+      "frame": 571,
+      "minimum_area_ratio": 0.4561479271576135,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1200.7822,
+        1664.0
+      ]
+    },
+    {
+      "frame": 572,
+      "minimum_area_ratio": 0.4716714542763771,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1199.8595,
+        1664.0
+      ]
+    },
+    {
+      "frame": 573,
+      "minimum_area_ratio": 0.48732341182349753,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1198.8737,
+        1664.0
+      ]
+    },
+    {
+      "frame": 574,
+      "minimum_area_ratio": 0.503113005135616,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1197.8256,
+        1664.0
+      ]
+    },
+    {
+      "frame": 575,
+      "minimum_area_ratio": 0.519040455801693,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.7158,
+        1664.0
+      ]
+    },
+    {
+      "frame": 576,
+      "minimum_area_ratio": 0.5350993412555087,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 577,
+      "minimum_area_ratio": 0.5512926821738765,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 578,
+      "minimum_area_ratio": 0.5676225408391854,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 579,
+      "minimum_area_ratio": 0.5840839842667898,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 580,
+      "minimum_area_ratio": 0.6006864118015436,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 581,
+      "minimum_area_ratio": 0.6174212823013638,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 582,
+      "minimum_area_ratio": 0.6342882779985476,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 583,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 584,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 585,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 586,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 587,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 588,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 589,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 590,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 591,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 592,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 593,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 594,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 595,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 596,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1196.0,
+        1664.0
+      ]
+    },
+    {
+      "frame": 597,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1199.6361,
+        1664.0
+      ]
+    },
+    {
+      "frame": 598,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1209.953,
+        1664.0
+      ]
+    },
+    {
+      "frame": 599,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1220.204,
+        1664.0
+      ]
+    },
+    {
+      "frame": 600,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1230.3762,
+        1664.0
+      ]
+    },
+    {
+      "frame": 601,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1240.4622,
+        1664.0
+      ]
+    },
+    {
+      "frame": 602,
+      "minimum_area_ratio": 0.6499755938821966,
+      "issues": [],
+      "visible_vertex_bounds": [
+        519.0,
+        125.993866,
+        1250.4508,
+        1664.0
+      ]
+    }
+  ]
+}

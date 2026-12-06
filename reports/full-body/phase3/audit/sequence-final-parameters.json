@@ -1,0 +1,3915 @@
+[
+  {
+    "name": "frame_000",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_001",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.25,
+      "ParamAngleX": -0.6666666666666666,
+      "ParamBreath": 0.004322727117869957,
+      "ParamMouthOpenY": 0.175,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_002",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.5,
+      "ParamAngleX": -1.3333333333333333,
+      "ParamBreath": 0.008645454235739914,
+      "ParamMouthOpenY": 0.35,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_003",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.75,
+      "ParamAngleX": -2.0,
+      "ParamBreath": 0.01296818135360987,
+      "ParamMouthOpenY": 0.5249999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_004",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.0,
+      "ParamAngleX": -2.6666666666666665,
+      "ParamBreath": 0.017290908471479828,
+      "ParamMouthOpenY": 0.7,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_005",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.25,
+      "ParamAngleX": -3.3333333333333335,
+      "ParamBreath": 0.021613635589349783,
+      "ParamMouthOpenY": 0.5599999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_006",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.5,
+      "ParamAngleX": -4.0,
+      "ParamBreath": 0.02593636270721974,
+      "ParamMouthOpenY": 0.42,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_007",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.75,
+      "ParamAngleX": -4.666666666666667,
+      "ParamBreath": 0.030259089825089694,
+      "ParamMouthOpenY": 0.28,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_008",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.0,
+      "ParamAngleX": -5.333333333333333,
+      "ParamBreath": 0.034581816942959656,
+      "ParamMouthOpenY": 0.14,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_009",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.25,
+      "ParamAngleX": -6.0,
+      "ParamBreath": 0.03890454406082961,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_010",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.5,
+      "ParamAngleX": -6.666666666666667,
+      "ParamBreath": 0.04322727117869957,
+      "ParamMouthOpenY": 0.225,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_011",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.75,
+      "ParamAngleX": -7.333333333333333,
+      "ParamBreath": 0.0554480137428867,
+      "ParamMouthOpenY": 0.45,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_012",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 3.0,
+      "ParamAngleX": -8.0,
+      "ParamBreath": 0.06766875630707384,
+      "ParamMouthOpenY": 0.675,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_013",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.75,
+      "ParamAngleX": -6.666666666666667,
+      "ParamBreath": 0.07988949887126096,
+      "ParamMouthOpenY": 0.9,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_014",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.5,
+      "ParamAngleX": -5.333333333333334,
+      "ParamBreath": 0.0921102414354481,
+      "ParamMouthOpenY": 0.75,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_015",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.25,
+      "ParamAngleX": -4.0,
+      "ParamBreath": 0.10433098399963522,
+      "ParamMouthOpenY": 0.6000000000000001,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_016",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 2.0,
+      "ParamAngleX": -2.666666666666667,
+      "ParamBreath": 0.11655172656382234,
+      "ParamMouthOpenY": 0.45,
+      "ParamEyeROpen": 0.6666666666666667,
+      "ParamEyeLOpen": 0.6666666666666667
+    }
+  },
+  {
+    "name": "frame_017",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.75,
+      "ParamAngleX": -1.333333333333333,
+      "ParamBreath": 0.1287724691280095,
+      "ParamMouthOpenY": 0.30000000000000004,
+      "ParamEyeROpen": 0.33333333333333337,
+      "ParamEyeLOpen": 0.33333333333333337
+    }
+  },
+  {
+    "name": "frame_018",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.5,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.14099321169219664,
+      "ParamMouthOpenY": 0.15000000000000002,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeLOpen": 0.0
+    }
+  },
+  {
+    "name": "frame_019",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.25,
+      "ParamAngleX": 1.333333333333334,
+      "ParamBreath": 0.15321395425638376,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.3333333333333333,
+      "ParamEyeLOpen": 0.3333333333333333
+    }
+  },
+  {
+    "name": "frame_020",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 1.0,
+      "ParamAngleX": 2.666666666666666,
+      "ParamBreath": 0.16543469682057088,
+      "ParamMouthOpenY": 0.09999999999999999,
+      "ParamEyeROpen": 0.6666666666666666,
+      "ParamEyeLOpen": 0.6666666666666666
+    }
+  },
+  {
+    "name": "frame_021",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.75,
+      "ParamAngleX": 4.0,
+      "ParamBreath": 0.18344037741976643,
+      "ParamMouthOpenY": 0.19999999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_022",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.5,
+      "ParamAngleX": 5.333333333333334,
+      "ParamBreath": 0.20144605801896198,
+      "ParamMouthOpenY": 0.3,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_023",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.25,
+      "ParamAngleX": 6.666666666666666,
+      "ParamBreath": 0.21945173861815748,
+      "ParamMouthOpenY": 0.39999999999999997,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_024",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 8.0,
+      "ParamBreath": 0.23745741921735303,
+      "ParamMouthOpenY": 0.5,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_025",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 7.333333333333333,
+      "ParamBreath": 0.2554630998165486,
+      "ParamMouthOpenY": 0.6,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_026",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 6.666666666666667,
+      "ParamBreath": 0.27346878041574413,
+      "ParamMouthOpenY": 0.5,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_027",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 6.0,
+      "ParamBreath": 0.2914744610149396,
+      "ParamMouthOpenY": 0.4,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_028",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 5.333333333333334,
+      "ParamBreath": 0.3094801416141352,
+      "ParamMouthOpenY": 0.3,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_029",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 4.666666666666666,
+      "ParamBreath": 0.3274858222133308,
+      "ParamMouthOpenY": 0.2,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_030",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 4.0,
+      "ParamBreath": 0.3454915028125263,
+      "ParamMouthOpenY": 0.09999999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_031",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 3.333333333333333,
+      "ParamBreath": 0.36616877569465633,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_032",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 2.666666666666667,
+      "ParamBreath": 0.38684604857678634,
+      "ParamMouthOpenY": 0.075,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_033",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 2.0,
+      "ParamBreath": 0.40752332145891634,
+      "ParamMouthOpenY": 0.15,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_034",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 1.333333333333333,
+      "ParamBreath": 0.4282005943410464,
+      "ParamMouthOpenY": 0.22499999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_035",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.666666666666667,
+      "ParamBreath": 0.44887786722317646,
+      "ParamMouthOpenY": 0.3,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_036",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4695551401053065,
+      "ParamMouthOpenY": 0.375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_037",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4902324129874366,
+      "ParamMouthOpenY": 0.44999999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_038",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5109096858695665,
+      "ParamMouthOpenY": 0.525,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_039",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5315869587516966,
+      "ParamMouthOpenY": 0.6,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_040",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5522642316338267,
+      "ParamMouthOpenY": 0.48,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_041",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5720378084704439,
+      "ParamMouthOpenY": 0.36,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_042",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5918113853070613,
+      "ParamMouthOpenY": 0.24,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_043",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6115849621436786,
+      "ParamMouthOpenY": 0.12,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_044",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.631358538980296,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_045",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6511321158169132,
+      "ParamMouthOpenY": 0.04375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_046",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6709056926535306,
+      "ParamMouthOpenY": 0.0875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_047",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6906792694901479,
+      "ParamMouthOpenY": 0.13124999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_048",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7104528463267653,
+      "ParamMouthOpenY": 0.175,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_049",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7302264231633826,
+      "ParamMouthOpenY": 0.21875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_050",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7499999999999999,
+      "ParamMouthOpenY": 0.26249999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_051",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7654508497187473,
+      "ParamMouthOpenY": 0.30624999999999997,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_052",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7809016994374948,
+      "ParamMouthOpenY": 0.35,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_053",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.796352549156242,
+      "ParamMouthOpenY": 0.39375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_054",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8118033988749894,
+      "ParamMouthOpenY": 0.4375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_055",
+    "parameters": {
+      "ExArmRaiseR": 0.8333333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8272542485937369,
+      "ParamMouthOpenY": 0.48124999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_056",
+    "parameters": {
+      "ExArmRaiseR": 1.6666666666666667,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8427050983124842,
+      "ParamMouthOpenY": 0.5249999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_057",
+    "parameters": {
+      "ExArmRaiseR": 2.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8581559480312315,
+      "ParamMouthOpenY": 0.56875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_058",
+    "parameters": {
+      "ExArmRaiseR": 3.3333333333333335,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.873606797749979,
+      "ParamMouthOpenY": 0.6124999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_059",
+    "parameters": {
+      "ExArmRaiseR": 4.166666666666667,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8890576474687263,
+      "ParamMouthOpenY": 0.65625,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_060",
+    "parameters": {
+      "ExArmRaiseR": 5.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9045084971874737,
+      "ParamMouthOpenY": 0.7,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_061",
+    "parameters": {
+      "ExArmRaiseR": 5.833333333333333,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9129650275054166,
+      "ParamMouthOpenY": 0.5599999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_062",
+    "parameters": {
+      "ExArmRaiseR": 6.666666666666667,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9214215578233597,
+      "ParamMouthOpenY": 0.42,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_063",
+    "parameters": {
+      "ExArmRaiseR": 7.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9298780881413025,
+      "ParamMouthOpenY": 0.28,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_064",
+    "parameters": {
+      "ExArmRaiseR": 8.333333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9383346184592454,
+      "ParamMouthOpenY": 0.14,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_065",
+    "parameters": {
+      "ExArmRaiseR": 9.166666666666666,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9467911487771883,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_066",
+    "parameters": {
+      "ExArmRaiseR": 10.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9552476790951312,
+      "ParamMouthOpenY": 0.008749999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_067",
+    "parameters": {
+      "ExArmRaiseR": 10.833333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9637042094130741,
+      "ParamMouthOpenY": 0.017499999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_068",
+    "parameters": {
+      "ExArmRaiseR": 11.666666666666666,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.972160739731017,
+      "ParamMouthOpenY": 0.026249999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_069",
+    "parameters": {
+      "ExArmRaiseR": 12.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9806172700489599,
+      "ParamMouthOpenY": 0.034999999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_070",
+    "parameters": {
+      "ExArmRaiseR": 13.333333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.04375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_071",
+    "parameters": {
+      "ExArmRaiseR": 14.166666666666666,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.05249999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_072",
+    "parameters": {
+      "ExArmRaiseR": 15.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.989073800366903,
+      "ParamMouthOpenY": 0.06124999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_073",
+    "parameters": {
+      "ExArmRaiseR": 15.833333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.06999999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_074",
+    "parameters": {
+      "ExArmRaiseR": 16.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.07875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_075",
+    "parameters": {
+      "ExArmRaiseR": 17.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.0875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_076",
+    "parameters": {
+      "ExArmRaiseR": 18.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.09624999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_077",
+    "parameters": {
+      "ExArmRaiseR": 19.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.10499999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_078",
+    "parameters": {
+      "ExArmRaiseR": 20.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.11374999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_079",
+    "parameters": {
+      "ExArmRaiseR": 20.833333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.12249999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_080",
+    "parameters": {
+      "ExArmRaiseR": 21.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669028,
+      "ParamMouthOpenY": 0.13125,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_081",
+    "parameters": {
+      "ExArmRaiseR": 22.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9806172700489599,
+      "ParamMouthOpenY": 0.13999999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_082",
+    "parameters": {
+      "ExArmRaiseR": 23.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9721607397310171,
+      "ParamMouthOpenY": 0.14875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_083",
+    "parameters": {
+      "ExArmRaiseR": 24.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9637042094130741,
+      "ParamMouthOpenY": 0.1575,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_084",
+    "parameters": {
+      "ExArmRaiseR": 25.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9552476790951312,
+      "ParamMouthOpenY": 0.16624999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_085",
+    "parameters": {
+      "ExArmRaiseR": 25.833333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9467911487771883,
+      "ParamMouthOpenY": 0.175,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_086",
+    "parameters": {
+      "ExArmRaiseR": 26.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9383346184592454,
+      "ParamMouthOpenY": 0.18375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_087",
+    "parameters": {
+      "ExArmRaiseR": 27.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9298780881413025,
+      "ParamMouthOpenY": 0.19249999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_088",
+    "parameters": {
+      "ExArmRaiseR": 28.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9214215578233595,
+      "ParamMouthOpenY": 0.20124999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_089",
+    "parameters": {
+      "ExArmRaiseR": 29.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9129650275054166,
+      "ParamMouthOpenY": 0.20999999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_090",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9045084971874737,
+      "ParamMouthOpenY": 0.21875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_091",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8890576474687264,
+      "ParamMouthOpenY": 0.22749999999999998,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_092",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8736067977499791,
+      "ParamMouthOpenY": 0.23625,
+      "ParamEyeROpen": 0.6666666666666667,
+      "ParamEyeLOpen": 0.6666666666666667
+    }
+  },
+  {
+    "name": "frame_093",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8581559480312316,
+      "ParamMouthOpenY": 0.24499999999999997,
+      "ParamEyeROpen": 0.33333333333333337,
+      "ParamEyeLOpen": 0.33333333333333337
+    }
+  },
+  {
+    "name": "frame_094",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8427050983124844,
+      "ParamMouthOpenY": 0.25375,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeLOpen": 0.0
+    }
+  },
+  {
+    "name": "frame_095",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.827254248593737,
+      "ParamMouthOpenY": 0.2625,
+      "ParamEyeROpen": 0.3333333333333333,
+      "ParamEyeLOpen": 0.3333333333333333
+    }
+  },
+  {
+    "name": "frame_096",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8118033988749896,
+      "ParamMouthOpenY": 0.27125,
+      "ParamEyeROpen": 0.6666666666666666,
+      "ParamEyeLOpen": 0.6666666666666666
+    }
+  },
+  {
+    "name": "frame_097",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7963525491562423,
+      "ParamMouthOpenY": 0.27999999999999997,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_098",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7809016994374949,
+      "ParamMouthOpenY": 0.28874999999999995,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_099",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7654508497187477,
+      "ParamMouthOpenY": 0.2975,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_100",
+    "parameters": {
+      "ExArmRaiseR": 29.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7500000000000002,
+      "ParamMouthOpenY": 0.30625,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_101",
+    "parameters": {
+      "ExArmRaiseR": 28.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7302264231633829,
+      "ParamMouthOpenY": 0.315,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_102",
+    "parameters": {
+      "ExArmRaiseR": 27.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7104528463267656,
+      "ParamMouthOpenY": 0.32375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_103",
+    "parameters": {
+      "ExArmRaiseR": 26.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6906792694901482,
+      "ParamMouthOpenY": 0.33249999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_104",
+    "parameters": {
+      "ExArmRaiseR": 25.833333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.670905692653531,
+      "ParamMouthOpenY": 0.34124999999999994,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_105",
+    "parameters": {
+      "ExArmRaiseR": 25.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6511321158169137,
+      "ParamMouthOpenY": 0.35,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_106",
+    "parameters": {
+      "ExArmRaiseR": 24.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6313585389802964,
+      "ParamMouthOpenY": 0.35875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_107",
+    "parameters": {
+      "ExArmRaiseR": 23.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6115849621436791,
+      "ParamMouthOpenY": 0.3675,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_108",
+    "parameters": {
+      "ExArmRaiseR": 22.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5918113853070617,
+      "ParamMouthOpenY": 0.37625,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_109",
+    "parameters": {
+      "ExArmRaiseR": 21.666666666666664,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5720378084704444,
+      "ParamMouthOpenY": 0.38499999999999995,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_110",
+    "parameters": {
+      "ExArmRaiseR": 20.833333333333336,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5522642316338271,
+      "ParamMouthOpenY": 0.39374999999999993,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_111",
+    "parameters": {
+      "ExArmRaiseR": 20.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.531586958751697,
+      "ParamMouthOpenY": 0.40249999999999997,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_112",
+    "parameters": {
+      "ExArmRaiseR": 19.166666666666664,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.510909685869567,
+      "ParamMouthOpenY": 0.41125,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_113",
+    "parameters": {
+      "ExArmRaiseR": 18.333333333333336,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.49023241298743686,
+      "ParamMouthOpenY": 0.41999999999999993,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_114",
+    "parameters": {
+      "ExArmRaiseR": 17.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.46955514010530686,
+      "ParamMouthOpenY": 0.42874999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_115",
+    "parameters": {
+      "ExArmRaiseR": 16.666666666666664,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.44887786722317674,
+      "ParamMouthOpenY": 0.4375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_116",
+    "parameters": {
+      "ExArmRaiseR": 15.833333333333334,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4282005943410467,
+      "ParamMouthOpenY": 0.4462499999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_117",
+    "parameters": {
+      "ExArmRaiseR": 15.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4075233214589166,
+      "ParamMouthOpenY": 0.45499999999999996,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_118",
+    "parameters": {
+      "ExArmRaiseR": 14.166666666666666,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3868460485767865,
+      "ParamMouthOpenY": 0.46374999999999994,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_119",
+    "parameters": {
+      "ExArmRaiseR": 13.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3661687756946565,
+      "ParamMouthOpenY": 0.4725,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_120",
+    "parameters": {
+      "ExArmRaiseR": 12.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3454915028125264,
+      "ParamMouthOpenY": 0.48125,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_121",
+    "parameters": {
+      "ExArmRaiseR": 11.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.32748582221333083,
+      "ParamMouthOpenY": 0.48999999999999994,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_122",
+    "parameters": {
+      "ExArmRaiseR": 10.833333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3094801416141353,
+      "ParamMouthOpenY": 0.49874999999999997,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_123",
+    "parameters": {
+      "ExArmRaiseR": 10.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2914744610149397,
+      "ParamMouthOpenY": 0.5075,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_124",
+    "parameters": {
+      "ExArmRaiseR": 9.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.27346878041574413,
+      "ParamMouthOpenY": 0.51625,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_125",
+    "parameters": {
+      "ExArmRaiseR": 8.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2554630998165486,
+      "ParamMouthOpenY": 0.525,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_126",
+    "parameters": {
+      "ExArmRaiseR": 7.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.23745741921735303,
+      "ParamMouthOpenY": 0.53375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_127",
+    "parameters": {
+      "ExArmRaiseR": 6.666666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.21945173861815748,
+      "ParamMouthOpenY": 0.5425,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_128",
+    "parameters": {
+      "ExArmRaiseR": 5.833333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2014460580189619,
+      "ParamMouthOpenY": 0.5512499999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_129",
+    "parameters": {
+      "ExArmRaiseR": 5.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.18344037741976632,
+      "ParamMouthOpenY": 0.5599999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_130",
+    "parameters": {
+      "ExArmRaiseR": 4.166666666666668,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.16543469682057077,
+      "ParamMouthOpenY": 0.56875,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_131",
+    "parameters": {
+      "ExArmRaiseR": 3.333333333333332,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.15321395425638365,
+      "ParamMouthOpenY": 0.5774999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_132",
+    "parameters": {
+      "ExArmRaiseR": 2.5,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.14099321169219653,
+      "ParamMouthOpenY": 0.5862499999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_133",
+    "parameters": {
+      "ExArmRaiseR": 1.6666666666666679,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.12877246912800938,
+      "ParamMouthOpenY": 0.595,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_134",
+    "parameters": {
+      "ExArmRaiseR": 0.8333333333333321,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.11655172656382226,
+      "ParamMouthOpenY": 0.60375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_135",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.10433098399963514,
+      "ParamMouthOpenY": 0.6125,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_136",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.09211024143544802,
+      "ParamMouthOpenY": 0.62125,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_137",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0798894988712609,
+      "ParamMouthOpenY": 0.63,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_138",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.06766875630707375,
+      "ParamMouthOpenY": 0.6387499999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_139",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.05544801374288663,
+      "ParamMouthOpenY": 0.6475,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_140",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.04322727117869951,
+      "ParamMouthOpenY": 0.65625,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_141",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.03890454406082956,
+      "ParamMouthOpenY": 0.6649999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_142",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.8333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.03458181694295961,
+      "ParamMouthOpenY": 0.67375,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_143",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 1.6666666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.030259089825089656,
+      "ParamMouthOpenY": 0.6824999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_144",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 2.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.025936362707219707,
+      "ParamMouthOpenY": 0.6912499999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_145",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 3.3333333333333335,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.021613635589349756,
+      "ParamMouthOpenY": 0.7,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_146",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 4.166666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.017290908471479804,
+      "ParamMouthOpenY": 0.5599999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_147",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 5.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.012968181353609855,
+      "ParamMouthOpenY": 0.42,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_148",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 5.833333333333333,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0086454542357399,
+      "ParamMouthOpenY": 0.28,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_149",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 6.666666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.00432272711786995,
+      "ParamMouthOpenY": 0.14,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_150",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 7.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_151",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 8.333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.004322727117869946,
+      "ParamMouthOpenY": 0.010144927536231883,
+      "ParamEyeROpen": 0.6666666666666667,
+      "ParamEyeLOpen": 0.6666666666666667
+    }
+  },
+  {
+    "name": "frame_152",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 9.166666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.008645454235739891,
+      "ParamMouthOpenY": 0.020289855072463767,
+      "ParamEyeROpen": 0.33333333333333337,
+      "ParamEyeLOpen": 0.33333333333333337
+    }
+  },
+  {
+    "name": "frame_153",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 10.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.012968181353609836,
+      "ParamMouthOpenY": 0.030434782608695646,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeLOpen": 0.0
+    }
+  },
+  {
+    "name": "frame_154",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 10.833333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.017290908471479783,
+      "ParamMouthOpenY": 0.04057971014492753,
+      "ParamEyeROpen": 0.3333333333333333,
+      "ParamEyeLOpen": 0.3333333333333333
+    }
+  },
+  {
+    "name": "frame_155",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 11.666666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.021613635589349728,
+      "ParamMouthOpenY": 0.050724637681159424,
+      "ParamEyeROpen": 0.6666666666666666,
+      "ParamEyeLOpen": 0.6666666666666666
+    }
+  },
+  {
+    "name": "frame_156",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 12.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.025936362707219673,
+      "ParamMouthOpenY": 0.06086956521739129,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_157",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 13.333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.030259089825089618,
+      "ParamMouthOpenY": 0.07101449275362318,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_158",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 14.166666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.034581816942959566,
+      "ParamMouthOpenY": 0.08115942028985507,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_159",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 15.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.038904544060829514,
+      "ParamMouthOpenY": 0.09130434782608696,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_160",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 15.833333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.043227271178699456,
+      "ParamMouthOpenY": 0.10144927536231885,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_161",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 16.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.05544801374288657,
+      "ParamMouthOpenY": 0.11159420289855071,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_162",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 17.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.06766875630707367,
+      "ParamMouthOpenY": 0.12173913043478259,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_163",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 18.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.07988949887126079,
+      "ParamMouthOpenY": 0.1318840579710145,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_164",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 19.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0921102414354479,
+      "ParamMouthOpenY": 0.14202898550724635,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_165",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 20.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.104330983999635,
+      "ParamMouthOpenY": 0.15217391304347827,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_166",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 20.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.11655172656382211,
+      "ParamMouthOpenY": 0.16231884057971013,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_167",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 21.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.12877246912800921,
+      "ParamMouthOpenY": 0.172463768115942,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_168",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 22.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.14099321169219634,
+      "ParamMouthOpenY": 0.1826086956521739,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_169",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 23.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.15321395425638343,
+      "ParamMouthOpenY": 0.19275362318840578,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_170",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 24.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.16543469682057055,
+      "ParamMouthOpenY": 0.2028985507246377,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_171",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 25.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.1834403774197661,
+      "ParamMouthOpenY": 0.21304347826086956,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_172",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 25.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.20144605801896168,
+      "ParamMouthOpenY": 0.22318840579710142,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_173",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 26.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2194517386181572,
+      "ParamMouthOpenY": 0.2333333333333333,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_174",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 27.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2374574192173528,
+      "ParamMouthOpenY": 0.24347826086956517,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_175",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 28.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.25546309981654836,
+      "ParamMouthOpenY": 0.2536231884057971,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_176",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 29.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2734687804157439,
+      "ParamMouthOpenY": 0.263768115942029,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_177",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.29147446101493946,
+      "ParamMouthOpenY": 0.27391304347826084,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_178",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.30948014161413506,
+      "ParamMouthOpenY": 0.2840579710144927,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_179",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3274858222133306,
+      "ParamMouthOpenY": 0.2942028985507246,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_180",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.34549150281252616,
+      "ParamMouthOpenY": 0.30434782608695654,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_181",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3661687756946562,
+      "ParamMouthOpenY": 0.3144927536231884,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_182",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.38684604857678623,
+      "ParamMouthOpenY": 0.32463768115942027,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_183",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.40752332145891623,
+      "ParamMouthOpenY": 0.33478260869565213,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_184",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4282005943410463,
+      "ParamMouthOpenY": 0.344927536231884,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_185",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4488778672231763,
+      "ParamMouthOpenY": 0.35507246376811596,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_186",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4695551401053063,
+      "ParamMouthOpenY": 0.3652173913043478,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_187",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 29.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.49023241298743636,
+      "ParamMouthOpenY": 0.3753623188405797,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_188",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 28.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5109096858695663,
+      "ParamMouthOpenY": 0.38550724637681155,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_189",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 27.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5315869587516964,
+      "ParamMouthOpenY": 0.3956521739130434,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_190",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 26.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5522642316338264,
+      "ParamMouthOpenY": 0.4057971014492754,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_191",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 25.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5720378084704438,
+      "ParamMouthOpenY": 0.41594202898550725,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_192",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 24.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.591811385307061,
+      "ParamMouthOpenY": 0.4260869565217391,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_193",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 23.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6115849621436784,
+      "ParamMouthOpenY": 0.436231884057971,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_194",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 22.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6313585389802956,
+      "ParamMouthOpenY": 0.44637681159420284,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_195",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 21.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.651132115816913,
+      "ParamMouthOpenY": 0.45652173913043476,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_196",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 20.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6709056926535303,
+      "ParamMouthOpenY": 0.4666666666666666,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_197",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 19.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6906792694901476,
+      "ParamMouthOpenY": 0.47681159420289854,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_198",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 18.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7104528463267649,
+      "ParamMouthOpenY": 0.48695652173913034,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_199",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 17.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7302264231633823,
+      "ParamMouthOpenY": 0.49710144927536226,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_200",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 16.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7499999999999996,
+      "ParamMouthOpenY": 0.5072463768115942,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_201",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 15.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.765450849718747,
+      "ParamMouthOpenY": 0.517391304347826,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_202",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 14.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7809016994374944,
+      "ParamMouthOpenY": 0.527536231884058,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_203",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 13.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7963525491562418,
+      "ParamMouthOpenY": 0.5376811594202898,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_204",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 12.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8118033988749892,
+      "ParamMouthOpenY": 0.5478260869565217,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_205",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 11.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8272542485937366,
+      "ParamMouthOpenY": 0.5579710144927537,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_206",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 10.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.842705098312484,
+      "ParamMouthOpenY": 0.5681159420289854,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_207",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 9.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8581559480312314,
+      "ParamMouthOpenY": 0.5782608695652174,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_208",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 8.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8736067977499788,
+      "ParamMouthOpenY": 0.5884057971014492,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_209",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 7.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8890576474687262,
+      "ParamMouthOpenY": 0.5985507246376811,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_210",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 6.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9045084971874736,
+      "ParamMouthOpenY": 0.6086956521739131,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_211",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 5.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9129650275054165,
+      "ParamMouthOpenY": 0.6188405797101448,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_212",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 4.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9214215578233594,
+      "ParamMouthOpenY": 0.6289855072463768,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_213",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 3.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9298780881413022,
+      "ParamMouthOpenY": 0.6391304347826086,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_214",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 2.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9383346184592452,
+      "ParamMouthOpenY": 0.6492753623188405,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_215",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 1.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9467911487771881,
+      "ParamMouthOpenY": 0.6594202898550725,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_216",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.955247679095131,
+      "ParamMouthOpenY": 0.6695652173913043,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_217",
+    "parameters": {
+      "ExArmRaiseR": 0.8333333333333334,
+      "ExArmRaiseL": 0.8333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9637042094130739,
+      "ParamMouthOpenY": 0.6797101449275362,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_218",
+    "parameters": {
+      "ExArmRaiseR": 1.6666666666666667,
+      "ExArmRaiseL": 1.6666666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9721607397310168,
+      "ParamMouthOpenY": 0.689855072463768,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_219",
+    "parameters": {
+      "ExArmRaiseR": 2.5,
+      "ExArmRaiseL": 2.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9806172700489597,
+      "ParamMouthOpenY": 0.7,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_220",
+    "parameters": {
+      "ExArmRaiseR": 3.3333333333333335,
+      "ExArmRaiseL": 3.3333333333333335,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.5599999999999999,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_221",
+    "parameters": {
+      "ExArmRaiseR": 4.166666666666667,
+      "ExArmRaiseL": 4.166666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669027,
+      "ParamMouthOpenY": 0.42,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_222",
+    "parameters": {
+      "ExArmRaiseR": 5.0,
+      "ExArmRaiseL": 5.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.28,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_223",
+    "parameters": {
+      "ExArmRaiseR": 5.833333333333333,
+      "ExArmRaiseL": 5.833333333333333,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.14,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_224",
+    "parameters": {
+      "ExArmRaiseR": 6.666666666666667,
+      "ExArmRaiseL": 6.666666666666667,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_225",
+    "parameters": {
+      "ExArmRaiseR": 7.5,
+      "ExArmRaiseL": 7.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_226",
+    "parameters": {
+      "ExArmRaiseR": 8.333333333333334,
+      "ExArmRaiseL": 8.333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.6666666666666667,
+      "ParamEyeLOpen": 0.6666666666666667
+    }
+  },
+  {
+    "name": "frame_227",
+    "parameters": {
+      "ExArmRaiseR": 9.166666666666666,
+      "ExArmRaiseL": 9.166666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669027,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.33333333333333337,
+      "ParamEyeLOpen": 0.33333333333333337
+    }
+  },
+  {
+    "name": "frame_228",
+    "parameters": {
+      "ExArmRaiseR": 10.0,
+      "ExArmRaiseL": 10.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669027,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeLOpen": 0.0
+    }
+  },
+  {
+    "name": "frame_229",
+    "parameters": {
+      "ExArmRaiseR": 10.833333333333334,
+      "ExArmRaiseL": 10.833333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669026,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.3333333333333333,
+      "ParamEyeLOpen": 0.3333333333333333
+    }
+  },
+  {
+    "name": "frame_230",
+    "parameters": {
+      "ExArmRaiseR": 11.666666666666666,
+      "ExArmRaiseL": 11.666666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9890738003669027,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.6666666666666666,
+      "ParamEyeLOpen": 0.6666666666666666
+    }
+  },
+  {
+    "name": "frame_231",
+    "parameters": {
+      "ExArmRaiseR": 12.5,
+      "ExArmRaiseL": 12.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9806172700489598,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_232",
+    "parameters": {
+      "ExArmRaiseR": 13.333333333333334,
+      "ExArmRaiseL": 13.333333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.972160739731017,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_233",
+    "parameters": {
+      "ExArmRaiseR": 14.166666666666666,
+      "ExArmRaiseL": 14.166666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9637042094130741,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_234",
+    "parameters": {
+      "ExArmRaiseR": 15.0,
+      "ExArmRaiseL": 15.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9552476790951312,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_235",
+    "parameters": {
+      "ExArmRaiseR": 15.833333333333334,
+      "ExArmRaiseL": 15.833333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9467911487771883,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_236",
+    "parameters": {
+      "ExArmRaiseR": 16.666666666666668,
+      "ExArmRaiseL": 16.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9383346184592454,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_237",
+    "parameters": {
+      "ExArmRaiseR": 17.5,
+      "ExArmRaiseL": 17.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9298780881413025,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_238",
+    "parameters": {
+      "ExArmRaiseR": 18.333333333333332,
+      "ExArmRaiseL": 18.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9214215578233597,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_239",
+    "parameters": {
+      "ExArmRaiseR": 19.166666666666668,
+      "ExArmRaiseL": 19.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9129650275054166,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_240",
+    "parameters": {
+      "ExArmRaiseR": 20.0,
+      "ExArmRaiseL": 20.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.9045084971874738,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_241",
+    "parameters": {
+      "ExArmRaiseR": 20.833333333333332,
+      "ExArmRaiseL": 20.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8890576474687264,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_242",
+    "parameters": {
+      "ExArmRaiseR": 21.666666666666668,
+      "ExArmRaiseL": 21.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8736067977499792,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_243",
+    "parameters": {
+      "ExArmRaiseR": 22.5,
+      "ExArmRaiseL": 22.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8581559480312316,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_244",
+    "parameters": {
+      "ExArmRaiseR": 23.333333333333332,
+      "ExArmRaiseL": 23.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8427050983124842,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_245",
+    "parameters": {
+      "ExArmRaiseR": 24.166666666666668,
+      "ExArmRaiseL": 24.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8272542485937369,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_246",
+    "parameters": {
+      "ExArmRaiseR": 25.0,
+      "ExArmRaiseL": 25.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.8118033988749895,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_247",
+    "parameters": {
+      "ExArmRaiseR": 25.833333333333332,
+      "ExArmRaiseL": 25.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7963525491562421,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_248",
+    "parameters": {
+      "ExArmRaiseR": 26.666666666666668,
+      "ExArmRaiseL": 26.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7809016994374947,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_249",
+    "parameters": {
+      "ExArmRaiseR": 27.5,
+      "ExArmRaiseL": 27.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7654508497187473,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_250",
+    "parameters": {
+      "ExArmRaiseR": 28.333333333333332,
+      "ExArmRaiseL": 28.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7499999999999999,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_251",
+    "parameters": {
+      "ExArmRaiseR": 29.166666666666668,
+      "ExArmRaiseL": 29.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7302264231633826,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_252",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.7104528463267652,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_253",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6906792694901478,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_254",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6709056926535304,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_255",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6511321158169131,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_256",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6313585389802958,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_257",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.6115849621436784,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_258",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.591811385307061,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_259",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5720378084704437,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_260",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5522642316338263,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_261",
+    "parameters": {
+      "ExArmRaiseR": 30.0,
+      "ExArmRaiseL": 30.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5315869587516964,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_262",
+    "parameters": {
+      "ExArmRaiseR": 29.166666666666668,
+      "ExArmRaiseL": 29.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.5109096858695664,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_263",
+    "parameters": {
+      "ExArmRaiseR": 28.333333333333332,
+      "ExArmRaiseL": 28.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4902324129874363,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_264",
+    "parameters": {
+      "ExArmRaiseR": 27.5,
+      "ExArmRaiseL": 27.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4695551401053064,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_265",
+    "parameters": {
+      "ExArmRaiseR": 26.666666666666668,
+      "ExArmRaiseL": 26.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4488778672231764,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_266",
+    "parameters": {
+      "ExArmRaiseR": 25.833333333333332,
+      "ExArmRaiseL": 25.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.4282005943410464,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_267",
+    "parameters": {
+      "ExArmRaiseR": 25.0,
+      "ExArmRaiseL": 25.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.40752332145891645,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_268",
+    "parameters": {
+      "ExArmRaiseR": 24.166666666666668,
+      "ExArmRaiseL": 24.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.38684604857678645,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_269",
+    "parameters": {
+      "ExArmRaiseR": 23.333333333333332,
+      "ExArmRaiseL": 23.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.36616877569465645,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_270",
+    "parameters": {
+      "ExArmRaiseR": 22.5,
+      "ExArmRaiseL": 22.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3454915028125265,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_271",
+    "parameters": {
+      "ExArmRaiseR": 21.666666666666664,
+      "ExArmRaiseL": 21.666666666666664,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3274858222133309,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_272",
+    "parameters": {
+      "ExArmRaiseR": 20.833333333333336,
+      "ExArmRaiseL": 20.833333333333336,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.3094801416141354,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_273",
+    "parameters": {
+      "ExArmRaiseR": 20.0,
+      "ExArmRaiseL": 20.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2914744610149398,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_274",
+    "parameters": {
+      "ExArmRaiseR": 19.166666666666664,
+      "ExArmRaiseL": 19.166666666666664,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2734687804157442,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_275",
+    "parameters": {
+      "ExArmRaiseR": 18.333333333333336,
+      "ExArmRaiseL": 18.333333333333336,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2554630998165487,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_276",
+    "parameters": {
+      "ExArmRaiseR": 17.5,
+      "ExArmRaiseL": 17.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.2374574192173531,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_277",
+    "parameters": {
+      "ExArmRaiseR": 16.666666666666664,
+      "ExArmRaiseL": 16.666666666666664,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.21945173861815753,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_278",
+    "parameters": {
+      "ExArmRaiseR": 15.833333333333334,
+      "ExArmRaiseL": 15.833333333333334,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.20144605801896193,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_279",
+    "parameters": {
+      "ExArmRaiseR": 15.0,
+      "ExArmRaiseL": 15.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.18344037741976638,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_280",
+    "parameters": {
+      "ExArmRaiseR": 14.166666666666666,
+      "ExArmRaiseL": 14.166666666666666,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.16543469682057083,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_281",
+    "parameters": {
+      "ExArmRaiseR": 13.333333333333332,
+      "ExArmRaiseL": 13.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.15321395425638373,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.6666666666666667,
+      "ParamEyeLOpen": 0.6666666666666667
+    }
+  },
+  {
+    "name": "frame_282",
+    "parameters": {
+      "ExArmRaiseR": 12.5,
+      "ExArmRaiseL": 12.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.1409932116921966,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.33333333333333337,
+      "ParamEyeLOpen": 0.33333333333333337
+    }
+  },
+  {
+    "name": "frame_283",
+    "parameters": {
+      "ExArmRaiseR": 11.666666666666668,
+      "ExArmRaiseL": 11.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.1287724691280095,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeLOpen": 0.0
+    }
+  },
+  {
+    "name": "frame_284",
+    "parameters": {
+      "ExArmRaiseR": 10.833333333333332,
+      "ExArmRaiseL": 10.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.11655172656382241,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.3333333333333333,
+      "ParamEyeLOpen": 0.3333333333333333
+    }
+  },
+  {
+    "name": "frame_285",
+    "parameters": {
+      "ExArmRaiseR": 10.0,
+      "ExArmRaiseL": 10.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.10433098399963531,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 0.6666666666666666,
+      "ParamEyeLOpen": 0.6666666666666666
+    }
+  },
+  {
+    "name": "frame_286",
+    "parameters": {
+      "ExArmRaiseR": 9.166666666666668,
+      "ExArmRaiseL": 9.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0921102414354482,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_287",
+    "parameters": {
+      "ExArmRaiseR": 8.333333333333332,
+      "ExArmRaiseL": 8.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.07988949887126111,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_288",
+    "parameters": {
+      "ExArmRaiseR": 7.5,
+      "ExArmRaiseL": 7.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.06766875630707399,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_289",
+    "parameters": {
+      "ExArmRaiseR": 6.666666666666668,
+      "ExArmRaiseL": 6.666666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.055448013742886895,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_290",
+    "parameters": {
+      "ExArmRaiseR": 5.833333333333332,
+      "ExArmRaiseL": 5.833333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.04322727117869979,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_291",
+    "parameters": {
+      "ExArmRaiseR": 5.0,
+      "ExArmRaiseL": 5.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.03890454406082981,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_292",
+    "parameters": {
+      "ExArmRaiseR": 4.166666666666668,
+      "ExArmRaiseL": 4.166666666666668,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.03458181694295983,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_293",
+    "parameters": {
+      "ExArmRaiseR": 3.333333333333332,
+      "ExArmRaiseL": 3.333333333333332,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.03025908982508985,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_294",
+    "parameters": {
+      "ExArmRaiseR": 2.5,
+      "ExArmRaiseL": 2.5,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.025936362707219874,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_295",
+    "parameters": {
+      "ExArmRaiseR": 1.6666666666666679,
+      "ExArmRaiseL": 1.6666666666666679,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.021613635589349894,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_296",
+    "parameters": {
+      "ExArmRaiseR": 0.8333333333333321,
+      "ExArmRaiseL": 0.8333333333333321,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.017290908471479915,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_297",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.012968181353609939,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_298",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.008645454235739956,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_299",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.004322727117869978,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  },
+  {
+    "name": "frame_300",
+    "parameters": {
+      "ExArmRaiseR": 0.0,
+      "ExArmRaiseL": 0.0,
+      "ParamBodyAngleX": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamBreath": 0.0,
+      "ParamMouthOpenY": 0.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeLOpen": 1.0
+    }
+  }
+]
