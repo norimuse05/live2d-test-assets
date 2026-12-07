@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "scope": "Actual integer 30fps CAN3 samples before/after changing discrete tracks to STEP; every render input is float32-identical; geometry/raster evidence remains applicable",
+  "front_segments": 11,
+  "front_samples": 16211,
+  "rows": [
+    {
+      "segment": "intro",
+      "frames": 2701,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "185aeb64c76396b5d4cf387f0aa315a39ddf3a6b93a150555c8b20edcc97897b",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "01_breath",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "7b94af7c3fbe8a54c10d45afc798129e7167773790b15b20e8c1b9885e700e9a",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "02_neck",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "96e36596272fd36d0c2fb6822751f849c178c0e6bf061512a2abb2fe794186a5",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "03_shoulders",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "55be3fdf7c094f0a0853417db0321ca694cfba03639cd3a49522c78137d9d227",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "04_wrists_grip",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "be985f3381566662f48ea1b0ad4348fb543dc357e1c37c963572733616dd6826",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExHandCloseL",
+        "ExHandCloseR",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "05_forward_raise",
+      "frames": 1501,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "af9ef6c84e7c1c9e0e2ad1143b6d13aec430c2e6e43b8c9f19f53f277b693831",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "06_elbows",
+      "frames": 1501,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "32c9af00b2c44055e61665f0f4c91d8dd133b4249b303426f9a61d47c879059b",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "frames": 1801,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "b245dd7cd3b080cf379adcd4a834aedc9c45c38e0013a57288397c51b6f93445",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "09_heel_march",
+      "frames": 1501,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "48eb90b9be346d0e9a0554862afcd3da0b6fe8c66aa9c391b74b4bf655dc6a26",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "10_cooldown",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "b45b0e5c1c28e9e78bbfd8c1d6b214c48c548bb21947f852e7e3273e64c392f7",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    },
+    {
+      "segment": "closing",
+      "frames": 1201,
+      "maximum_numeric_difference": 0.0,
+      "float32_pose_sha256": "430128961c9f395fd89db0eee652a515359e53c1f707c457c224a49ba1f939b0",
+      "identical_to_geometry_and_raster_audited_pose_values": true,
+      "stepped_parameters": [
+        "ExArmArtL",
+        "ExArmArtR",
+        "ExElbowCoverL",
+        "ExElbowCoverR",
+        "ExExerciseActive",
+        "ExWristCoverL",
+        "ExWristCoverR"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ParamAngleX",
+    "name": "角度 X",
+    "description": "+で画面の右を向く",
+    "minimum": -30.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamAngleY",
+    "name": "角度 Y",
+    "description": "+で画面の上を向く",
+    "minimum": -30.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamAngleZ",
+    "name": "角度 Z",
+    "description": "+で画面の右を向く",
+    "minimum": -30.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamEyeLOpen",
+    "name": "左目　開閉",
+    "description": "+で目を開ける",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 1.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 1.0
+  },
+  {
+    "id": "ParamEyeLSmile",
+    "name": "左目　笑顔",
+    "description": "+で笑顔目",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamEyeROpen",
+    "name": "右目　開閉",
+    "description": "+で目を開ける",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 1.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 1.0
+  },
+  {
+    "id": "ParamEyeRSmile",
+    "name": "右目　笑顔",
+    "description": "+で笑顔目",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamEyeBallX",
+    "name": "目玉 X",
+    "description": "+で右を見る",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamEyeBallY",
+    "name": "目玉 Y",
+    "description": "+で上を見る",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowLY",
+    "name": "左眉　上下",
+    "description": "+で眉を上げる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowRY",
+    "name": "右眉　上下",
+    "description": "+で眉を上げる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowLX",
+    "name": "左眉　左右",
+    "description": "-で眉を寄せる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowRX",
+    "name": "右眉　左右",
+    "description": "-で眉を寄せる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowLAngle",
+    "name": "左眉　角度",
+    "description": "-で眉を怒らせる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowRAngle",
+    "name": "右眉　角度",
+    "description": "-で眉を怒らせる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowLForm",
+    "name": "左眉　変形",
+    "description": "-で眉を怒らせる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBrowRForm",
+    "name": "右眉　変形",
+    "description": "-で眉を怒らせる",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamMouthForm",
+    "name": "口　変形",
+    "description": "+で笑った口,-で怒った口",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamMouthOpenY",
+    "name": "口　開閉",
+    "description": "+で口を開く",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamCheek",
+    "name": "照れ",
+    "description": "+で頬染め",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBodyAngleX",
+    "name": "体の回転 X",
+    "description": "+で画面の右を向く",
+    "minimum": -10.0,
+    "maximum": 10.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBodyAngleY",
+    "name": "体の回転 Y",
+    "description": "+で画面の上に動く",
+    "minimum": -10.0,
+    "maximum": 10.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBodyAngleZ",
+    "name": "体の回転 Z",
+    "description": "+で画面の右に傾く",
+    "minimum": -10.0,
+    "maximum": 10.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamBreath",
+    "name": "呼吸",
+    "description": "+で息を吸う",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamHairFront",
+    "name": "髪揺れ　前",
+    "description": "+で画面の右に動く",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamHairSide",
+    "name": "髪揺れ　横",
+    "description": "+で画面の右に動く",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ParamHairBack",
+    "name": "髪揺れ　後",
+    "description": "+で画面の右に動く",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmRaiseR",
+    "name": "ExArmRaiseR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmRaiseL",
+    "name": "ExArmRaiseL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmFrontR",
+    "name": "ExArmFrontR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmFrontL",
+    "name": "ExArmFrontL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExElbowR",
+    "name": "ExElbowR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExElbowL",
+    "name": "ExElbowL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExKneeR",
+    "name": "ExKneeR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExKneeL",
+    "name": "ExKneeL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 30.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExAnkleR",
+    "name": "ExAnkleR",
+    "description": "",
+    "minimum": -15.0,
+    "maximum": 15.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExAnkleL",
+    "name": "ExAnkleL",
+    "description": "",
+    "minimum": -15.0,
+    "maximum": 15.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExHandsLap",
+    "name": "ExHandsLap",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExShoulderPose",
+    "name": "ExShoulderPose",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExShoulderCircleX",
+    "name": "ExShoulderCircleX",
+    "description": "",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExShoulderCircleY",
+    "name": "ExShoulderCircleY",
+    "description": "",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExHandCloseR",
+    "name": "ExHandCloseR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristRollR",
+    "name": "ExWristRollR",
+    "description": "",
+    "minimum": -20.0,
+    "maximum": 20.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristPitchR",
+    "name": "ExWristPitchR",
+    "description": "",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExToeUpR",
+    "name": "ExToeUpR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExHeelUpR",
+    "name": "ExHeelUpR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExMarchR",
+    "name": "ExMarchR",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExHandCloseL",
+    "name": "ExHandCloseL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristRollL",
+    "name": "ExWristRollL",
+    "description": "",
+    "minimum": -20.0,
+    "maximum": 20.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristPitchL",
+    "name": "ExWristPitchL",
+    "description": "",
+    "minimum": -1.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExToeUpL",
+    "name": "ExToeUpL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExHeelUpL",
+    "name": "ExHeelUpL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExMarchL",
+    "name": "ExMarchL",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExExerciseActive",
+    "name": "Anterior/lap exercise system",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmArtR",
+    "name": "運動用の絵の切替 R",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 4.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExArmArtL",
+    "name": "運動用の絵の切替 L",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 4.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExElbowCoverR",
+    "name": "接続を不透明に R elbow",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristCoverR",
+    "name": "接続を不透明に R wrist",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExElbowCoverL",
+    "name": "接続を不透明に L elbow",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  },
+  {
+    "id": "ExWristCoverL",
+    "name": "接続を不透明に L wrist",
+    "description": "",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "default": 0.0,
+    "group_guid": "e9fe6eff-953b-4ce2-be7c-4a7c3913686b",
+    "current": 0.0
+  }
+]

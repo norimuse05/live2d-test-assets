@@ -1,0 +1,15 @@
+{
+  "source": "C:\\live2d-test\\trial-b-r3-results\\materials\\static_body_final.png",
+  "source_sha256": "d9ecf3f07cf87e22ad8993316a8e68cda9399cad23a8216a28b656e515ede65e",
+  "changed_rgb_pixels": 1406,
+  "changed_alpha_pixels": 0,
+  "changed_outside_band_pixels": 0,
+  "bbox": [
+    729,
+    903,
+    790,
+    939
+  ],
+  "actual_part": "visible wrist band on static_body; no band exists on the leg artwork",
+  "left_scene_reflected_later": true
+}

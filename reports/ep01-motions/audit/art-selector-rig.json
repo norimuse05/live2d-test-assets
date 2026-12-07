@@ -1,0 +1,253 @@
+{
+  "method": "shared 31x5 deformation grid; static drawings; integer art selector; original anterior meshes retained hidden; original lateral rig preserved",
+  "records": [
+    {
+      "side": "r",
+      "part": "upper",
+      "warp": "a4c490b0-e11b-44a0-aa42-f7c014bbf11d",
+      "source_mesh": "a36a97d8-da45-4c4a-910b-c8dcdb804729",
+      "grid": {
+        "ExArmFrontR": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6"
+    },
+    {
+      "side": "r",
+      "part": "fore",
+      "warp": "2c792e9c-40b3-47c5-a0a1-cee950b91c25",
+      "source_mesh": "3ac57ea6-4ec0-48fb-a346-8aa91244bcc7",
+      "grid": {
+        "ExArmFrontR": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6"
+    },
+    {
+      "side": "r",
+      "part": "hand",
+      "warp": "7698c939-9b10-40d1-a37d-f5a52e8c17f2",
+      "source_mesh": "c970c66c-054d-4665-b69b-eeb9fc6f9fde",
+      "grid": {
+        "ExArmFrontR": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "eac99a90-58de-4c50-ac7b-8e5474c499a6"
+    },
+    {
+      "side": "l",
+      "part": "upper",
+      "warp": "a55a871f-e846-4a98-a871-b4176520530d",
+      "source_mesh": "177a1914-a7b2-4250-85d2-070a4db4ebe2",
+      "grid": {
+        "ExArmFrontL": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6"
+    },
+    {
+      "side": "l",
+      "part": "fore",
+      "warp": "8444edcd-193c-44cd-bb48-c0c4d75c6ff3",
+      "source_mesh": "e663aecc-8b5e-4284-83bd-3f845f9d5521",
+      "grid": {
+        "ExArmFrontL": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6"
+    },
+    {
+      "side": "l",
+      "part": "hand",
+      "warp": "09a125ee-5ae9-46d1-acc3-4643db8f75d0",
+      "source_mesh": "0d8cab21-2e25-4e02-bc6f-a3671788980c",
+      "grid": {
+        "ExArmFrontL": [
+          0.0,
+          0.01,
+          7.5,
+          15.0,
+          22.5,
+          30.0
+        ],
+        "ExShoulderPose": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.625,
+          0.75,
+          0.8125,
+          0.875,
+          1.0
+        ],
+        "ExHandsLap": [
+          0.0,
+          0.49,
+          0.5,
+          1.0
+        ]
+      },
+      "forms": 216,
+      "source_uv_match_error": 4.0000000012696546e-05,
+      "parent": "f7ffbad4-8d48-4153-ab4d-13a35ff78b0f"
+    }
+  ],
+  "meshes": {
+    "EP01_selected_r_neutral_upper": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+    "EP01_selected_r_mid_upper": "37c848f6-b3ea-490c-b469-f6c5da633265",
+    "EP01_selected_r_front_upper": "afdb8e3b-b1cf-43f4-af94-d21a1f55b762",
+    "EP01_selected_r_shoulder_upper": "7a4c2a3d-9575-480c-834c-67186c4b9ba6",
+    "EP01_selected_r_lap_upper": "54bea1b4-318e-4e23-a045-22aebb752b8e",
+    "EP01_selected_r_neutral_fore": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+    "EP01_selected_r_mid_fore": "fbe0bee4-45e0-4c63-8c99-c18e11a170cb",
+    "EP01_selected_r_front_fore": "19fbc12d-1bd5-4e87-8923-70ec6f84df10",
+    "EP01_selected_r_shoulder_fore": "7d32d88c-1765-42f0-826d-c01a4a8d05d2",
+    "EP01_selected_r_lap_fore": "e070921b-32db-4c10-976d-791f2e0c6486",
+    "EP01_selected_r_neutral_hand": "48ffd4b1-7d2f-462e-8e49-a1e4012577ce",
+    "EP01_selected_r_mid_hand": "e7d04558-8e4e-40be-a6bf-9acc6448c6f5",
+    "EP01_selected_r_front_hand": "35cf3728-9bed-48ef-b289-cda5c4ecc705",
+    "EP01_selected_r_shoulder_hand": "4fa6081e-b435-4f27-9aab-3f985d530c9c",
+    "EP01_selected_r_lap_hand": "f01ba7a1-f6f7-4733-b662-2e4122c05a1a",
+    "EP01_selected_l_neutral_upper": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+    "EP01_selected_l_mid_upper": "bbb267d8-aa1d-4428-aad4-91e40f0d7d78",
+    "EP01_selected_l_front_upper": "00bc1c9d-6060-4782-8f21-2b3459932259",
+    "EP01_selected_l_shoulder_upper": "b1992f7f-4b2e-4169-bf8f-ef4a0b4e3024",
+    "EP01_selected_l_lap_upper": "5b08181e-477b-436a-992b-da57e9549b5e",
+    "EP01_selected_l_neutral_fore": "910a4099-2930-4d25-bd1b-855bac783e57",
+    "EP01_selected_l_mid_fore": "48e46433-cdc7-4162-9fd6-5fa03a198355",
+    "EP01_selected_l_front_fore": "4f9a9336-37e4-4375-b6ef-126b07092b29",
+    "EP01_selected_l_shoulder_fore": "0534c5d5-2c8f-4d04-83f8-4ea478357b4f",
+    "EP01_selected_l_lap_fore": "14523c1d-a7a2-48c6-abf8-de3b6d5e3791",
+    "EP01_selected_l_neutral_hand": "23bca3ab-4a83-4a94-99a6-0d4048f6072a",
+    "EP01_selected_l_mid_hand": "d490ab4e-9dea-4980-a7da-7319069ebcde",
+    "EP01_selected_l_front_hand": "f84a7014-7a14-4a28-9f5b-abcd7998095e",
+    "EP01_selected_l_shoulder_hand": "9f86fd67-fa9d-4cdd-9cfd-386fb381fba3",
+    "EP01_selected_l_lap_hand": "659bd86d-2419-4ff0-b0f9-a7c95fd915cd"
+  }
+}

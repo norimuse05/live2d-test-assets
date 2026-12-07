@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "segments": 13,
+  "samples": 18013,
+  "video_frames": 18000,
+  "method": "Actual Native CAN3 sampled at every integer 30fps frame; art selector integers 0..4, cover controls binary; original raw samples retained",
+  "rows": [
+    {
+      "segment": "intro",
+      "samples": 2701,
+      "native_curve_maximum_error": 1.3877787807814457e-17,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "01_breath",
+      "samples": 1201,
+      "native_curve_maximum_error": 6.938893903907228e-18,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "02_neck",
+      "samples": 1201,
+      "native_curve_maximum_error": 1.7763568394002505e-15,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "03_shoulders",
+      "samples": 1201,
+      "native_curve_maximum_error": 1.1102230246251565e-16,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "samples": 1201,
+      "native_curve_maximum_error": 1.7763568394002505e-15,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "samples": 1501,
+      "native_curve_maximum_error": 5.551115123125783e-17,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "06_elbows",
+      "samples": 1501,
+      "native_curve_maximum_error": 1.7763568394002505e-15,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "samples": 1801,
+      "native_curve_maximum_error": 1.1102230246251565e-16,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "08_knee_right",
+      "samples": 901,
+      "native_curve_maximum_error": 8.881784197001252e-16,
+      "discrete_art_and_cover_parameters_verified": false
+    },
+    {
+      "segment": "08_knee_left",
+      "samples": 901,
+      "native_curve_maximum_error": 8.881784197001252e-16,
+      "discrete_art_and_cover_parameters_verified": false
+    },
+    {
+      "segment": "09_heel_march",
+      "samples": 1501,
+      "native_curve_maximum_error": 1.1102230246251565e-16,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "10_cooldown",
+      "samples": 1201,
+      "native_curve_maximum_error": 4.440892098500626e-16,
+      "discrete_art_and_cover_parameters_verified": true
+    },
+    {
+      "segment": "closing",
+      "samples": 1201,
+      "native_curve_maximum_error": 1.3877787807814457e-17,
+      "discrete_art_and_cover_parameters_verified": true
+    }
+  ]
+}

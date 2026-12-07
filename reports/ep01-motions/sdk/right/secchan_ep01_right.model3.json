@@ -1,0 +1,32 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "secchan_ep01_right.moc3",
+    "Textures": [
+      "secchan_ep01_right.4096/texture_00.png",
+      "secchan_ep01_right.4096/texture_01.png"
+    ],
+    "DisplayInfo": "secchan_ep01_right.cdi3.json",
+    "Motions": {
+      "EP01": [
+        {
+          "File": "motions/08_knee_right.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}

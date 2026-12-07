@@ -1,0 +1,152 @@
+[
+  {
+    "side": "r",
+    "kind": "front",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_front_hand_claim.png",
+    "crop": [
+      162,
+      355,
+      312,
+      457
+    ],
+    "mesh": "756c632a-6a99-459e-9f90-21d19943774f",
+    "warp": "e59ac409-a550-415f-8a12-c44adb34d35b",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "r",
+    "kind": "neutral",
+    "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_r_neutral_hand_claim.png",
+    "crop": [
+      152,
+      877,
+      232,
+      1065
+    ],
+    "mesh": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+    "warp": "3631c736-d973-4769-b8da-43c56508001b",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "r",
+    "kind": "mid",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_mid_hand_claim.png",
+    "crop": [
+      137,
+      604,
+      261,
+      730
+    ],
+    "mesh": "7dfd6c5a-6c24-4425-91a8-dee724362d04",
+    "warp": "66bf04f4-790a-46a4-b903-0ddac2e474bb",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "r",
+    "kind": "shoulder",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_shoulder_hand_claim.png",
+    "crop": [
+      239,
+      330,
+      415,
+      404
+    ],
+    "mesh": "326fcb38-b11e-4a76-88de-2b3577764fc3",
+    "warp": "daae26b9-d037-48a0-a150-b06cfe66aef7",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "r",
+    "kind": "lap",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_lap_drawing_hand_claim.png",
+    "crop": [
+      309,
+      791,
+      432,
+      921
+    ],
+    "mesh": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+    "warp": "c8a2c765-1890-4c4a-ba54-a7db892179f6",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "l",
+    "kind": "neutral",
+    "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_l_neutral_hand_claim.png",
+    "crop": [
+      773,
+      877,
+      852,
+      1065
+    ],
+    "mesh": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+    "warp": "63297f2a-93e2-473e-b462-680b64e086a7",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "l",
+    "kind": "mid",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_mid_hand_claim.png",
+    "crop": [
+      758,
+      604,
+      887,
+      732
+    ],
+    "mesh": "7a9f4039-4b94-4727-917c-58c8a1c7b306",
+    "warp": "11f6da67-602e-4418-a7f7-2f25aae94c68",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "l",
+    "kind": "front",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_front_hand_claim.png",
+    "crop": [
+      710,
+      356,
+      860,
+      457
+    ],
+    "mesh": "61eb706a-1363-4b32-8077-c7943a37cca7",
+    "warp": "34498190-ed51-4500-9124-3ac41bd31642",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "l",
+    "kind": "shoulder",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_shoulder_hand_claim.png",
+    "crop": [
+      599,
+      330,
+      781,
+      404
+    ],
+    "mesh": "bacbda56-cf82-42f5-916c-a17d2ee62c94",
+    "warp": "e02d6184-e1f0-4881-8947-ef2d692c06b6",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  },
+  {
+    "side": "l",
+    "kind": "lap",
+    "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_lap_drawing_hand_claim.png",
+    "crop": [
+      578,
+      787,
+      704,
+      923
+    ],
+    "mesh": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+    "warp": "3555bda8-0f02-4712-b716-8860c4e72472",
+    "forms": 216,
+    "method": "intact source hand on an affine plane; no curved longitudinal UV resampling; no RGB edits"
+  }
+]

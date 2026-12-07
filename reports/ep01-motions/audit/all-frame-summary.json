@@ -1,0 +1,28 @@
+{
+  "front": {
+    "model": "front",
+    "distinct_poses": 1898,
+    "mapped_frame_samples": 16211,
+    "expected_global_orientation": 1,
+    "inverted_triangles": 0,
+    "degenerate_triangles": 0,
+    "cmo3_sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+    "method": "All poses re-rendered. All 10 changed hand meshes evaluated at every pose; R5 results for 85 other meshes reused only after full native object/ancestor/parameter equality proof."
+  },
+  "right": {
+    "model": "right",
+    "distinct_poses": 131,
+    "mapped_frame_samples": 901,
+    "expected_global_orientation": 1,
+    "inverted_triangles": 0,
+    "degenerate_triangles": 0
+  },
+  "left": {
+    "model": "left",
+    "distinct_poses": 131,
+    "mapped_frame_samples": 901,
+    "expected_global_orientation": -1,
+    "inverted_triangles": 0,
+    "degenerate_triangles": 0
+  }
+}

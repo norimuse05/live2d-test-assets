@@ -1,0 +1,207 @@
+{
+  "status": "DIFFERENCES_REQUIRE_REVIEW",
+  "method": "fresh Cubism process; same canonical CMO3 files and explicit poses before/after restart; no tolerance silently applied",
+  "poses": 19,
+  "rows": [
+    {
+      "model": "front",
+      "pose": "face_breath",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "forward",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "head_left",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "head_right",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "lap",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "lap_mid",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "neutral",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "front",
+      "pose": "shoulder",
+      "all_rgba_difference_pixels": 6,
+      "visible_rgba_difference_pixels": 6,
+      "alpha_difference_pixels": 6,
+      "max_rgba_channel_difference": 21,
+      "max_black_white_composited_difference": 1.1999999999999886,
+      "difference_bbox": [
+        267,
+        290,
+        629,
+        345
+      ]
+    },
+    {
+      "model": "front",
+      "pose": "side_both",
+      "all_rgba_difference_pixels": 10,
+      "visible_rgba_difference_pixels": 10,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 1,
+      "max_black_white_composited_difference": 1.0,
+      "difference_bbox": [
+        492,
+        274,
+        509,
+        418
+      ]
+    },
+    {
+      "model": "right",
+      "pose": "blink",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "right",
+      "pose": "breath",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "right",
+      "pose": "knee_0",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "right",
+      "pose": "knee_15",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "right",
+      "pose": "knee_30",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "left",
+      "pose": "blink",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "left",
+      "pose": "breath",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "left",
+      "pose": "knee_0",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "left",
+      "pose": "knee_15",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    },
+    {
+      "model": "left",
+      "pose": "knee_30",
+      "all_rgba_difference_pixels": 0,
+      "visible_rgba_difference_pixels": 0,
+      "alpha_difference_pixels": 0,
+      "max_rgba_channel_difference": 0,
+      "max_black_white_composited_difference": 0.0,
+      "difference_bbox": null
+    }
+  ]
+}

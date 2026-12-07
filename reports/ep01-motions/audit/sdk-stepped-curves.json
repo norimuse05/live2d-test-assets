@@ -1,0 +1,614 @@
+{
+  "status": "PASS",
+  "method": "SDK motion3 changing discrete segments use step segment types; flat holds may be linear; original Native CAN3 integer samples independently verified",
+  "rows": [
+    {
+      "segment": "intro",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "01_breath",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "02_neck",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "03_shoulders",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 8,
+          "segment_codes": {
+            "2": 9
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 8,
+          "segment_codes": {
+            "2": 9
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        }
+      ]
+    },
+    {
+      "segment": "04_wrists_grip",
+      "checks": [
+        {
+          "parameter": "ExHandCloseR",
+          "changing_segments": 8,
+          "segment_codes": {
+            "2": 17
+          }
+        },
+        {
+          "parameter": "ExHandCloseL",
+          "changing_segments": 8,
+          "segment_codes": {
+            "2": 17
+          }
+        },
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 6,
+          "segment_codes": {
+            "2": 7
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 6,
+          "segment_codes": {
+            "2": 7
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        }
+      ]
+    },
+    {
+      "segment": "05_forward_raise",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 26,
+          "segment_codes": {
+            "2": 27
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 26,
+          "segment_codes": {
+            "2": 27
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 12,
+          "segment_codes": {
+            "2": 13
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 12,
+          "segment_codes": {
+            "2": 13
+          }
+        }
+      ]
+    },
+    {
+      "segment": "06_elbows",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 18,
+          "segment_codes": {
+            "2": 19
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 18,
+          "segment_codes": {
+            "2": 19
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 12,
+          "segment_codes": {
+            "2": 13
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 12,
+          "segment_codes": {
+            "2": 13
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        }
+      ]
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "09_heel_march",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "10_cooldown",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 5
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 2,
+          "segment_codes": {
+            "2": 3
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    },
+    {
+      "segment": "closing",
+      "checks": [
+        {
+          "parameter": "ExExerciseActive",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExArmArtL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverR",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExElbowCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        },
+        {
+          "parameter": "ExWristCoverL",
+          "changing_segments": 0,
+          "segment_codes": {
+            "2": 1
+          }
+        }
+      ]
+    }
+  ]
+}

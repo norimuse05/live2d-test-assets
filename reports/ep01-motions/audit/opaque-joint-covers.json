@@ -1,0 +1,22 @@
+[
+  {
+    "mesh": "Ep01_joint_r_elbow",
+    "parameter": "ExElbowCoverR",
+    "method": "preserve reference RGB; former opacity gain becomes geometric scale sqrt(gain); positive blend opacity 1 activated only while cover is needed; all opacity inputs within 0..1"
+  },
+  {
+    "mesh": "Ep01_joint_r_wrist",
+    "parameter": "ExWristCoverR",
+    "method": "preserve reference RGB; former opacity gain becomes geometric scale sqrt(gain); positive blend opacity 1 activated only while cover is needed; all opacity inputs within 0..1"
+  },
+  {
+    "mesh": "Ep01_joint_l_elbow",
+    "parameter": "ExElbowCoverL",
+    "method": "preserve reference RGB; former opacity gain becomes geometric scale sqrt(gain); positive blend opacity 1 activated only while cover is needed; all opacity inputs within 0..1"
+  },
+  {
+    "mesh": "Ep01_joint_l_wrist",
+    "parameter": "ExWristCoverL",
+    "method": "preserve reference RGB; former opacity gain becomes geometric scale sqrt(gain); positive blend opacity 1 activated only while cover is needed; all opacity inputs within 0..1"
+  }
+]

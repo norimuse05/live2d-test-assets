@@ -1,0 +1,310 @@
+{
+  "method": "Same segment/frame and unchanged public CAN3 values; R4 versus R6 Native renders at 1024. Added internal art/cover drivers listed. Temporal alpha-change outliers are candidates, not automatic visual failures.",
+  "rows": [
+    {
+      "segment": "intro",
+      "frame": 30,
+      "global_frame": 30,
+      "global_seconds": 1.0,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0
+      },
+      "comparison_name": "intro_f00030",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_36f406bbb2c2cdd1dd8a.png",
+      "alpha_change_from_previous_px": 37,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\intro_f00030.jpg",
+      "before_png_rgba_sha256": "0d09447dd00e38209e52de5f76584bb86fcae13def5d91f9dffc5bd5cf05bcc3",
+      "after_png_rgba_sha256": "4bd07d01fc28c3c3e0f3d50c5ffcb5a789dc11471a78b7b73adffddd47132642"
+    },
+    {
+      "segment": "01_breath",
+      "frame": 20,
+      "global_frame": 2720,
+      "global_seconds": 90.66666666666667,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0
+      },
+      "comparison_name": "01_breath_f00020",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_5b5ae5697a6740cecdae.png",
+      "alpha_change_from_previous_px": 44,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\01_breath_f00020.jpg",
+      "before_png_rgba_sha256": "2faccdd26a52e8f72abd2785e9c156da7ee065b5187a6616b4cca64e073c04df",
+      "after_png_rgba_sha256": "96612c64594ea39f749de01c9b3192d56ae4db93c7bf677c57a9cccc42982c39"
+    },
+    {
+      "segment": "02_neck",
+      "frame": 233,
+      "global_frame": 4133,
+      "global_seconds": 137.76666666666668,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0,
+        "ParamAngleX": -15.876666666666667,
+        "ParamAngleY": -1.191
+      },
+      "comparison_name": "02_neck_f00233",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_72f052d47f52f1477c7c.png",
+      "alpha_change_from_previous_px": 348,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\02_neck_f00233.jpg",
+      "before_png_rgba_sha256": "9fc00783b446e5c606aa7d0b83ec6aaae1bbe90f92ec37ae4406f2001271692b",
+      "after_png_rgba_sha256": "90a5612db5e83cc2b4d02c8c7260a41b3bb62bd381d7fbd6366681ebf48eb882"
+    },
+    {
+      "segment": "03_shoulders",
+      "frame": 135,
+      "global_frame": 5235,
+      "global_seconds": 174.5,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 2.0,
+        "ExWristCoverR": 1.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 2.0,
+        "ExWristCoverL": 1.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 0.0,
+        "ExShoulderCircleX": 0.0,
+        "ExShoulderCircleY": 0.0,
+        "ExShoulderPose": 0.5
+      },
+      "comparison_name": "03_shoulders_f00135",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_1f5790af9f5a2cdf41ab.png",
+      "alpha_change_from_previous_px": 9885,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\03_shoulders_f00135.jpg",
+      "before_png_rgba_sha256": "705fcc0f8d58e4d1bc93dee0ac222478ef9409a5e71a63cf784b32088fe447d3",
+      "after_png_rgba_sha256": "9a93d3502ea1ae4f9625f76802b3da88a4d22809412bfb5287cfb44a7109e1c0"
+    },
+    {
+      "segment": "04_wrists_grip",
+      "frame": 108,
+      "global_frame": 6408,
+      "global_seconds": 213.6,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 1.0,
+        "ExWristCoverR": 1.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 1.0,
+        "ExWristCoverL": 1.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExArmFrontL": 19.44,
+        "ExArmFrontR": 19.44,
+        "ExExerciseActive": 1.0,
+        "ExHandCloseL": 0.0,
+        "ExHandCloseR": 0.0,
+        "ExHandsLap": 0.0,
+        "ExWristPitchL": 0.0,
+        "ExWristPitchR": 0.0,
+        "ExWristRollL": 0.0,
+        "ExWristRollR": 0.0
+      },
+      "comparison_name": "04_wrists_grip_f00108",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_11a227dbf129de309754.png",
+      "alpha_change_from_previous_px": 6832,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\04_wrists_grip_f00108.jpg",
+      "before_png_rgba_sha256": "74ca9b9ace28a57512076ff6dcd0fa81d876d8597ca4570f6a20e9f78af5a8c2",
+      "after_png_rgba_sha256": "09d8a8cf6631075fa414fa9c6bfe5571bb54fed6415bdfa0735cad99d813d232"
+    },
+    {
+      "segment": "05_forward_raise",
+      "frame": 283,
+      "global_frame": 7783,
+      "global_seconds": 259.43333333333334,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 1.0,
+        "ExWristCoverR": 1.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 1.0,
+        "ExWristCoverL": 1.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExArmFrontL": 18.09,
+        "ExArmFrontR": 18.09,
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 0.0
+      },
+      "comparison_name": "05_forward_raise_f00283",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_a35851231011b67ce2e7.png",
+      "alpha_change_from_previous_px": 7096,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\05_forward_raise_f00283.jpg",
+      "before_png_rgba_sha256": "acec3da58a9b9645510a93380b8d790eaa41faeb05557fceacce107d6507d96a",
+      "after_png_rgba_sha256": "334abab4d3aef7b35380ef570a8f95c7189981eecb8ae431c0ba069c7175814b"
+    },
+    {
+      "segment": "06_elbows",
+      "frame": 763,
+      "global_frame": 9763,
+      "global_seconds": 325.43333333333334,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 1.0,
+        "ExWristCoverR": 1.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 1.0,
+        "ExWristCoverL": 1.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExArmFrontL": 17.96,
+        "ExArmFrontR": 17.96,
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 0.0,
+        "ExShoulderPose": 0.0
+      },
+      "comparison_name": "06_elbows_f00763",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_131d497fae492766c75d.png",
+      "alpha_change_from_previous_px": 6809,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\06_elbows_f00763.jpg",
+      "before_png_rgba_sha256": "c45c9f4e58a81f9bc81f3ab040711e7638165447ef7ee6d5709b112868915ae6",
+      "after_png_rgba_sha256": "d6247612c5aad8abcec3ef90900345377621028ba11ffec1ceea9bdda1646a0b"
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "frame": 197,
+      "global_frame": 10697,
+      "global_seconds": 356.56666666666666,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0,
+        "ExHeelUpL": 0.0,
+        "ExHeelUpR": 0.0,
+        "ExToeUpL": 0.6033333333333334,
+        "ExToeUpR": 0.6033333333333334
+      },
+      "comparison_name": "07_ankle_pumps_f00197",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_91333a88a75682b867df.png",
+      "alpha_change_from_previous_px": 142,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\07_ankle_pumps_f00197.jpg",
+      "before_png_rgba_sha256": "c854fa9f01d8051f628385a87ccae6e13df0f46ffc303f4f368e4fac1acf6228",
+      "after_png_rgba_sha256": "a8a1c2a9f0e7f75a76314c7471830aeba4f8d8ca7cff0b048e3a69a9eb3759fb"
+    },
+    {
+      "segment": "09_heel_march",
+      "frame": 863,
+      "global_frame": 14963,
+      "global_seconds": 498.76666666666665,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0,
+        "ExHeelUpL": 0.0,
+        "ExHeelUpR": 0.0,
+        "ExMarchL": 0.0,
+        "ExMarchR": 0.44833333333333336
+      },
+      "comparison_name": "09_heel_march_f00863",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_39a4b1a94d4b25eb1a99.png",
+      "alpha_change_from_previous_px": 478,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\09_heel_march_f00863.jpg",
+      "before_png_rgba_sha256": "3a455f1ae83f388b706ffeea21f00604cb8d5a102fc3ef1e22d80ee03361d18f",
+      "after_png_rgba_sha256": "1fd823ea96dbdcbeca281b6249b0c13cef3bc342c94ce9e8a3bfabbac9638267"
+    },
+    {
+      "segment": "10_cooldown",
+      "frame": 209,
+      "global_frame": 15809,
+      "global_seconds": 526.9666666666667,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 0.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 0.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExArmRaiseL": 14.607666666666667,
+        "ExArmRaiseR": 14.607666666666667,
+        "ExElbowL": 0.0,
+        "ExElbowR": 0.0,
+        "ExExerciseActive": 0.0,
+        "ExHandsLap": 0.0
+      },
+      "comparison_name": "10_cooldown_f00209",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_3e2bb9bf629ecc9feebe.png",
+      "alpha_change_from_previous_px": 7818,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\10_cooldown_f00209.jpg",
+      "before_png_rgba_sha256": "ef9ed9cc82db635ca48d9e45f348cbb5aa27b751a7d932bd299be260502d4275",
+      "after_png_rgba_sha256": "d206818a1797790d1af26838a16d56127869d0252691a27229b2a0d088a154d0"
+    },
+    {
+      "segment": "closing",
+      "frame": 30,
+      "global_frame": 16830,
+      "global_seconds": 561.0,
+      "common_control_difference": 0.0,
+      "added_internal_controls": {
+        "ExArmArtR": 4.0,
+        "ExWristCoverR": 0.0,
+        "ExElbowCoverR": 0.0,
+        "ExArmArtL": 4.0,
+        "ExWristCoverL": 0.0,
+        "ExElbowCoverL": 0.0
+      },
+      "public_controls": {
+        "ExExerciseActive": 1.0,
+        "ExHandsLap": 1.0
+      },
+      "comparison_name": "closing_f00030",
+      "after_image": "C:\\live2d-test\\ep01-results\\renders\\all-frames\\front\\eed5e574272c\\batch_all\\pose_36f406bbb2c2cdd1dd8a.png",
+      "alpha_change_from_previous_px": 37,
+      "comparison_file": "C:\\live2d-test\\ep01-results\\evidence\\r4-r5-worst-comparison\\closing_f00030.jpg",
+      "before_png_rgba_sha256": "0d09447dd00e38209e52de5f76584bb86fcae13def5d91f9dffc5bd5cf05bcc3",
+      "after_png_rgba_sha256": "4bd07d01fc28c3c3e0f3d50c5ffcb5a789dc11471a78b7b73adffddd47132642"
+    }
+  ]
+}

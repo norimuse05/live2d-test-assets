@@ -1,0 +1,13 @@
+{
+  "from_part": "cardigan_front_l_base",
+  "to_part": "upperarm_l_inner_base",
+  "original_rgb_modified_pixels": 0,
+  "source_pixels": 1300,
+  "source_bbox": [
+    648,
+    581,
+    706,
+    709
+  ],
+  "reason": "The hanging band is original inner-sleeve pixels incorrectly claimed by the torso. Reassign to the arm instead of compressing/painting it away."
+}

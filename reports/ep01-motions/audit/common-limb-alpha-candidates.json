@@ -1,0 +1,306 @@
+{
+  "status": "candidate; material-alpha-only; requires Native visual checks",
+  "method": "common alpha intersection threshold 128; all RGB retained; original source BASE files untouched",
+  "layers": [
+    {
+      "name": "Ep01_arm_r_neutral_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_neutral_upper.png",
+      "alpha_changed_pixels": 1702,
+      "rgb_modified_pixels": 0,
+      "old_area": 81341,
+      "new_area": 80657,
+      "retained_fraction": 0.9915909565901575,
+      "common_partial_pixels": 81574
+    },
+    {
+      "name": "Ep01_arm_r_mid_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_mid_upper.png",
+      "alpha_changed_pixels": 81808,
+      "rgb_modified_pixels": 0,
+      "old_area": 81257,
+      "new_area": 80657,
+      "retained_fraction": 0.9926160207735949,
+      "common_partial_pixels": 81574
+    },
+    {
+      "name": "Ep01_arm_r_front_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_front_upper.png",
+      "alpha_changed_pixels": 81904,
+      "rgb_modified_pixels": 0,
+      "old_area": 81435,
+      "new_area": 80657,
+      "retained_fraction": 0.9904463682691718,
+      "common_partial_pixels": 81574
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_shoulder_upper.png",
+      "alpha_changed_pixels": 81740,
+      "rgb_modified_pixels": 0,
+      "old_area": 81213,
+      "new_area": 80657,
+      "retained_fraction": 0.9931538054252398,
+      "common_partial_pixels": 81574
+    },
+    {
+      "name": "Ep01_arm_r_lap_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_lap_upper.png",
+      "alpha_changed_pixels": 81785,
+      "rgb_modified_pixels": 0,
+      "old_area": 81211,
+      "new_area": 80657,
+      "retained_fraction": 0.993178264028272,
+      "common_partial_pixels": 81574
+    },
+    {
+      "name": "Ep01_arm_r_neutral_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_neutral_fore.png",
+      "alpha_changed_pixels": 2779,
+      "rgb_modified_pixels": 0,
+      "old_area": 81113,
+      "new_area": 79689,
+      "retained_fraction": 0.9824442444491018,
+      "common_partial_pixels": 81469
+    },
+    {
+      "name": "Ep01_arm_r_mid_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_mid_fore.png",
+      "alpha_changed_pixels": 81790,
+      "rgb_modified_pixels": 0,
+      "old_area": 81068,
+      "new_area": 79689,
+      "retained_fraction": 0.9829895889870233,
+      "common_partial_pixels": 81469
+    },
+    {
+      "name": "Ep01_arm_r_front_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_front_fore.png",
+      "alpha_changed_pixels": 81911,
+      "rgb_modified_pixels": 0,
+      "old_area": 81555,
+      "new_area": 79689,
+      "retained_fraction": 0.9771197351480596,
+      "common_partial_pixels": 81469
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_shoulder_fore.png",
+      "alpha_changed_pixels": 81761,
+      "rgb_modified_pixels": 0,
+      "old_area": 80986,
+      "new_area": 79689,
+      "retained_fraction": 0.9839848862766404,
+      "common_partial_pixels": 81469
+    },
+    {
+      "name": "Ep01_arm_r_lap_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_lap_fore.png",
+      "alpha_changed_pixels": 81876,
+      "rgb_modified_pixels": 0,
+      "old_area": 81398,
+      "new_area": 79689,
+      "retained_fraction": 0.9790043981424605,
+      "common_partial_pixels": 81469
+    },
+    {
+      "name": "Ep01_arm_r_neutral_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_neutral_hand.png",
+      "alpha_changed_pixels": 4436,
+      "rgb_modified_pixels": 0,
+      "old_area": 81127,
+      "new_area": 78240,
+      "retained_fraction": 0.9644138203064331,
+      "common_partial_pixels": 81076
+    },
+    {
+      "name": "Ep01_arm_r_mid_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_mid_hand.png",
+      "alpha_changed_pixels": 81456,
+      "rgb_modified_pixels": 0,
+      "old_area": 80060,
+      "new_area": 78240,
+      "retained_fraction": 0.9772670497127155,
+      "common_partial_pixels": 81076
+    },
+    {
+      "name": "Ep01_arm_r_front_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_front_hand.png",
+      "alpha_changed_pixels": 81794,
+      "rgb_modified_pixels": 0,
+      "old_area": 80807,
+      "new_area": 78240,
+      "retained_fraction": 0.9682329501157078,
+      "common_partial_pixels": 81076
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_shoulder_hand.png",
+      "alpha_changed_pixels": 81859,
+      "rgb_modified_pixels": 0,
+      "old_area": 80868,
+      "new_area": 78240,
+      "retained_fraction": 0.9675025968244547,
+      "common_partial_pixels": 81076
+    },
+    {
+      "name": "Ep01_arm_r_lap_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_r_lap_hand.png",
+      "alpha_changed_pixels": 81682,
+      "rgb_modified_pixels": 0,
+      "old_area": 80569,
+      "new_area": 78240,
+      "retained_fraction": 0.9710931003239459,
+      "common_partial_pixels": 81076
+    },
+    {
+      "name": "Ep01_arm_l_neutral_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_neutral_upper.png",
+      "alpha_changed_pixels": 1978,
+      "rgb_modified_pixels": 0,
+      "old_area": 81486,
+      "new_area": 80590,
+      "retained_fraction": 0.9890042461281693,
+      "common_partial_pixels": 81689
+    },
+    {
+      "name": "Ep01_arm_l_mid_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_mid_upper.png",
+      "alpha_changed_pixels": 81852,
+      "rgb_modified_pixels": 0,
+      "old_area": 81392,
+      "new_area": 80590,
+      "retained_fraction": 0.9901464517397287,
+      "common_partial_pixels": 81689
+    },
+    {
+      "name": "Ep01_arm_l_front_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_front_upper.png",
+      "alpha_changed_pixels": 81908,
+      "rgb_modified_pixels": 0,
+      "old_area": 81483,
+      "new_area": 80590,
+      "retained_fraction": 0.9890406587877226,
+      "common_partial_pixels": 81689
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_shoulder_upper.png",
+      "alpha_changed_pixels": 81840,
+      "rgb_modified_pixels": 0,
+      "old_area": 81325,
+      "new_area": 80590,
+      "retained_fraction": 0.9909621887488472,
+      "common_partial_pixels": 81689
+    },
+    {
+      "name": "Ep01_arm_l_lap_upper",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_lap_upper.png",
+      "alpha_changed_pixels": 81816,
+      "rgb_modified_pixels": 0,
+      "old_area": 81427,
+      "new_area": 80590,
+      "retained_fraction": 0.9897208542620998,
+      "common_partial_pixels": 81689
+    },
+    {
+      "name": "Ep01_arm_l_neutral_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_neutral_fore.png",
+      "alpha_changed_pixels": 2882,
+      "rgb_modified_pixels": 0,
+      "old_area": 81121,
+      "new_area": 79612,
+      "retained_fraction": 0.9813981583067269,
+      "common_partial_pixels": 81450
+    },
+    {
+      "name": "Ep01_arm_l_mid_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_mid_fore.png",
+      "alpha_changed_pixels": 81826,
+      "rgb_modified_pixels": 0,
+      "old_area": 81246,
+      "new_area": 79612,
+      "retained_fraction": 0.9798882406518474,
+      "common_partial_pixels": 81450
+    },
+    {
+      "name": "Ep01_arm_l_front_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_front_fore.png",
+      "alpha_changed_pixels": 81817,
+      "rgb_modified_pixels": 0,
+      "old_area": 80929,
+      "new_area": 79612,
+      "retained_fraction": 0.9837264762940355,
+      "common_partial_pixels": 81450
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_shoulder_fore.png",
+      "alpha_changed_pixels": 81881,
+      "rgb_modified_pixels": 0,
+      "old_area": 81585,
+      "new_area": 79612,
+      "retained_fraction": 0.9758166329594901,
+      "common_partial_pixels": 81450
+    },
+    {
+      "name": "Ep01_arm_l_lap_fore",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_lap_fore.png",
+      "alpha_changed_pixels": 81789,
+      "rgb_modified_pixels": 0,
+      "old_area": 81090,
+      "new_area": 79612,
+      "retained_fraction": 0.981773338266124,
+      "common_partial_pixels": 81450
+    },
+    {
+      "name": "Ep01_arm_l_neutral_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_neutral_hand.png",
+      "alpha_changed_pixels": 5762,
+      "rgb_modified_pixels": 0,
+      "old_area": 80733,
+      "new_area": 77071,
+      "retained_fraction": 0.9546406054525411,
+      "common_partial_pixels": 81051
+    },
+    {
+      "name": "Ep01_arm_l_mid_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_mid_hand.png",
+      "alpha_changed_pixels": 81505,
+      "rgb_modified_pixels": 0,
+      "old_area": 79744,
+      "new_area": 77071,
+      "retained_fraction": 0.9664802367576244,
+      "common_partial_pixels": 81051
+    },
+    {
+      "name": "Ep01_arm_l_front_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_front_hand.png",
+      "alpha_changed_pixels": 81765,
+      "rgb_modified_pixels": 0,
+      "old_area": 80309,
+      "new_area": 77071,
+      "retained_fraction": 0.9596807331681381,
+      "common_partial_pixels": 81051
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_shoulder_hand.png",
+      "alpha_changed_pixels": 81881,
+      "rgb_modified_pixels": 0,
+      "old_area": 81120,
+      "new_area": 77071,
+      "retained_fraction": 0.950086291913215,
+      "common_partial_pixels": 81051
+    },
+    {
+      "name": "Ep01_arm_l_lap_hand",
+      "path": "C:\\live2d-test\\ep01-results\\materials\\common-limb-alpha\\armseg_l_lap_hand.png",
+      "alpha_changed_pixels": 81703,
+      "rgb_modified_pixels": 0,
+      "old_area": 80412,
+      "new_area": 77071,
+      "retained_fraction": 0.9584514749042431,
+      "common_partial_pixels": 81051
+    }
+  ]
+}

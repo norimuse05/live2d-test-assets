@@ -1,0 +1,24 @@
+{
+  "editor_version": "5.3.04",
+  "editor_sha256": "c9bb3e9960bf49908a531b7010421c393a8dd5f9376745eb6fdb273f41a1cf5d",
+  "editor_pid": 30500,
+  "bridge_protocol": 2,
+  "adapter_build_id": "32f28cf38c05931cb018cbf81730a317a7431bf4837a2cbf93a256192f26321a",
+  "adapter": "internal-5.3.04-experimental",
+  "editor_thread": true,
+  "documents": [
+    {
+      "document_uid": "7a0c5c60b3274f589e304856e8f8a1b0",
+      "document_type": "model"
+    },
+    {
+      "document_uid": "64c41836a306431caa589be850e4834e",
+      "document_type": "model"
+    },
+    {
+      "document_uid": "fc7b348f9ff54233b9af723911d03d88",
+      "document_type": "model"
+    }
+  ],
+  "current_document_uid": "fc7b348f9ff54233b9af723911d03d88"
+}

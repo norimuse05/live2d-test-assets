@@ -1,0 +1,16 @@
+{
+  "canonical": "C:\\live2d-test\\ep01-results\\secchan_ep01_front.cmo3",
+  "sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+  "bytes": 39345132,
+  "uid": "fc7b348f9ff54233b9af723911d03d88",
+  "previous_version": "C:\\live2d-test\\ep01-results\\revisions\\r5\\secchan_ep01_front_r5.cmo3",
+  "native_sdk_export": true,
+  "texture_files_identical_to_r5": true,
+  "texture_sha256": {
+    "texture_00.png": "9d8447c21a309f69f1e6db8c776baec9529736581dfdf8832870725c3bd07537",
+    "texture_01.png": "be746d7b6d9ef24eea8dabd28236c00ddc6f869447ca49f86c45d3cab02daf26",
+    "texture_02.png": "3806fd16c05f2f148231251d29bd3a48da4e21f2b18a0177e337ff1d2404ae99",
+    "texture_03.png": "49681606b44950baa16cff55b892d0b7169902893a01880545b58363a4ac0ab1",
+    "texture_04.png": "99f3b4422285e984fa68203112cee50c315b7459182017715fbdafe1c38d669a"
+  }
+}

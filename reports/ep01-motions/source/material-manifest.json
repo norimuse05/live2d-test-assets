@@ -1,0 +1,306 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "role": "source supplement; CMO3 contains the final rig and UV-normalized runtime materials; not a Cubism round-trip PSD",
+  "reference_master_sha256": "91a678ead7ad010970d5fb0f3c429725a84c4dd2bcd0c5bc358feb12debb187c",
+  "original_base_sources_modified": false,
+  "grip_new_art_groups": [
+    "GRIP_R_SOURCE_VARIANTS",
+    "GRIP_L_SOURCE_VARIANTS"
+  ],
+  "groups": [
+    "REFERENCE_MASTER_DO_NOT_IMPORT",
+    "GRIP_R_SOURCE_VARIANTS",
+    "GRIP_L_SOURCE_VARIANTS",
+    "ANTERIOR_neutral_SOURCE_ONLY",
+    "ANTERIOR_mid_SOURCE_ONLY",
+    "ANTERIOR_front_SOURCE_ONLY",
+    "ANTERIOR_shoulder_SOURCE_ONLY",
+    "ANTERIOR_lap_drawing_SOURCE_ONLY"
+  ],
+  "layers": [
+    {
+      "layer": "original_master_protected",
+      "source": "C:\\live2d-test\\assets\\reports\\trial-b-side-r2\\reference-front-used.png",
+      "source_sha256": "91a678ead7ad010970d5fb0f3c429725a84c4dd2bcd0c5bc358feb12debb187c",
+      "top": 0,
+      "left": 0,
+      "visible": true
+    },
+    {
+      "layer": "hand_r_original",
+      "source": "C:\\live2d-test\\full-body-r2-results\\materials\\hand_r.png",
+      "source_sha256": "df561e2f853fe09f253ca3a9625fe58793f54df17d8b400203a9be6bcbc1a6cf",
+      "top": 854,
+      "left": 151,
+      "visible": true
+    },
+    {
+      "layer": "fist_r_new_generated",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\fist_r_exercise_ext.png",
+      "source_sha256": "f37b56d00ce6e00c5a77a9341e3239411c86d366beb27545958b0a83d94164e6",
+      "top": 870,
+      "left": 155,
+      "visible": true
+    },
+    {
+      "layer": "hand_l_original",
+      "source": "C:\\live2d-test\\full-body-r2-results\\materials\\hand_l.png",
+      "source_sha256": "492694596ea4580f0579c680ec57d243c08333ea0d463021b6379fb26186b823",
+      "top": 854,
+      "left": 772,
+      "visible": true
+    },
+    {
+      "layer": "fist_l_new_generated",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\fist_l_exercise_ext.png",
+      "source_sha256": "5c1a6f54a1bb06d974344a13a1de8073c8590e48d982ba8cb59f97f007cc7d1f",
+      "top": 870,
+      "left": 782,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_r_neutral_upper_claim.png",
+      "source_sha256": "fafe8fe118abf9df0ce4166a5422a08e3af288f0b01baa6d3544f4d5ff7707e5",
+      "top": 413,
+      "left": 225,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_r_neutral_fore_claim.png",
+      "source_sha256": "b8821d22fdf25f9a083e81288518de7172306b04465268484faf3036e3ff1e0d",
+      "top": 637,
+      "left": 172,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_r_neutral_hand_claim.png",
+      "source_sha256": "9559427ad26b82f912149aa9bf15e4dd61beb84ff777849a49f4bfeeeda39041",
+      "top": 877,
+      "left": 152,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_l_neutral_upper_claim.png",
+      "source_sha256": "acb1f7f763cc28ba9f027e15cea0b1261f90c62956adbe4051d46ebd7cfa247a",
+      "top": 414,
+      "left": 646,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_l_neutral_fore_claim.png",
+      "source_sha256": "af1dd9d56b1142f08584dc2269efcbe28233db92cbe6d6eb6ec3e9d6854debf6",
+      "top": 640,
+      "left": 697,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\materials\\armseg_l_neutral_hand_claim.png",
+      "source_sha256": "ce2b0c3c4e138365f15bcac1c694ad4398f407defe71473b0b66b6d2d8a76067",
+      "top": 877,
+      "left": 773,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_mid_upper_claim.png",
+      "source_sha256": "3db37c04fbe12b0b573e27c0518bf958e67ef102b22bd780d86396a271d44b83",
+      "top": 384,
+      "left": 261,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_mid_fore_claim.png",
+      "source_sha256": "b549231de103f4b2dc9492e028c69b1058c5748bd9bd9e1551a9bcdf34d01962",
+      "top": 489,
+      "left": 203,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_mid_hand_claim.png",
+      "source_sha256": "1076e864596ab1427ca0ef18288540b9d09453947a29cb1175e76098679dd4d0",
+      "top": 604,
+      "left": 137,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_mid_upper_claim.png",
+      "source_sha256": "9894701e38bff63d5dcd33670a3dc2c7079e6d83c6200d03705fd032e09c6aaa",
+      "top": 388,
+      "left": 602,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_mid_fore_claim.png",
+      "source_sha256": "d1b629fdb918283e0436e880362bb428015bbde46145962a1352579fbab47e2c",
+      "top": 490,
+      "left": 666,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_mid_hand_claim.png",
+      "source_sha256": "e32e3a5c6f0778b205c7d2b4e239ffc61b8aa6f119b74a511691545f0825d42c",
+      "top": 604,
+      "left": 758,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_front_upper_claim.png",
+      "source_sha256": "5a3f3d2eb5e33520becafb684bac3d62d5dd8868693929b62982e450b13f16d2",
+      "top": 350,
+      "left": 324,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_front_fore_claim.png",
+      "source_sha256": "f8ab8a78e2213ef5d06cb09cb2727954602c63e0e8321cac473356b05d7d08f3",
+      "top": 341,
+      "left": 275,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_front_hand_claim.png",
+      "source_sha256": "c3c720c586f420cbf929e12f5060f6e8d948b9732f8b4b0f15d9d38369132e77",
+      "top": 355,
+      "left": 162,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_front_upper_claim.png",
+      "source_sha256": "199eea4240eed13d16490e028738354104839b5bca1a004cb8e65251e1b7e5a1",
+      "top": 350,
+      "left": 612,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_front_fore_claim.png",
+      "source_sha256": "9ea90505137c3fa654d525a963aedbd92932605abd1c67c089b40fa954279cc5",
+      "top": 341,
+      "left": 643,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_front_hand_claim.png",
+      "source_sha256": "edeff735f71f626dec6f89bec0c69e3bde737fee4cba82d48b53aada2d37cef4",
+      "top": 356,
+      "left": 710,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_shoulder_upper_claim.png",
+      "source_sha256": "86d5d412fbfae0ce5dfc1feea32d393181ea9ec782ddb5a1c9d1902ba055b517",
+      "top": 382,
+      "left": 151,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_shoulder_fore_claim.png",
+      "source_sha256": "54347048ff2c0004b42a2230ad1fe72cd7e4eb58269aee68837cab632d5dcb5c",
+      "top": 357,
+      "left": 122,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_shoulder_hand_claim.png",
+      "source_sha256": "d9441577a92b910f8da99bb72fde935644b1e27d6aeaf98faed378519abb8623",
+      "top": 330,
+      "left": 239,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_shoulder_upper_claim.png",
+      "source_sha256": "114ee90d0ff31f9dbbc95a13f1389b00dcb5473603321bf6a8f66f49a5dfd292",
+      "top": 387,
+      "left": 636,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_shoulder_fore_claim.png",
+      "source_sha256": "8d83766a272a5c01f0f7e53bea70622dcc20cf83069cb0c1a0fda46511471611",
+      "top": 363,
+      "left": 757,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_shoulder_hand_claim.png",
+      "source_sha256": "99aaf534d1ef6967e0e8527f8398e070955bbbc49e3a5449f36ec48a8a84ac92",
+      "top": 330,
+      "left": 599,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_lap_drawing_upper_claim.png",
+      "source_sha256": "26c73b9a5b6032ba1e4c0c098692ec489422bd8aa09b49180702365701afe24b",
+      "top": 408,
+      "left": 226,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_lap_drawing_fore_claim.png",
+      "source_sha256": "ca5b2bf35de65f19a730ed49f9a3280c997b0a54b6badab791f955fee613ec07",
+      "top": 638,
+      "left": 224,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_r_lap_drawing_hand_claim.png",
+      "source_sha256": "35f2fe8733c45609af046a60940c1d6a7a9c8ac2630e6656e8c41d6fda7547d8",
+      "top": 791,
+      "left": 309,
+      "visible": true
+    },
+    {
+      "layer": "upper",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_lap_drawing_upper_claim.png",
+      "source_sha256": "3b56da6339e776f73321cf49dd4b0245dc6bbee2644f96c3ae52f194513d15ea",
+      "top": 412,
+      "left": 601,
+      "visible": true
+    },
+    {
+      "layer": "fore",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_lap_drawing_fore_claim.png",
+      "source_sha256": "458dd225453a5b17981a0556da206571e9b7437daeb45462c8edb7cdc504e9ab",
+      "top": 636,
+      "left": 637,
+      "visible": true
+    },
+    {
+      "layer": "hand",
+      "source": "C:\\live2d-test\\ep01-results\\material-manuscript\\armseg_l_lap_drawing_hand_claim.png",
+      "source_sha256": "7ef7b04b982e73b2e8a92415ac5ed41865770d511eb11f8211b1799bf18d7af4",
+      "top": 787,
+      "left": 578,
+      "visible": true
+    }
+  ],
+  "bytes": 11328938
+}

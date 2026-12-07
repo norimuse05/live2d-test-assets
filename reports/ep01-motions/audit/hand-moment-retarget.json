@@ -1,0 +1,75 @@
+{
+  "method": "shared continuous alpha-centroid, painted wrist and perpendicular variance; selected endpoint poses preserved; positive-determinant affine correction only; all RGB and alpha unchanged",
+  "changes": [
+    {
+      "side": "r",
+      "kind": "neutral",
+      "warp": "3631c736-d973-4769-b8da-43c56508001b",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 66.73696246007081
+    },
+    {
+      "side": "r",
+      "kind": "mid",
+      "warp": "66bf04f4-790a-46a4-b903-0ddac2e474bb",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 45.1883420742583
+    },
+    {
+      "side": "r",
+      "kind": "front",
+      "warp": "e59ac409-a550-415f-8a12-c44adb34d35b",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 69.88381388925242
+    },
+    {
+      "side": "r",
+      "kind": "shoulder",
+      "warp": "daae26b9-d037-48a0-a150-b06cfe66aef7",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 88.05885840393957
+    },
+    {
+      "side": "r",
+      "kind": "lap",
+      "warp": "c8a2c765-1890-4c4a-ba54-a7db892179f6",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 49.63545466067623
+    },
+    {
+      "side": "l",
+      "kind": "neutral",
+      "warp": "63297f2a-93e2-473e-b462-680b64e086a7",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 50.754437556522625
+    },
+    {
+      "side": "l",
+      "kind": "mid",
+      "warp": "11f6da67-602e-4418-a7f7-2f25aae94c68",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 56.80051877873962
+    },
+    {
+      "side": "l",
+      "kind": "front",
+      "warp": "34498190-ed51-4500-9124-3ac41bd31642",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 75.70080958305273
+    },
+    {
+      "side": "l",
+      "kind": "shoulder",
+      "warp": "e02d6184-e1f0-4881-8947-ef2d692c06b6",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 90.13088844730716
+    },
+    {
+      "side": "l",
+      "kind": "lap",
+      "warp": "3555bda8-0f02-4712-b716-8860c4e72472",
+      "forms": 216,
+      "maximum_corner_correction_canvas_px": 69.93006573813484
+    }
+  ]
+}

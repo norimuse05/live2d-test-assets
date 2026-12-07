@@ -1,0 +1,2420 @@
+{
+  "cmo3_sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+  "fps": 30,
+  "video_frames": 240,
+  "native_samples": 241,
+  "duration": 8,
+  "render_directory": "C:\\live2d-test\\ep01-results\\renders\\head-roundtrip-final-eed5e574272c",
+  "poses": [
+    {
+      "name": "frame_000",
+      "parameters": {
+        "ParamAngleX": 0.0,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_001",
+      "parameters": {
+        "ParamAngleX": 0.7853084492361945,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_002",
+      "parameters": {
+        "ParamAngleX": 1.5700786872883148,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_003",
+      "parameters": {
+        "ParamAngleX": 2.353772871835348,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_004",
+      "parameters": {
+        "ParamAngleX": 3.1358538980296036,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_005",
+      "parameters": {
+        "ParamAngleX": 3.915785766601547,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_006",
+      "parameters": {
+        "ParamAngleX": 4.693033951206926,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_007",
+      "parameters": {
+        "ParamAngleX": 5.467065764764424,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_008",
+      "parameters": {
+        "ParamAngleX": 6.23735072453278,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_009",
+      "parameters": {
+        "ParamAngleX": 7.0033609156771615,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_010",
+      "parameters": {
+        "ParamAngleX": 7.764571353075622,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_011",
+      "parameters": {
+        "ParamAngleX": 8.520460341117678,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_012",
+      "parameters": {
+        "ParamAngleX": 9.270509831248422,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_013",
+      "parameters": {
+        "ParamAngleX": 10.014205777013128,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_014",
+      "parameters": {
+        "ParamAngleX": 10.751038486359008,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_015",
+      "parameters": {
+        "ParamAngleX": 11.480502970952694,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_016",
+      "parameters": {
+        "ParamAngleX": 12.202099292274005,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_017",
+      "parameters": {
+        "ParamAngleX": 12.915332904248853,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_018",
+      "parameters": {
+        "ParamAngleX": 13.619714992186402,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_019",
+      "parameters": {
+        "ParamAngleX": 14.314762807788252,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_020",
+      "parameters": {
+        "ParamAngleX": 14.999999999999998,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_021",
+      "parameters": {
+        "ParamAngleX": 15.674956941478463,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_022",
+      "parameters": {
+        "ParamAngleX": 16.33917105045081,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_023",
+      "parameters": {
+        "ParamAngleX": 16.992187107744986,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_024",
+      "parameters": {
+        "ParamAngleX": 17.633557568774194,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_025",
+      "parameters": {
+        "ParamAngleX": 18.26284287026162,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_026",
+      "parameters": {
+        "ParamAngleX": 18.879611731495125,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_027",
+      "parameters": {
+        "ParamAngleX": 19.48344144990551,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_028",
+      "parameters": {
+        "ParamAngleX": 20.073918190765745,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_029",
+      "parameters": {
+        "ParamAngleX": 20.650637270812616,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_030",
+      "parameters": {
+        "ParamAngleX": 21.213203435596427,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_031",
+      "parameters": {
+        "ParamAngleX": 21.76123113036863,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_032",
+      "parameters": {
+        "ParamAngleX": 22.294344764321824,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_033",
+      "parameters": {
+        "ParamAngleX": 22.812178968000932,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_034",
+      "parameters": {
+        "ParamAngleX": 23.314378843709125,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_035",
+      "parameters": {
+        "ParamAngleX": 23.800600208737055,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_036",
+      "parameters": {
+        "ParamAngleX": 24.270509831248425,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_037",
+      "parameters": {
+        "ParamAngleX": 24.72378565866047,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_038",
+      "parameters": {
+        "ParamAngleX": 25.160117038362717,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_039",
+      "parameters": {
+        "ParamAngleX": 25.579204930622765,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_040",
+      "parameters": {
+        "ParamAngleX": 25.980762113533157,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_041",
+      "parameters": {
+        "ParamAngleX": 26.364513379858963,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_042",
+      "parameters": {
+        "ParamAngleX": 26.730195725651033,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_043",
+      "parameters": {
+        "ParamAngleX": 27.077558530495814,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_044",
+      "parameters": {
+        "ParamAngleX": 27.406363729278027,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_045",
+      "parameters": {
+        "ParamAngleX": 27.716385975338603,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_046",
+      "parameters": {
+        "ParamAngleX": 28.007412794916053,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_047",
+      "parameters": {
+        "ParamAngleX": 28.279244732765353,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_048",
+      "parameters": {
+        "ParamAngleX": 28.531695488854606,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_049",
+      "parameters": {
+        "ParamAngleX": 28.76459204604579,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_050",
+      "parameters": {
+        "ParamAngleX": 28.97777478867205,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_051",
+      "parameters": {
+        "ParamAngleX": 29.171097611930296,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_052",
+      "parameters": {
+        "ParamAngleX": 29.34442802201417,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_053",
+      "parameters": {
+        "ParamAngleX": 29.497647226918634,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_054",
+      "parameters": {
+        "ParamAngleX": 29.630650217854132,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_055",
+      "parameters": {
+        "ParamAngleX": 29.74334584121431,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_056",
+      "parameters": {
+        "ParamAngleX": 29.8356568610482,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_057",
+      "parameters": {
+        "ParamAngleX": 29.90752001199384,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_058",
+      "parameters": {
+        "ParamAngleX": 29.958886042637214,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_059",
+      "parameters": {
+        "ParamAngleX": 29.98971974926672,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_060",
+      "parameters": {
+        "ParamAngleX": 30.0,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_061",
+      "parameters": {
+        "ParamAngleX": 29.98971974926672,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_062",
+      "parameters": {
+        "ParamAngleX": 29.958886042637214,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_063",
+      "parameters": {
+        "ParamAngleX": 29.90752001199384,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_064",
+      "parameters": {
+        "ParamAngleX": 29.835656861048204,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_065",
+      "parameters": {
+        "ParamAngleX": 29.743345841214314,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_066",
+      "parameters": {
+        "ParamAngleX": 29.63065021785413,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_067",
+      "parameters": {
+        "ParamAngleX": 29.497647226918637,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_068",
+      "parameters": {
+        "ParamAngleX": 29.34442802201417,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_069",
+      "parameters": {
+        "ParamAngleX": 29.1710976119303,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_070",
+      "parameters": {
+        "ParamAngleX": 28.97777478867205,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_071",
+      "parameters": {
+        "ParamAngleX": 28.76459204604579,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_072",
+      "parameters": {
+        "ParamAngleX": 28.53169548885461,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_073",
+      "parameters": {
+        "ParamAngleX": 28.279244732765353,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_074",
+      "parameters": {
+        "ParamAngleX": 28.007412794916053,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_075",
+      "parameters": {
+        "ParamAngleX": 27.716385975338603,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_076",
+      "parameters": {
+        "ParamAngleX": 27.40636372927803,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_077",
+      "parameters": {
+        "ParamAngleX": 27.077558530495814,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_078",
+      "parameters": {
+        "ParamAngleX": 26.730195725651036,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_079",
+      "parameters": {
+        "ParamAngleX": 26.364513379858963,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_080",
+      "parameters": {
+        "ParamAngleX": 25.98076211353316,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_081",
+      "parameters": {
+        "ParamAngleX": 25.57920493062277,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_082",
+      "parameters": {
+        "ParamAngleX": 25.16011703836272,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_083",
+      "parameters": {
+        "ParamAngleX": 24.723785658660475,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_084",
+      "parameters": {
+        "ParamAngleX": 24.270509831248425,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_085",
+      "parameters": {
+        "ParamAngleX": 23.800600208737055,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_086",
+      "parameters": {
+        "ParamAngleX": 23.31437884370913,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_087",
+      "parameters": {
+        "ParamAngleX": 22.81217896800093,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_088",
+      "parameters": {
+        "ParamAngleX": 22.294344764321835,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_089",
+      "parameters": {
+        "ParamAngleX": 21.761231130368625,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_090",
+      "parameters": {
+        "ParamAngleX": 21.213203435596427,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_091",
+      "parameters": {
+        "ParamAngleX": 20.650637270812627,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_092",
+      "parameters": {
+        "ParamAngleX": 20.073918190765742,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_093",
+      "parameters": {
+        "ParamAngleX": 19.483441449905513,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_094",
+      "parameters": {
+        "ParamAngleX": 18.87961173149512,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_095",
+      "parameters": {
+        "ParamAngleX": 18.262842870261625,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_096",
+      "parameters": {
+        "ParamAngleX": 17.633557568774197,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_097",
+      "parameters": {
+        "ParamAngleX": 16.992187107744986,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_098",
+      "parameters": {
+        "ParamAngleX": 16.33917105045082,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_099",
+      "parameters": {
+        "ParamAngleX": 15.674956941478467,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_100",
+      "parameters": {
+        "ParamAngleX": 14.999999999999998,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_101",
+      "parameters": {
+        "ParamAngleX": 14.31476280778826,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_102",
+      "parameters": {
+        "ParamAngleX": 13.619714992186406,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_103",
+      "parameters": {
+        "ParamAngleX": 12.915332904248865,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_104",
+      "parameters": {
+        "ParamAngleX": 12.202099292274001,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_105",
+      "parameters": {
+        "ParamAngleX": 11.480502970952697,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_106",
+      "parameters": {
+        "ParamAngleX": 10.75103848635902,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_107",
+      "parameters": {
+        "ParamAngleX": 10.014205777013123,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_108",
+      "parameters": {
+        "ParamAngleX": 9.270509831248425,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_109",
+      "parameters": {
+        "ParamAngleX": 8.520460341117678,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_110",
+      "parameters": {
+        "ParamAngleX": 7.76457135307563,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_111",
+      "parameters": {
+        "ParamAngleX": 7.003360915677166,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_112",
+      "parameters": {
+        "ParamAngleX": 6.23735072453278,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_113",
+      "parameters": {
+        "ParamAngleX": 5.467065764764431,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_114",
+      "parameters": {
+        "ParamAngleX": 4.693033951206929,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_115",
+      "parameters": {
+        "ParamAngleX": 3.915785766601547,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_116",
+      "parameters": {
+        "ParamAngleX": 3.135853898029612,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_117",
+      "parameters": {
+        "ParamAngleX": 2.353772871835352,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_118",
+      "parameters": {
+        "ParamAngleX": 1.5700786872883274,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_119",
+      "parameters": {
+        "ParamAngleX": 0.7853084492361894,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_120",
+      "parameters": {
+        "ParamAngleX": 3.67394039744206e-15,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_121",
+      "parameters": {
+        "ParamAngleX": -0.7853084492361819,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_122",
+      "parameters": {
+        "ParamAngleX": -1.570078687288307,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_123",
+      "parameters": {
+        "ParamAngleX": -2.3537728718353312,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_124",
+      "parameters": {
+        "ParamAngleX": -3.135853898029605,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_125",
+      "parameters": {
+        "ParamAngleX": -3.915785766601553,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_126",
+      "parameters": {
+        "ParamAngleX": -4.693033951206922,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_127",
+      "parameters": {
+        "ParamAngleX": -5.467065764764424,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_128",
+      "parameters": {
+        "ParamAngleX": -6.237350724532772,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_129",
+      "parameters": {
+        "ParamAngleX": -7.003360915677159,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_130",
+      "parameters": {
+        "ParamAngleX": -7.764571353075611,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_131",
+      "parameters": {
+        "ParamAngleX": -8.520460341117671,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_132",
+      "parameters": {
+        "ParamAngleX": -9.270509831248432,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_133",
+      "parameters": {
+        "ParamAngleX": -10.014205777013128,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_134",
+      "parameters": {
+        "ParamAngleX": -10.751038486359013,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_135",
+      "parameters": {
+        "ParamAngleX": -11.48050297095269,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_136",
+      "parameters": {
+        "ParamAngleX": -12.202099292273994,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_137",
+      "parameters": {
+        "ParamAngleX": -12.915332904248846,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_138",
+      "parameters": {
+        "ParamAngleX": -13.619714992186388,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_139",
+      "parameters": {
+        "ParamAngleX": -14.314762807788252,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_140",
+      "parameters": {
+        "ParamAngleX": -15.000000000000004,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_141",
+      "parameters": {
+        "ParamAngleX": -15.674956941478461,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_142",
+      "parameters": {
+        "ParamAngleX": -16.339171050450812,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_143",
+      "parameters": {
+        "ParamAngleX": -16.99218710774498,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_144",
+      "parameters": {
+        "ParamAngleX": -17.63355756877419,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_145",
+      "parameters": {
+        "ParamAngleX": -18.26284287026161,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_146",
+      "parameters": {
+        "ParamAngleX": -18.879611731495118,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_147",
+      "parameters": {
+        "ParamAngleX": -19.483441449905516,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_148",
+      "parameters": {
+        "ParamAngleX": -20.073918190765745,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_149",
+      "parameters": {
+        "ParamAngleX": -20.650637270812624,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_150",
+      "parameters": {
+        "ParamAngleX": -21.213203435596423,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_151",
+      "parameters": {
+        "ParamAngleX": -21.761231130368618,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_152",
+      "parameters": {
+        "ParamAngleX": -22.29434476432182,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_153",
+      "parameters": {
+        "ParamAngleX": -22.812178968000918,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_154",
+      "parameters": {
+        "ParamAngleX": -23.314378843709132,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_155",
+      "parameters": {
+        "ParamAngleX": -23.80060020873705,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_156",
+      "parameters": {
+        "ParamAngleX": -24.27050983124842,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_157",
+      "parameters": {
+        "ParamAngleX": -24.72378565866047,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_158",
+      "parameters": {
+        "ParamAngleX": -25.160117038362724,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_159",
+      "parameters": {
+        "ParamAngleX": -25.579204930622755,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_160",
+      "parameters": {
+        "ParamAngleX": -25.980762113533153,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_161",
+      "parameters": {
+        "ParamAngleX": -26.36451337985896,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_162",
+      "parameters": {
+        "ParamAngleX": -26.730195725651033,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_163",
+      "parameters": {
+        "ParamAngleX": -27.077558530495818,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_164",
+      "parameters": {
+        "ParamAngleX": -27.40636372927803,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_165",
+      "parameters": {
+        "ParamAngleX": -27.716385975338596,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_166",
+      "parameters": {
+        "ParamAngleX": -28.00741279491605,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_167",
+      "parameters": {
+        "ParamAngleX": -28.27924473276535,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_168",
+      "parameters": {
+        "ParamAngleX": -28.531695488854606,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_169",
+      "parameters": {
+        "ParamAngleX": -28.76459204604579,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_170",
+      "parameters": {
+        "ParamAngleX": -28.97777478867205,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_171",
+      "parameters": {
+        "ParamAngleX": -29.1710976119303,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_172",
+      "parameters": {
+        "ParamAngleX": -29.344428022014167,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_173",
+      "parameters": {
+        "ParamAngleX": -29.497647226918634,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_174",
+      "parameters": {
+        "ParamAngleX": -29.63065021785413,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_175",
+      "parameters": {
+        "ParamAngleX": -29.74334584121431,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_176",
+      "parameters": {
+        "ParamAngleX": -29.8356568610482,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_177",
+      "parameters": {
+        "ParamAngleX": -29.90752001199384,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_178",
+      "parameters": {
+        "ParamAngleX": -29.958886042637218,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_179",
+      "parameters": {
+        "ParamAngleX": -29.98971974926672,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_180",
+      "parameters": {
+        "ParamAngleX": -30.0,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_181",
+      "parameters": {
+        "ParamAngleX": -29.98971974926672,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_182",
+      "parameters": {
+        "ParamAngleX": -29.958886042637218,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_183",
+      "parameters": {
+        "ParamAngleX": -29.907520011993842,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_184",
+      "parameters": {
+        "ParamAngleX": -29.8356568610482,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_185",
+      "parameters": {
+        "ParamAngleX": -29.743345841214314,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_186",
+      "parameters": {
+        "ParamAngleX": -29.630650217854132,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_187",
+      "parameters": {
+        "ParamAngleX": -29.497647226918637,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_188",
+      "parameters": {
+        "ParamAngleX": -29.344428022014167,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_189",
+      "parameters": {
+        "ParamAngleX": -29.171097611930303,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_190",
+      "parameters": {
+        "ParamAngleX": -28.977774788672054,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_191",
+      "parameters": {
+        "ParamAngleX": -28.764592046045795,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_192",
+      "parameters": {
+        "ParamAngleX": -28.53169548885461,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_193",
+      "parameters": {
+        "ParamAngleX": -28.279244732765353,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_194",
+      "parameters": {
+        "ParamAngleX": -28.007412794916053,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_195",
+      "parameters": {
+        "ParamAngleX": -27.7163859753386,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_196",
+      "parameters": {
+        "ParamAngleX": -27.406363729278034,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_197",
+      "parameters": {
+        "ParamAngleX": -27.07755853049582,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_198",
+      "parameters": {
+        "ParamAngleX": -26.73019572565104,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_199",
+      "parameters": {
+        "ParamAngleX": -26.364513379858963,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_200",
+      "parameters": {
+        "ParamAngleX": -25.980762113533157,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_201",
+      "parameters": {
+        "ParamAngleX": -25.579204930622762,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_202",
+      "parameters": {
+        "ParamAngleX": -25.160117038362728,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_203",
+      "parameters": {
+        "ParamAngleX": -24.723785658660475,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_204",
+      "parameters": {
+        "ParamAngleX": -24.270509831248425,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_205",
+      "parameters": {
+        "ParamAngleX": -23.800600208737055,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_206",
+      "parameters": {
+        "ParamAngleX": -23.31437884370914,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_207",
+      "parameters": {
+        "ParamAngleX": -22.812178968000925,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_208",
+      "parameters": {
+        "ParamAngleX": -22.29434476432182,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_209",
+      "parameters": {
+        "ParamAngleX": -21.761231130368635,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_210",
+      "parameters": {
+        "ParamAngleX": -21.21320343559643,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_211",
+      "parameters": {
+        "ParamAngleX": -20.65063727081262,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_212",
+      "parameters": {
+        "ParamAngleX": -20.073918190765763,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_213",
+      "parameters": {
+        "ParamAngleX": -19.483441449905524,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_214",
+      "parameters": {
+        "ParamAngleX": -18.879611731495114,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_215",
+      "parameters": {
+        "ParamAngleX": -18.26284287026163,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_216",
+      "parameters": {
+        "ParamAngleX": -17.6335575687742,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_217",
+      "parameters": {
+        "ParamAngleX": -16.99218710774499,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_218",
+      "parameters": {
+        "ParamAngleX": -16.33917105045081,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_219",
+      "parameters": {
+        "ParamAngleX": -15.674956941478484,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_220",
+      "parameters": {
+        "ParamAngleX": -15.000000000000014,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_221",
+      "parameters": {
+        "ParamAngleX": -14.314762807788263,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_222",
+      "parameters": {
+        "ParamAngleX": -13.61971499218641,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_223",
+      "parameters": {
+        "ParamAngleX": -12.915332904248856,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_224",
+      "parameters": {
+        "ParamAngleX": -12.202099292274005,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_225",
+      "parameters": {
+        "ParamAngleX": -11.480502970952712,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_226",
+      "parameters": {
+        "ParamAngleX": -10.751038486359024,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_227",
+      "parameters": {
+        "ParamAngleX": -10.014205777013139,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_228",
+      "parameters": {
+        "ParamAngleX": -9.27050983124843,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_229",
+      "parameters": {
+        "ParamAngleX": -8.520460341117682,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_230",
+      "parameters": {
+        "ParamAngleX": -7.76457135307562,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_231",
+      "parameters": {
+        "ParamAngleX": -7.003360915677156,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_232",
+      "parameters": {
+        "ParamAngleX": -6.237350724532796,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_233",
+      "parameters": {
+        "ParamAngleX": -5.467065764764435,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_234",
+      "parameters": {
+        "ParamAngleX": -4.693033951206933,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_235",
+      "parameters": {
+        "ParamAngleX": -3.9157857666015508,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_236",
+      "parameters": {
+        "ParamAngleX": -3.1358538980296293,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_237",
+      "parameters": {
+        "ParamAngleX": -2.3537728718353423,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_238",
+      "parameters": {
+        "ParamAngleX": -1.5700786872883044,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_239",
+      "parameters": {
+        "ParamAngleX": -0.7853084492362064,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    },
+    {
+      "name": "frame_240",
+      "parameters": {
+        "ParamAngleX": -7.34788079488412e-15,
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      }
+    }
+  ]
+}

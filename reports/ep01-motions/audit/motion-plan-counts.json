@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "source": "deterministic motion plan; native CAN3 readback is still a separate required check",
+  "checks": [
+    {
+      "label": "deep breathing",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "label": "neck circles 6",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "neck circles 18",
+      "actual": -4,
+      "expected": -4,
+      "passed": true
+    },
+    {
+      "label": "shoulder circles 8",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "shoulder circles 18",
+      "actual": -4,
+      "expected": -4,
+      "passed": true
+    },
+    {
+      "label": "wrist circles 6",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "wrist circles 16",
+      "actual": -4,
+      "expected": -4,
+      "passed": true
+    },
+    {
+      "label": "grip close",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "forward raises",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "label": "elbow bends",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "label": "ExToeUpR",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "label": "ExHeelUpR",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "label": "side knee 6",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "side knee 36",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "label": "heel raises",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "label": "march steps",
+      "actual": 8,
+      "expected": 8,
+      "passed": true
+    },
+    {
+      "label": "cooldown breaths",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "label": "duration seconds",
+      "actual": 600,
+      "expected": 600,
+      "passed": true
+    },
+    {
+      "label": "preview frames",
+      "actual": 18000,
+      "expected": 18000,
+      "passed": true
+    }
+  ]
+}

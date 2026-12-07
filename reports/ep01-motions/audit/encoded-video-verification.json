@@ -1,0 +1,3141 @@
+{
+  "status": "DECODE_PASS_VISUAL_REVIEW_SEPARATE",
+  "file": "secchan_ep01_silent_1080p.mp4",
+  "sha256": "8925ae05afb7c4ccd2bbda04c8367611adaa8e04f3b5ab16403e26983a6cf0dd",
+  "bytes": 20232565,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_frames": 18000,
+  "last_timestamp": 599.9666666666667,
+  "duration_seconds": 600.0,
+  "audio_streams": 0,
+  "stream_types": [
+    "video"
+  ],
+  "selected_visual_frames": 624,
+  "maximum_sampled_rgb_mean_absolute_error": 1.4256044238683128,
+  "source_frame_checks": [
+    {
+      "global_frame": 0,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4001414609053497
+    },
+    {
+      "global_frame": 15,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3998302469135802
+    },
+    {
+      "global_frame": 29,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.4001003086419752
+    },
+    {
+      "global_frame": 30,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4002623456790124
+    },
+    {
+      "global_frame": 60,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4049356995884774
+    },
+    {
+      "global_frame": 75,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4002932098765433
+    },
+    {
+      "global_frame": 90,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4007510288065843
+    },
+    {
+      "global_frame": 91,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.4010905349794238
+    },
+    {
+      "global_frame": 105,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.4029526748971193
+    },
+    {
+      "global_frame": 120,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.405272633744856
+    },
+    {
+      "global_frame": 135,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.400349794238683
+    },
+    {
+      "global_frame": 149,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.3995936213991769
+    },
+    {
+      "global_frame": 150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4029681069958848
+    },
+    {
+      "global_frame": 165,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4001028806584361
+    },
+    {
+      "global_frame": 180,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4051286008230452
+    },
+    {
+      "global_frame": 195,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4008076131687244
+    },
+    {
+      "global_frame": 210,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4048508230452674
+    },
+    {
+      "global_frame": 211,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.4015097736625515
+    },
+    {
+      "global_frame": 225,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.4017772633744856
+    },
+    {
+      "global_frame": 240,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4059619341563785
+    },
+    {
+      "global_frame": 255,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3831738683127572
+    },
+    {
+      "global_frame": 269,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.3848791152263376
+    },
+    {
+      "global_frame": 270,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3883179012345679
+    },
+    {
+      "global_frame": 285,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.387554012345679
+    },
+    {
+      "global_frame": 300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3923251028806585
+    },
+    {
+      "global_frame": 330,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3918029835390946
+    },
+    {
+      "global_frame": 331,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.3882690329218108
+    },
+    {
+      "global_frame": 450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3942155349794239
+    },
+    {
+      "global_frame": 600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3946810699588477
+    },
+    {
+      "global_frame": 750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3823019547325104
+    },
+    {
+      "global_frame": 780,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3902366255144032
+    },
+    {
+      "global_frame": 840,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3925951646090535
+    },
+    {
+      "global_frame": 870,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.391766975308642
+    },
+    {
+      "global_frame": 900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3925720164609054
+    },
+    {
+      "global_frame": 930,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3937165637860083
+    },
+    {
+      "global_frame": 960,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3956738683127572
+    },
+    {
+      "global_frame": 990,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3932175925925927
+    },
+    {
+      "global_frame": 1020,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3868595679012345
+    },
+    {
+      "global_frame": 1050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.385864197530864
+    },
+    {
+      "global_frame": 1080,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3951157407407409
+    },
+    {
+      "global_frame": 1110,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3912988683127572
+    },
+    {
+      "global_frame": 1140,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.392445987654321
+    },
+    {
+      "global_frame": 1170,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.393094135802469
+    },
+    {
+      "global_frame": 1200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3970010288065844
+    },
+    {
+      "global_frame": 1350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3919701646090534
+    },
+    {
+      "global_frame": 1470,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3935159465020577
+    },
+    {
+      "global_frame": 1500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.381170267489712
+    },
+    {
+      "global_frame": 1650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3938991769547324
+    },
+    {
+      "global_frame": 1770,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.391304012345679
+    },
+    {
+      "global_frame": 2699,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\intro_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.406684670781893
+    },
+    {
+      "global_frame": 2700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4012345679012346
+    },
+    {
+      "global_frame": 2715,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_5e4259de6786bcd5a950.png",
+      "sampled_rgb_mean_absolute_error": 1.4016435185185185
+    },
+    {
+      "global_frame": 2719,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_620f993f7a5eb3f4b5a3.png",
+      "sampled_rgb_mean_absolute_error": 1.4022376543209876
+    },
+    {
+      "global_frame": 2720,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_5b5ae5697a6740cecdae.png",
+      "sampled_rgb_mean_absolute_error": 1.4056224279835392
+    },
+    {
+      "global_frame": 2726,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_b9f8da1008fe00976977.png",
+      "sampled_rgb_mean_absolute_error": 1.403235596707819
+    },
+    {
+      "global_frame": 2727,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_3c10c6e464c49c09fe17.png",
+      "sampled_rgb_mean_absolute_error": 1.4035802469135803
+    },
+    {
+      "global_frame": 2730,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_69bcfafcd7624ddb7c04.png",
+      "sampled_rgb_mean_absolute_error": 1.4025128600823045
+    },
+    {
+      "global_frame": 2731,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_56e59391886d51b05e99.png",
+      "sampled_rgb_mean_absolute_error": 1.4028395061728396
+    },
+    {
+      "global_frame": 2760,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4050308641975309
+    },
+    {
+      "global_frame": 2775,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_6167e6afea2f005530bf.png",
+      "sampled_rgb_mean_absolute_error": 1.4030941358024691
+    },
+    {
+      "global_frame": 2790,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4043338477366256
+    },
+    {
+      "global_frame": 2805,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4042181069958848
+    },
+    {
+      "global_frame": 2820,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4042181069958848
+    },
+    {
+      "global_frame": 2835,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4042566872427984
+    },
+    {
+      "global_frame": 2850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4042772633744856
+    },
+    {
+      "global_frame": 2865,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.4051568930041152
+    },
+    {
+      "global_frame": 2880,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4039351851851851
+    },
+    {
+      "global_frame": 2895,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_9d94919c4b75abd4af07.png",
+      "sampled_rgb_mean_absolute_error": 1.401062242798354
+    },
+    {
+      "global_frame": 2910,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.4026208847736625
+    },
+    {
+      "global_frame": 2925,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_d2d431bf87d129a17a10.png",
+      "sampled_rgb_mean_absolute_error": 1.4011522633744855
+    },
+    {
+      "global_frame": 2940,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4000154320987654
+    },
+    {
+      "global_frame": 2955,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_44c08aa6157e95ba3a6f.png",
+      "sampled_rgb_mean_absolute_error": 1.382911522633745
+    },
+    {
+      "global_frame": 2970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3871322016460905
+    },
+    {
+      "global_frame": 2985,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_ebb712abe56cdd66c79e.png",
+      "sampled_rgb_mean_absolute_error": 1.387854938271605
+    },
+    {
+      "global_frame": 3000,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.388562242798354
+    },
+    {
+      "global_frame": 3150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3928986625514403
+    },
+    {
+      "global_frame": 3300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3918569958847737
+    },
+    {
+      "global_frame": 3450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.381875
+    },
+    {
+      "global_frame": 3480,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3870601851851851
+    },
+    {
+      "global_frame": 3540,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3904398148148147
+    },
+    {
+      "global_frame": 3570,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3951800411522635
+    },
+    {
+      "global_frame": 3600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.394074074074074
+    },
+    {
+      "global_frame": 3630,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3937397119341564
+    },
+    {
+      "global_frame": 3660,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.39369341563786
+    },
+    {
+      "global_frame": 3690,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3937062757201646
+    },
+    {
+      "global_frame": 3720,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3808179012345678
+    },
+    {
+      "global_frame": 3750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.380758744855967
+    },
+    {
+      "global_frame": 3780,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_96fb1526fbd17499f6b7.png",
+      "sampled_rgb_mean_absolute_error": 1.384593621399177
+    },
+    {
+      "global_frame": 3810,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_c0a75404636f9acc54c6.png",
+      "sampled_rgb_mean_absolute_error": 1.3848533950617283
+    },
+    {
+      "global_frame": 3840,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3857253086419754
+    },
+    {
+      "global_frame": 3860,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_09083bd030c25d91f9da.png",
+      "sampled_rgb_mean_absolute_error": 1.386520061728395
+    },
+    {
+      "global_frame": 3861,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_d431232e343ac8723753.png",
+      "sampled_rgb_mean_absolute_error": 1.3841538065843622
+    },
+    {
+      "global_frame": 3870,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_bd8da803f799995ab5e4.png",
+      "sampled_rgb_mean_absolute_error": 1.384750514403292
+    },
+    {
+      "global_frame": 3871,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_36726be9a9caaf984d7e.png",
+      "sampled_rgb_mean_absolute_error": 1.384750514403292
+    },
+    {
+      "global_frame": 3872,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_eb8ea469642a2baf6199.png",
+      "sampled_rgb_mean_absolute_error": 1.3886831275720164
+    },
+    {
+      "global_frame": 3877,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_8cc5006d120ba1b8030c.png",
+      "sampled_rgb_mean_absolute_error": 1.3879140946502058
+    },
+    {
+      "global_frame": 3878,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_ac2a24070e1fb4a89941.png",
+      "sampled_rgb_mean_absolute_error": 1.3878909465020577
+    },
+    {
+      "global_frame": 3899,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\01_breath_pose_c7f22ae9ee6ce373902a.png",
+      "sampled_rgb_mean_absolute_error": 1.4078112139917696
+    },
+    {
+      "global_frame": 3900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4002211934156379
+    },
+    {
+      "global_frame": 3915,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4012551440329217
+    },
+    {
+      "global_frame": 3930,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4009567901234568
+    },
+    {
+      "global_frame": 3960,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.405185185185185
+    },
+    {
+      "global_frame": 3975,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.4002906378600823
+    },
+    {
+      "global_frame": 3990,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.403644547325103
+    },
+    {
+      "global_frame": 4005,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.399076646090535
+    },
+    {
+      "global_frame": 4020,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4015586419753086
+    },
+    {
+      "global_frame": 4035,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3991743827160494
+    },
+    {
+      "global_frame": 4050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.403963477366255
+    },
+    {
+      "global_frame": 4065,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.403641975308642
+    },
+    {
+      "global_frame": 4080,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4084953703703704
+    },
+    {
+      "global_frame": 4095,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_67111673377d47ce396e.png",
+      "sampled_rgb_mean_absolute_error": 1.4087885802469136
+    },
+    {
+      "global_frame": 4110,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_a199a2e67e6cc1730d29.png",
+      "sampled_rgb_mean_absolute_error": 1.406085390946502
+    },
+    {
+      "global_frame": 4125,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_748ff1afcfd269ef08cd.png",
+      "sampled_rgb_mean_absolute_error": 1.4098225308641976
+    },
+    {
+      "global_frame": 4132,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_02b6a2f5288688433d56.png",
+      "sampled_rgb_mean_absolute_error": 1.4076723251028807
+    },
+    {
+      "global_frame": 4133,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_72f052d47f52f1477c7c.png",
+      "sampled_rgb_mean_absolute_error": 1.4099665637860082
+    },
+    {
+      "global_frame": 4140,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4095884773662553
+    },
+    {
+      "global_frame": 4155,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_bb0cd3d5d245a17cb2f8.png",
+      "sampled_rgb_mean_absolute_error": 1.393256172839506
+    },
+    {
+      "global_frame": 4170,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_a199a2e67e6cc1730d29.png",
+      "sampled_rgb_mean_absolute_error": 1.3964429012345678
+    },
+    {
+      "global_frame": 4185,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_adb923fdf35f8d593e6c.png",
+      "sampled_rgb_mean_absolute_error": 1.3978909465020577
+    },
+    {
+      "global_frame": 4191,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_26146d4c1e8ce6f30d70.png",
+      "sampled_rgb_mean_absolute_error": 1.399158950617284
+    },
+    {
+      "global_frame": 4192,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_edaceb6e54eec4f44578.png",
+      "sampled_rgb_mean_absolute_error": 1.3983822016460905
+    },
+    {
+      "global_frame": 4200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.40176183127572
+    },
+    {
+      "global_frame": 4252,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_02b6a2f5288688433d56.png",
+      "sampled_rgb_mean_absolute_error": 1.398886316872428
+    },
+    {
+      "global_frame": 4253,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_72f052d47f52f1477c7c.png",
+      "sampled_rgb_mean_absolute_error": 1.400136316872428
+    },
+    {
+      "global_frame": 4311,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_26146d4c1e8ce6f30d70.png",
+      "sampled_rgb_mean_absolute_error": 1.4001131687242798
+    },
+    {
+      "global_frame": 4312,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_edaceb6e54eec4f44578.png",
+      "sampled_rgb_mean_absolute_error": 1.3983487654320987
+    },
+    {
+      "global_frame": 4350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3943672839506174
+    },
+    {
+      "global_frame": 4500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3992001028806584
+    },
+    {
+      "global_frame": 4507,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_72f052d47f52f1477c7c.png",
+      "sampled_rgb_mean_absolute_error": 1.3997942386831275
+    },
+    {
+      "global_frame": 4508,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_02b6a2f5288688433d56.png",
+      "sampled_rgb_mean_absolute_error": 1.3979012345679012
+    },
+    {
+      "global_frame": 4627,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_72f052d47f52f1477c7c.png",
+      "sampled_rgb_mean_absolute_error": 1.4004398148148147
+    },
+    {
+      "global_frame": 4628,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_02b6a2f5288688433d56.png",
+      "sampled_rgb_mean_absolute_error": 1.3986239711934156
+    },
+    {
+      "global_frame": 4650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_a199a2e67e6cc1730d29.png",
+      "sampled_rgb_mean_absolute_error": 1.3847402263374486
+    },
+    {
+      "global_frame": 4680,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.39309670781893
+    },
+    {
+      "global_frame": 4740,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3941358024691357
+    },
+    {
+      "global_frame": 4770,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3930504115226336
+    },
+    {
+      "global_frame": 4800,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3957690329218106
+    },
+    {
+      "global_frame": 4830,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3937680041152263
+    },
+    {
+      "global_frame": 4860,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3946039094650207
+    },
+    {
+      "global_frame": 4890,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3954398148148148
+    },
+    {
+      "global_frame": 4920,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.389837962962963
+    },
+    {
+      "global_frame": 4950,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3878909465020577
+    },
+    {
+      "global_frame": 4980,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3919393004115226
+    },
+    {
+      "global_frame": 5010,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3910262345679012
+    },
+    {
+      "global_frame": 5040,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.393341049382716
+    },
+    {
+      "global_frame": 5070,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.391494341563786
+    },
+    {
+      "global_frame": 5099,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\02_neck_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.4060802469135802
+    },
+    {
+      "global_frame": 5100,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3997968106995884
+    },
+    {
+      "global_frame": 5115,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3999022633744855
+    },
+    {
+      "global_frame": 5130,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4017849794238684
+    },
+    {
+      "global_frame": 5160,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4063528806584362
+    },
+    {
+      "global_frame": 5175,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_72c128afbd1dacfe6943.png",
+      "sampled_rgb_mean_absolute_error": 1.4202263374485598
+    },
+    {
+      "global_frame": 5190,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.4056995884773662
+    },
+    {
+      "global_frame": 5205,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_c5c6fdf9dabf9ec8c2a1.png",
+      "sampled_rgb_mean_absolute_error": 1.4023251028806585
+    },
+    {
+      "global_frame": 5220,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.4089274691358025
+    },
+    {
+      "global_frame": 5230,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_7f707a468c32a883957c.png",
+      "sampled_rgb_mean_absolute_error": 1.418585390946502
+    },
+    {
+      "global_frame": 5231,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_c02ef4985098a9769b2a.png",
+      "sampled_rgb_mean_absolute_error": 1.4167515432098765
+    },
+    {
+      "global_frame": 5234,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_6a27c00d41c7355bf25f.png",
+      "sampled_rgb_mean_absolute_error": 1.4171450617283952
+    },
+    {
+      "global_frame": 5235,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_1f5790af9f5a2cdf41ab.png",
+      "sampled_rgb_mean_absolute_error": 1.4219701646090535
+    },
+    {
+      "global_frame": 5243,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b0864cf25cda5f1d889c.png",
+      "sampled_rgb_mean_absolute_error": 1.413233024691358
+    },
+    {
+      "global_frame": 5244,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_96f6917df9b21b35e914.png",
+      "sampled_rgb_mean_absolute_error": 1.4131712962962963
+    },
+    {
+      "global_frame": 5250,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_3f44478e941620932ffe.png",
+      "sampled_rgb_mean_absolute_error": 1.4034619341563785
+    },
+    {
+      "global_frame": 5265,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_179bfdf376fe11d5c66f.png",
+      "sampled_rgb_mean_absolute_error": 1.4034542181069958
+    },
+    {
+      "global_frame": 5280,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b7b6ceb7c958a4596307.png",
+      "sampled_rgb_mean_absolute_error": 1.4096656378600823
+    },
+    {
+      "global_frame": 5295,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_8c0f9a90747634104f8b.png",
+      "sampled_rgb_mean_absolute_error": 1.4046373456790124
+    },
+    {
+      "global_frame": 5310,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_3f44478e941620932ffe.png",
+      "sampled_rgb_mean_absolute_error": 1.4006610082304527
+    },
+    {
+      "global_frame": 5325,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b2d046652d774783e0ca.png",
+      "sampled_rgb_mean_absolute_error": 1.4005864197530864
+    },
+    {
+      "global_frame": 5340,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_cd6ab4f45bcd170e7b62.png",
+      "sampled_rgb_mean_absolute_error": 1.4043261316872429
+    },
+    {
+      "global_frame": 5355,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_7c2b7726f13c35a105c7.png",
+      "sampled_rgb_mean_absolute_error": 1.3869470164609055
+    },
+    {
+      "global_frame": 5370,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_323266b4d64334461bf0.png",
+      "sampled_rgb_mean_absolute_error": 1.395164609053498
+    },
+    {
+      "global_frame": 5385,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_05108f51b3d419131b51.png",
+      "sampled_rgb_mean_absolute_error": 1.3980941358024692
+    },
+    {
+      "global_frame": 5400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b7b6ceb7c958a4596307.png",
+      "sampled_rgb_mean_absolute_error": 1.401327160493827
+    },
+    {
+      "global_frame": 5550,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_323266b4d64334461bf0.png",
+      "sampled_rgb_mean_absolute_error": 1.3964917695473251
+    },
+    {
+      "global_frame": 5700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_cd6ab4f45bcd170e7b62.png",
+      "sampled_rgb_mean_absolute_error": 1.3958101851851852
+    },
+    {
+      "global_frame": 5850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_323266b4d64334461bf0.png",
+      "sampled_rgb_mean_absolute_error": 1.3842052469135802
+    },
+    {
+      "global_frame": 5880,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b7b6ceb7c958a4596307.png",
+      "sampled_rgb_mean_absolute_error": 1.396574074074074
+    },
+    {
+      "global_frame": 5940,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_cd6ab4f45bcd170e7b62.png",
+      "sampled_rgb_mean_absolute_error": 1.3934490740740741
+    },
+    {
+      "global_frame": 5970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_3f44478e941620932ffe.png",
+      "sampled_rgb_mean_absolute_error": 1.4021296296296297
+    },
+    {
+      "global_frame": 5976,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_4d8229bf2d1968e639e3.png",
+      "sampled_rgb_mean_absolute_error": 1.4076183127572017
+    },
+    {
+      "global_frame": 5977,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_54f4a6698eb3f7770b42.png",
+      "sampled_rgb_mean_absolute_error": 1.4122042181069958
+    },
+    {
+      "global_frame": 5985,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_b01a934c29dc27f54e30.png",
+      "sampled_rgb_mean_absolute_error": 1.4156147119341564
+    },
+    {
+      "global_frame": 5986,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_15704735dc0568977db4.png",
+      "sampled_rgb_mean_absolute_error": 1.4086419753086419
+    },
+    {
+      "global_frame": 5989,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_0555e86da8a836e6245d.png",
+      "sampled_rgb_mean_absolute_error": 1.4094907407407407
+    },
+    {
+      "global_frame": 5990,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_dc56b4cd1e9dd3d8569a.png",
+      "sampled_rgb_mean_absolute_error": 1.4086265432098766
+    },
+    {
+      "global_frame": 6000,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.3973456790123457
+    },
+    {
+      "global_frame": 6030,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.3922350823045266
+    },
+    {
+      "global_frame": 6060,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.3992335390946502
+    },
+    {
+      "global_frame": 6090,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3963065843621398
+    },
+    {
+      "global_frame": 6120,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3902572016460906
+    },
+    {
+      "global_frame": 6150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3878060699588477
+    },
+    {
+      "global_frame": 6180,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3924717078189301
+    },
+    {
+      "global_frame": 6210,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3916563786008231
+    },
+    {
+      "global_frame": 6240,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.394434156378601
+    },
+    {
+      "global_frame": 6270,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3928369341563787
+    },
+    {
+      "global_frame": 6299,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\03_shoulders_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.4097145061728396
+    },
+    {
+      "global_frame": 6300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4010519547325102
+    },
+    {
+      "global_frame": 6315,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4019058641975308
+    },
+    {
+      "global_frame": 6330,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4039969135802468
+    },
+    {
+      "global_frame": 6360,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.4091435185185186
+    },
+    {
+      "global_frame": 6375,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_b73cbe7395800da5a604.png",
+      "sampled_rgb_mean_absolute_error": 1.4073225308641975
+    },
+    {
+      "global_frame": 6390,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.4081069958847736
+    },
+    {
+      "global_frame": 6399,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_f0afd1f3314c9dcef11e.png",
+      "sampled_rgb_mean_absolute_error": 1.417067901234568
+    },
+    {
+      "global_frame": 6400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_b6a53591f2a712b7c128.png",
+      "sampled_rgb_mean_absolute_error": 1.4219058641975308
+    },
+    {
+      "global_frame": 6403,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_be8e21c39408ad1f97ec.png",
+      "sampled_rgb_mean_absolute_error": 1.417554012345679
+    },
+    {
+      "global_frame": 6404,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_c0a97ae3f04415078e11.png",
+      "sampled_rgb_mean_absolute_error": 1.4124511316872428
+    },
+    {
+      "global_frame": 6405,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_0b2eadec61d99659a2bf.png",
+      "sampled_rgb_mean_absolute_error": 1.4142721193415637
+    },
+    {
+      "global_frame": 6407,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_ecc5bf39a4a2e651d307.png",
+      "sampled_rgb_mean_absolute_error": 1.409812242798354
+    },
+    {
+      "global_frame": 6408,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_11a227dbf129de309754.png",
+      "sampled_rgb_mean_absolute_error": 1.4128935185185185
+    },
+    {
+      "global_frame": 6420,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_c013498b4180f002175e.png",
+      "sampled_rgb_mean_absolute_error": 1.4038451646090535
+    },
+    {
+      "global_frame": 6435,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_877c8fe5ab2ea21583ef.png",
+      "sampled_rgb_mean_absolute_error": 1.4028189300411522
+    },
+    {
+      "global_frame": 6450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.4029320987654321
+    },
+    {
+      "global_frame": 6465,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_da04cc67d8ac473bead7.png",
+      "sampled_rgb_mean_absolute_error": 1.4050077160493828
+    },
+    {
+      "global_frame": 6480,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_3295597dc1876a0fc825.png",
+      "sampled_rgb_mean_absolute_error": 1.4091949588477366
+    },
+    {
+      "global_frame": 6495,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_594239fc99cadfcdb11b.png",
+      "sampled_rgb_mean_absolute_error": 1.4052803497942388
+    },
+    {
+      "global_frame": 6510,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_0863c5809162701ebd6a.png",
+      "sampled_rgb_mean_absolute_error": 1.4044624485596708
+    },
+    {
+      "global_frame": 6525,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_b4a61203b1db7d6e7f85.png",
+      "sampled_rgb_mean_absolute_error": 1.4009927983539094
+    },
+    {
+      "global_frame": 6540,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_c013498b4180f002175e.png",
+      "sampled_rgb_mean_absolute_error": 1.4068132716049382
+    },
+    {
+      "global_frame": 6555,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_d70b8653395f73b167a3.png",
+      "sampled_rgb_mean_absolute_error": 1.3876517489711935
+    },
+    {
+      "global_frame": 6570,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_0863c5809162701ebd6a.png",
+      "sampled_rgb_mean_absolute_error": 1.3961085390946502
+    },
+    {
+      "global_frame": 6585,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_0c8df87970483f05f8e1.png",
+      "sampled_rgb_mean_absolute_error": 1.3969881687242798
+    },
+    {
+      "global_frame": 6600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_3295597dc1876a0fc825.png",
+      "sampled_rgb_mean_absolute_error": 1.4002006172839505
+    },
+    {
+      "global_frame": 6750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.3942052469135802
+    },
+    {
+      "global_frame": 6900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_c013498b4180f002175e.png",
+      "sampled_rgb_mean_absolute_error": 1.395925925925926
+    },
+    {
+      "global_frame": 7050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.384483024691358
+    },
+    {
+      "global_frame": 7080,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_df20f1b4fd61dedd63d9.png",
+      "sampled_rgb_mean_absolute_error": 1.3909696502057614
+    },
+    {
+      "global_frame": 7140,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_89cc56194c538600c7e6.png",
+      "sampled_rgb_mean_absolute_error": 1.3876517489711935
+    },
+    {
+      "global_frame": 7170,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.3936522633744857
+    },
+    {
+      "global_frame": 7200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_df20f1b4fd61dedd63d9.png",
+      "sampled_rgb_mean_absolute_error": 1.3925205761316872
+    },
+    {
+      "global_frame": 7230,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.392636316872428
+    },
+    {
+      "global_frame": 7260,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_89cc56194c538600c7e6.png",
+      "sampled_rgb_mean_absolute_error": 1.3888786008230454
+    },
+    {
+      "global_frame": 7290,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.3945010288065844
+    },
+    {
+      "global_frame": 7320,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_3295597dc1876a0fc825.png",
+      "sampled_rgb_mean_absolute_error": 1.3949331275720165
+    },
+    {
+      "global_frame": 7332,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_3135c3aa8ba554dba6e5.png",
+      "sampled_rgb_mean_absolute_error": 1.4067283950617284
+    },
+    {
+      "global_frame": 7333,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_e19ff50ec678190e288e.png",
+      "sampled_rgb_mean_absolute_error": 1.40051183127572
+    },
+    {
+      "global_frame": 7336,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_4bccaa7a579fee29a155.png",
+      "sampled_rgb_mean_absolute_error": 1.4050411522633746
+    },
+    {
+      "global_frame": 7337,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_9dd598d108a3ec0c33ff.png",
+      "sampled_rgb_mean_absolute_error": 1.4037088477366255
+    },
+    {
+      "global_frame": 7340,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_b1b1632e06aca313d86e.png",
+      "sampled_rgb_mean_absolute_error": 1.410570987654321
+    },
+    {
+      "global_frame": 7341,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_f901f923dd3b92e7e32a.png",
+      "sampled_rgb_mean_absolute_error": 1.4008461934156378
+    },
+    {
+      "global_frame": 7350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.3935005144032921
+    },
+    {
+      "global_frame": 7380,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.3967978395061729
+    },
+    {
+      "global_frame": 7410,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.397582304526749
+    },
+    {
+      "global_frame": 7440,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3976543209876544
+    },
+    {
+      "global_frame": 7470,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3942026748971192
+    },
+    {
+      "global_frame": 7499,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\04_wrists_grip_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.413482510288066
+    },
+    {
+      "global_frame": 7500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4010210905349794
+    },
+    {
+      "global_frame": 7515,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4011008230452675
+    },
+    {
+      "global_frame": 7530,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4026003086419754
+    },
+    {
+      "global_frame": 7560,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4074202674897118
+    },
+    {
+      "global_frame": 7575,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.4019084362139917
+    },
+    {
+      "global_frame": 7590,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4037731481481481
+    },
+    {
+      "global_frame": 7605,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4002906378600823
+    },
+    {
+      "global_frame": 7620,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.403235596707819
+    },
+    {
+      "global_frame": 7635,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3996630658436213
+    },
+    {
+      "global_frame": 7650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4060956790123458
+    },
+    {
+      "global_frame": 7665,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_031eb85c43f36d619db0.png",
+      "sampled_rgb_mean_absolute_error": 1.4239043209876543
+    },
+    {
+      "global_frame": 7680,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.409182098765432
+    },
+    {
+      "global_frame": 7695,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_b73cbe7395800da5a604.png",
+      "sampled_rgb_mean_absolute_error": 1.4046707818930042
+    },
+    {
+      "global_frame": 7710,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.4090046296296297
+    },
+    {
+      "global_frame": 7725,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_c5c6fdf9dabf9ec8c2a1.png",
+      "sampled_rgb_mean_absolute_error": 1.4042232510288066
+    },
+    {
+      "global_frame": 7740,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.4107407407407409
+    },
+    {
+      "global_frame": 7755,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_0b2eadec61d99659a2bf.png",
+      "sampled_rgb_mean_absolute_error": 1.401576646090535
+    },
+    {
+      "global_frame": 7770,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.4037062757201646
+    },
+    {
+      "global_frame": 7782,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.4116589506172839
+    },
+    {
+      "global_frame": 7783,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a35851231011b67ce2e7.png",
+      "sampled_rgb_mean_absolute_error": 1.407201646090535
+    },
+    {
+      "global_frame": 7785,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_79ff037af977fc42a646.png",
+      "sampled_rgb_mean_absolute_error": 1.4087037037037038
+    },
+    {
+      "global_frame": 7800,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.410570987654321
+    },
+    {
+      "global_frame": 7817,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_f365bcb0bfd3b937ac42.png",
+      "sampled_rgb_mean_absolute_error": 1.4039711934156378
+    },
+    {
+      "global_frame": 7818,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.4063734567901234
+    },
+    {
+      "global_frame": 7902,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.411548353909465
+    },
+    {
+      "global_frame": 7903,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a35851231011b67ce2e7.png",
+      "sampled_rgb_mean_absolute_error": 1.4077006172839506
+    },
+    {
+      "global_frame": 7937,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_f365bcb0bfd3b937ac42.png",
+      "sampled_rgb_mean_absolute_error": 1.4035005144032922
+    },
+    {
+      "global_frame": 7938,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.4076697530864197
+    },
+    {
+      "global_frame": 7950,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.4014969135802469
+    },
+    {
+      "global_frame": 8022,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.410326646090535
+    },
+    {
+      "global_frame": 8023,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a35851231011b67ce2e7.png",
+      "sampled_rgb_mean_absolute_error": 1.4067978395061729
+    },
+    {
+      "global_frame": 8057,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_f365bcb0bfd3b937ac42.png",
+      "sampled_rgb_mean_absolute_error": 1.4032227366255143
+    },
+    {
+      "global_frame": 8058,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_a97f0e7d0c0f374e3296.png",
+      "sampled_rgb_mean_absolute_error": 1.406738683127572
+    },
+    {
+      "global_frame": 8100,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.3969110082304528
+    },
+    {
+      "global_frame": 8250,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3842901234567901
+    },
+    {
+      "global_frame": 8280,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.393125
+    },
+    {
+      "global_frame": 8340,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.39366512345679
+    },
+    {
+      "global_frame": 8370,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3933384773662552
+    },
+    {
+      "global_frame": 8400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3950951646090535
+    },
+    {
+      "global_frame": 8430,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3932767489711935
+    },
+    {
+      "global_frame": 8460,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3946965020576132
+    },
+    {
+      "global_frame": 8490,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3944701646090536
+    },
+    {
+      "global_frame": 8520,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.39059670781893
+    },
+    {
+      "global_frame": 8550,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3894907407407406
+    },
+    {
+      "global_frame": 8580,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.393618827160494
+    },
+    {
+      "global_frame": 8610,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3932844650205762
+    },
+    {
+      "global_frame": 8640,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3939866255144033
+    },
+    {
+      "global_frame": 8670,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3929783950617285
+    },
+    {
+      "global_frame": 8700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3940560699588478
+    },
+    {
+      "global_frame": 8850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.392960390946502
+    },
+    {
+      "global_frame": 8970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.393966049382716
+    },
+    {
+      "global_frame": 8999,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\05_forward_raise_pose_1c49f3cd329f9a740f42.png",
+      "sampled_rgb_mean_absolute_error": 1.4109413580246914
+    },
+    {
+      "global_frame": 9000,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4014583333333333
+    },
+    {
+      "global_frame": 9015,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.400815329218107
+    },
+    {
+      "global_frame": 9030,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4015663580246913
+    },
+    {
+      "global_frame": 9060,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4079732510288065
+    },
+    {
+      "global_frame": 9075,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_ff311f59979dcdf1b1be.png",
+      "sampled_rgb_mean_absolute_error": 1.4216795267489712
+    },
+    {
+      "global_frame": 9090,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_cd71c1cc632221ec26bb.png",
+      "sampled_rgb_mean_absolute_error": 1.4064531893004115
+    },
+    {
+      "global_frame": 9105,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_0c543e89badea24e7c7e.png",
+      "sampled_rgb_mean_absolute_error": 1.4062371399176954
+    },
+    {
+      "global_frame": 9120,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.412121913580247
+    },
+    {
+      "global_frame": 9135,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_22b469554e8eb111ac83.png",
+      "sampled_rgb_mean_absolute_error": 1.4149511316872427
+    },
+    {
+      "global_frame": 9137,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_b4a39b3df5f304797588.png",
+      "sampled_rgb_mean_absolute_error": 1.415519547325103
+    },
+    {
+      "global_frame": 9138,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_f4b34f557760991d199c.png",
+      "sampled_rgb_mean_absolute_error": 1.4172402263374486
+    },
+    {
+      "global_frame": 9150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.405025720164609
+    },
+    {
+      "global_frame": 9165,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_877c8fe5ab2ea21583ef.png",
+      "sampled_rgb_mean_absolute_error": 1.3992566872427983
+    },
+    {
+      "global_frame": 9180,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_c013498b4180f002175e.png",
+      "sampled_rgb_mean_absolute_error": 1.4028086419753087
+    },
+    {
+      "global_frame": 9195,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_877c8fe5ab2ea21583ef.png",
+      "sampled_rgb_mean_absolute_error": 1.3997325102880658
+    },
+    {
+      "global_frame": 9210,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.4060956790123458
+    },
+    {
+      "global_frame": 9225,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_da04cc67d8ac473bead7.png",
+      "sampled_rgb_mean_absolute_error": 1.4060982510288065
+    },
+    {
+      "global_frame": 9240,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_3295597dc1876a0fc825.png",
+      "sampled_rgb_mean_absolute_error": 1.4106815843621399
+    },
+    {
+      "global_frame": 9255,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_4fd9eee73f59293eb673.png",
+      "sampled_rgb_mean_absolute_error": 1.4064609053497943
+    },
+    {
+      "global_frame": 9270,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_96c3ff8c4dc40c7c37ed.png",
+      "sampled_rgb_mean_absolute_error": 1.4043389917695472
+    },
+    {
+      "global_frame": 9276,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_62c05c6e36f8202d317c.png",
+      "sampled_rgb_mean_absolute_error": 1.4088888888888889
+    },
+    {
+      "global_frame": 9277,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_9c686ea0e652cf0ec58b.png",
+      "sampled_rgb_mean_absolute_error": 1.4089274691358025
+    },
+    {
+      "global_frame": 9285,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_7f7c6d6568bc20ba4bc9.png",
+      "sampled_rgb_mean_absolute_error": 1.4109156378600822
+    },
+    {
+      "global_frame": 9300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_c013498b4180f002175e.png",
+      "sampled_rgb_mean_absolute_error": 1.4024588477366255
+    },
+    {
+      "global_frame": 9323,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_9c686ea0e652cf0ec58b.png",
+      "sampled_rgb_mean_absolute_error": 1.4084027777777777
+    },
+    {
+      "global_frame": 9324,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_62c05c6e36f8202d317c.png",
+      "sampled_rgb_mean_absolute_error": 1.4077777777777778
+    },
+    {
+      "global_frame": 9396,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_62c05c6e36f8202d317c.png",
+      "sampled_rgb_mean_absolute_error": 1.4114557613168723
+    },
+    {
+      "global_frame": 9397,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_9c686ea0e652cf0ec58b.png",
+      "sampled_rgb_mean_absolute_error": 1.4097222222222223
+    },
+    {
+      "global_frame": 9443,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_9c686ea0e652cf0ec58b.png",
+      "sampled_rgb_mean_absolute_error": 1.4093724279835391
+    },
+    {
+      "global_frame": 9444,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_62c05c6e36f8202d317c.png",
+      "sampled_rgb_mean_absolute_error": 1.409562757201646
+    },
+    {
+      "global_frame": 9450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_96c3ff8c4dc40c7c37ed.png",
+      "sampled_rgb_mean_absolute_error": 1.406741255144033
+    },
+    {
+      "global_frame": 9600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_3295597dc1876a0fc825.png",
+      "sampled_rgb_mean_absolute_error": 1.396440329218107
+    },
+    {
+      "global_frame": 9750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_01d83abb875f7a993ee2.png",
+      "sampled_rgb_mean_absolute_error": 1.3899794238683127
+    },
+    {
+      "global_frame": 9762,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_49a3d1a2ffd673ff6fc1.png",
+      "sampled_rgb_mean_absolute_error": 1.4042566872427984
+    },
+    {
+      "global_frame": 9763,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_131d497fae492766c75d.png",
+      "sampled_rgb_mean_absolute_error": 1.4026517489711934
+    },
+    {
+      "global_frame": 9780,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_c0c123108ceda0a032dc.png",
+      "sampled_rgb_mean_absolute_error": 1.3962371399176954
+    },
+    {
+      "global_frame": 9840,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.4007716049382717
+    },
+    {
+      "global_frame": 9870,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3963991769547326
+    },
+    {
+      "global_frame": 9900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3989891975308641
+    },
+    {
+      "global_frame": 9930,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.396738683127572
+    },
+    {
+      "global_frame": 9960,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4021810699588477
+    },
+    {
+      "global_frame": 9990,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3951568930041152
+    },
+    {
+      "global_frame": 10020,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.389696502057613
+    },
+    {
+      "global_frame": 10050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3884130658436213
+    },
+    {
+      "global_frame": 10080,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3963760288065843
+    },
+    {
+      "global_frame": 10110,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3930658436213992
+    },
+    {
+      "global_frame": 10140,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.394266975308642
+    },
+    {
+      "global_frame": 10170,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3952057613168725
+    },
+    {
+      "global_frame": 10200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3986419753086419
+    },
+    {
+      "global_frame": 10350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3943081275720164
+    },
+    {
+      "global_frame": 10470,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3943518518518518
+    },
+    {
+      "global_frame": 10499,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\06_elbows_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.409375
+    },
+    {
+      "global_frame": 10500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3597402263374485
+    },
+    {
+      "global_frame": 10515,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3599742798353909
+    },
+    {
+      "global_frame": 10530,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.360843621399177
+    },
+    {
+      "global_frame": 10560,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3648816872427985
+    },
+    {
+      "global_frame": 10575,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3594393004115226
+    },
+    {
+      "global_frame": 10590,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3617618312757203
+    },
+    {
+      "global_frame": 10605,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3572093621399177
+    },
+    {
+      "global_frame": 10620,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.362011316872428
+    },
+    {
+      "global_frame": 10635,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3582536008230452
+    },
+    {
+      "global_frame": 10650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3643801440329217
+    },
+    {
+      "global_frame": 10665,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.3621759259259258
+    },
+    {
+      "global_frame": 10680,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3677031893004115
+    },
+    {
+      "global_frame": 10695,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_cdeba727a780966dc01d.png",
+      "sampled_rgb_mean_absolute_error": 1.3627391975308643
+    },
+    {
+      "global_frame": 10696,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_7acf029d263b15e7a7a9.png",
+      "sampled_rgb_mean_absolute_error": 1.3620498971193415
+    },
+    {
+      "global_frame": 10697,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_91333a88a75682b867df.png",
+      "sampled_rgb_mean_absolute_error": 1.3625308641975309
+    },
+    {
+      "global_frame": 10710,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_677e03debf45703965fd.png",
+      "sampled_rgb_mean_absolute_error": 1.36366512345679
+    },
+    {
+      "global_frame": 10725,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_ff5daab59c910658f6c3.png",
+      "sampled_rgb_mean_absolute_error": 1.3657175925925926
+    },
+    {
+      "global_frame": 10740,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3692438271604939
+    },
+    {
+      "global_frame": 10755,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_ff5daab59c910658f6c3.png",
+      "sampled_rgb_mean_absolute_error": 1.342687757201646
+    },
+    {
+      "global_frame": 10770,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_677e03debf45703965fd.png",
+      "sampled_rgb_mean_absolute_error": 1.3490560699588476
+    },
+    {
+      "global_frame": 10783,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_b6989feafbd7216e7925.png",
+      "sampled_rgb_mean_absolute_error": 1.350213477366255
+    },
+    {
+      "global_frame": 10784,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_dac7a7ee5ab08780fb4e.png",
+      "sampled_rgb_mean_absolute_error": 1.3495884773662552
+    },
+    {
+      "global_frame": 10785,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_85d443aa09bba932e6da.png",
+      "sampled_rgb_mean_absolute_error": 1.3514969135802468
+    },
+    {
+      "global_frame": 10800,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3584850823045267
+    },
+    {
+      "global_frame": 10816,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_7acf029d263b15e7a7a9.png",
+      "sampled_rgb_mean_absolute_error": 1.3478215020576132
+    },
+    {
+      "global_frame": 10817,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_91333a88a75682b867df.png",
+      "sampled_rgb_mean_absolute_error": 1.3512062757201646
+    },
+    {
+      "global_frame": 10903,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_b6989feafbd7216e7925.png",
+      "sampled_rgb_mean_absolute_error": 1.351687242798354
+    },
+    {
+      "global_frame": 10904,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_dac7a7ee5ab08780fb4e.png",
+      "sampled_rgb_mean_absolute_error": 1.3516898148148149
+    },
+    {
+      "global_frame": 10936,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_7acf029d263b15e7a7a9.png",
+      "sampled_rgb_mean_absolute_error": 1.3509439300411523
+    },
+    {
+      "global_frame": 10937,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_91333a88a75682b867df.png",
+      "sampled_rgb_mean_absolute_error": 1.3523508230452674
+    },
+    {
+      "global_frame": 10950,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_677e03debf45703965fd.png",
+      "sampled_rgb_mean_absolute_error": 1.3502777777777777
+    },
+    {
+      "global_frame": 11023,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_b6989feafbd7216e7925.png",
+      "sampled_rgb_mean_absolute_error": 1.347145061728395
+    },
+    {
+      "global_frame": 11024,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_dac7a7ee5ab08780fb4e.png",
+      "sampled_rgb_mean_absolute_error": 1.3485648148148148
+    },
+    {
+      "global_frame": 11100,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3516332304526748
+    },
+    {
+      "global_frame": 11250,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3322839506172839
+    },
+    {
+      "global_frame": 11280,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3431301440329217
+    },
+    {
+      "global_frame": 11340,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3500385802469135
+    },
+    {
+      "global_frame": 11370,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3484439300411524
+    },
+    {
+      "global_frame": 11400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.355378086419753
+    },
+    {
+      "global_frame": 11430,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3482818930041152
+    },
+    {
+      "global_frame": 11460,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.352474279835391
+    },
+    {
+      "global_frame": 11490,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3502263374485597
+    },
+    {
+      "global_frame": 11520,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.347692901234568
+    },
+    {
+      "global_frame": 11550,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3421682098765433
+    },
+    {
+      "global_frame": 11580,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3496965020576133
+    },
+    {
+      "global_frame": 11610,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.345514403292181
+    },
+    {
+      "global_frame": 11640,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3530555555555555
+    },
+    {
+      "global_frame": 11670,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3461496913580246
+    },
+    {
+      "global_frame": 11700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.353724279835391
+    },
+    {
+      "global_frame": 11850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3440920781893004
+    },
+    {
+      "global_frame": 11970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.347175925925926
+    },
+    {
+      "global_frame": 12000,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.332502572016461
+    },
+    {
+      "global_frame": 12150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3429218106995884
+    },
+    {
+      "global_frame": 12270,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3398868312757202
+    },
+    {
+      "global_frame": 12299,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\07_ankle_pumps_pose_87e578978318656e6114.png",
+      "sampled_rgb_mean_absolute_error": 1.3573559670781894
+    },
+    {
+      "global_frame": 12300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.3976646090534979
+    },
+    {
+      "global_frame": 12315,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_e39bcad41546e4bfa983.png",
+      "sampled_rgb_mean_absolute_error": 1.3992772633744857
+    },
+    {
+      "global_frame": 12330,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.401087962962963
+    },
+    {
+      "global_frame": 12360,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.4053446502057614
+    },
+    {
+      "global_frame": 12375,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_6b9b33d0e4997592d3c9.png",
+      "sampled_rgb_mean_absolute_error": 1.400946502057613
+    },
+    {
+      "global_frame": 12390,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3969161522633744
+    },
+    {
+      "global_frame": 12405,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_e39bcad41546e4bfa983.png",
+      "sampled_rgb_mean_absolute_error": 1.3957664609053497
+    },
+    {
+      "global_frame": 12420,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.3988734567901235
+    },
+    {
+      "global_frame": 12435,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_e39bcad41546e4bfa983.png",
+      "sampled_rgb_mean_absolute_error": 1.397420267489712
+    },
+    {
+      "global_frame": 12450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.398724279835391
+    },
+    {
+      "global_frame": 12465,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_8b4bbffd9c7a24d1bfaa.png",
+      "sampled_rgb_mean_absolute_error": 1.402034465020576
+    },
+    {
+      "global_frame": 12480,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.4052186213991769
+    },
+    {
+      "global_frame": 12495,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_4f43eaf58130ab93e0d5.png",
+      "sampled_rgb_mean_absolute_error": 1.4138400205761317
+    },
+    {
+      "global_frame": 12507,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.411491769547325
+    },
+    {
+      "global_frame": 12508,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.419133230452675
+    },
+    {
+      "global_frame": 12510,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4138991769547324
+    },
+    {
+      "global_frame": 12525,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_82cf0e76917ecf3b225b.png",
+      "sampled_rgb_mean_absolute_error": 1.4132638888888889
+    },
+    {
+      "global_frame": 12540,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_2c007d0d55ccfcbdca73.png",
+      "sampled_rgb_mean_absolute_error": 1.4069727366255145
+    },
+    {
+      "global_frame": 12555,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_82cf0e76917ecf3b225b.png",
+      "sampled_rgb_mean_absolute_error": 1.401085390946502
+    },
+    {
+      "global_frame": 12570,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4069470164609053
+    },
+    {
+      "global_frame": 12572,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.4099768518518518
+    },
+    {
+      "global_frame": 12573,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.4052623456790123
+    },
+    {
+      "global_frame": 12585,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_3b58fdd24f0c0e111a78.png",
+      "sampled_rgb_mean_absolute_error": 1.4088374485596709
+    },
+    {
+      "global_frame": 12600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.4048045267489713
+    },
+    {
+      "global_frame": 12627,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.4058204732510289
+    },
+    {
+      "global_frame": 12628,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.4124742798353909
+    },
+    {
+      "global_frame": 12692,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.413016975308642
+    },
+    {
+      "global_frame": 12693,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.4089737654320988
+    },
+    {
+      "global_frame": 12747,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.4058050411522633
+    },
+    {
+      "global_frame": 12748,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.411656378600823
+    },
+    {
+      "global_frame": 12750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4095190329218108
+    },
+    {
+      "global_frame": 12812,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_dc3be2d4aea7e878ea3d.png",
+      "sampled_rgb_mean_absolute_error": 1.4076260288065843
+    },
+    {
+      "global_frame": 12813,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_c9a0b0c79e185bf7a8b8.png",
+      "sampled_rgb_mean_absolute_error": 1.4031764403292182
+    },
+    {
+      "global_frame": 12900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_2c007d0d55ccfcbdca73.png",
+      "sampled_rgb_mean_absolute_error": 1.3977366255144033
+    },
+    {
+      "global_frame": 13050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3817824074074074
+    },
+    {
+      "global_frame": 13080,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.3922659465020577
+    },
+    {
+      "global_frame": 13140,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.3861805555555555
+    },
+    {
+      "global_frame": 13170,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.388667695473251
+    },
+    {
+      "global_frame": 13199,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\right_25c6adb30b88\\08_knee_right_pose_6e8292520a12c798bc24.png",
+      "sampled_rgb_mean_absolute_error": 1.4047170781893004
+    },
+    {
+      "global_frame": 13200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.3978086419753086
+    },
+    {
+      "global_frame": 13215,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_6b9b33d0e4997592d3c9.png",
+      "sampled_rgb_mean_absolute_error": 1.3976851851851853
+    },
+    {
+      "global_frame": 13230,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3991229423868312
+    },
+    {
+      "global_frame": 13260,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.404591049382716
+    },
+    {
+      "global_frame": 13275,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_e39bcad41546e4bfa983.png",
+      "sampled_rgb_mean_absolute_error": 1.4005452674897119
+    },
+    {
+      "global_frame": 13290,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3986188271604938
+    },
+    {
+      "global_frame": 13305,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_8b4bbffd9c7a24d1bfaa.png",
+      "sampled_rgb_mean_absolute_error": 1.399351851851852
+    },
+    {
+      "global_frame": 13320,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.4008899176954732
+    },
+    {
+      "global_frame": 13335,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_6b9b33d0e4997592d3c9.png",
+      "sampled_rgb_mean_absolute_error": 1.397116769547325
+    },
+    {
+      "global_frame": 13350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3983487654320987
+    },
+    {
+      "global_frame": 13365,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_e39bcad41546e4bfa983.png",
+      "sampled_rgb_mean_absolute_error": 1.4013143004115227
+    },
+    {
+      "global_frame": 13380,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.4037731481481481
+    },
+    {
+      "global_frame": 13395,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_ddc107ef3f672452d292.png",
+      "sampled_rgb_mean_absolute_error": 1.4138631687242798
+    },
+    {
+      "global_frame": 13410,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4158076131687243
+    },
+    {
+      "global_frame": 13411,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.414074074074074
+    },
+    {
+      "global_frame": 13425,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_488a4e34a43f01e7469d.png",
+      "sampled_rgb_mean_absolute_error": 1.4155401234567901
+    },
+    {
+      "global_frame": 13440,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_e65730d03d913058aa40.png",
+      "sampled_rgb_mean_absolute_error": 1.4113966049382716
+    },
+    {
+      "global_frame": 13455,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_3e1b4686e2085a3f0de4.png",
+      "sampled_rgb_mean_absolute_error": 1.4027932098765432
+    },
+    {
+      "global_frame": 13469,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.4080889917695474
+    },
+    {
+      "global_frame": 13470,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.406496913580247
+    },
+    {
+      "global_frame": 13485,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_ddc107ef3f672452d292.png",
+      "sampled_rgb_mean_absolute_error": 1.4028137860082304
+    },
+    {
+      "global_frame": 13500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.4057973251028806
+    },
+    {
+      "global_frame": 13530,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4074382716049383
+    },
+    {
+      "global_frame": 13531,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.405704732510288
+    },
+    {
+      "global_frame": 13589,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.4092875514403291
+    },
+    {
+      "global_frame": 13590,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4065406378600822
+    },
+    {
+      "global_frame": 13650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4059439300411523
+    },
+    {
+      "global_frame": 13651,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.40443158436214
+    },
+    {
+      "global_frame": 13709,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_708989e0a3c97f106609.png",
+      "sampled_rgb_mean_absolute_error": 1.4078395061728395
+    },
+    {
+      "global_frame": 13710,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_82f6cb4a9236cb85618d.png",
+      "sampled_rgb_mean_absolute_error": 1.4046399176954734
+    },
+    {
+      "global_frame": 13800,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_e65730d03d913058aa40.png",
+      "sampled_rgb_mean_absolute_error": 1.4045036008230454
+    },
+    {
+      "global_frame": 13950,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3809876543209876
+    },
+    {
+      "global_frame": 13980,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_4867ae988793f211a282.png",
+      "sampled_rgb_mean_absolute_error": 1.3884387860082306
+    },
+    {
+      "global_frame": 14040,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_df0fb62de1860ee41b48.png",
+      "sampled_rgb_mean_absolute_error": 1.3887911522633745
+    },
+    {
+      "global_frame": 14070,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_1b8aabc2b1896e527988.png",
+      "sampled_rgb_mean_absolute_error": 1.3877237654320989
+    },
+    {
+      "global_frame": 14099,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\left_6c3a716e4704\\08_knee_left_pose_401bb5bd53e2333b7849.png",
+      "sampled_rgb_mean_absolute_error": 1.4023276748971194
+    },
+    {
+      "global_frame": 14100,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3594135802469136
+    },
+    {
+      "global_frame": 14115,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3598276748971194
+    },
+    {
+      "global_frame": 14130,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.360892489711934
+    },
+    {
+      "global_frame": 14160,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3646707818930042
+    },
+    {
+      "global_frame": 14175,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3595164609053498
+    },
+    {
+      "global_frame": 14190,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3622710905349795
+    },
+    {
+      "global_frame": 14205,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3585493827160493
+    },
+    {
+      "global_frame": 14220,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3621373456790122
+    },
+    {
+      "global_frame": 14235,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3585802469135801
+    },
+    {
+      "global_frame": 14250,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3645447530864196
+    },
+    {
+      "global_frame": 14265,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.3620138888888889
+    },
+    {
+      "global_frame": 14280,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3656893004115227
+    },
+    {
+      "global_frame": 14295,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_9e492814ca8b125a92c8.png",
+      "sampled_rgb_mean_absolute_error": 1.3602597736625515
+    },
+    {
+      "global_frame": 14310,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.361412037037037
+    },
+    {
+      "global_frame": 14325,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_7cf6d4f266e68be7fce9.png",
+      "sampled_rgb_mean_absolute_error": 1.3599254115226338
+    },
+    {
+      "global_frame": 14340,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3670498971193417
+    },
+    {
+      "global_frame": 14355,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_7cf6d4f266e68be7fce9.png",
+      "sampled_rgb_mean_absolute_error": 1.3421064814814814
+    },
+    {
+      "global_frame": 14370,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3493287037037036
+    },
+    {
+      "global_frame": 14385,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_19f0c5d13929a47c0f27.png",
+      "sampled_rgb_mean_absolute_error": 1.3508899176954732
+    },
+    {
+      "global_frame": 14400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.357201646090535
+    },
+    {
+      "global_frame": 14550,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_139bfefac9dd21309815.png",
+      "sampled_rgb_mean_absolute_error": 1.3525077160493828
+    },
+    {
+      "global_frame": 14700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3515972222222221
+    },
+    {
+      "global_frame": 14850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3339917695473251
+    },
+    {
+      "global_frame": 14880,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3442258230452675
+    },
+    {
+      "global_frame": 14940,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.343207304526749
+    },
+    {
+      "global_frame": 14955,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_8d3ac5ee903455027da3.png",
+      "sampled_rgb_mean_absolute_error": 1.3466435185185186
+    },
+    {
+      "global_frame": 14962,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_ace82db15054ce851b93.png",
+      "sampled_rgb_mean_absolute_error": 1.3428986625514403
+    },
+    {
+      "global_frame": 14963,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39a4b1a94d4b25eb1a99.png",
+      "sampled_rgb_mean_absolute_error": 1.3451208847736627
+    },
+    {
+      "global_frame": 14970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3424048353909466
+    },
+    {
+      "global_frame": 15000,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3501800411522633
+    },
+    {
+      "global_frame": 15007,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_c9ab8fda264fbdfbab75.png",
+      "sampled_rgb_mean_absolute_error": 1.3496399176954732
+    },
+    {
+      "global_frame": 15008,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_9f60113f111f35bd17a2.png",
+      "sampled_rgb_mean_absolute_error": 1.3510828189300412
+    },
+    {
+      "global_frame": 15022,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_43be6068a9bbc4da9874.png",
+      "sampled_rgb_mean_absolute_error": 1.348963477366255
+    },
+    {
+      "global_frame": 15023,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_639ad92ea73625205768.png",
+      "sampled_rgb_mean_absolute_error": 1.350349794238683
+    },
+    {
+      "global_frame": 15030,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.347420267489712
+    },
+    {
+      "global_frame": 15060,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3524485596707818
+    },
+    {
+      "global_frame": 15082,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_ace82db15054ce851b93.png",
+      "sampled_rgb_mean_absolute_error": 1.351087962962963
+    },
+    {
+      "global_frame": 15083,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39a4b1a94d4b25eb1a99.png",
+      "sampled_rgb_mean_absolute_error": 1.353016975308642
+    },
+    {
+      "global_frame": 15090,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3503575102880658
+    },
+    {
+      "global_frame": 15120,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3461368312757203
+    },
+    {
+      "global_frame": 15127,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_c9ab8fda264fbdfbab75.png",
+      "sampled_rgb_mean_absolute_error": 1.347991255144033
+    },
+    {
+      "global_frame": 15128,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_9f60113f111f35bd17a2.png",
+      "sampled_rgb_mean_absolute_error": 1.3447659465020576
+    },
+    {
+      "global_frame": 15142,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_43be6068a9bbc4da9874.png",
+      "sampled_rgb_mean_absolute_error": 1.3424125514403291
+    },
+    {
+      "global_frame": 15143,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_639ad92ea73625205768.png",
+      "sampled_rgb_mean_absolute_error": 1.344837962962963
+    },
+    {
+      "global_frame": 15150,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3418981481481482
+    },
+    {
+      "global_frame": 15180,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3489763374485597
+    },
+    {
+      "global_frame": 15210,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3451517489711935
+    },
+    {
+      "global_frame": 15240,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3495524691358025
+    },
+    {
+      "global_frame": 15270,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3446270576131687
+    },
+    {
+      "global_frame": 15300,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3512422839506173
+    },
+    {
+      "global_frame": 15450,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3442258230452675
+    },
+    {
+      "global_frame": 15570,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.345516975308642
+    },
+    {
+      "global_frame": 15599,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\09_heel_march_pose_1c49f3cd329f9a740f42.png",
+      "sampled_rgb_mean_absolute_error": 1.3616563786008231
+    },
+    {
+      "global_frame": 15600,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4004732510288065
+    },
+    {
+      "global_frame": 15615,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4003189300411523
+    },
+    {
+      "global_frame": 15630,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4003472222222222
+    },
+    {
+      "global_frame": 15660,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.400375514403292
+    },
+    {
+      "global_frame": 15675,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_eb77566370e114688da1.png",
+      "sampled_rgb_mean_absolute_error": 1.422145061728395
+    },
+    {
+      "global_frame": 15690,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.4083204732510288
+    },
+    {
+      "global_frame": 15705,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_2dfba633817046c7f559.png",
+      "sampled_rgb_mean_absolute_error": 1.4094727366255144
+    },
+    {
+      "global_frame": 15720,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.4080478395061728
+    },
+    {
+      "global_frame": 15735,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.4081044238683127
+    },
+    {
+      "global_frame": 15750,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.40869341563786
+    },
+    {
+      "global_frame": 15765,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_5b6d8b777da6a446350c.png",
+      "sampled_rgb_mean_absolute_error": 1.4249485596707818
+    },
+    {
+      "global_frame": 15780,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_22266b80b9a7c9760f68.png",
+      "sampled_rgb_mean_absolute_error": 1.4256044238683128
+    },
+    {
+      "global_frame": 15795,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_99b12596c21130a17689.png",
+      "sampled_rgb_mean_absolute_error": 1.4255915637860082
+    },
+    {
+      "global_frame": 15808,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_a5ea30d86c367f6f93ee.png",
+      "sampled_rgb_mean_absolute_error": 1.423752572016461
+    },
+    {
+      "global_frame": 15809,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_3e2bb9bf629ecc9feebe.png",
+      "sampled_rgb_mean_absolute_error": 1.4237242798353908
+    },
+    {
+      "global_frame": 15810,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_4a8d82c5b4965f7cbfa0.png",
+      "sampled_rgb_mean_absolute_error": 1.4243415637860082
+    },
+    {
+      "global_frame": 15812,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_504d83aa1aa087d2370d.png",
+      "sampled_rgb_mean_absolute_error": 1.4241255144032923
+    },
+    {
+      "global_frame": 15813,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_c7997591bd2fb152a025.png",
+      "sampled_rgb_mean_absolute_error": 1.4234722222222222
+    },
+    {
+      "global_frame": 15825,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_4fa24bc6d559525566b4.png",
+      "sampled_rgb_mean_absolute_error": 1.4241460905349794
+    },
+    {
+      "global_frame": 15840,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_1f08373ebef3ff5ba3e7.png",
+      "sampled_rgb_mean_absolute_error": 1.4229835390946501
+    },
+    {
+      "global_frame": 15855,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_ec3639c113e7f3682a19.png",
+      "sampled_rgb_mean_absolute_error": 1.3990869341563785
+    },
+    {
+      "global_frame": 15870,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_e634df0900fe7c22aa8b.png",
+      "sampled_rgb_mean_absolute_error": 1.395300925925926
+    },
+    {
+      "global_frame": 15885,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_f64617bd527b385c8c51.png",
+      "sampled_rgb_mean_absolute_error": 1.4024665637860083
+    },
+    {
+      "global_frame": 15900,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_cfa8658f58461f5cf8fb.png",
+      "sampled_rgb_mean_absolute_error": 1.4111368312757202
+    },
+    {
+      "global_frame": 16048,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_a5ea30d86c367f6f93ee.png",
+      "sampled_rgb_mean_absolute_error": 1.4138554526748972
+    },
+    {
+      "global_frame": 16049,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_3e2bb9bf629ecc9feebe.png",
+      "sampled_rgb_mean_absolute_error": 1.4161265432098766
+    },
+    {
+      "global_frame": 16050,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_4a8d82c5b4965f7cbfa0.png",
+      "sampled_rgb_mean_absolute_error": 1.4154783950617285
+    },
+    {
+      "global_frame": 16052,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_504d83aa1aa087d2370d.png",
+      "sampled_rgb_mean_absolute_error": 1.4132433127572017
+    },
+    {
+      "global_frame": 16053,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_c7997591bd2fb152a025.png",
+      "sampled_rgb_mean_absolute_error": 1.4146990740740741
+    },
+    {
+      "global_frame": 16200,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_1def34c0f9dcb51499c9.png",
+      "sampled_rgb_mean_absolute_error": 1.4198302469135802
+    },
+    {
+      "global_frame": 16288,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_a5ea30d86c367f6f93ee.png",
+      "sampled_rgb_mean_absolute_error": 1.413618827160494
+    },
+    {
+      "global_frame": 16289,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_3e2bb9bf629ecc9feebe.png",
+      "sampled_rgb_mean_absolute_error": 1.4163991769547326
+    },
+    {
+      "global_frame": 16292,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_504d83aa1aa087d2370d.png",
+      "sampled_rgb_mean_absolute_error": 1.4147453703703703
+    },
+    {
+      "global_frame": 16293,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_c7997591bd2fb152a025.png",
+      "sampled_rgb_mean_absolute_error": 1.4141718106995884
+    },
+    {
+      "global_frame": 16350,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_e634df0900fe7c22aa8b.png",
+      "sampled_rgb_mean_absolute_error": 1.3874074074074074
+    },
+    {
+      "global_frame": 16380,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_cfa8658f58461f5cf8fb.png",
+      "sampled_rgb_mean_absolute_error": 1.4139506172839507
+    },
+    {
+      "global_frame": 16440,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_1def34c0f9dcb51499c9.png",
+      "sampled_rgb_mean_absolute_error": 1.4195859053497943
+    },
+    {
+      "global_frame": 16470,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.4054963991769547
+    },
+    {
+      "global_frame": 16500,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_534896720e9af8b13108.png",
+      "sampled_rgb_mean_absolute_error": 1.4044264403292182
+    },
+    {
+      "global_frame": 16530,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.3992978395061728
+    },
+    {
+      "global_frame": 16560,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_ebf2e7ad6924df1cb1f3.png",
+      "sampled_rgb_mean_absolute_error": 1.3990534979423868
+    },
+    {
+      "global_frame": 16590,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3999408436213991
+    },
+    {
+      "global_frame": 16620,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3810905349794238
+    },
+    {
+      "global_frame": 16650,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3810905349794238
+    },
+    {
+      "global_frame": 16680,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3810905349794238
+    },
+    {
+      "global_frame": 16710,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3810905349794238
+    },
+    {
+      "global_frame": 16740,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_72011c1a23cb109380f5.png",
+      "sampled_rgb_mean_absolute_error": 1.3810905349794238
+    },
+    {
+      "global_frame": 16770,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3816795267489712
+    },
+    {
+      "global_frame": 16799,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\10_cooldown_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.381766975308642
+    },
+    {
+      "global_frame": 16800,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.399511316872428
+    },
+    {
+      "global_frame": 16815,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3986188271604938
+    },
+    {
+      "global_frame": 16829,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.3995961934156378
+    },
+    {
+      "global_frame": 16830,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3995447530864198
+    },
+    {
+      "global_frame": 16860,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.40445987654321
+    },
+    {
+      "global_frame": 16875,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3998868312757202
+    },
+    {
+      "global_frame": 16890,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4006095679012345
+    },
+    {
+      "global_frame": 16891,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.4011213991769547
+    },
+    {
+      "global_frame": 16905,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.4029989711934157
+    },
+    {
+      "global_frame": 16920,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.406139403292181
+    },
+    {
+      "global_frame": 16935,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.400900205761317
+    },
+    {
+      "global_frame": 16949,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.399783950617284
+    },
+    {
+      "global_frame": 16950,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4029449588477367
+    },
+    {
+      "global_frame": 16965,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.400218621399177
+    },
+    {
+      "global_frame": 16980,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.4047865226337448
+    },
+    {
+      "global_frame": 16995,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.4007227366255144
+    },
+    {
+      "global_frame": 17010,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.4049434156378602
+    },
+    {
+      "global_frame": 17011,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.401736111111111
+    },
+    {
+      "global_frame": 17025,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_f7b4ad0b25baa7ecb441.png",
+      "sampled_rgb_mean_absolute_error": 1.402065329218107
+    },
+    {
+      "global_frame": 17040,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.4059156378600823
+    },
+    {
+      "global_frame": 17055,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_48d7f368ffda70638af1.png",
+      "sampled_rgb_mean_absolute_error": 1.3829963991769547
+    },
+    {
+      "global_frame": 17069,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.3856198559670783
+    },
+    {
+      "global_frame": 17070,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3890895061728394
+    },
+    {
+      "global_frame": 17085,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_4f605899925284e25d2b.png",
+      "sampled_rgb_mean_absolute_error": 1.3882098765432098
+    },
+    {
+      "global_frame": 17100,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3928575102880658
+    },
+    {
+      "global_frame": 17130,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3919290123456791
+    },
+    {
+      "global_frame": 17131,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39b882f0f168a6e3e14f.png",
+      "sampled_rgb_mean_absolute_error": 1.38818158436214
+    },
+    {
+      "global_frame": 17250,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3960802469135802
+    },
+    {
+      "global_frame": 17400,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3936291152263374
+    },
+    {
+      "global_frame": 17550,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.383099279835391
+    },
+    {
+      "global_frame": 17580,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3890740740740741
+    },
+    {
+      "global_frame": 17640,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3948276748971193
+    },
+    {
+      "global_frame": 17670,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3924819958847736
+    },
+    {
+      "global_frame": 17700,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3935236625514402
+    },
+    {
+      "global_frame": 17730,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3928472222222221
+    },
+    {
+      "global_frame": 17760,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3949922839506173
+    },
+    {
+      "global_frame": 17790,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.393317901234568
+    },
+    {
+      "global_frame": 17820,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3874022633744856
+    },
+    {
+      "global_frame": 17850,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.386116255144033
+    },
+    {
+      "global_frame": 17880,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_33fe562dcb21afcf267d.png",
+      "sampled_rgb_mean_absolute_error": 1.3945781893004114
+    },
+    {
+      "global_frame": 17910,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3915303497942386
+    },
+    {
+      "global_frame": 17940,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_39efe95c66a76b4ee85d.png",
+      "sampled_rgb_mean_absolute_error": 1.3924819958847736
+    },
+    {
+      "global_frame": 17970,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_36f406bbb2c2cdd1dd8a.png",
+      "sampled_rgb_mean_absolute_error": 1.3928215020576131
+    },
+    {
+      "global_frame": 17999,
+      "source_composed_image": "C:\\live2d-test\\ep01-results\\video\\composed\\front_eed5e574272c\\closing_pose_1c49f3cd329f9a740f42.png",
+      "sampled_rgb_mean_absolute_error": 1.4096167695473252
+    }
+  ],
+  "method": "All encoded frames decoded with timestamp checks; selected frames compared against their intended composed PNG (lossy-codec tolerance, not pixel equality); dense movement/transition contact sheets plus alpha-change outliers; visual judgement separate"
+}

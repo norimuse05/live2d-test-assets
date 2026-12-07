@@ -1,0 +1,232 @@
+[
+  {
+    "side": "r",
+    "kind": "front",
+    "wrist_distal_band": [
+      264.1371907912463,
+      390.56411329338636
+    ],
+    "hand_centroid": [
+      236.16181120144535,
+      416.80047425474254
+    ],
+    "source_centroid_distance": 38.353207163000434,
+    "source_axis": [
+      -0.7294143478251017,
+      0.6840721520328698
+    ],
+    "source_cross_std": 28.107606583415745,
+    "band_pixels": 539,
+    "reference_guide_wrist": [
+      276.0,
+      392.0
+    ]
+  },
+  {
+    "side": "r",
+    "kind": "neutral",
+    "wrist_distal_band": [
+      202.83286586714178,
+      883.8224523935904
+    ],
+    "hand_centroid": [
+      190.14506238105307,
+      958.0938887714104
+    ],
+    "source_centroid_distance": 75.34737300613851,
+    "source_axis": [
+      -0.168390787626465,
+      0.9857203166428795
+    ],
+    "source_cross_std": 18.02701840037021,
+    "band_pixels": 1130,
+    "reference_guide_wrist": [
+      198.0,
+      878.0
+    ]
+  },
+  {
+    "side": "r",
+    "kind": "mid",
+    "wrist_distal_band": [
+      225.82348156833277,
+      623.0119042200456
+    ],
+    "hand_centroid": [
+      199.50048928998586,
+      668.6964227465478
+    ],
+    "source_centroid_distance": 52.72546970378009,
+    "source_axis": [
+      -0.4992462357610767,
+      0.8664601526200703
+    ],
+    "source_cross_std": 23.40161296507518,
+    "band_pixels": 1102,
+    "reference_guide_wrist": [
+      231.0,
+      620.0
+    ]
+  },
+  {
+    "side": "r",
+    "kind": "shoulder",
+    "wrist_distal_band": [
+      266.0349755986281,
+      379.8538965257203
+    ],
+    "hand_centroid": [
+      321.4445054191247,
+      363.1197695157086
+    ],
+    "source_centroid_distance": 57.88131824445353,
+    "source_axis": [
+      0.9572955748257554,
+      -0.2891110209228046
+    ],
+    "source_cross_std": 17.94547966280857,
+    "band_pixels": 1221,
+    "reference_guide_wrist": [
+      252.0,
+      379.0
+    ]
+  },
+  {
+    "side": "r",
+    "kind": "lap",
+    "wrist_distal_band": [
+      333.5238077918444,
+      804.0759167334728
+    ],
+    "hand_centroid": [
+      373.8213166144201,
+      856.2095989622743
+    ],
+    "source_centroid_distance": 65.89241261358715,
+    "source_axis": [
+      0.6115652352705974,
+      0.7911940109786088
+    ],
+    "source_cross_std": 22.104085141396844,
+    "band_pixels": 975,
+    "reference_guide_wrist": [
+      336.0,
+      808.0
+    ]
+  },
+  {
+    "side": "l",
+    "kind": "neutral",
+    "wrist_distal_band": [
+      802.4600013899122,
+      883.7022459670068
+    ],
+    "hand_centroid": [
+      813.1992784380305,
+      957.7612478777589
+    ],
+    "source_centroid_distance": 74.83360097932635,
+    "source_axis": [
+      0.1435087568629119,
+      0.9896490472403141
+    ],
+    "source_cross_std": 17.78059864607241,
+    "band_pixels": 1272,
+    "reference_guide_wrist": [
+      825.0,
+      878.0
+    ]
+  },
+  {
+    "side": "l",
+    "kind": "mid",
+    "wrist_distal_band": [
+      793.7160669566819,
+      623.2401888551306
+    ],
+    "hand_centroid": [
+      822.3362898864251,
+      669.0088696592753
+    ],
+    "source_centroid_distance": 53.980452972348154,
+    "source_axis": [
+      0.5301960497516416,
+      0.8478750785509354
+    ],
+    "source_cross_std": 23.08945636004205,
+    "band_pixels": 1200,
+    "reference_guide_wrist": [
+      792.0,
+      620.0
+    ]
+  },
+  {
+    "side": "l",
+    "kind": "front",
+    "wrist_distal_band": [
+      756.2609954075217,
+      391.1048179182846
+    ],
+    "hand_centroid": [
+      785.3269961977186,
+      416.91899988477934
+    ],
+    "source_centroid_distance": 38.874212436202846,
+    "source_axis": [
+      0.7476936243505281,
+      0.6640438570648564
+    ],
+    "source_cross_std": 27.52880383688145,
+    "band_pixels": 605,
+    "reference_guide_wrist": [
+      747.0,
+      392.0
+    ]
+  },
+  {
+    "side": "l",
+    "kind": "shoulder",
+    "wrist_distal_band": [
+      746.3116352164934,
+      379.0649378042491
+    ],
+    "hand_centroid": [
+      695.3177763413057,
+      364.2138332255979
+    ],
+    "source_centroid_distance": 53.11241804125089,
+    "source_axis": [
+      -0.9601117922287445,
+      -0.2796164273130393
+    ],
+    "source_cross_std": 17.505738102305266,
+    "band_pixels": 1244,
+    "reference_guide_wrist": [
+      771.0,
+      379.0
+    ]
+  },
+  {
+    "side": "l",
+    "kind": "lap",
+    "wrist_distal_band": [
+      676.8991480847777,
+      806.2860551634797
+    ],
+    "hand_centroid": [
+      635.5438408896492,
+      855.380132591959
+    ],
+    "source_centroid_distance": 64.19104198996124,
+    "source_axis": [
+      -0.6442535580213201,
+      0.7648119723022577
+    ],
+    "source_cross_std": 20.5993419717785,
+    "band_pixels": 952,
+    "reference_guide_wrist": [
+      687.0,
+      808.0
+    ]
+  }
+]

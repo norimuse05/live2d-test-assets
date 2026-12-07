@@ -1,0 +1,144 @@
+{
+  "cmo3_sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+  "render_directory": "C:\\live2d-test\\ep01-results\\renders\\regression-extremes-final-eed5e574272c",
+  "poses": [
+    {
+      "name": "head_m30",
+      "parameters": {
+        "ParamAngleX": -30
+      }
+    },
+    {
+      "name": "head_m15",
+      "parameters": {
+        "ParamAngleX": -15
+      }
+    },
+    {
+      "name": "head_0",
+      "parameters": {
+        "ParamAngleX": 0
+      }
+    },
+    {
+      "name": "head_15",
+      "parameters": {
+        "ParamAngleX": 15
+      }
+    },
+    {
+      "name": "head_30",
+      "parameters": {
+        "ParamAngleX": 30
+      }
+    },
+    {
+      "name": "ParamEyeROpen_0",
+      "parameters": {
+        "ParamEyeROpen": 0
+      }
+    },
+    {
+      "name": "ParamEyeROpen_0_5",
+      "parameters": {
+        "ParamEyeROpen": 0.5
+      }
+    },
+    {
+      "name": "ParamEyeROpen_1",
+      "parameters": {
+        "ParamEyeROpen": 1
+      }
+    },
+    {
+      "name": "ParamEyeLOpen_0",
+      "parameters": {
+        "ParamEyeLOpen": 0
+      }
+    },
+    {
+      "name": "ParamEyeLOpen_0_5",
+      "parameters": {
+        "ParamEyeLOpen": 0.5
+      }
+    },
+    {
+      "name": "ParamEyeLOpen_1",
+      "parameters": {
+        "ParamEyeLOpen": 1
+      }
+    },
+    {
+      "name": "ParamMouthOpenY_0",
+      "parameters": {
+        "ParamMouthOpenY": 0
+      }
+    },
+    {
+      "name": "ParamMouthOpenY_0_5",
+      "parameters": {
+        "ParamMouthOpenY": 0.5
+      }
+    },
+    {
+      "name": "ParamMouthOpenY_1",
+      "parameters": {
+        "ParamMouthOpenY": 1
+      }
+    },
+    {
+      "name": "ParamBreath_0",
+      "parameters": {
+        "ParamBreath": 0
+      }
+    },
+    {
+      "name": "ParamBreath_0_5",
+      "parameters": {
+        "ParamBreath": 0.5
+      }
+    },
+    {
+      "name": "ParamBreath_1",
+      "parameters": {
+        "ParamBreath": 1
+      }
+    },
+    {
+      "name": "ExElbowR_0",
+      "parameters": {
+        "ExElbowR": 0
+      }
+    },
+    {
+      "name": "ExElbowR_15",
+      "parameters": {
+        "ExElbowR": 15
+      }
+    },
+    {
+      "name": "ExElbowR_30",
+      "parameters": {
+        "ExElbowR": 30
+      }
+    },
+    {
+      "name": "ExElbowL_0",
+      "parameters": {
+        "ExElbowL": 0
+      }
+    },
+    {
+      "name": "ExElbowL_15",
+      "parameters": {
+        "ExElbowL": 15
+      }
+    },
+    {
+      "name": "ExElbowL_30",
+      "parameters": {
+        "ExElbowL": 30
+      }
+    }
+  ]
+}
