@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "before_cmo3_sha256": "88e43718572dd47dea47060708fce5134e6ca3a0939cd457be3d820eea2b53a9",
+  "after_cmo3_sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+  "method": "full Native numeric object records for every visible ArtMesh, all ancestor deformers and Parts; parameter definitions and visibility identical; only 10 declared hand-plane keyform objects differ",
+  "checked_objects": 147,
+  "visible_meshes": 95,
+  "changed_objects": [
+    {
+      "guid": "11f6da67-602e-4418-a7f7-2f25aae94c68",
+      "name": "EP01_hand_plane_l_mid",
+      "before_sha256": "db560da0e8ad6650e5843dedc5eb17e95d8a42dfb95d6abe8d2bb06beaf360f0",
+      "after_sha256": "bf62a494d64ec583735d7ec8893c774bd4573b739576232df2bd16a54278625c"
+    },
+    {
+      "guid": "34498190-ed51-4500-9124-3ac41bd31642",
+      "name": "EP01_hand_plane_l_front",
+      "before_sha256": "26f7e03cfc0368a2f3c52a78e0ad39dfe6892d270fa2a395be78e36fcb2abe67",
+      "after_sha256": "bd78b1952e650dfe2fce80f2c8c7550a6603cc7d312a5a4480c82a91c7937774"
+    },
+    {
+      "guid": "3555bda8-0f02-4712-b716-8860c4e72472",
+      "name": "EP01_hand_plane_l_lap",
+      "before_sha256": "a3377124ad8c78c0e17473aab15e3c37ad6bc721d90bc819fbe838a12a64cf4c",
+      "after_sha256": "550afe38ef75fd252f1c62e77bb2368e895c4f85d45e8d60f77d07ebd46bbb58"
+    },
+    {
+      "guid": "3631c736-d973-4769-b8da-43c56508001b",
+      "name": "EP01_hand_plane_r_neutral",
+      "before_sha256": "f7f51b9b4574698307d0a602a682040cf925e014faa4c829d499a70da3683522",
+      "after_sha256": "649d58f4e501483a507514a5ede20d54636a326c024daef7aa8105f88f43240c"
+    },
+    {
+      "guid": "63297f2a-93e2-473e-b462-680b64e086a7",
+      "name": "EP01_hand_plane_l_neutral",
+      "before_sha256": "c43c156ff94f92a4ba35707cff0a76c7a34ffeb99c1bf575ab5f3aa47c03ee2b",
+      "after_sha256": "9e040abe6dca5c8b30348c315cacb893761aff0b71105380e969b69638b3aee9"
+    },
+    {
+      "guid": "66bf04f4-790a-46a4-b903-0ddac2e474bb",
+      "name": "EP01_hand_plane_r_mid",
+      "before_sha256": "8499cd932e90ef9be8d939f6c47dbe9992b8299d1e203d020e8a6cfba82e0b29",
+      "after_sha256": "6c09b23e473a2c2704ef1414060f1a157d5f0f8326ed58fc100a2ba58f3b3d7c"
+    },
+    {
+      "guid": "c8a2c765-1890-4c4a-ba54-a7db892179f6",
+      "name": "EP01_hand_plane_r_lap",
+      "before_sha256": "5b24944a71d189b9ae041e7b857f424fffb36e2b080277c5df28f650a4a387d9",
+      "after_sha256": "5a15dc8fd20a76fc71e895c5fea4be1e1074fa6100f5c665a74862ca89bd4051"
+    },
+    {
+      "guid": "daae26b9-d037-48a0-a150-b06cfe66aef7",
+      "name": "EP01_hand_plane_r_shoulder",
+      "before_sha256": "6b6475a15754d764763e80682b98e6af5875c685e07e658bc21402ee8d03315f",
+      "after_sha256": "7061d96c0b9afcb9d3dd9367a90af23cda19aec10bb202f6aad7255e36126a8a"
+    },
+    {
+      "guid": "e02d6184-e1f0-4881-8947-ef2d692c06b6",
+      "name": "EP01_hand_plane_l_shoulder",
+      "before_sha256": "516539719c3a209ecb6df48a1e2fe354847e8f91158e4284f2e5e0e156a9daca",
+      "after_sha256": "b16eba30a272665d469b21046762bf3f7c1e8cf3c56843bde5bf1e129254f054"
+    },
+    {
+      "guid": "e59ac409-a550-415f-8a12-c44adb34d35b",
+      "name": "EP01_hand_plane_r_front",
+      "before_sha256": "20a9cb0c60b2c00f05787f678f76fd630e26c5569cfc7ecec830423a9b84802f",
+      "after_sha256": "a1e4e85b4bd3c733d4a7d2b3131883f4992e78e6e9f5266216a21311fecd34e3"
+    }
+  ],
+  "affected_art_meshes": [
+    {
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "name": "EP01_flat_hand_l_neutral"
+    },
+    {
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "name": "EP01_flat_hand_r_neutral"
+    },
+    {
+      "guid": "326fcb38-b11e-4a76-88de-2b3577764fc3",
+      "name": "EP01_flat_hand_r_shoulder"
+    },
+    {
+      "guid": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+      "name": "EP01_flat_hand_r_lap"
+    },
+    {
+      "guid": "61eb706a-1363-4b32-8077-c7943a37cca7",
+      "name": "EP01_flat_hand_l_front"
+    },
+    {
+      "guid": "756c632a-6a99-459e-9f90-21d19943774f",
+      "name": "EP01_flat_hand_r_front"
+    },
+    {
+      "guid": "7a9f4039-4b94-4727-917c-58c8a1c7b306",
+      "name": "EP01_flat_hand_l_mid"
+    },
+    {
+      "guid": "7dfd6c5a-6c24-4425-91a8-dee724362d04",
+      "name": "EP01_flat_hand_r_mid"
+    },
+    {
+      "guid": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+      "name": "EP01_flat_hand_l_lap"
+    },
+    {
+      "guid": "bacbda56-cf82-42f5-916c-a17d2ee62c94",
+      "name": "EP01_flat_hand_l_shoulder"
+    }
+  ],
+  "unchanged_art_meshes": 85
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "path": "audit/r5-r6-dependency-proof.json",
+    "bytes": 4497,
+    "sha256": "6f338802471badadc5c2aeb74a4c6f4e502aa7ffd7b6f6b4b8bfd1e7107da20f"
+  },
+  {
+    "path": "audit/regression-extremes-final.json",
+    "bytes": 2498,
+    "sha256": "8c4d77e49cbe3885c106016d2f8aca67f9c0d5e364f7bfacc87c204764e4e091"
+  },
+  {
+    "path": "audit/reopen-pixel-proof-r6.json",
+    "bytes": 6072,
+    "sha256": "54a3ab852389dec40bdfd67bd192bd8b0014726eac6b96ecebf0b744e8201752"
+  },
+  {
+    "path": "audit/shoulder-final-geometry.json",
+    "bytes": 18412,
+    "sha256": "4d5b88023c67f89861eb6a1eb520c6b3b89009ea765c247f1177993a2dc52138"
+  },
+  {
+    "path": "evidence/comparison-frame-000.png",
+    "bytes": 250771,
+    "sha256": "44e207e4746ac0ae297a8fec64840f4f34295095fe6803fca78bc165d158e1d8"
+  },
+  {
+    "path": "evidence/comparison-frame-090.png",
+    "bytes": 240783,
+    "sha256": "37061342ead93bd9306e925cd4ba0b0bf6f82ba9c79222fa41fce4acb78ef095"
+  },
+  {
+    "path": "evidence/comparison-frame-177.png",
+    "bytes": 229326,
+    "sha256": "6eec68d13be102eedab5bcdeaa36153bbf58895789ab2b8fd5aec7696ebce854"
+  },
+  {
+    "path": "evidence/comparison-frame-252.png",
+    "bytes": 223197,
+    "sha256": "fbd6bea11a28a39e49bf698fece59bcebbad6629e8fc86c7582d8bf7f64cba4b"
+  },
+  {
+    "path": "evidence/comparison-frame-261.png",
+    "bytes": 227026,
+    "sha256": "07a0644a44dbe5c7b8613c3fca2769feef9baa4f637b8c873fc9ceee197a45db"
+  },
+  {
+    "path": "evidence/comparison-frame-300.png",
+    "bytes": 251280,
+    "sha256": "690200cf04612ace1d8168ffdf95f6027eedd7d4f948a722ca2405eda25eebf7"
+  },
+  {
+    "path": "evidence/render-index.json",
+    "bytes": 36521,
+    "sha256": "62bb1eab5d2c324d8d3f32d18d608d725ed14ce4486a77dbd16b76a5842999fd"
+  },
+  {
+    "path": "evidence/secchan_shoulder_polish_10sec.mp4",
+    "bytes": 738901,
+    "sha256": "15b6cc60a0598254f1121afe62e3da85fc8734a94706b99ffb7459fe36609116"
+  },
+  {
+    "path": "report.md",
+    "bytes": 1698,
+    "sha256": "e1857bbcc10e56c50f2b6071fc2b60d25bfe23e466de7f5ddfc4ae8c78e0bd61"
+  }
+]

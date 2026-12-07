@@ -1,0 +1,1217 @@
+{
+  "cmo3_sha256": "eed5e574272c06ec6db5531adf82c3daed83ab4d933bc7855adf58c6745b9321",
+  "samples": 301,
+  "inverted_triangles": 0,
+  "degenerate_triangles": 0,
+  "render_directory": "C:\\live2d-test\\ep01-results\\renders\\shoulder-regression-final-eed5e574272c",
+  "chair": "final static splayed legs; shoulder comparison crop excludes chair legs",
+  "rows": [
+    {
+      "pose": "frame_000",
+      "issues": []
+    },
+    {
+      "pose": "frame_001",
+      "issues": []
+    },
+    {
+      "pose": "frame_002",
+      "issues": []
+    },
+    {
+      "pose": "frame_003",
+      "issues": []
+    },
+    {
+      "pose": "frame_004",
+      "issues": []
+    },
+    {
+      "pose": "frame_005",
+      "issues": []
+    },
+    {
+      "pose": "frame_006",
+      "issues": []
+    },
+    {
+      "pose": "frame_007",
+      "issues": []
+    },
+    {
+      "pose": "frame_008",
+      "issues": []
+    },
+    {
+      "pose": "frame_009",
+      "issues": []
+    },
+    {
+      "pose": "frame_010",
+      "issues": []
+    },
+    {
+      "pose": "frame_011",
+      "issues": []
+    },
+    {
+      "pose": "frame_012",
+      "issues": []
+    },
+    {
+      "pose": "frame_013",
+      "issues": []
+    },
+    {
+      "pose": "frame_014",
+      "issues": []
+    },
+    {
+      "pose": "frame_015",
+      "issues": []
+    },
+    {
+      "pose": "frame_016",
+      "issues": []
+    },
+    {
+      "pose": "frame_017",
+      "issues": []
+    },
+    {
+      "pose": "frame_018",
+      "issues": []
+    },
+    {
+      "pose": "frame_019",
+      "issues": []
+    },
+    {
+      "pose": "frame_020",
+      "issues": []
+    },
+    {
+      "pose": "frame_021",
+      "issues": []
+    },
+    {
+      "pose": "frame_022",
+      "issues": []
+    },
+    {
+      "pose": "frame_023",
+      "issues": []
+    },
+    {
+      "pose": "frame_024",
+      "issues": []
+    },
+    {
+      "pose": "frame_025",
+      "issues": []
+    },
+    {
+      "pose": "frame_026",
+      "issues": []
+    },
+    {
+      "pose": "frame_027",
+      "issues": []
+    },
+    {
+      "pose": "frame_028",
+      "issues": []
+    },
+    {
+      "pose": "frame_029",
+      "issues": []
+    },
+    {
+      "pose": "frame_030",
+      "issues": []
+    },
+    {
+      "pose": "frame_031",
+      "issues": []
+    },
+    {
+      "pose": "frame_032",
+      "issues": []
+    },
+    {
+      "pose": "frame_033",
+      "issues": []
+    },
+    {
+      "pose": "frame_034",
+      "issues": []
+    },
+    {
+      "pose": "frame_035",
+      "issues": []
+    },
+    {
+      "pose": "frame_036",
+      "issues": []
+    },
+    {
+      "pose": "frame_037",
+      "issues": []
+    },
+    {
+      "pose": "frame_038",
+      "issues": []
+    },
+    {
+      "pose": "frame_039",
+      "issues": []
+    },
+    {
+      "pose": "frame_040",
+      "issues": []
+    },
+    {
+      "pose": "frame_041",
+      "issues": []
+    },
+    {
+      "pose": "frame_042",
+      "issues": []
+    },
+    {
+      "pose": "frame_043",
+      "issues": []
+    },
+    {
+      "pose": "frame_044",
+      "issues": []
+    },
+    {
+      "pose": "frame_045",
+      "issues": []
+    },
+    {
+      "pose": "frame_046",
+      "issues": []
+    },
+    {
+      "pose": "frame_047",
+      "issues": []
+    },
+    {
+      "pose": "frame_048",
+      "issues": []
+    },
+    {
+      "pose": "frame_049",
+      "issues": []
+    },
+    {
+      "pose": "frame_050",
+      "issues": []
+    },
+    {
+      "pose": "frame_051",
+      "issues": []
+    },
+    {
+      "pose": "frame_052",
+      "issues": []
+    },
+    {
+      "pose": "frame_053",
+      "issues": []
+    },
+    {
+      "pose": "frame_054",
+      "issues": []
+    },
+    {
+      "pose": "frame_055",
+      "issues": []
+    },
+    {
+      "pose": "frame_056",
+      "issues": []
+    },
+    {
+      "pose": "frame_057",
+      "issues": []
+    },
+    {
+      "pose": "frame_058",
+      "issues": []
+    },
+    {
+      "pose": "frame_059",
+      "issues": []
+    },
+    {
+      "pose": "frame_060",
+      "issues": []
+    },
+    {
+      "pose": "frame_061",
+      "issues": []
+    },
+    {
+      "pose": "frame_062",
+      "issues": []
+    },
+    {
+      "pose": "frame_063",
+      "issues": []
+    },
+    {
+      "pose": "frame_064",
+      "issues": []
+    },
+    {
+      "pose": "frame_065",
+      "issues": []
+    },
+    {
+      "pose": "frame_066",
+      "issues": []
+    },
+    {
+      "pose": "frame_067",
+      "issues": []
+    },
+    {
+      "pose": "frame_068",
+      "issues": []
+    },
+    {
+      "pose": "frame_069",
+      "issues": []
+    },
+    {
+      "pose": "frame_070",
+      "issues": []
+    },
+    {
+      "pose": "frame_071",
+      "issues": []
+    },
+    {
+      "pose": "frame_072",
+      "issues": []
+    },
+    {
+      "pose": "frame_073",
+      "issues": []
+    },
+    {
+      "pose": "frame_074",
+      "issues": []
+    },
+    {
+      "pose": "frame_075",
+      "issues": []
+    },
+    {
+      "pose": "frame_076",
+      "issues": []
+    },
+    {
+      "pose": "frame_077",
+      "issues": []
+    },
+    {
+      "pose": "frame_078",
+      "issues": []
+    },
+    {
+      "pose": "frame_079",
+      "issues": []
+    },
+    {
+      "pose": "frame_080",
+      "issues": []
+    },
+    {
+      "pose": "frame_081",
+      "issues": []
+    },
+    {
+      "pose": "frame_082",
+      "issues": []
+    },
+    {
+      "pose": "frame_083",
+      "issues": []
+    },
+    {
+      "pose": "frame_084",
+      "issues": []
+    },
+    {
+      "pose": "frame_085",
+      "issues": []
+    },
+    {
+      "pose": "frame_086",
+      "issues": []
+    },
+    {
+      "pose": "frame_087",
+      "issues": []
+    },
+    {
+      "pose": "frame_088",
+      "issues": []
+    },
+    {
+      "pose": "frame_089",
+      "issues": []
+    },
+    {
+      "pose": "frame_090",
+      "issues": []
+    },
+    {
+      "pose": "frame_091",
+      "issues": []
+    },
+    {
+      "pose": "frame_092",
+      "issues": []
+    },
+    {
+      "pose": "frame_093",
+      "issues": []
+    },
+    {
+      "pose": "frame_094",
+      "issues": []
+    },
+    {
+      "pose": "frame_095",
+      "issues": []
+    },
+    {
+      "pose": "frame_096",
+      "issues": []
+    },
+    {
+      "pose": "frame_097",
+      "issues": []
+    },
+    {
+      "pose": "frame_098",
+      "issues": []
+    },
+    {
+      "pose": "frame_099",
+      "issues": []
+    },
+    {
+      "pose": "frame_100",
+      "issues": []
+    },
+    {
+      "pose": "frame_101",
+      "issues": []
+    },
+    {
+      "pose": "frame_102",
+      "issues": []
+    },
+    {
+      "pose": "frame_103",
+      "issues": []
+    },
+    {
+      "pose": "frame_104",
+      "issues": []
+    },
+    {
+      "pose": "frame_105",
+      "issues": []
+    },
+    {
+      "pose": "frame_106",
+      "issues": []
+    },
+    {
+      "pose": "frame_107",
+      "issues": []
+    },
+    {
+      "pose": "frame_108",
+      "issues": []
+    },
+    {
+      "pose": "frame_109",
+      "issues": []
+    },
+    {
+      "pose": "frame_110",
+      "issues": []
+    },
+    {
+      "pose": "frame_111",
+      "issues": []
+    },
+    {
+      "pose": "frame_112",
+      "issues": []
+    },
+    {
+      "pose": "frame_113",
+      "issues": []
+    },
+    {
+      "pose": "frame_114",
+      "issues": []
+    },
+    {
+      "pose": "frame_115",
+      "issues": []
+    },
+    {
+      "pose": "frame_116",
+      "issues": []
+    },
+    {
+      "pose": "frame_117",
+      "issues": []
+    },
+    {
+      "pose": "frame_118",
+      "issues": []
+    },
+    {
+      "pose": "frame_119",
+      "issues": []
+    },
+    {
+      "pose": "frame_120",
+      "issues": []
+    },
+    {
+      "pose": "frame_121",
+      "issues": []
+    },
+    {
+      "pose": "frame_122",
+      "issues": []
+    },
+    {
+      "pose": "frame_123",
+      "issues": []
+    },
+    {
+      "pose": "frame_124",
+      "issues": []
+    },
+    {
+      "pose": "frame_125",
+      "issues": []
+    },
+    {
+      "pose": "frame_126",
+      "issues": []
+    },
+    {
+      "pose": "frame_127",
+      "issues": []
+    },
+    {
+      "pose": "frame_128",
+      "issues": []
+    },
+    {
+      "pose": "frame_129",
+      "issues": []
+    },
+    {
+      "pose": "frame_130",
+      "issues": []
+    },
+    {
+      "pose": "frame_131",
+      "issues": []
+    },
+    {
+      "pose": "frame_132",
+      "issues": []
+    },
+    {
+      "pose": "frame_133",
+      "issues": []
+    },
+    {
+      "pose": "frame_134",
+      "issues": []
+    },
+    {
+      "pose": "frame_135",
+      "issues": []
+    },
+    {
+      "pose": "frame_136",
+      "issues": []
+    },
+    {
+      "pose": "frame_137",
+      "issues": []
+    },
+    {
+      "pose": "frame_138",
+      "issues": []
+    },
+    {
+      "pose": "frame_139",
+      "issues": []
+    },
+    {
+      "pose": "frame_140",
+      "issues": []
+    },
+    {
+      "pose": "frame_141",
+      "issues": []
+    },
+    {
+      "pose": "frame_142",
+      "issues": []
+    },
+    {
+      "pose": "frame_143",
+      "issues": []
+    },
+    {
+      "pose": "frame_144",
+      "issues": []
+    },
+    {
+      "pose": "frame_145",
+      "issues": []
+    },
+    {
+      "pose": "frame_146",
+      "issues": []
+    },
+    {
+      "pose": "frame_147",
+      "issues": []
+    },
+    {
+      "pose": "frame_148",
+      "issues": []
+    },
+    {
+      "pose": "frame_149",
+      "issues": []
+    },
+    {
+      "pose": "frame_150",
+      "issues": []
+    },
+    {
+      "pose": "frame_151",
+      "issues": []
+    },
+    {
+      "pose": "frame_152",
+      "issues": []
+    },
+    {
+      "pose": "frame_153",
+      "issues": []
+    },
+    {
+      "pose": "frame_154",
+      "issues": []
+    },
+    {
+      "pose": "frame_155",
+      "issues": []
+    },
+    {
+      "pose": "frame_156",
+      "issues": []
+    },
+    {
+      "pose": "frame_157",
+      "issues": []
+    },
+    {
+      "pose": "frame_158",
+      "issues": []
+    },
+    {
+      "pose": "frame_159",
+      "issues": []
+    },
+    {
+      "pose": "frame_160",
+      "issues": []
+    },
+    {
+      "pose": "frame_161",
+      "issues": []
+    },
+    {
+      "pose": "frame_162",
+      "issues": []
+    },
+    {
+      "pose": "frame_163",
+      "issues": []
+    },
+    {
+      "pose": "frame_164",
+      "issues": []
+    },
+    {
+      "pose": "frame_165",
+      "issues": []
+    },
+    {
+      "pose": "frame_166",
+      "issues": []
+    },
+    {
+      "pose": "frame_167",
+      "issues": []
+    },
+    {
+      "pose": "frame_168",
+      "issues": []
+    },
+    {
+      "pose": "frame_169",
+      "issues": []
+    },
+    {
+      "pose": "frame_170",
+      "issues": []
+    },
+    {
+      "pose": "frame_171",
+      "issues": []
+    },
+    {
+      "pose": "frame_172",
+      "issues": []
+    },
+    {
+      "pose": "frame_173",
+      "issues": []
+    },
+    {
+      "pose": "frame_174",
+      "issues": []
+    },
+    {
+      "pose": "frame_175",
+      "issues": []
+    },
+    {
+      "pose": "frame_176",
+      "issues": []
+    },
+    {
+      "pose": "frame_177",
+      "issues": []
+    },
+    {
+      "pose": "frame_178",
+      "issues": []
+    },
+    {
+      "pose": "frame_179",
+      "issues": []
+    },
+    {
+      "pose": "frame_180",
+      "issues": []
+    },
+    {
+      "pose": "frame_181",
+      "issues": []
+    },
+    {
+      "pose": "frame_182",
+      "issues": []
+    },
+    {
+      "pose": "frame_183",
+      "issues": []
+    },
+    {
+      "pose": "frame_184",
+      "issues": []
+    },
+    {
+      "pose": "frame_185",
+      "issues": []
+    },
+    {
+      "pose": "frame_186",
+      "issues": []
+    },
+    {
+      "pose": "frame_187",
+      "issues": []
+    },
+    {
+      "pose": "frame_188",
+      "issues": []
+    },
+    {
+      "pose": "frame_189",
+      "issues": []
+    },
+    {
+      "pose": "frame_190",
+      "issues": []
+    },
+    {
+      "pose": "frame_191",
+      "issues": []
+    },
+    {
+      "pose": "frame_192",
+      "issues": []
+    },
+    {
+      "pose": "frame_193",
+      "issues": []
+    },
+    {
+      "pose": "frame_194",
+      "issues": []
+    },
+    {
+      "pose": "frame_195",
+      "issues": []
+    },
+    {
+      "pose": "frame_196",
+      "issues": []
+    },
+    {
+      "pose": "frame_197",
+      "issues": []
+    },
+    {
+      "pose": "frame_198",
+      "issues": []
+    },
+    {
+      "pose": "frame_199",
+      "issues": []
+    },
+    {
+      "pose": "frame_200",
+      "issues": []
+    },
+    {
+      "pose": "frame_201",
+      "issues": []
+    },
+    {
+      "pose": "frame_202",
+      "issues": []
+    },
+    {
+      "pose": "frame_203",
+      "issues": []
+    },
+    {
+      "pose": "frame_204",
+      "issues": []
+    },
+    {
+      "pose": "frame_205",
+      "issues": []
+    },
+    {
+      "pose": "frame_206",
+      "issues": []
+    },
+    {
+      "pose": "frame_207",
+      "issues": []
+    },
+    {
+      "pose": "frame_208",
+      "issues": []
+    },
+    {
+      "pose": "frame_209",
+      "issues": []
+    },
+    {
+      "pose": "frame_210",
+      "issues": []
+    },
+    {
+      "pose": "frame_211",
+      "issues": []
+    },
+    {
+      "pose": "frame_212",
+      "issues": []
+    },
+    {
+      "pose": "frame_213",
+      "issues": []
+    },
+    {
+      "pose": "frame_214",
+      "issues": []
+    },
+    {
+      "pose": "frame_215",
+      "issues": []
+    },
+    {
+      "pose": "frame_216",
+      "issues": []
+    },
+    {
+      "pose": "frame_217",
+      "issues": []
+    },
+    {
+      "pose": "frame_218",
+      "issues": []
+    },
+    {
+      "pose": "frame_219",
+      "issues": []
+    },
+    {
+      "pose": "frame_220",
+      "issues": []
+    },
+    {
+      "pose": "frame_221",
+      "issues": []
+    },
+    {
+      "pose": "frame_222",
+      "issues": []
+    },
+    {
+      "pose": "frame_223",
+      "issues": []
+    },
+    {
+      "pose": "frame_224",
+      "issues": []
+    },
+    {
+      "pose": "frame_225",
+      "issues": []
+    },
+    {
+      "pose": "frame_226",
+      "issues": []
+    },
+    {
+      "pose": "frame_227",
+      "issues": []
+    },
+    {
+      "pose": "frame_228",
+      "issues": []
+    },
+    {
+      "pose": "frame_229",
+      "issues": []
+    },
+    {
+      "pose": "frame_230",
+      "issues": []
+    },
+    {
+      "pose": "frame_231",
+      "issues": []
+    },
+    {
+      "pose": "frame_232",
+      "issues": []
+    },
+    {
+      "pose": "frame_233",
+      "issues": []
+    },
+    {
+      "pose": "frame_234",
+      "issues": []
+    },
+    {
+      "pose": "frame_235",
+      "issues": []
+    },
+    {
+      "pose": "frame_236",
+      "issues": []
+    },
+    {
+      "pose": "frame_237",
+      "issues": []
+    },
+    {
+      "pose": "frame_238",
+      "issues": []
+    },
+    {
+      "pose": "frame_239",
+      "issues": []
+    },
+    {
+      "pose": "frame_240",
+      "issues": []
+    },
+    {
+      "pose": "frame_241",
+      "issues": []
+    },
+    {
+      "pose": "frame_242",
+      "issues": []
+    },
+    {
+      "pose": "frame_243",
+      "issues": []
+    },
+    {
+      "pose": "frame_244",
+      "issues": []
+    },
+    {
+      "pose": "frame_245",
+      "issues": []
+    },
+    {
+      "pose": "frame_246",
+      "issues": []
+    },
+    {
+      "pose": "frame_247",
+      "issues": []
+    },
+    {
+      "pose": "frame_248",
+      "issues": []
+    },
+    {
+      "pose": "frame_249",
+      "issues": []
+    },
+    {
+      "pose": "frame_250",
+      "issues": []
+    },
+    {
+      "pose": "frame_251",
+      "issues": []
+    },
+    {
+      "pose": "frame_252",
+      "issues": []
+    },
+    {
+      "pose": "frame_253",
+      "issues": []
+    },
+    {
+      "pose": "frame_254",
+      "issues": []
+    },
+    {
+      "pose": "frame_255",
+      "issues": []
+    },
+    {
+      "pose": "frame_256",
+      "issues": []
+    },
+    {
+      "pose": "frame_257",
+      "issues": []
+    },
+    {
+      "pose": "frame_258",
+      "issues": []
+    },
+    {
+      "pose": "frame_259",
+      "issues": []
+    },
+    {
+      "pose": "frame_260",
+      "issues": []
+    },
+    {
+      "pose": "frame_261",
+      "issues": []
+    },
+    {
+      "pose": "frame_262",
+      "issues": []
+    },
+    {
+      "pose": "frame_263",
+      "issues": []
+    },
+    {
+      "pose": "frame_264",
+      "issues": []
+    },
+    {
+      "pose": "frame_265",
+      "issues": []
+    },
+    {
+      "pose": "frame_266",
+      "issues": []
+    },
+    {
+      "pose": "frame_267",
+      "issues": []
+    },
+    {
+      "pose": "frame_268",
+      "issues": []
+    },
+    {
+      "pose": "frame_269",
+      "issues": []
+    },
+    {
+      "pose": "frame_270",
+      "issues": []
+    },
+    {
+      "pose": "frame_271",
+      "issues": []
+    },
+    {
+      "pose": "frame_272",
+      "issues": []
+    },
+    {
+      "pose": "frame_273",
+      "issues": []
+    },
+    {
+      "pose": "frame_274",
+      "issues": []
+    },
+    {
+      "pose": "frame_275",
+      "issues": []
+    },
+    {
+      "pose": "frame_276",
+      "issues": []
+    },
+    {
+      "pose": "frame_277",
+      "issues": []
+    },
+    {
+      "pose": "frame_278",
+      "issues": []
+    },
+    {
+      "pose": "frame_279",
+      "issues": []
+    },
+    {
+      "pose": "frame_280",
+      "issues": []
+    },
+    {
+      "pose": "frame_281",
+      "issues": []
+    },
+    {
+      "pose": "frame_282",
+      "issues": []
+    },
+    {
+      "pose": "frame_283",
+      "issues": []
+    },
+    {
+      "pose": "frame_284",
+      "issues": []
+    },
+    {
+      "pose": "frame_285",
+      "issues": []
+    },
+    {
+      "pose": "frame_286",
+      "issues": []
+    },
+    {
+      "pose": "frame_287",
+      "issues": []
+    },
+    {
+      "pose": "frame_288",
+      "issues": []
+    },
+    {
+      "pose": "frame_289",
+      "issues": []
+    },
+    {
+      "pose": "frame_290",
+      "issues": []
+    },
+    {
+      "pose": "frame_291",
+      "issues": []
+    },
+    {
+      "pose": "frame_292",
+      "issues": []
+    },
+    {
+      "pose": "frame_293",
+      "issues": []
+    },
+    {
+      "pose": "frame_294",
+      "issues": []
+    },
+    {
+      "pose": "frame_295",
+      "issues": []
+    },
+    {
+      "pose": "frame_296",
+      "issues": []
+    },
+    {
+      "pose": "frame_297",
+      "issues": []
+    },
+    {
+      "pose": "frame_298",
+      "issues": []
+    },
+    {
+      "pose": "frame_299",
+      "issues": []
+    },
+    {
+      "pose": "frame_300",
+      "issues": []
+    }
+  ],
+  "method": "R5 full 301-pose geometry audit inherited for numerically identical 85 meshes; all 10 changed hand meshes separately verified opacity 0 at every pose; every final image re-rendered",
+  "changed_hand_maximum_opacity": 0,
+  "dependency_proof": "r5-r6-dependency-proof.json"
+}
