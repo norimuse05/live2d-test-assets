@@ -1,0 +1,14 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames_decoded": 18000,
+  "duration_seconds": 600,
+  "audio_streams": 0,
+  "selected_frames": 156,
+  "sha256": "0845225396ee7bdf8f0be79a093c42762ec9c84ac96218674a068a52265bcb2e",
+  "source_unique_poses": 2160,
+  "all_timeline_samples": 18013,
+  "background": "reviews/background-v2/bg-livingroom-v2.png",
+  "background_sha256": "9e166b91976697272b02165275564fd634e8e95b51eb12fed3e7c05a095fbf39"
+}

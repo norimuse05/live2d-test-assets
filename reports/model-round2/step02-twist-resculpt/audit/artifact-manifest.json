@@ -2,8 +2,8 @@
   "artifacts": [
     {
       "path": "report.md",
-      "bytes": 9568,
-      "sha256": "eee89a2d00daead834601f5dbc436ee381cceac321c5ab1edfa2f1195fa56f73"
+      "bytes": 10495,
+      "sha256": "639948ecbf115c1ec63034c5e4b65c224d86464129b417cded739a5ff5899162"
     },
     {
       "path": "audit/contrast-config.json",
@@ -41,6 +41,16 @@
       "sha256": "fbd85cb948f7f003b993b46b59768d6db124bc57f7cf477452310b4f2fd4c523"
     },
     {
+      "path": "audit/ep01-video-encoded-source-comparison.json",
+      "bytes": 11178,
+      "sha256": "c09144dd3eed07f9dc20918f0f209c2be2b93b0e9ec0446f63d8d49f5aee8df7"
+    },
+    {
+      "path": "audit/ep01-video-verification.json",
+      "bytes": 454,
+      "sha256": "4f3cdf009ffb816da188c78387ac0eff77b3d0adbb68f7f8687cc07479e6d516"
+    },
+    {
       "path": "audit/ep01-visible-regression.json",
       "bytes": 1581030,
       "sha256": "02967b8a6ed2166b348f34c199912293e369f3431f0bd2b3093c9b49557d15a5"
@@ -53,17 +63,17 @@
     {
       "path": "audit/final-cardigan-object.json.gz",
       "bytes": 5503,
-      "sha256": "aaea8473acd8831744f4805dc2da9e6af9324605384d8e752372ceac197dd9a0"
+      "sha256": "992499bab8fd2a55ea627965113ce421554f3c6dacb47588196e62117c51b11e"
     },
     {
       "path": "audit/final-twist-object.json.gz",
       "bytes": 11038,
-      "sha256": "167eb07f4fff82b8164949dcaf77c0a2a1d51b780777ea2687f1f680f043c987"
+      "sha256": "c668b6f91e4cdd7a10a8bcca9be4b6b72e9a323dbe1911e2f377cf2a67166854"
     },
     {
       "path": "audit/front-all-pose-hashes.json.gz",
       "bytes": 171313,
-      "sha256": "b37b8e07c64ea44adb2929d5a2ce99881a77ccc4f0457d9f1131e3443c55f818"
+      "sha256": "9fc95c15df6cb294b2ca075ed2fe65a3d93007c88f2df556c764ab38871632fe"
     },
     {
       "path": "audit/key-area-ratios-to-neutral.json",
@@ -73,7 +83,7 @@
     {
       "path": "audit/left-all-pose-hashes.json.gz",
       "bytes": 10923,
-      "sha256": "7977b7901204b287cf104afd11df988d9af644ac0345a10ef45094aa5cd86e20"
+      "sha256": "8201b52bd5cb371ce0bf9a98aed22d37dad0454065510a0fabe24d21c898d925"
     },
     {
       "path": "audit/local-triangle-polish.json",
@@ -113,7 +123,7 @@
     {
       "path": "audit/right-all-pose-hashes.json.gz",
       "bytes": 10931,
-      "sha256": "78f735383b577e5b90baca608c6d1fcc6f6233344731942d1ebac3c72830d460"
+      "sha256": "7eaa96c60937fdbdb471fe698f5efb73fa26174c3047c2146cd1c4750ccdf58b"
     },
     {
       "path": "audit/texture-preservation.json",
@@ -123,7 +133,7 @@
     {
       "path": "audit/visible-follow-evaluation.json.gz",
       "bytes": 1099618,
-      "sha256": "3f1a22442f6dfb7163d0bf0d484c90a599052839872760b1fc308ca742a8b391"
+      "sha256": "68516c3edef7b23c825f52649edac799bc23a8d010b19da1ff867addb4815a12"
     },
     {
       "path": "audit/visible-part-follow.json",
@@ -144,6 +154,46 @@
       "path": "evidence/body-decoded-every10frames.png",
       "bytes": 1574234,
       "sha256": "1d543cfe890127d7df5adccfe2c2c1917ffe2cbf9552166c24fe0a589e749101"
+    },
+    {
+      "path": "evidence/chair-all13-short.mp4",
+      "bytes": 2908335,
+      "sha256": "9df22e516cce54f33c5547d2170af3b90585b86c7ef2695038f2a32dbb72909b"
+    },
+    {
+      "path": "evidence/decoded-contact-00.jpg",
+      "bytes": 480906,
+      "sha256": "00df6420f348de4afbcc187cdbee41405a5290ef8cb6cbc7c2b85f3eb72129ae"
+    },
+    {
+      "path": "evidence/decoded-contact-01.jpg",
+      "bytes": 489234,
+      "sha256": "66b3ddaf6c88f8dccadaa9bbca0cbfe1ddca7f72315bb4f2b3528378d85531e7"
+    },
+    {
+      "path": "evidence/decoded-contact-02.jpg",
+      "bytes": 505904,
+      "sha256": "63dd3c6d5d3defae22b34b9d9d76ace72af9edb3d57d05ac6c08ea59f438e43a"
+    },
+    {
+      "path": "evidence/decoded-contact-03.jpg",
+      "bytes": 468165,
+      "sha256": "bd8bd64338508d69b908c0fae7326e84a0fed65a79c2bd09d59ea9adba2d99f7"
+    },
+    {
+      "path": "evidence/decoded-contact-04.jpg",
+      "bytes": 505410,
+      "sha256": "875327a2d4b99a89bbfb300cf1f6e169a221b5c54c1410ba7403fdacf1504ec5"
+    },
+    {
+      "path": "evidence/decoded-contact-05.jpg",
+      "bytes": 129848,
+      "sha256": "ebe1610e9840d5c29409ff9f52292a4acb149e2050e73eb01b1d561fb26b1599"
+    },
+    {
+      "path": "evidence/ep01-all13-1080p.mp4",
+      "bytes": 26224092,
+      "sha256": "0845225396ee7bdf8f0be79a093c42762ec9c84ac96218674a068a52265bcb2e"
     },
     {
       "path": "evidence/face-decoded-every10frames.png",
