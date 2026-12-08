@@ -1,5 +1,5 @@
 ---
-send: pending
+send: sent
 ---
 
 # 第1本目 v3 再タイミング指示（Codex へ）
