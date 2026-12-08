@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 round: 1
 reviewers: [claude, codex]
 ---
