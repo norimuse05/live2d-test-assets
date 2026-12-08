@@ -1,0 +1,1972 @@
+[
+  {
+    "guid": "ae228b9f-712c-4970-b0d3-a5bf95a248c0",
+    "name": "hair_front",
+    "type": "CArtMeshSource",
+    "object_sha256": "31f0f1b08bd8e8814af66abc8d9e4de404bd99bc3ae8a00d50ed2d677922813a",
+    "texture_rgba_sha256": "5329afba54249f22e36131dd02cc8635459609dc070dffc04ae7ebf9aff19953",
+    "texture_size": [
+      327,
+      257
+    ]
+  },
+  {
+    "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+    "name": "glasses",
+    "type": "CArtMeshSource",
+    "object_sha256": "7ea9410e3a0a57ffef0118233311d0db1d11b867714af13a21bdfebaff1f9466",
+    "texture_rgba_sha256": "da9b723ba98c9a65bec3fab53bb7019822009e8b3f5ab76ca6d4d0e2279b99e7",
+    "texture_size": [
+      230,
+      94
+    ]
+  },
+  {
+    "guid": "40aee9b9-60bc-4274-b028-0a3d29e7e096",
+    "name": "brow_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "3ea1b295a26e6fc95ded38a874d94cc963e4ebb97df1477674b8365c0fe802f7",
+    "texture_rgba_sha256": "d17bc4b16d83f6594eb46db2b6bf5bdf6dbcadd5a258ab702bc1201d721f4f35",
+    "texture_size": [
+      83,
+      53
+    ]
+  },
+  {
+    "guid": "0141135d-a17e-41c3-a96d-c26430e233bd",
+    "name": "brow_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "33d5fa5b8e7157f4ca29d2a384c61f18ff2d56256bbbf80886ebc00da2574832",
+    "texture_rgba_sha256": "768a9410c105fe6fd0e21c325560672855795692725f1bd949824c189d3edf34",
+    "texture_size": [
+      83,
+      55
+    ]
+  },
+  {
+    "guid": "288bd003-5b66-4ff8-ad1f-9ad56192338c",
+    "name": "eyelid_closed_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "acbf690c3342c1a311c7f8148323fb63cd5b5d8ba59caed67237b7cb2764c41d",
+    "texture_rgba_sha256": "591eaf09e1de6bc222e033ec02d7f55021cc17d8524a334e79e810b3c7cc45e5",
+    "texture_size": [
+      80,
+      44
+    ]
+  },
+  {
+    "guid": "d794c3f8-1267-4c8f-9518-6faa4dbb8ae8",
+    "name": "eyelid_closed_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "12b6c78304240b599cd391ea5f7f65a8043bccda1c03792ed930af82dfca7549",
+    "texture_rgba_sha256": "eb95f0df4502e126206646228415c8a7e3e8b18f939ca02c08f24ed7df007edb",
+    "texture_size": [
+      84,
+      44
+    ]
+  },
+  {
+    "guid": "e0c9b3ef-b8d2-4b6a-936a-04ef8f7343d1",
+    "name": "eyelid_lower_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "08be4668381d543f92974a75095e3d71221801220bde122f2f295f6c9148983c",
+    "texture_rgba_sha256": "5ca13c9e5adfc2d6fc5c764f2d1dd1e98a342583816b4a258a8d23cb07d87c48",
+    "texture_size": [
+      82,
+      38
+    ]
+  },
+  {
+    "guid": "56f3435e-21d5-452c-bcbc-42f234572bab",
+    "name": "eyelid_lower_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "62a0e7be4f1a79b0a4aa2c0b1dcc8453316a3f09dafe60cdd4ebaeda7b286125",
+    "texture_rgba_sha256": "4f8654beefbc88f9ea63e72542b1282d025d9a55adc1b7d6a67a04b62ad6d687",
+    "texture_size": [
+      83,
+      38
+    ]
+  },
+  {
+    "guid": "4708c8c3-67e3-4c83-9b0c-f23164fd1d68",
+    "name": "eyelid_upper_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "83a07abd495b766643dbab589dabe79ec73faba2aae571e3f09aac3bf6c6ba3c",
+    "texture_rgba_sha256": "78cd75d9a5d2d88fae0fc6597a9215d59e59a338230e887fe5af1072b6de6e04",
+    "texture_size": [
+      89,
+      70
+    ]
+  },
+  {
+    "guid": "e4028ff2-94d7-472b-bfcd-9e2eeb3cc50f",
+    "name": "eyelid_upper_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "0935e7dc789cba3ee186e2893fc445b6ddfe84b3233ce27c757445c3f5f0bc6e",
+    "texture_rgba_sha256": "2fef6c28b6b9c2ec1014745c2d17083635ce529ede4389eec304f330ff275222",
+    "texture_size": [
+      90,
+      63
+    ]
+  },
+  {
+    "guid": "082e23fe-558d-4d2f-8b00-fd7c1b6f20be",
+    "name": "mouth_inside",
+    "type": "CArtMeshSource",
+    "object_sha256": "282af00b3407c6406d06fda0f6c51e9d38adca66ad9b00418906c23628db0eb0",
+    "texture_rgba_sha256": "7790cc932df7a79b44038515d11b4e176a3fdce90384d797237f37c34cfa456f",
+    "texture_size": [
+      85,
+      56
+    ]
+  },
+  {
+    "guid": "ced69caa-70d8-4395-ac94-8917e705afc7",
+    "name": "mouth_lower",
+    "type": "CArtMeshSource",
+    "object_sha256": "9705bba0bc92fa6d9d8ce756a61b570b5ecd649d54447e1239493d06f1918fee",
+    "texture_rgba_sha256": "8a8e3eb6bbfacf364fc7c6154e181f4583be27e8bf3065ddc49543e4dc57f6c1",
+    "texture_size": [
+      108,
+      41
+    ]
+  },
+  {
+    "guid": "0b735545-fe46-480c-be11-b26409fc8108",
+    "name": "mouth_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "6a648a2fcc3bd83244e9af0e61450a7527c6b924194592ddaaf838887ecdea0f",
+    "texture_rgba_sha256": "3796dcddc6917d24eb38d812ad3c1f950c9612f0f6613024666948c83f356074",
+    "texture_size": [
+      108,
+      44
+    ]
+  },
+  {
+    "guid": "54d31152-272a-4f6b-be7d-89035c5d70d5",
+    "name": "nose",
+    "type": "CArtMeshSource",
+    "object_sha256": "cb115628c1648644759ccb5155b885b0061c939a40b2177535b46ef2399d425c",
+    "texture_rgba_sha256": "92285d097da0c9e43ae81048e4381964c4ac7fba5304649a87c0f06754c712f8",
+    "texture_size": [
+      68,
+      52
+    ]
+  },
+  {
+    "guid": "09c38269-5f31-45c4-b797-c0154578df01",
+    "name": "iris_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "115220232cdd7d8fda61cd926f6d62011f5b2902b577a54505a9f676e9227d8a",
+    "texture_rgba_sha256": "586b2b7b916e8331707c65bc8f41bdec408d949b63d90ab58f98880320b0ec18",
+    "texture_size": [
+      60,
+      57
+    ]
+  },
+  {
+    "guid": "5bfbb30b-2aec-4df3-9fdb-003a26f267c3",
+    "name": "iris_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "80cf7235a1196d549ba4fe0c0b48a20c355268e9d5b3eb7b06881702eb525cab",
+    "texture_rgba_sha256": "f7ef0742f494d180ac0a720baa2a6cd1ca8bca3084901d9c756acc85e203d9f6",
+    "texture_size": [
+      60,
+      57
+    ]
+  },
+  {
+    "guid": "d60d5481-f70c-416c-89a2-e0925fd05fa0",
+    "name": "eye_white_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "623168072d5c38f2f50c2ab73af80e5827aade29b687c96641fe3b91742d368c",
+    "texture_rgba_sha256": "1099f482b62a0b838c7427b4018ea0712eda6ad533c2ba9102a7fe0c3d215508",
+    "texture_size": [
+      87,
+      67
+    ]
+  },
+  {
+    "guid": "20691c56-60e7-4499-9a2e-33430f19ce3e",
+    "name": "eye_white_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "f38b0068105f1e106932883909be35c8e80963328de065fea25c0da5d8f82565",
+    "texture_rgba_sha256": "7e2f9f911d8782076c118c8b67a6ad51cef12183c70aad0a6ae3cba0d3591fad",
+    "texture_size": [
+      90,
+      63
+    ]
+  },
+  {
+    "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+    "name": "face",
+    "type": "CArtMeshSource",
+    "object_sha256": "62da6a1a233076d3a0e8b4510e2144287bfe0840419f4af735894b462c9fff33",
+    "texture_rgba_sha256": "66776bcbb4479aecde0ab843dbe9d22b6d257ca677ae55dea947e2e186816d5a",
+    "texture_size": [
+      221,
+      275
+    ]
+  },
+  {
+    "guid": "316964c4-86b4-4609-a174-94bacaab9f8b",
+    "name": "ear_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "02bd93438d8120343bb40fb1484ec658eeb30d954886f71e4857ef16d62f017c",
+    "texture_rgba_sha256": "e856e42cbd9428a3ba6c81db0aae6c04ab46c08a01753b85afe24f0b4da510d2",
+    "texture_size": [
+      74,
+      98
+    ]
+  },
+  {
+    "guid": "d90bc149-15b0-4daf-88a2-c6881977759a",
+    "name": "ear_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "90a6894ba46d2910e1e92061447681bd3db8ad25073267ab1334923fba325264",
+    "texture_rgba_sha256": "c48355f50549dc003627b314ab50d1f3795de92c53b6a1e498f22656e6fd1b9c",
+    "texture_size": [
+      84,
+      96
+    ]
+  },
+  {
+    "guid": "ff5a5d70-a096-4290-bbf5-93c1b4684211",
+    "name": "hair_back",
+    "type": "CArtMeshSource",
+    "object_sha256": "64407106af74e7dfb3e9d225080e504957c046b1b64ecf62499ac1470dc6163d",
+    "texture_rgba_sha256": "b26bfc3acee1d681e6d53468bd9b8270a4ca57400dd4a3206d64f57476605ef0",
+    "texture_size": [
+      283,
+      182
+    ]
+  },
+  {
+    "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+    "name": "neck",
+    "type": "CArtMeshSource",
+    "object_sha256": "4886bb5d74ea082fcf97a5dbbace0843fb03a9825ca8d9054e36df80a917c5b9",
+    "texture_rgba_sha256": "0332f315321d25d7b2e60576be9379ed1742ed4f759aa084c8ef5660fb3db943",
+    "texture_size": [
+      173,
+      141
+    ]
+  },
+  {
+    "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+    "name": "cardigan_front_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "d8d539f140b72c1d95e8992bd58bbb52938f7272ca8ca8982f5d10edf499c734",
+    "texture_rgba_sha256": "d384679bfc3de1d4b92d5433e558a4de98d10a7ee75577a351def189c18a0f5d",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+    "name": "cardigan_front_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "ed3a941007717a62f299fed36f7bc472b2ec6482fa06527343d5262d27ecbf63",
+    "texture_rgba_sha256": "ffc1714214db59bf4a51ab4c2cb0947d69a4b84da64fd406ebe5356fddbfd313",
+    "texture_size": [
+      213,
+      517
+    ]
+  },
+  {
+    "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+    "name": "shirt",
+    "type": "CArtMeshSource",
+    "object_sha256": "cb701abc5c45297813e7f81671ec317c5f46690fc96f3bb11f79f846c4259804",
+    "texture_rgba_sha256": "582b15a208015af3af5995fd2f54959fea1b70aa9d4a7267900a1ccfda71df11",
+    "texture_size": [
+      207,
+      453
+    ]
+  },
+  {
+    "guid": "f6d282d5-1088-440b-9ff9-b746012ad355",
+    "name": "upperarm_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "2b207577704c41b00a1e4ae930ec7b2087fda048c254792814e7feae11c19e1a",
+    "texture_rgba_sha256": "2301f7e0ff0cff7554a106673c7e86e673559bc62edb10413a9fc80c41280ab8",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "eb952abe-8eab-4103-9f59-a6668e66816e",
+    "name": "upperarm_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "dcd4e5a025300e9c17da0f3fd38ef2c8b2150d0aeb00b824ef842aac4fc18833",
+    "texture_rgba_sha256": "449e21297841ca6518296aa4d93c4e7f2d85f1c92bd650afc5898f6353b43dad",
+    "texture_size": [
+      189,
+      287
+    ]
+  },
+  {
+    "guid": "6d2633d8-f525-4203-8c5b-492dbff98fba",
+    "name": "forearm_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "6b7af60ac1935bcf85b7b611b9749b9acba6f0fed6874049612349cbb8bf8276",
+    "texture_rgba_sha256": "859313658d99fac7aa511470c0fa683e2c581c4c620a51c04ddc4226b6832bd5",
+    "texture_size": [
+      179,
+      336
+    ]
+  },
+  {
+    "guid": "0952baf1-d942-49d0-bb78-4a4ca83fdc80",
+    "name": "forearm_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "4d7ff3a9bf9fcfd84ee7fafdbcde34cf036db901b3aeb17cec1f013b647875f3",
+    "texture_rgba_sha256": "a390ff4308ae3a40285b2e93fa03ddf89d2af7aa57a1b5a3ee03e0a54206e3b3",
+    "texture_size": [
+      198,
+      336
+    ]
+  },
+  {
+    "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+    "name": "pelvis",
+    "type": "CArtMeshSource",
+    "object_sha256": "00ce9914f6748386f10e3f9ee6f2561ea92a114154abc7ee81d2b7d3bf4cdba4",
+    "texture_rgba_sha256": "53a55663e354e97d35f3c04d5622369ac5a41c76226b20b0702e94a2b0f0ce23",
+    "texture_size": [
+      438,
+      200
+    ]
+  },
+  {
+    "guid": "59cd8f4f-9949-4100-b9af-61953ea6e86e",
+    "name": "hand_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "87ef3fa9098fb2ed6dfd630807bdf47b3c13e8506251e26eb0a177d057ce5a2f",
+    "texture_rgba_sha256": "1e65cda0f3841fe965b11878f16c59245047e2a383da6308e53f736b7b2e8241",
+    "texture_size": [
+      113,
+      245
+    ]
+  },
+  {
+    "guid": "646b1983-a4eb-43db-bb0d-6daa5f4c9de6",
+    "name": "hand_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "cf6a3e9c92f69a0992d38f54e8115259d92106090a8b326128774dbe782e2832",
+    "texture_rgba_sha256": "a8b2dfd621e732041f165f7005be6cd56201fca99efb1738f9d89b5e60306ffa",
+    "texture_size": [
+      117,
+      245
+    ]
+  },
+  {
+    "guid": "1014ff4e-cc34-4b79-9fa2-9ecae73fac88",
+    "name": "axilla_wedge_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "08598c3b7a37346971d31f563f15d78b6db7a5bc47ff7c9c06068e67d8d86718",
+    "texture_rgba_sha256": "7fef2ddb361f20b198690b66cabaef258a8a79c78ba47e6d760898913cf087d2",
+    "texture_size": [
+      283,
+      777
+    ]
+  },
+  {
+    "guid": "450e8200-c1d2-4a6a-babb-9c15205e5687",
+    "name": "axilla_wedge_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "d2c5cf99206a4c71239b08bc8d692ed7d016942d9eb6b56376b152f351d67548",
+    "texture_rgba_sha256": "dd696e6d5d6503b254d1478db30c4f06e84f03ab1c58a9987abf4131dd01af55",
+    "texture_size": [
+      283,
+      777
+    ]
+  },
+  {
+    "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+    "name": "thigh_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "ebfe444b600990564d928cacacadc08c8a7220edcef9ca4d662381c6a982d32b",
+    "texture_rgba_sha256": "9c992543c84eaebf1c1d1c4031659882a2daba1dd039de0fea279ecb14c6a161",
+    "texture_size": [
+      255,
+      224
+    ]
+  },
+  {
+    "guid": "4c964735-df00-4106-b503-eafb9f397765",
+    "name": "thigh_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "a4d81be54fd7ff1c131b412dbe0680dc08916885e4f4fa5880e64c4f4da2673c",
+    "texture_rgba_sha256": "29b0eb6bd1bf01814d22f81c89aba0e24466af61f79974ebaf649e0e7008a925",
+    "texture_size": [
+      241,
+      225
+    ]
+  },
+  {
+    "guid": "f05094a8-0282-49df-bded-e826775fa995",
+    "name": "shin_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "0d40e0e067a4bd0699555ed195e7098cf9cdc1f3f72d10f961b63b1299481ae2",
+    "texture_rgba_sha256": "688120fb171b46b1b86b16503573e7bbcc46398add0d9a78e4bd420b5ed2713c",
+    "texture_size": [
+      204,
+      378
+    ]
+  },
+  {
+    "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+    "name": "shin_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "3095da1147fc14b9e0709d5d9e46b98e4a9591996e0e5fa0e4588b8544b05137",
+    "texture_rgba_sha256": "cef29f03520fca392e43cad2c3d494b4d2c449a1df42a867370a5b926ef903d6",
+    "texture_size": [
+      206,
+      378
+    ]
+  },
+  {
+    "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+    "name": "foot_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "d721b072c16d8242e9b7009d999524f9d473a210951549cf70d0655d5378619e",
+    "texture_rgba_sha256": "5d9b6c269ed602f62003e509b40fe75fe785e42e1447abc1fe692dcb84f33016",
+    "texture_size": [
+      173,
+      231
+    ]
+  },
+  {
+    "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+    "name": "foot_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "448519466a7ac2b902d8ada717c8ea5afdc0080eaab3051f5234b8147356963e",
+    "texture_rgba_sha256": "9b1e40b70c99ea63e624cc6b8fdb7924cd9ff43d4a69bdf87c121a43b956d146",
+    "texture_size": [
+      173,
+      231
+    ]
+  },
+  {
+    "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+    "name": "cardigan_back",
+    "type": "CArtMeshSource",
+    "object_sha256": "b95a220acce4e13d0a9ac58c65b24b119fad9cf88e6a10f4f32076ad65b01d8a",
+    "texture_rgba_sha256": "22413d48d280a4b602e819e50c9ac56f17d537f45c1616bb0ece939207dc52b5",
+    "texture_size": [
+      429,
+      495
+    ]
+  },
+  {
+    "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+    "name": "cardigan_shoulder_patch_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "56e183549dd59554faaf3e1afc5336cbfc642a6b8b549e70a501f4100b038670",
+    "texture_rgba_sha256": "b35fc21c01a48eff23051cd5b0effbd57b24d46b983fbcb055c534ba04f57289",
+    "texture_size": [
+      283,
+      813
+    ]
+  },
+  {
+    "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+    "name": "cardigan_shoulder_patch_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "42cbff29372f5d19fd892c5d5e07d17f91180b8dac40a5d4b5c2a581ce842958",
+    "texture_rgba_sha256": "99b3c2768e78aa1e6336e24589b819a4c431451a96fafa22f44c1db24d1a8c80",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "4a869137-41e5-48e1-9465-5022b10bd7c7",
+    "name": "Ep01_polish_upperarm_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "fe8a1fd1cd3d9083a8093c514900d5ad663536a18a51876ad872d5acae75c2c2",
+    "texture_rgba_sha256": "7852dd31e624607135bee1fd1edb8e424708a495fd75666ba8d709e6a527e67d",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "ef8350a3-06ab-4908-b845-fb9266f1a65a",
+    "name": "Ep01_polish_cardigan_front_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "2ee7977766308e62ea7ecff6c89ae37266f6553077076a678d6b7814f97bd654",
+    "texture_rgba_sha256": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "905a0fa4-2171-445c-b572-ad0dd7b01780",
+    "name": "Ep01_polish_cardigan_shoulder_patch_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "b0b3f434cd3f3cdad0698f7833a621dc33ddf426f950219e88eec3431ea73d1b",
+    "texture_rgba_sha256": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "a595f776-7ce1-4a7f-ac70-49ab600a10e6",
+    "name": "Ep01_polish_axilla_wedge_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "a6a9341c2b142a38220c26ba276a43dd8254f1ca95c6ac477f60a5bf48364c67",
+    "texture_rgba_sha256": "5d86e5a6f8838af1607c64d502fff94fcd4490e0066579b3dc3b80b16ac4e003",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "167ebf5b-b851-415b-a04f-7449ecdaaf1b",
+    "name": "Ep01_polish_upperarm_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "54ccea1bb3a3052c2aa9f9822fbc25927c95d13a7fca4393e0e018ba4b8ed4e4",
+    "texture_rgba_sha256": "ad2cffbbdc523f72f2993eadaaa439f7186970b5581b114d5a7d57e958aac217",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "82dac51e-67ff-48c4-809c-4fd086135fe4",
+    "name": "Ep01_polish_cardigan_front_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "194f72b14adddce21d9629c3c4745a03361fd7f6bcc103a8344796aa35e3f9c1",
+    "texture_rgba_sha256": "7e417f5d84e880dd7b26a106a5c0672406a89f7670fc16170d43ec32250342d1",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "7a11c441-d6cb-4a3f-aa52-fdd78e1a072a",
+    "name": "Ep01_polish_cardigan_shoulder_patch_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "389917da1aea7e1f0a4d990a28e6c525380f15a2be45425f067a74be1160adf7",
+    "texture_rgba_sha256": "51a774d9b68adecbca7ca7c3d60dd162c925fbe3ddd135efbb5e8f71bab1fbeb",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "6e632303-1795-4470-94d2-afdffb1c85a3",
+    "name": "Ep01_polish_axilla_wedge_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "b32042834486b041b0b3d372a2c140f44cf218b68914532a91f2fbc2151b5726",
+    "texture_rgba_sha256": "014c2df13b183d4d98534758d6718d9f50b856e11afc6148af67c746d7034ca3",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "de3fd9ea-0fa5-4e59-a0e1-b5e511c2703d",
+    "name": "upperarm_l_inner_base",
+    "type": "CArtMeshSource",
+    "object_sha256": "5479c8c5426231db72dc79ad6c90f7acfd76b109f1da5f9d02ca63de421d1e36",
+    "texture_rgba_sha256": "4569a45640a76e0cea28a2f9614d72e424b27f258373954c9383432e0dc1bb5a",
+    "texture_size": [
+      58,
+      128
+    ]
+  },
+  {
+    "guid": "011c23cd-5866-4d65-9894-6d353c90df37",
+    "name": "torso_side_l_clean_ext",
+    "type": "CArtMeshSource",
+    "object_sha256": "60deadddc0de5146ec0db232b514be7698fa7329deaf29a21807f1def576031b",
+    "texture_rgba_sha256": "04f63a22298f03502b9e6d8b1de14ddd82c3f6839e7264d8ba294028e067f077",
+    "texture_size": [
+      90,
+      310
+    ]
+  },
+  {
+    "guid": "7fd541b2-0290-4b1d-a6e0-b8a6ede94c05",
+    "name": "fist_r_ext",
+    "type": "CArtMeshSource",
+    "object_sha256": "1e40acc2eac1736678e0ff4bb4365935f0d0a0542ded1e34d86a57ef99dc0309",
+    "texture_rgba_sha256": "060c8c62dda19be5bb422d011b0944e481f6c1953d0b1e7c0e3c7c8124a83679",
+    "texture_size": [
+      88,
+      108
+    ]
+  },
+  {
+    "guid": "2a87a80d-e351-462d-9d3b-bb96e88c1353",
+    "name": "fist_l_ext",
+    "type": "CArtMeshSource",
+    "object_sha256": "9cc85ab58690b90926a7091c363ef49a6f930e5edfe7c49a1f51caa120753d3a",
+    "texture_rgba_sha256": "8a3dca19aeae6d0e7ebf9821662afad6e96f0c2ce0d9fd17146a3240dd03163c",
+    "texture_size": [
+      88,
+      108
+    ]
+  },
+  {
+    "guid": "a36a97d8-da45-4c4a-910b-c8dcdb804729",
+    "name": "Ep01_arm_r_neutral_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "b5d1acbaf8f28009c620b33d9f2f265c3fe44e5de0959332673db4b46d070058",
+    "texture_rgba_sha256": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "3ac57ea6-4ec0-48fb-a346-8aa91244bcc7",
+    "name": "Ep01_arm_r_neutral_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "c7916f7aa5c3bc9a03ac94ab161b364ab59f9f78faf69c35cffee65ea5adf96b",
+    "texture_rgba_sha256": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "c970c66c-054d-4665-b69b-eeb9fc6f9fde",
+    "name": "Ep01_arm_r_neutral_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "97c529cf3b3efeb4d4349c0a2e07668bbfcfdf58015131f1494904a63c139626",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "3b15c390-ea71-4b95-bf85-fd36bd563ed3",
+    "name": "Ep01_cap_r_neutral_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "362f41c38a5f2d603a229bc70c786bebe1e9aa94dc3cc2b219bdcb7b051bb032",
+    "texture_rgba_sha256": "59e0cf612fe7769a5b870e71169bfe956bc05dcb39f7bf9aa19328aec88ac2d9",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "96540ff7-9b81-4efa-bb79-c6b169cfcf15",
+    "name": "Ep01_cap_r_neutral_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "08c73f68cf800db74ee02d33edfd48458d7e96f85a377f482cff0a777f5bc02a",
+    "texture_rgba_sha256": "b398c912c4d56327b4c0570230a8810eb779ea05195e2b12590c3a80dd1320f7",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "4aff578a-c1f8-4066-ab71-e3bfacd2ef36",
+    "name": "Ep01_arm_r_mid_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "eb4f63a28aa97e01ca6a335bc23c11741a92e7a613594e1ab95de19b8ead048e",
+    "texture_rgba_sha256": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b26da146-08e9-481c-9f79-79b78154b598",
+    "name": "Ep01_arm_r_mid_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "7bc49795cdc810eefb5429ab62934e63496aa58821c8ccf1c5b925904308f980",
+    "texture_rgba_sha256": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "c9475973-c246-42a3-8c43-b23777d94a6a",
+    "name": "Ep01_arm_r_mid_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "f97466052467327fa2ee169ae6e2d5bfc194c1126933a32b0983e2ba95f28240",
+    "texture_rgba_sha256": "1cf8be40b11dc821e305602c027560dab3cddfb03330e6099891abc2f593bc01",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b83efe0d-0d31-4eef-8d8a-ea738a7979b5",
+    "name": "Ep01_cap_r_mid_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "cbd1e8f4af47c47efcc238ab914cafe7296acc33698818308d5582355f57147e",
+    "texture_rgba_sha256": "ac141d0b34e788f693f01588b05ca79a692b8d8f5946c2a1c2f43ed978b432fb",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "3a56da7e-8508-44dd-a761-08633a428666",
+    "name": "Ep01_cap_r_mid_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "91745b98d34d9129cae942a7b3e3c0c97e63bd55103fa51aec58541a5bf5f05e",
+    "texture_rgba_sha256": "fdefa0437b25fb424d0905ee926bb84b8e1d559bf55a064b7c7029ba72f82885",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "56f62040-9467-4cb7-a3f1-f463ae6fabed",
+    "name": "Ep01_arm_r_front_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "9d85e486808777164889782639d81a404169853892142fd3a1fa206773599f4d",
+    "texture_rgba_sha256": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "85657cb4-fb23-4732-ba8b-58801e368232",
+    "name": "Ep01_arm_r_front_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "0d6661866df6ae5fd4e529484c3e85f83291e3aed9fe62079e6185d8a4c0af1f",
+    "texture_rgba_sha256": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "e8b80d92-9619-428e-8ccc-fac68a9a026d",
+    "name": "Ep01_arm_r_front_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "dd4948ecd2be84ed9e33985bd08d12d3485dc92c20abdbaab5b8e07f33de8d86",
+    "texture_rgba_sha256": "e58448b310506c2ff16452d5414f0f4436dd0ff5eeb02295102f8a7c3c64dd06",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "c24886c9-7123-4854-98b3-59325bb0aedc",
+    "name": "Ep01_cap_r_front_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "c9d8fe6db231ec6356bed10076f4a614b19cd9abb6a4bf73f90d35ec0e2897bc",
+    "texture_rgba_sha256": "347181b75d1b2d2fffa6581940c2f53d425893ca9a0de1ef816dde1cf4675ec7",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "28a3c160-79f7-41c3-adbe-8ba70ab69f70",
+    "name": "Ep01_cap_r_front_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "5a79cc6263f3416c749765d8fdf0bda4ad885fe0102dc2a6470b05b1f3b5e5ee",
+    "texture_rgba_sha256": "f20a5fd82e5799186836b19930ab0ca91fd58c3a779da8c2106b2491b414d673",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "fe1848e3-fb4f-44b1-9609-202a2867eb30",
+    "name": "Ep01_arm_r_shoulder_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "183ed57905792f1eec089fc2e1a6a8c80bc394cbc17cd8a9f858748b263c63c1",
+    "texture_rgba_sha256": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "72a4b5fe-cc74-4418-9dae-2c74a46a1cfc",
+    "name": "Ep01_arm_r_shoulder_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "ac214bc200f651a042ee0a755db66d7110c8b23acdb24b035fb17f6e0673d7b2",
+    "texture_rgba_sha256": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "04fe5986-0623-4dd4-9934-a395b1467d7f",
+    "name": "Ep01_arm_r_shoulder_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "dcc8e25f7aee3d13545d9a76c577f49233a39a02a7696bee06ac994d89599aa9",
+    "texture_rgba_sha256": "843a83aefd8be2dace20eebe67400ee861872bfcd33fc34d9a3e098fa670e95f",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "f04fbb35-11a9-4780-a402-f1228dedf717",
+    "name": "Ep01_cap_r_shoulder_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "e842709db42ff0ebf919ba780838872c2de1c349acc7ded7ecbd7b752d7f5caa",
+    "texture_rgba_sha256": "789fcf1e86135b2c163423eb9ad90acfd441233860fe29ea3749abd3ee23e962",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "ef2893c9-967d-4289-8d3a-3d416a293375",
+    "name": "Ep01_cap_r_shoulder_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "963ecb911c84c1654486b48dfb59fea4b1fcb0fb4857fbe435e2928d1a84fac5",
+    "texture_rgba_sha256": "3e5437b81e24552182fba9e98d233e4829e7ce967cc8befaa629aa31b49aefae",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "177a1914-a7b2-4250-85d2-070a4db4ebe2",
+    "name": "Ep01_arm_l_neutral_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "6071cbfad6f8203a705598f3497678e43041b2516a6a7cbe1378c120dfa92c87",
+    "texture_rgba_sha256": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "e663aecc-8b5e-4284-83bd-3f845f9d5521",
+    "name": "Ep01_arm_l_neutral_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "58491ec7fb94ad50d762d9997638eff670f84169b92198ea6331b9e367f8ca4d",
+    "texture_rgba_sha256": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "0d8cab21-2e25-4e02-bc6f-a3671788980c",
+    "name": "Ep01_arm_l_neutral_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "cf48ff3f98ee6276831fe07c3cc764c96542b2ba0e1bae1ca47f5d92d9d5aa85",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "47b80639-5e3c-4d48-b868-704e55813717",
+    "name": "Ep01_cap_l_neutral_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "f4d4f66d36684a78692eaa662efd8bf8b69cf4b4e9a4ba9798e320f172bdb8bb",
+    "texture_rgba_sha256": "19402a9fbbb251157d0fc027c744b3b8bfb220c42a6c2dcf9739a944e352b1a6",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "d435daee-a9fe-4eeb-9a04-de8c69b5ae50",
+    "name": "Ep01_cap_l_neutral_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "9f8d14343219fc98690ed5a6b9db72638ef207a09d39fbc2d733b9b2afa44553",
+    "texture_rgba_sha256": "6386bd5fc2f528dd4392fa7560f3905faa036d91483b1c55947be9349e8509c3",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "18204447-cd94-4781-ab96-0a9a0f727b2e",
+    "name": "Ep01_arm_l_mid_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "719a364aff29d20f653198ac95df903ae6096aa8acbcbe3fdb12dc69b4c56d49",
+    "texture_rgba_sha256": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "9a159a79-b3bb-43ac-bc04-8cd17de14d48",
+    "name": "Ep01_arm_l_mid_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "09352a233326457ed2af0b45ea5485c28de89ab15b9418ae80061d3108e88c38",
+    "texture_rgba_sha256": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "59bc5c3c-3697-4894-8f4d-246cb51e63f1",
+    "name": "Ep01_arm_l_mid_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "6ea5a61d9fe9b2f5562106cd28b820d2b95f3fc2fdc7dfabe6f0384185a13838",
+    "texture_rgba_sha256": "2da779e19cea66382ee560ebcf26bf3576991780116cb2f646440e52a80df965",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "43b2e1f9-ad0d-4859-8adb-30cb980fb409",
+    "name": "Ep01_cap_l_mid_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "fb60cecc68eee743bfaeccfc30759a947ed8a79f5f98bdf45b82c6ecffd6cd33",
+    "texture_rgba_sha256": "1c14fb070aa7dfc494405ed5ae85c8283e608b9daec806bf489dabe24a523928",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "e7ec5536-51c4-4bea-a6c0-c5c1e4c6a9ac",
+    "name": "Ep01_cap_l_mid_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "031d1bc27a4696bc205162708c92324d7ae28d8d0e438cd24fc6abe821b3a7a9",
+    "texture_rgba_sha256": "61574657e65d9e68b5eaca71fef9a85260a5f7aa26c16999adc0baa9a37c68b6",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "091ad962-ad40-4f59-95d4-816d7e239e0b",
+    "name": "Ep01_arm_l_front_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "9d7640bb23d9aa53b6a85f80303abe1330fd21bfafc29459abdfc1c363d7a23a",
+    "texture_rgba_sha256": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "098110cc-477b-4b34-9278-f99bdf811550",
+    "name": "Ep01_arm_l_front_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "5ba6adc0ea4ea85e25c8333089e206ecf7244c3874a996faa8e7b1fb13824b3d",
+    "texture_rgba_sha256": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b15f353d-0531-4747-b842-8cff7218d68e",
+    "name": "Ep01_arm_l_front_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "695141697c2f0879a9b142fcd3fbc72d94bd9fc4d1b23628be6f184b9948a35b",
+    "texture_rgba_sha256": "e5fb334ca16d0d9b299257e1a52181658229f91fec96149fd1910f28f180e645",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "18b054ff-4b34-40ba-b155-ee83c6218717",
+    "name": "Ep01_cap_l_front_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "c267d79b3e89f5be4c07e0c8c1649c917f2a3d3d478a3b15ad6a9698420b130e",
+    "texture_rgba_sha256": "8617892eccaf58e741cc45a33220050b37b8925c52c188c99bfa68c4ef672aee",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "de024a7d-8599-457f-b1c7-b8783c062283",
+    "name": "Ep01_cap_l_front_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "21a2ca392dca2d65ec7e7583e3d9a491ba831e0ac14b3c62bf16e989a5556b35",
+    "texture_rgba_sha256": "2e3bf87283b4afe7dc692efe4da44089652bf3c8bf0f8eee4195b2b5b0eac3ea",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "063a4432-6d2e-43bf-bd88-5f6f9c5b49b9",
+    "name": "Ep01_arm_l_shoulder_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "d1203ac50a953a5e11dfdd539257bd3c529b5a92eaff4391a1eb228c4317e771",
+    "texture_rgba_sha256": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "93d97999-3261-4cff-b891-1ac6ef8f7810",
+    "name": "Ep01_arm_l_shoulder_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "67a1ed8a6c472bdb992206944caed11952d9d45f33274ef0e6c36ac92f891a32",
+    "texture_rgba_sha256": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "a604b1e0-2980-44bb-9886-a0c2baa4f748",
+    "name": "Ep01_arm_l_shoulder_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "9f1f9e44940d478b3d7f8e18b8a24b21f9982ab98abb86f053a4845ddeace74d",
+    "texture_rgba_sha256": "c9d4e878c89e58ee0a4a0c3f1de301fe772a0e3dc819b42e04b5debf280e7f4a",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b0580b05-4e79-4c3b-90d2-9fc2e5c600b6",
+    "name": "Ep01_cap_l_shoulder_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "82c3d568a1989d9de2defa6ecd482bc4ab8d94fb0f619a80d10c884245382085",
+    "texture_rgba_sha256": "45e6c76912b215caa0063e7e04140a6728ad06e5bccc393b5262847baa6f3de8",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "3614663b-43fc-4703-a92d-fe8361ece1e6",
+    "name": "Ep01_cap_l_shoulder_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "73254c4b6791a3944aa2e7dd36d1b713b62c3eabd179c7c118f76d2d70cf91a4",
+    "texture_rgba_sha256": "bf49c2157d2ccbd536e865ed6e2c3ee6f137a47de106725af7b710cf2c554550",
+    "texture_size": [
+      170,
+      170
+    ]
+  },
+  {
+    "guid": "24da076a-a507-4d35-9c99-7df60e479daf",
+    "name": "Ep01_joint_r_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "005097e9d4d6e51be241bb9b6780d653675148f0396b8259c3eb84960b6b5274",
+    "texture_rgba_sha256": "7d1f92471953c0107fc5dc568cb0eedf73cd2788b31e5e8d34e13bd3356e208c",
+    "texture_size": [
+      132,
+      132
+    ]
+  },
+  {
+    "guid": "d1dde44a-edbb-4dd6-b465-42c5d0565bbe",
+    "name": "Ep01_joint_r_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "e379a04485c959bcfe0aa04f753c8522f53ce6ae083053767f0ae315bae45203",
+    "texture_rgba_sha256": "999fb920ee2fd7f8475ff19c565f4c45ccab5fa5dbd14b795111d1aa4cdbf552",
+    "texture_size": [
+      132,
+      132
+    ]
+  },
+  {
+    "guid": "f86a5e51-812f-482c-9493-a63b7cafbce4",
+    "name": "Ep01_joint_l_elbow",
+    "type": "CArtMeshSource",
+    "object_sha256": "85c28355ab87cbe24bac79c8f308828f746f89646a7b4e9c095ee46095ecf8b6",
+    "texture_rgba_sha256": "f942dff624c6d1df09265709e6607fe27ae4af5df13bb7916456ead8bfd362bd",
+    "texture_size": [
+      132,
+      132
+    ]
+  },
+  {
+    "guid": "090c3c4e-a586-4abb-8d52-011abc60a818",
+    "name": "Ep01_joint_l_wrist",
+    "type": "CArtMeshSource",
+    "object_sha256": "67f0aea54e384457e6e299320a0dee20e529e127598fb2d78cef35bc31d1b60f",
+    "texture_rgba_sha256": "9797700daf5fb3c107f8e4a0e953bad0577d914104b6a50831098101466a29d0",
+    "texture_size": [
+      132,
+      132
+    ]
+  },
+  {
+    "guid": "427a2cb1-d223-41d6-968d-cfaabdde1c5a",
+    "name": "Ep01_arm_r_lap_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "efbd2760e9d24d3565bcf2cb8442a24f95e5ea795ed6519aff7ae4d07c9e64cb",
+    "texture_rgba_sha256": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b655cac2-4a31-4e00-b33d-3d52d9fda3c2",
+    "name": "Ep01_arm_r_lap_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "c19c17b53bcbbcc2e9cc75dc69a04725125f2a3e465fbd795cc19275b247595b",
+    "texture_rgba_sha256": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b1ee77f8-922e-433e-aa7a-0edf89c9f816",
+    "name": "Ep01_arm_r_lap_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "148f4e2413be7e02d06ec062074065585e8fdb8c9460a45c0e7cde79d3f67400",
+    "texture_rgba_sha256": "1d1dd80a4d402a588b83bbf4b1a7bb1592411a4411ff9c8a5e6a27dd943c3795",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "fbac12b1-ea4c-4981-8ba9-cbc7fbd9aa22",
+    "name": "Ep01_arm_l_lap_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "c916450fecbd0aefe1246a64cd65b493c8ddc6ca115ff8dabcbed1adebeba675",
+    "texture_rgba_sha256": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "372c60be-5f07-404f-bb7c-7c7728f75e59",
+    "name": "Ep01_arm_l_lap_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "9ad15906748094cdf7bf2e8891e292e1359a721b1d7b121a884bf2356eb2d1a9",
+    "texture_rgba_sha256": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "a47287d0-ff34-4ace-b916-7cf024c01566",
+    "name": "Ep01_arm_l_lap_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "b0d60d1156d31f112263fbcf35e39cdd02002712135a2dc7bdf93c57f0bcd57c",
+    "texture_rgba_sha256": "408e981c6f2803ed1a96489d3fbb40dc8be4495e47ad7014413f2fd04a067e9c",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "bd22e250-fee9-4a98-9b3c-02e239ad8843",
+    "name": "Ep01_front_fist_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "b752e5d9cb0c00bb320931630a75beeed5a20873f391ab73b376d964bcf40c6a",
+    "texture_rgba_sha256": "e87267c13784f5a77dfeaaa9aed64f84ad325d1b8256b32428828c6955bf0277",
+    "texture_size": [
+      86,
+      80
+    ]
+  },
+  {
+    "guid": "31397cfd-8c50-40a1-abc4-fe624809e0b7",
+    "name": "Ep01_front_fist_l",
+    "type": "CArtMeshSource",
+    "object_sha256": "3528e0779a9f3dd9351b1749e0017af2ba5fedebbff13231bb2cae9fb853c553",
+    "texture_rgba_sha256": "70968c23ed31ad1f878c801e7efa1f661e6962efe80d252605b86bde205c4b5a",
+    "texture_size": [
+      86,
+      80
+    ]
+  },
+  {
+    "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+    "name": "EP01_selected_r_neutral_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "5b76876e940a630ca13d4dbf37d2bdfff7815ae05f686c2d2b9a7e25edc1db53",
+    "texture_rgba_sha256": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "37c848f6-b3ea-490c-b469-f6c5da633265",
+    "name": "EP01_selected_r_mid_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "f7e3c56aff1e0c9ca5b85eec460f20f197f70a57122d395808b2777a0eb915f1",
+    "texture_rgba_sha256": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "afdb8e3b-b1cf-43f4-af94-d21a1f55b762",
+    "name": "EP01_selected_r_front_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "c831f6059cb2ade4892b4f4c45fe78e23b566cc9d107788ed2702fe14b26a038",
+    "texture_rgba_sha256": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "7a4c2a3d-9575-480c-834c-67186c4b9ba6",
+    "name": "EP01_selected_r_shoulder_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "3bc81fa89694c00688f3640002499292a9256408576e54fd95c85c1bf99c646f",
+    "texture_rgba_sha256": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "54bea1b4-318e-4e23-a045-22aebb752b8e",
+    "name": "EP01_selected_r_lap_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "bdbb5984154f689860aeadb5df28cfcfbdb547f6d75d3873981fff7cd823a6e6",
+    "texture_rgba_sha256": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+    "name": "EP01_selected_r_neutral_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "e98f482ded1f86599ce1493a6f011a1b746c0390bf427df3d07f05b7cea5d4d3",
+    "texture_rgba_sha256": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "fbe0bee4-45e0-4c63-8c99-c18e11a170cb",
+    "name": "EP01_selected_r_mid_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "d879358ff082d70972e456b32e27df04b1d213209f6dc6761d69618e8463bc81",
+    "texture_rgba_sha256": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "19fbc12d-1bd5-4e87-8923-70ec6f84df10",
+    "name": "EP01_selected_r_front_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "5999ba904a58c443f022a8a4235444571bb9055a3fa79ba958bfa4f5123d9d42",
+    "texture_rgba_sha256": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "7d32d88c-1765-42f0-826d-c01a4a8d05d2",
+    "name": "EP01_selected_r_shoulder_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "5b2bb9dc8071cf17a6de5d1955fd782271319e4d2d1ce9d2f6908c97942754b1",
+    "texture_rgba_sha256": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "e070921b-32db-4c10-976d-791f2e0c6486",
+    "name": "EP01_selected_r_lap_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "266a2de8b28ce4fbafbc356a631c9c482ede62bb7798b2c3a608b3fdce500581",
+    "texture_rgba_sha256": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "48ffd4b1-7d2f-462e-8e49-a1e4012577ce",
+    "name": "EP01_selected_r_neutral_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "f2cc6f2cf1fb001c8c9f389e2baf25eb3ca2fb0fdfac1308aae6e61fbfd00c8b",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "e7d04558-8e4e-40be-a6bf-9acc6448c6f5",
+    "name": "EP01_selected_r_mid_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "c17ade044d705fcf1c3c4adfcdee3022c2d4b837ace0648a4be73bb8cf8bb427",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "35cf3728-9bed-48ef-b289-cda5c4ecc705",
+    "name": "EP01_selected_r_front_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "4b0580713ac58315c846201fd542258a353616f9804396706a83fe1dd4e203d3",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "4fa6081e-b435-4f27-9aab-3f985d530c9c",
+    "name": "EP01_selected_r_shoulder_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "d2a4dac4fd3d643318a3f4ba742e48fd575cfa09874ffcad0aa4b12eab02bc63",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "f01ba7a1-f6f7-4733-b662-2e4122c05a1a",
+    "name": "EP01_selected_r_lap_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "0f77376d693d53208ef6aae9662ef8bcef09a5b77eacfdc3be0a887a2d0ccfa5",
+    "texture_rgba_sha256": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+    "name": "EP01_selected_l_neutral_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "8aedb0bbae5ca16eee3e8140bac20b1166dce0008c9b431cbb7756e6faf9b2f8",
+    "texture_rgba_sha256": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "bbb267d8-aa1d-4428-aad4-91e40f0d7d78",
+    "name": "EP01_selected_l_mid_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "ed8e6e21df16f4bda4a838c3476855bc7b5856f57868b4805e664d572dfaa549",
+    "texture_rgba_sha256": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "00bc1c9d-6060-4782-8f21-2b3459932259",
+    "name": "EP01_selected_l_front_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "09bdc5bf71439a822c21074c7659a7cf9978f154df02b7622e01e531b1da45ee",
+    "texture_rgba_sha256": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "b1992f7f-4b2e-4169-bf8f-ef4a0b4e3024",
+    "name": "EP01_selected_l_shoulder_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "e7c105b860064c1211cc5b861f1666247a313039b1a129be45c549b4d0db2144",
+    "texture_rgba_sha256": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "5b08181e-477b-436a-992b-da57e9549b5e",
+    "name": "EP01_selected_l_lap_upper",
+    "type": "CArtMeshSource",
+    "object_sha256": "15c0d6da5a10356d8d360d14da1e185934efc22fb3f1e882bbebaa69844dd8d2",
+    "texture_rgba_sha256": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+    "name": "EP01_selected_l_neutral_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "510ae67c7f02bcbe6c1910d3a5211c38d27459d1965cf6f8f3e9634613c16c34",
+    "texture_rgba_sha256": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "48e46433-cdc7-4162-9fd6-5fa03a198355",
+    "name": "EP01_selected_l_mid_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "523d5c292c997bbd5afb00e413280b2a6a11e0000c1aa0e2175826aa82fdb272",
+    "texture_rgba_sha256": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "4f9a9336-37e4-4375-b6ef-126b07092b29",
+    "name": "EP01_selected_l_front_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "22dcf10b466e05a131d0425f97bf88fafe91c7836e73bb1af05a80206e01f517",
+    "texture_rgba_sha256": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "0534c5d5-2c8f-4d04-83f8-4ea478357b4f",
+    "name": "EP01_selected_l_shoulder_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "2edc931c444e310dfd9f5b83ecf5dcaa0fbea23a2596ca99e7225ec94a8e7a5f",
+    "texture_rgba_sha256": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "14523c1d-a7a2-48c6-abf8-de3b6d5e3791",
+    "name": "EP01_selected_l_lap_fore",
+    "type": "CArtMeshSource",
+    "object_sha256": "d884221700d84e3d06acd49237298df29e09d8ea2c95628db71c3837c007cc92",
+    "texture_rgba_sha256": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "23bca3ab-4a83-4a94-99a6-0d4048f6072a",
+    "name": "EP01_selected_l_neutral_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "829e3b48e249a78814593b9878066788d8feeb514b28f9c0cc746d64454c033c",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "d490ab4e-9dea-4980-a7da-7319069ebcde",
+    "name": "EP01_selected_l_mid_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "4fba9442f20cd45d3a8c0829660ad363a10daa79e3001c0a93b8f62a8f667aad",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "f84a7014-7a14-4a28-9f5b-abcd7998095e",
+    "name": "EP01_selected_l_front_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "ae546a2cc624ef12ef672f7f602ca46277a29c9af95323c7a5288655ef007743",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "9f86fd67-fa9d-4cdd-9cfd-386fb381fba3",
+    "name": "EP01_selected_l_shoulder_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "9809be4d2ad40bf5fc312cad06d32d4cce130e5e4cc740b69599d7409028c6d3",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "659bd86d-2419-4ff0-b0f9-a7c95fd915cd",
+    "name": "EP01_selected_l_lap_hand",
+    "type": "CArtMeshSource",
+    "object_sha256": "100398da850597e8c2d2080ac0ec21fb1bde5833e9ccb0dfb9283b63a4aa8e08",
+    "texture_rgba_sha256": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+    "texture_size": [
+      160,
+      512
+    ]
+  },
+  {
+    "guid": "756c632a-6a99-459e-9f90-21d19943774f",
+    "name": "EP01_flat_hand_r_front",
+    "type": "CArtMeshSource",
+    "object_sha256": "204fcc84026060469e106186b11224945bdddce6af66867418f1175f583e3126",
+    "texture_rgba_sha256": "0f6786de298188d7d897a8eaf8b31e42264be63a5e5d825b09a731423825d972",
+    "texture_size": [
+      150,
+      102
+    ]
+  },
+  {
+    "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+    "name": "EP01_flat_hand_r_neutral",
+    "type": "CArtMeshSource",
+    "object_sha256": "41879b2129bda8ee1610b7a3d715d06a70155ff997cc56b5969872096c120860",
+    "texture_rgba_sha256": "6e708ae915b70cdadcc43d6a4a14851f20d3b725a3ccbf4df772e070a0ef320a",
+    "texture_size": [
+      80,
+      188
+    ]
+  },
+  {
+    "guid": "7dfd6c5a-6c24-4425-91a8-dee724362d04",
+    "name": "EP01_flat_hand_r_mid",
+    "type": "CArtMeshSource",
+    "object_sha256": "b40c0ebdb914da52641d1846bc6ba5c2ffe464430d790e1f206bc7753f22491b",
+    "texture_rgba_sha256": "cf49ac09c01f8dba8e353414ec97da7e94c66effce42d011c37523d4e2f89170",
+    "texture_size": [
+      124,
+      126
+    ]
+  },
+  {
+    "guid": "326fcb38-b11e-4a76-88de-2b3577764fc3",
+    "name": "EP01_flat_hand_r_shoulder",
+    "type": "CArtMeshSource",
+    "object_sha256": "3a9ba8de85b59d968cba49182eeb3ec0d1333d327421fe485da379a3ce2cc31c",
+    "texture_rgba_sha256": "b7b89323bb9dc043cb7da515def749d0079de92bd689d3304071dd562089f0bc",
+    "texture_size": [
+      176,
+      74
+    ]
+  },
+  {
+    "guid": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+    "name": "EP01_flat_hand_r_lap",
+    "type": "CArtMeshSource",
+    "object_sha256": "95ca4f5c5ae7ea87669b479be4504afd88d971415e9a86066c8647b61347cf20",
+    "texture_rgba_sha256": "b4570ad209eb362e375513d90a1b9bda65c8320ed90f827fb49b0e7010094c3b",
+    "texture_size": [
+      123,
+      130
+    ]
+  },
+  {
+    "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+    "name": "EP01_flat_hand_l_neutral",
+    "type": "CArtMeshSource",
+    "object_sha256": "b4659d832e7e498485d6a6db00933f1215224a9cf90777c01b0d74fca7b8cf09",
+    "texture_rgba_sha256": "024b17db871e17c89518d8ede9b7e6427f3179e6c582f49339fac76a5cd31438",
+    "texture_size": [
+      79,
+      188
+    ]
+  },
+  {
+    "guid": "7a9f4039-4b94-4727-917c-58c8a1c7b306",
+    "name": "EP01_flat_hand_l_mid",
+    "type": "CArtMeshSource",
+    "object_sha256": "d465b1483d613a3652a13c898bad01e444c734f672d0594270a4f3c28a78ca82",
+    "texture_rgba_sha256": "d70dadfef963df6b27813f155a81ba96c25605a7f86d033e99b90ab8846f794f",
+    "texture_size": [
+      129,
+      128
+    ]
+  },
+  {
+    "guid": "61eb706a-1363-4b32-8077-c7943a37cca7",
+    "name": "EP01_flat_hand_l_front",
+    "type": "CArtMeshSource",
+    "object_sha256": "01811025513054ecb97868786e1e3a9612cb2203b2ac10283869185af871421f",
+    "texture_rgba_sha256": "23f04455fb34ae982c78b46c4cacadb1a3dd6950695c398e7319e303e76c3150",
+    "texture_size": [
+      150,
+      101
+    ]
+  },
+  {
+    "guid": "bacbda56-cf82-42f5-916c-a17d2ee62c94",
+    "name": "EP01_flat_hand_l_shoulder",
+    "type": "CArtMeshSource",
+    "object_sha256": "25dd3d707c926aaa66db42dd7875ac1724e627a505c81c914314d0372c56a18b",
+    "texture_rgba_sha256": "70243cfaaeb2f010a4759d86407c90fe567610bbbe5bc1c380dd339bd7c272b0",
+    "texture_size": [
+      182,
+      74
+    ]
+  },
+  {
+    "guid": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+    "name": "EP01_flat_hand_l_lap",
+    "type": "CArtMeshSource",
+    "object_sha256": "b8b86f8fea39b081efa887370fed7f0a56be0d27742d2d9e6a7c88706671f74c",
+    "texture_rgba_sha256": "34301423fefe4a757446552e2b4e122b9d05679c1dc84ec1ecddf78a584c2f58",
+    "texture_size": [
+      126,
+      136
+    ]
+  },
+  {
+    "guid": "468cede6-3da4-4798-953d-ce4f13102a00",
+    "name": "Body_tilt",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "0d85acc0fedc88379110e84610daeb92010677fd9265ebbc1bd3f923bf4ae825"
+  },
+  {
+    "guid": "f87ab7c2-80df-4394-9f3c-b9e554d1a516",
+    "name": "Breath_upperbody",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "321cbf76ea13b6a4cf27aae870ba2a632fe996b5e7804ba8530f976d3e362228"
+  },
+  {
+    "guid": "808b0458-54f3-42de-b17a-6d138874db64",
+    "name": "Head_small_turn",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "b7825e72729cca409ddfc1c488a5dc4c1977c0aff0ce0a356966d9d64b0fe2a2"
+  },
+  {
+    "guid": "11fe5de8-4214-45dc-ad5f-018e6495c55f",
+    "name": "Arm_front_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "83e97887f6549ee8ab99e0c9546c5c68f8b59f5b7f3f1f300ce10bb551b48459"
+  },
+  {
+    "guid": "714248a4-2795-4714-aa9a-6b8df276f530",
+    "name": "Shoulder_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "fb3c098095cffe96341ccdd2d2d9d4c0132f13cefad2a55533f39883bd5ec855"
+  },
+  {
+    "guid": "35a20a7b-e176-44dc-8187-a6081b3d2911",
+    "name": "Elbow_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "f49c50d2d8a700dba12962fa42bc35a2410daaa1c382fed7dabd2b056e013d88"
+  },
+  {
+    "guid": "90805a46-79a2-4feb-8048-df4e31ae1a9c",
+    "name": "Wrist_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "2938135c6e80fcb92fad81d2af155a53f7886457e4f09787c5dbf0df4c0ccaa6"
+  },
+  {
+    "guid": "fae88d0b-2c1a-493c-ae80-1c0268cfd265",
+    "name": "Knee_aux_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "3c1ab76e59b996534140eabdcc368277dbc1afb10d5edec8fa351d6eaf1a41d5"
+  },
+  {
+    "guid": "321add97-1d0d-49a1-813f-8b728e790a8d",
+    "name": "Ankle_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "5f2bfb21a1893b1cd03b8f80dc29c135f4e44620a1fbe6a6f1d85b35b6298ba5"
+  },
+  {
+    "guid": "9f2a106b-b4fb-4031-8983-7b0cbe277bc6",
+    "name": "Arm_front_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "1e3737069488f105bd20aac13a71ea0ff5c4e86926ddfa77f1c647b2beb8ad0d"
+  },
+  {
+    "guid": "0d396a78-0802-4109-9ea1-28bdbb6e8d67",
+    "name": "Shoulder_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "9668b8b4b989e5e61396b2cb99e86c88d0f722d304a15d874484033770927096"
+  },
+  {
+    "guid": "c220a99d-53ba-4d38-86af-d6de4e5a26ef",
+    "name": "Elbow_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "4acf9230878a8e5514ad50bb50ff891e6abd45d40865cf9292806ddcffdfdc59"
+  },
+  {
+    "guid": "de5e1fc0-3ee3-4899-94c6-23cb1c3dd41e",
+    "name": "Wrist_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "dc7a88f56ae9e62007d423ba283690bdcb3156ff29de355c8a51e96f7ca07f68"
+  },
+  {
+    "guid": "08c61f01-4769-4628-8ae4-a5b1e4df8d2f",
+    "name": "Knee_aux_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "836ef889616c5054e76c608ff90f743039025f17bc7ede283fa3f0edbb211656"
+  },
+  {
+    "guid": "8d5bc53e-0cf1-4af0-8bb6-3458f1b77faa",
+    "name": "Ankle_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "7ba8623e312b4c871610d3c5126cb8e3ed995f454dd7cd55562e4b3df9054383"
+  },
+  {
+    "guid": "6dff4896-34cd-42dc-8f06-6cb249433c39",
+    "name": "Ep01_HeadYaw",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "20d8c58640792a3b92144855233138b013eeb351b679146fe4a5297721b83114"
+  },
+  {
+    "guid": "13dc2fc1-1f14-4520-9e63-7814064f05e2",
+    "name": "Forward_perspective_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "d2e388740f03dfe90dd87f47b447ae2c9b41030ed7a32dd5b851c1155db2f504"
+  },
+  {
+    "guid": "4124516a-0cca-4211-8955-d7a1ab160b23",
+    "name": "Forward_perspective_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "d85b6c0ff2a7e5ddd03f7b9d59708c000012bbfdfad9c9d27e0faf866fdcc6a7"
+  },
+  {
+    "guid": "25bdf70b-133d-41f8-90a6-bb268313a0db",
+    "name": "March_hip_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "883de532cc911d60c45c665562979b9929d7792657b9725d0861d5c42a35f71b"
+  },
+  {
+    "guid": "6dda5a48-b423-485e-b507-d46b001e18b7",
+    "name": "Toe_pump_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "45456237b988450028dc8b7245c9330053712029c38560d1e7264c5995170afd"
+  },
+  {
+    "guid": "4b248790-9030-40c9-848a-6424e6f03090",
+    "name": "Heel_pump_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "5a49ee0a0a4150ab26af6ab84df2859751c6231e5aba4b72a5c64f4c5046099c"
+  },
+  {
+    "guid": "6c578536-5db0-44c6-b0ed-5b222cdf7997",
+    "name": "March_hip_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "8fc5e418208b56f519522592c0dbf5812ab95c9e49953c7ab63b5fb16ea9d528"
+  },
+  {
+    "guid": "30f2f336-cb11-4492-9438-974aee861b2f",
+    "name": "Toe_pump_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "ba040353b8a9c74d17ea42eeae935a2e93dba1c974438607c0b5408669a60cb1"
+  },
+  {
+    "guid": "b0722864-c418-4dde-93ab-1d70f7993704",
+    "name": "Heel_pump_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "2867691d8e58a6f3393d2cbc6bd6c66ce2702c382a363d5573551baac42400ea"
+  },
+  {
+    "guid": "76ce7c4f-2e7c-4e59-ac8e-f88336a6cc7f",
+    "name": "Forward_upper_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "1572d9b17edeaa5e1adc8cb096058c8a5f4f91e9c9784d7080c07c5e392fe380"
+  },
+  {
+    "guid": "21571626-abbf-4592-9702-389123c53cd8",
+    "name": "Forward_fore_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "d9632cd57698112630e30838c0014a7c4a0d4ee58709979d24cc4753736e9113"
+  },
+  {
+    "guid": "51c9fe0f-903d-471f-aa1c-f7f1c4b6ca2f",
+    "name": "Forward_hand_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "3c3d87a0b1360552173f061f7cb3a0d93891e26a1f507dc9b3b1d63929ce58d9"
+  },
+  {
+    "guid": "cc1e09f5-0651-4d6d-af91-aa5d60a12538",
+    "name": "Forward_upper_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "0470503364a382034dcf6bda62800c298abe6b53ebd49b1951466399e52d7b36"
+  },
+  {
+    "guid": "82819d1b-4095-4c10-a54b-352584a67ad9",
+    "name": "Forward_fore_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "096770eee5707ba6a9cb533a04bd613e1ce78f619a607b93c245bfd1ac17cb30"
+  },
+  {
+    "guid": "b4b4f8e9-96e2-4ea0-b7ff-68d4d8c8ecd7",
+    "name": "Forward_hand_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "e7a537a2dbeab805c6b297f78a92003003eaf76bea38e72278cbe8ac7782f398"
+  },
+  {
+    "guid": "bfa9ef3d-eed9-4dfa-8f4c-55a9970a2d02",
+    "name": "Exercise_shoulder_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "65d9e2d2532136ff03836b03270ab4e39dd4157d7f2db96d1ca2067db9b24bea"
+  },
+  {
+    "guid": "f15bb424-4da7-4514-bea6-5649cd83dccd",
+    "name": "Exercise_elbow_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "fad54f99ffd1da5ae70e98ced7d87bb84abf5a4ee9a0d1d47b6ae6f94ab5ea6f"
+  },
+  {
+    "guid": "b4aa1c66-ed78-420d-97be-3568396365ab",
+    "name": "Exercise_wrist_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "9f8d4e0ca662febb79ddef1d9c94bf372e6cd1c8b8abf965acf2527ae4a47649"
+  },
+  {
+    "guid": "e7912f7b-e87b-4390-8492-1d3c4ecda327",
+    "name": "Exercise_shoulder_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "e951d6207006fb02be2658a439cb7492aaa12c2eaf0748799de647d247aafad2"
+  },
+  {
+    "guid": "43db8c71-c2d8-4781-a427-93f41583d12f",
+    "name": "Exercise_elbow_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "b8e982eafbcb08adf70fee5de7ec2469aaac36758a51ca18870c085726086042"
+  },
+  {
+    "guid": "ffb0f15e-59fc-42e5-974a-4087562340bf",
+    "name": "Exercise_wrist_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "06f323a2046eb8e3283c32ec125435504837df36fbedbd4003555976473cdd38"
+  },
+  {
+    "guid": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6",
+    "name": "Ep01_elbow_circle",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "8edba8dff6f65fc20f3872ff9cb8bfc34af880897abd47f51d2b3c372f071bf3"
+  },
+  {
+    "guid": "eac99a90-58de-4c50-ac7b-8e5474c499a6",
+    "name": "Ep01_hand_circle_R",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "7e13926eabe480eaadd411cf5a24a943e0426dac8996894de755ebb7e27eb3e6"
+  },
+  {
+    "guid": "f7ffbad4-8d48-4153-ab4d-13a35ff78b0f",
+    "name": "Ep01_hand_circle_L",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "319e88147bb844fa65c3dffb826ac5795b9c351d6ceab96df01ad49c16dd5cc0"
+  },
+  {
+    "guid": "adac094b-de44-4fde-8eeb-0324b4c9376b",
+    "name": "Anterior_upper_overlap_R",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "35bf899ae5e8e4d952f7d29e2c1623f3e13b57eaedb0cdaf05390cc2334bacbe"
+  },
+  {
+    "guid": "8199a53f-3d06-4ab5-a483-51689c235319",
+    "name": "Anterior_upper_overlap_L",
+    "type": "CRotationDeformerSource",
+    "object_sha256": "7ebd6cbadd13cef405e9fe3951cb3b885ac01515ff6dd7807735b90ec7a00581"
+  },
+  {
+    "guid": "a4c490b0-e11b-44a0-aa42-f7c014bbf11d",
+    "name": "EP01_shared_r_upper",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "ee867ecc29b5f3bf0d8e5b8e415617bc39c16bbb06e165cca0145f5e242619af"
+  },
+  {
+    "guid": "2c792e9c-40b3-47c5-a0a1-cee950b91c25",
+    "name": "EP01_shared_r_fore",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "72cb1b8e8dc65ed945451f9f726d0e452eb186e15e828cfac35fc57937868e1c"
+  },
+  {
+    "guid": "7698c939-9b10-40d1-a37d-f5a52e8c17f2",
+    "name": "EP01_shared_r_hand",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "401d1c7baaf274628108e6b5efe009574ebec19a7614bdd0c4b369db2f03877f"
+  },
+  {
+    "guid": "a55a871f-e846-4a98-a871-b4176520530d",
+    "name": "EP01_shared_l_upper",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "edaf33aa04ebd21181941351078058773aa21fba7b1383e955576969a40ca899"
+  },
+  {
+    "guid": "8444edcd-193c-44cd-bb48-c0c4d75c6ff3",
+    "name": "EP01_shared_l_fore",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "75acb80a33f5bb8fea7016481cd19f7b346f509e066ee53c2956c4719012c649"
+  },
+  {
+    "guid": "09a125ee-5ae9-46d1-acc3-4643db8f75d0",
+    "name": "EP01_shared_l_hand",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "54a065b8721b65098c15c420a894a3dd147eeca24650235d27f3099147da63f0"
+  },
+  {
+    "guid": "e59ac409-a550-415f-8a12-c44adb34d35b",
+    "name": "EP01_hand_plane_r_front",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "a1e4e85b4bd3c733d4a7d2b3131883f4992e78e6e9f5266216a21311fecd34e3"
+  },
+  {
+    "guid": "3631c736-d973-4769-b8da-43c56508001b",
+    "name": "EP01_hand_plane_r_neutral",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "649d58f4e501483a507514a5ede20d54636a326c024daef7aa8105f88f43240c"
+  },
+  {
+    "guid": "66bf04f4-790a-46a4-b903-0ddac2e474bb",
+    "name": "EP01_hand_plane_r_mid",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "6c09b23e473a2c2704ef1414060f1a157d5f0f8326ed58fc100a2ba58f3b3d7c"
+  },
+  {
+    "guid": "daae26b9-d037-48a0-a150-b06cfe66aef7",
+    "name": "EP01_hand_plane_r_shoulder",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "7061d96c0b9afcb9d3dd9367a90af23cda19aec10bb202f6aad7255e36126a8a"
+  },
+  {
+    "guid": "c8a2c765-1890-4c4a-ba54-a7db892179f6",
+    "name": "EP01_hand_plane_r_lap",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "5a15dc8fd20a76fc71e895c5fea4be1e1074fa6100f5c665a74862ca89bd4051"
+  },
+  {
+    "guid": "63297f2a-93e2-473e-b462-680b64e086a7",
+    "name": "EP01_hand_plane_l_neutral",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "9e040abe6dca5c8b30348c315cacb893761aff0b71105380e969b69638b3aee9"
+  },
+  {
+    "guid": "11f6da67-602e-4418-a7f7-2f25aae94c68",
+    "name": "EP01_hand_plane_l_mid",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "bf62a494d64ec583735d7ec8893c774bd4573b739576232df2bd16a54278625c"
+  },
+  {
+    "guid": "34498190-ed51-4500-9124-3ac41bd31642",
+    "name": "EP01_hand_plane_l_front",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "bd78b1952e650dfe2fce80f2c8c7550a6603cc7d312a5a4480c82a91c7937774"
+  },
+  {
+    "guid": "e02d6184-e1f0-4881-8947-ef2d692c06b6",
+    "name": "EP01_hand_plane_l_shoulder",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "b16eba30a272665d469b21046762bf3f7c1e8cf3c56843bde5bf1e129254f054"
+  },
+  {
+    "guid": "3555bda8-0f02-4712-b716-8860c4e72472",
+    "name": "EP01_hand_plane_l_lap",
+    "type": "CWarpDeformerSource",
+    "object_sha256": "550afe38ef75fd252f1c62e77bb2368e895c4f85d45e8d60f77d07ebd46bbb58"
+  }
+]

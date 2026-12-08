@@ -1,0 +1,343 @@
+{
+  "front": {
+    "uid": "bcc6af92846d44aea870ac4a0bc34368",
+    "path": "C:\\live2d-test\\model-round2\\stage1r3b\\secchan_round2_step01_color_final_front.cmo3",
+    "sha256": "e1a91dd0ddd88c9ff555f12a74efe5ef1550eaecf2f9820de8abb355bc07cec8",
+    "new_chairs": [
+      {
+        "guid": "f16a170f-3fbc-4910-8ac5-21834840bf44",
+        "name": "yeswood_front_legs",
+        "crop": [
+          600,
+          1096,
+          1192,
+          1649
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_legs.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_legs.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          600,
+          1096
+        ]
+      },
+      {
+        "guid": "84c4e1e2-2761-4e10-b2a6-723f320f49ba",
+        "name": "yeswood_front_back",
+        "crop": [
+          601,
+          702,
+          1187,
+          1110
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_back.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_back.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          601,
+          702
+        ]
+      },
+      {
+        "guid": "5f464b1b-f1a0-4978-910e-f5b213fb7fff",
+        "name": "yeswood_front_seat",
+        "crop": [
+          638,
+          1051,
+          1155,
+          1125
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_seat.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_seat.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          638,
+          1051
+        ]
+      }
+    ],
+    "character_objects": 205,
+    "character_materials": 148,
+    "character_all_exact": true,
+    "poses": [
+      {
+        "name": "neutral",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 1,
+          "ExArmArtR": 4,
+          "ExArmArtL": 4
+        }
+      },
+      {
+        "name": "arms_side",
+        "parameters": {
+          "ExArmRaiseR": 18,
+          "ExArmRaiseL": 18
+        }
+      },
+      {
+        "name": "raise150",
+        "parameters": {
+          "ExArmRaiseR": 30,
+          "ExArmRaiseL": 30
+        }
+      },
+      {
+        "name": "chair_hold_original",
+        "parameters": {
+          "ExHandCloseR": 1,
+          "ExHandCloseL": 1
+        }
+      },
+      {
+        "name": "chair_hold_art",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExArmArtR": 0,
+          "ExArmArtL": 0,
+          "ExHandCloseR": 1,
+          "ExHandCloseL": 1
+        }
+      },
+      {
+        "name": "chair_hold_art_lap0",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 0,
+          "ExArmArtR": 4,
+          "ExArmArtL": 4,
+          "ExHandCloseR": 1,
+          "ExHandCloseL": 1
+        }
+      },
+      {
+        "name": "chair_grip_lap_0_2",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 0.2,
+          "ExArmArtR": 0,
+          "ExArmArtL": 0
+        }
+      },
+      {
+        "name": "chair_grip_lap_0_35",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 0.35,
+          "ExArmArtR": 0,
+          "ExArmArtL": 0
+        }
+      },
+      {
+        "name": "chair_grip_lap_0_5",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 0.5,
+          "ExArmArtR": 0,
+          "ExArmArtL": 0
+        }
+      },
+      {
+        "name": "chair_grip_heel_up",
+        "parameters": {
+          "ExExerciseActive": 1,
+          "ExHandsLap": 0.35,
+          "ExArmArtR": 0,
+          "ExArmArtL": 0,
+          "ExHeelUpR": 1,
+          "ExHeelUpL": 1
+        }
+      }
+    ]
+  },
+  "right": {
+    "uid": "86cb2ffb8c8646a091847f513cc7178f",
+    "path": "C:\\live2d-test\\model-round2\\stage1r3\\secchan_round2_step01_color_right.cmo3",
+    "sha256": "ed268f4a3365fff2abfa2ddd39a5bae65131f28f622875e5b3d48457438c8161",
+    "new_chairs": [
+      {
+        "guid": "28556a4e-bc4b-42ff-a3b2-49703603c219",
+        "name": "yeswood_right_legs",
+        "crop": [
+          791,
+          1027,
+          1274,
+          1508
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_legs.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_legs.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          791,
+          1027
+        ]
+      },
+      {
+        "guid": "62c3c707-e9eb-4ff8-9791-efefc8863e56",
+        "name": "yeswood_right_back",
+        "crop": [
+          1112,
+          663,
+          1187,
+          1032
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_back.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_back.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          1112,
+          663
+        ]
+      },
+      {
+        "guid": "95647a83-7da8-443b-bd69-afee5b315fb0",
+        "name": "yeswood_right_seat",
+        "crop": [
+          721,
+          995,
+          1183,
+          1042
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_seat.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_right_seat.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          721,
+          995
+        ]
+      }
+    ],
+    "character_objects": 5,
+    "character_materials": 5,
+    "character_all_exact": true,
+    "poses": [
+      {
+        "name": "knee_0",
+        "parameters": {
+          "ExKneeR": 0
+        }
+      },
+      {
+        "name": "knee_15",
+        "parameters": {
+          "ExKneeR": 15
+        }
+      },
+      {
+        "name": "knee_30",
+        "parameters": {
+          "ExKneeR": 30
+        }
+      }
+    ]
+  },
+  "left": {
+    "uid": "16f3d5d813e64c89a4c8479e26eb6a1d",
+    "path": "C:\\live2d-test\\model-round2\\stage1r3\\secchan_round2_step01_color_left.cmo3",
+    "sha256": "72a71546078a1e26e1caa19151941f3b7817c8354af3f733c5b8afeccb9162c2",
+    "new_chairs": [
+      {
+        "guid": "eca0283b-2d0d-435c-a016-d04af449a03c",
+        "name": "yeswood_left_legs",
+        "crop": [
+          262,
+          1027,
+          745,
+          1508
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_left_legs.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          262,
+          1027
+        ],
+        "reflection_of": "yeswood_right_legs"
+      },
+      {
+        "guid": "7a59d01b-4690-4f8a-8727-1b9045991c27",
+        "name": "yeswood_left_back",
+        "crop": [
+          349,
+          663,
+          424,
+          1032
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_left_back.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          349,
+          663
+        ],
+        "reflection_of": "yeswood_right_back"
+      },
+      {
+        "guid": "0d7b436d-87cd-4cd0-84e7-09fdf599590f",
+        "name": "yeswood_left_seat",
+        "crop": [
+          353,
+          995,
+          815,
+          1042
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_left_seat.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          353,
+          995
+        ],
+        "reflection_of": "yeswood_right_seat"
+      }
+    ],
+    "character_objects": 6,
+    "character_materials": 5,
+    "character_all_exact": true,
+    "poses": [
+      {
+        "name": "knee_0",
+        "parameters": {
+          "ExKneeR": 0
+        }
+      },
+      {
+        "name": "knee_15",
+        "parameters": {
+          "ExKneeR": 15
+        }
+      },
+      {
+        "name": "knee_30",
+        "parameters": {
+          "ExKneeR": 30
+        }
+      }
+    ]
+  }
+}

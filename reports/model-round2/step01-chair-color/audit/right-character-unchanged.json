@@ -1,0 +1,57 @@
+[
+  {
+    "guid": "73884375-01e6-483d-83a1-45cfa23ef004",
+    "name": "leg_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "6314ed2508b7bf93fea6b4f1382cb4e2efb4762104fc946a1a37ff8fac08b89f",
+    "texture_rgba_sha256": "dc7af196af26dae9eda84c82db00213fbc291a50216a7f043cac34ccf523c491",
+    "texture_size": [
+      608,
+      687
+    ]
+  },
+  {
+    "guid": "f51909c1-75c3-44cb-b6e8-c9bf022e780c",
+    "name": "static_body",
+    "type": "CArtMeshSource",
+    "object_sha256": "2a9834e86d10628b3d29574e025c4de31db57ce72d31619957956f16140cef0a",
+    "texture_rgba_sha256": "bb831b7603260a3761299873140fdbf9d7f9e89192ee911c65407ebd0c8c6fcf",
+    "texture_size": [
+      634,
+      1493
+    ]
+  },
+  {
+    "guid": "5db592ff-104b-4203-8f63-7a6288a2d76f",
+    "name": "leg_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "6683b4ddc9f0018ba11b0cd7bdcd45a4d6b595a65cef8d468213ec2d18962c04",
+    "texture_rgba_sha256": "1733dd981beefa11f16eac68530c63080faec6907d81ceec5e37bbee16ddc1da",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "3d490133-5cfe-4dc9-9643-168a8ec5a5d5",
+    "name": "leg_r",
+    "type": "CArtMeshSource",
+    "object_sha256": "016cbe82a981108e538df98efe660e9a640a0be74b9de58d4d20560d17a1ff06",
+    "texture_rgba_sha256": "c2e42a66d67da9c86f9d2c7778cb77854ff8012bb58c182cf8969024a698df68",
+    "texture_size": [
+      1024,
+      1536
+    ]
+  },
+  {
+    "guid": "44bfb242-4d5b-464d-8aa9-fbef1b4c211d",
+    "name": "EP01_side_blink",
+    "type": "CArtMeshSource",
+    "object_sha256": "80809a0b93c223cf5c9357f30890d76deb2b0ec5340fb12475e53b86cd73993b",
+    "texture_rgba_sha256": "4080af7c3548495515d7031c05aa59ea30b9957002850f792d7be697f4d3daf7",
+    "texture_size": [
+      54,
+      68
+    ]
+  }
+]

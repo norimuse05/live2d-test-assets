@@ -1,0 +1,17 @@
+{
+  "material_guid": "946c99b2-6a4e-44c8-b20a-db154a276fd4",
+  "width": 586,
+  "height": 408,
+  "image_to_source": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "affected_mesh_guids": [
+    "84c4e1e2-2761-4e10-b2a6-723f320f49ba"
+  ],
+  "path": "C:\\live2d-test\\model-round2\\chair-art-v3\\yeswood_front_back.png"
+}
