@@ -1,0 +1,13 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames_decoded": 18000,
+  "duration_seconds": 600,
+  "audio_streams": 0,
+  "selected_frames": 156,
+  "sha256": "1b2aa094012379f88f02f712265ded2f1cb326f7f01bd315705452d0e8c30a75",
+  "source_unique_poses": 2160,
+  "all_timeline_samples": 18013,
+  "background": "Plain proof wall #503C28, not final room artwork"
+}

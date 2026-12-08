@@ -1,0 +1,215 @@
+{
+  "front": {
+    "size": [
+      1792,
+      1792
+    ],
+    "seat_y": 1095,
+    "floor_y": 1640,
+    "scale_px_per_cm": 11.978021978021978,
+    "seat_width_cm": 42,
+    "back_width_cm": 48,
+    "back_height_cm": 14.5,
+    "seat_to_back_top_cm": 32.5,
+    "layers": [
+      {
+        "name": "yeswood_front_legs",
+        "crop": [
+          600,
+          1096,
+          1192,
+          1649
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_legs.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_legs.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          600,
+          1096
+        ]
+      },
+      {
+        "name": "yeswood_front_back",
+        "crop": [
+          604,
+          705,
+          1184,
+          1107
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_back.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_back.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          604,
+          705
+        ]
+      },
+      {
+        "name": "yeswood_front_seat",
+        "crop": [
+          638,
+          1051,
+          1155,
+          1125
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_seat.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_front_seat.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          638,
+          1051
+        ]
+      }
+    ]
+  },
+  "right": {
+    "size": [
+      1536,
+      1536
+    ],
+    "seat_y": 1015,
+    "floor_y": 1500,
+    "scale_px_per_cm": 10.659340659340659,
+    "seat_depth_cm": 42,
+    "seat_to_back_top_cm": 32.5,
+    "layers": [
+      {
+        "name": "yeswood_right_legs",
+        "crop": [
+          791,
+          1027,
+          1274,
+          1508
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_legs.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_legs.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          791,
+          1027
+        ]
+      },
+      {
+        "name": "yeswood_right_back",
+        "crop": [
+          1116,
+          666,
+          1184,
+          1029
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_back.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_back.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          1116,
+          666
+        ]
+      },
+      {
+        "name": "yeswood_right_seat",
+        "crop": [
+          721,
+          995,
+          1183,
+          1042
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_seat.png",
+        "svg": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_right_seat.svg",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          721,
+          995
+        ]
+      }
+    ]
+  },
+  "left": {
+    "size": [
+      1536,
+      1536
+    ],
+    "seat_y": 1015,
+    "floor_y": 1500,
+    "scale_px_per_cm": 10.659340659340659,
+    "seat_depth_cm": 42,
+    "seat_to_back_top_cm": 32.5,
+    "layers": [
+      {
+        "name": "yeswood_left_legs",
+        "crop": [
+          262,
+          1027,
+          745,
+          1508
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_left_legs.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          262,
+          1027
+        ],
+        "reflection_of": "yeswood_right_legs"
+      },
+      {
+        "name": "yeswood_left_back",
+        "crop": [
+          352,
+          666,
+          420,
+          1029
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_left_back.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          352,
+          666
+        ],
+        "reflection_of": "yeswood_right_back"
+      },
+      {
+        "name": "yeswood_left_seat",
+        "crop": [
+          353,
+          995,
+          815,
+          1042
+        ],
+        "png": "C:\\live2d-test\\model-round2\\chair-art\\yeswood_left_seat.png",
+        "affine": [
+          1,
+          0,
+          0,
+          1,
+          353,
+          995
+        ],
+        "reflection_of": "yeswood_right_seat"
+      }
+    ],
+    "reflection_axis_x": 768
+  }
+}

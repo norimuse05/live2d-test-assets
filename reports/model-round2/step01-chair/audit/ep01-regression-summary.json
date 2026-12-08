@@ -1,0 +1,24 @@
+{
+  "stage": 1,
+  "models": {
+    "front": {
+      "unique_poses": 1898,
+      "maximum_channel_difference": 0,
+      "difference_pixels_sum": 0,
+      "all_frame_samples": 16211
+    },
+    "right": {
+      "unique_poses": 131,
+      "maximum_channel_difference": 0,
+      "difference_pixels_sum": 0,
+      "all_frame_samples": 901
+    },
+    "left": {
+      "unique_poses": 131,
+      "maximum_channel_difference": 0,
+      "difference_pixels_sum": 0,
+      "all_frame_samples": 901
+    }
+  },
+  "method": "All existing Native CAN3 float32 poses rerendered; 18000 timeline frames plus 13 endpoints mapped. New controls use zero defaults. Stages 2+ compared to step01 chair model at same resolution and pose."
+}
