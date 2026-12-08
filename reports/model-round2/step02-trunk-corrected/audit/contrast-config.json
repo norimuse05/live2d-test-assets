@@ -1,0 +1,131 @@
+{
+  "output_directory": "C:\\live2d-test\\model-round2\\stage2c",
+  "models": {
+    "front": {
+      "underlay": "C:\\live2d-test\\model-round2\\renders\\chair-shadow-v3b-underlay-front\\chair_only.png",
+      "model": {
+        "path": "C:\\live2d-test\\model-round2\\stage2c\\secchan_round2_step02_trunk_corrected.cmo3",
+        "sha256": "7ab9529435c92bf5ae46d0873aae3ec66973c8e56be6b1a79c043779a2f923f3",
+        "stage": "2c"
+      },
+      "poses": [
+        {
+          "name": "neutral",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\neutral.png"
+        },
+        {
+          "name": "ExTorsoTwist_m1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoTwist": -1
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoTwist_m1.png"
+        },
+        {
+          "name": "ExTorsoTwist_m0_5",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoTwist": -0.5
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoTwist_m0_5.png"
+        },
+        {
+          "name": "ExTorsoTwist_p0_5",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoTwist": 0.5
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoTwist_p0_5.png"
+        },
+        {
+          "name": "ExTorsoTwist_p1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoTwist": 1
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoTwist_p1.png"
+        },
+        {
+          "name": "ExTorsoSideBend_m1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoSideBend": -1
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoSideBend_m1.png"
+        },
+        {
+          "name": "ExTorsoSideBend_m0_5",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoSideBend": -0.5
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoSideBend_m0_5.png"
+        },
+        {
+          "name": "ExTorsoSideBend_p0_5",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoSideBend": 0.5
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoSideBend_p0_5.png"
+        },
+        {
+          "name": "ExTorsoSideBend_p1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 1,
+            "ExArmArtR": 4,
+            "ExArmArtL": 4,
+            "ExTorsoSideBend": 1
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\ExTorsoSideBend_p1.png"
+        },
+        {
+          "name": "sidebend_raised_m1",
+          "parameters": {
+            "ExTorsoSideBend": -1,
+            "ExArmRaiseR": 30,
+            "ExArmRaiseL": 30
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\sidebend_raised_m1.png"
+        },
+        {
+          "name": "sidebend_raised_1",
+          "parameters": {
+            "ExTorsoSideBend": 1,
+            "ExArmRaiseR": 30,
+            "ExArmRaiseL": 30
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2c-demo\\sidebend_raised_1.png"
+        }
+      ]
+    }
+  }
+}

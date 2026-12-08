@@ -1,0 +1,7035 @@
+[
+  {
+    "frame": 0,
+    "time": 0.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 1,
+    "time": 0.03333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 2,
+    "time": 0.06666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 3,
+    "time": 0.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 4,
+    "time": 0.13333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 5,
+    "time": 0.16666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 6,
+    "time": 0.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 7,
+    "time": 0.23333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 8,
+    "time": 0.26666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 9,
+    "time": 0.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 10,
+    "time": 0.3333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 11,
+    "time": 0.36666666666666664,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 12,
+    "time": 0.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 13,
+    "time": 0.43333333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 14,
+    "time": 0.4666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 15,
+    "time": 0.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 16,
+    "time": 0.5333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 17,
+    "time": 0.5666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 18,
+    "time": 0.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 19,
+    "time": 0.6333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 20,
+    "time": 0.6666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 21,
+    "time": 0.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 22,
+    "time": 0.7333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 23,
+    "time": 0.7666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 24,
+    "time": 0.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 25,
+    "time": 0.8333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 26,
+    "time": 0.8666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 27,
+    "time": 0.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 28,
+    "time": 0.9333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 29,
+    "time": 0.9666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 30,
+    "time": 1.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 31,
+    "time": 1.0333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0008240740740740793,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_52b4180daec0f841abc4"
+  },
+  {
+    "frame": 32,
+    "time": 1.0666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.003259259259259258,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_3a58476c2c36c6a94e30"
+  },
+  {
+    "frame": 33,
+    "time": 1.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0072500000000000125,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_3dead1bb13e99e877a5b"
+  },
+  {
+    "frame": 34,
+    "time": 1.1333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.012740740740740737,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7ce145a03aa32c5fc9f3"
+  },
+  {
+    "frame": 35,
+    "time": 1.1666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.019675925925925944,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_734f8276f29c8ae96ba7"
+  },
+  {
+    "frame": 36,
+    "time": 1.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.027999999999999983,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_62997f483b6d1df08a0b"
+  },
+  {
+    "frame": 37,
+    "time": 1.2333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.037657407407407424,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8cd9bb622e9fd88d1974"
+  },
+  {
+    "frame": 38,
+    "time": 1.2666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.048592592592592576,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_84e03c0bfc1e3edb60dd"
+  },
+  {
+    "frame": 39,
+    "time": 1.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.06075000000000002,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_79265379ea754ebf1028"
+  },
+  {
+    "frame": 40,
+    "time": 1.3333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.07407407407407406,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4e82d0a7b247d8c05e51"
+  },
+  {
+    "frame": 41,
+    "time": 1.3666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.08850925925925927,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8632759d48862a496f3d"
+  },
+  {
+    "frame": 42,
+    "time": 1.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.10399999999999995,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c65c490b09ffb64ffea7"
+  },
+  {
+    "frame": 43,
+    "time": 1.4333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.12049074074074075,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_90eb7f43d78974b3a2e6"
+  },
+  {
+    "frame": 44,
+    "time": 1.4666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.13792592592592587,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_5ca815c44a862b667297"
+  },
+  {
+    "frame": 45,
+    "time": 1.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.15625,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0d553d73661ab481e0d2"
+  },
+  {
+    "frame": 46,
+    "time": 1.5333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.17540740740740748,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c3d01826942a7dc72eeb"
+  },
+  {
+    "frame": 47,
+    "time": 1.5666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.1953425925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_1370c69197c1f9c005f8"
+  },
+  {
+    "frame": 48,
+    "time": 1.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.21600000000000005,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c709fb9bbddcb37bb2dc"
+  },
+  {
+    "frame": 49,
+    "time": 1.6333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.23732407407407405,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9084490b3d869b969519"
+  },
+  {
+    "frame": 50,
+    "time": 1.6666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.2592592592592593,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9a322bece4d1de70f3ea"
+  },
+  {
+    "frame": 51,
+    "time": 1.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.28174999999999994,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8df7f4ce583ae6bad744"
+  },
+  {
+    "frame": 52,
+    "time": 1.7333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.3047407407407408,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d8a9a93a8d11f321acf8"
+  },
+  {
+    "frame": 53,
+    "time": 1.7666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.3281759259259259,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b7856922bd62211dea4b"
+  },
+  {
+    "frame": 54,
+    "time": 1.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.3520000000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_6c98573570fc620b7952"
+  },
+  {
+    "frame": 55,
+    "time": 1.8333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.3761574074074074,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ed808efba4cbe1a4b642"
+  },
+  {
+    "frame": 56,
+    "time": 1.8666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.4005925925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f5b1c155431c635e1e4e"
+  },
+  {
+    "frame": 57,
+    "time": 1.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.4252499999999999,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_dafe013fdbf1383eb5f8"
+  },
+  {
+    "frame": 58,
+    "time": 1.9333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.45007407407407407,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8274999e44fd21570912"
+  },
+  {
+    "frame": 59,
+    "time": 1.9666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.4750092592592591,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_284f137267a2d15f6e93"
+  },
+  {
+    "frame": 60,
+    "time": 2.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_425c5b6f3850d68c0902"
+  },
+  {
+    "frame": 61,
+    "time": 2.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5249907407407406,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4b3a85a09d61cb76eb55"
+  },
+  {
+    "frame": 62,
+    "time": 2.066666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.549925925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ebdf7e86e45b7a7d8ad2"
+  },
+  {
+    "frame": 63,
+    "time": 2.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5747500000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_186b09253d670934cc44"
+  },
+  {
+    "frame": 64,
+    "time": 2.1333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5994074074074074,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_79399374f2494db02755"
+  },
+  {
+    "frame": 65,
+    "time": 2.1666666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6238425925925924,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4504183d2495797a973e"
+  },
+  {
+    "frame": 66,
+    "time": 2.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6480000000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_650fe47e5005342f7828"
+  },
+  {
+    "frame": 67,
+    "time": 2.2333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6718240740740742,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_095ed3f8323e3fddecbb"
+  },
+  {
+    "frame": 68,
+    "time": 2.2666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6952592592592592,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_6be0cb62621a2c20e9e4"
+  },
+  {
+    "frame": 69,
+    "time": 2.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7182499999999998,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_a1f9b65e3bfbee8316a8"
+  },
+  {
+    "frame": 70,
+    "time": 2.3333333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7407407407407408,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_3c06c0ec18f255541584"
+  },
+  {
+    "frame": 71,
+    "time": 2.3666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7626759259259259,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_6e5ece833ddca1fc16e9"
+  },
+  {
+    "frame": 72,
+    "time": 2.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7839999999999999,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e2e1bd5e5e3553b3a291"
+  },
+  {
+    "frame": 73,
+    "time": 2.433333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8046574074074072,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_46f699d2ea3212ef03b9"
+  },
+  {
+    "frame": 74,
+    "time": 2.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8245925925925928,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_cf7f2452f55f337bce03"
+  },
+  {
+    "frame": 75,
+    "time": 2.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.84375,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_1062d88b7bee77b6daae"
+  },
+  {
+    "frame": 76,
+    "time": 2.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8620740740740741,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_51161052ef968bba438b"
+  },
+  {
+    "frame": 77,
+    "time": 2.566666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8795092592592593,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7baa9a8712960eb415c7"
+  },
+  {
+    "frame": 78,
+    "time": 2.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8960000000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_cc9e7fa9a925b478ad2e"
+  },
+  {
+    "frame": 79,
+    "time": 2.6333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9114907407407408,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_199bf59760c9b9177eb5"
+  },
+  {
+    "frame": 80,
+    "time": 2.6666666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9259259259259258,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_2c7d3de0f82bf3530c74"
+  },
+  {
+    "frame": 81,
+    "time": 2.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.93925,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9701529f8562c573badf"
+  },
+  {
+    "frame": 82,
+    "time": 2.7333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9514074074074075,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b1d8fbe7dba2b0f74351"
+  },
+  {
+    "frame": 83,
+    "time": 2.7666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9623425925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9f4d8fca366021100a08"
+  },
+  {
+    "frame": 84,
+    "time": 2.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.972,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_6386a78654ee308af4f5"
+  },
+  {
+    "frame": 85,
+    "time": 2.8333333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9803240740740741,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_82e507f9ca392253f5b5"
+  },
+  {
+    "frame": 86,
+    "time": 2.8666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9872592592592593,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c5b77de3398e8d092c78"
+  },
+  {
+    "frame": 87,
+    "time": 2.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.99275,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_fb4d76c1dc8d3fa22a24"
+  },
+  {
+    "frame": 88,
+    "time": 2.933333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9967407407407407,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d594a0fae913cf22b959"
+  },
+  {
+    "frame": 89,
+    "time": 2.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.999175925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_eb3efd2d3ed67f945f89"
+  },
+  {
+    "frame": 90,
+    "time": 3.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 91,
+    "time": 3.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 92,
+    "time": 3.066666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 93,
+    "time": 3.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 94,
+    "time": 3.1333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 95,
+    "time": 3.1666666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 96,
+    "time": 3.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 97,
+    "time": 3.2333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 98,
+    "time": 3.2666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 99,
+    "time": 3.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 100,
+    "time": 3.3333333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 101,
+    "time": 3.3666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 102,
+    "time": 3.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 103,
+    "time": 3.433333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 104,
+    "time": 3.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 105,
+    "time": 3.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 106,
+    "time": 3.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 107,
+    "time": 3.566666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 108,
+    "time": 3.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 109,
+    "time": 3.6333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 110,
+    "time": 3.6666666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 111,
+    "time": 3.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 112,
+    "time": 3.7333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 113,
+    "time": 3.7666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 114,
+    "time": 3.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 115,
+    "time": 3.8333333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 116,
+    "time": 3.8666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 117,
+    "time": 3.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 118,
+    "time": 3.933333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 119,
+    "time": 3.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 120,
+    "time": 4.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4921bc2a7e3e0b0bc892"
+  },
+  {
+    "frame": 121,
+    "time": 4.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9983518518518518,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b91d70838d8852dd51a3"
+  },
+  {
+    "frame": 122,
+    "time": 4.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9934814814814815,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_aef09b875f698079ae81"
+  },
+  {
+    "frame": 123,
+    "time": 4.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9855000000000002,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_140fec23e75623884473"
+  },
+  {
+    "frame": 124,
+    "time": 4.133333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9745185185185183,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ccb5f2dc154aaa46553e"
+  },
+  {
+    "frame": 125,
+    "time": 4.166666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.960648148148148,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ac90c3f6f9e1b6b8d8ee"
+  },
+  {
+    "frame": 126,
+    "time": 4.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.944,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_88f7369671512e56a2a4"
+  },
+  {
+    "frame": 127,
+    "time": 4.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9246851851851852,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9fe1889c300257f6aa32"
+  },
+  {
+    "frame": 128,
+    "time": 4.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.9028148148148148,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8e36bbb3f32c2399dda5"
+  },
+  {
+    "frame": 129,
+    "time": 4.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8785000000000002,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9135ee52971366255213"
+  },
+  {
+    "frame": 130,
+    "time": 4.333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8518518518518521,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_551d9ed9e34023f50e46"
+  },
+  {
+    "frame": 131,
+    "time": 4.366666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.8229814814814819,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_a7130078b4e2f7c49b3e"
+  },
+  {
+    "frame": 132,
+    "time": 4.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7919999999999997,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_af49b96df382519892ef"
+  },
+  {
+    "frame": 133,
+    "time": 4.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.7590185185185183,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_75e7c94f40e2615f5b2a"
+  },
+  {
+    "frame": 134,
+    "time": 4.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.724148148148148,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b02540f38ffd96110392"
+  },
+  {
+    "frame": 135,
+    "time": 4.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6875,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f772befbe114663dfde1"
+  },
+  {
+    "frame": 136,
+    "time": 4.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6491851851851853,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d1c348678efdfc8b8e9b"
+  },
+  {
+    "frame": 137,
+    "time": 4.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.6093148148148151,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d00c129c0094f244a70b"
+  },
+  {
+    "frame": 138,
+    "time": 4.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5680000000000004,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_fa29426d8b2e6f2c586d"
+  },
+  {
+    "frame": 139,
+    "time": 4.633333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.5253518518518513,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ec32f1818f108bc61e24"
+  },
+  {
+    "frame": 140,
+    "time": 4.666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.48148148148148107,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_853532de4283a9c59009"
+  },
+  {
+    "frame": 141,
+    "time": 4.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.4364999999999998,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_57be8651f83e006193f8"
+  },
+  {
+    "frame": 142,
+    "time": 4.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.3905185185185184,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4fd7f78b43bc84c6a1f2"
+  },
+  {
+    "frame": 143,
+    "time": 4.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.34364814814814815,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_3210b9da2e7862105901"
+  },
+  {
+    "frame": 144,
+    "time": 4.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.29600000000000026,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_79d4a17c03e07976f4ca"
+  },
+  {
+    "frame": 145,
+    "time": 4.833333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.24768518518518556,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f157281261fdb08dd475"
+  },
+  {
+    "frame": 146,
+    "time": 4.866666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.19881481481481544,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c7b19b20f3afadb11a02"
+  },
+  {
+    "frame": 147,
+    "time": 4.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.14949999999999952,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_bdf33d06a202c0b359fa"
+  },
+  {
+    "frame": 148,
+    "time": 4.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.09985185185185153,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_dc9e5cf1702a5ffe2fd0"
+  },
+  {
+    "frame": 149,
+    "time": 4.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.049981481481481294,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d61305a7cbf3340c2ceb"
+  },
+  {
+    "frame": 150,
+    "time": 5.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 151,
+    "time": 5.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.04998148148148118,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0e1e6c50f304c7808aae"
+  },
+  {
+    "frame": 152,
+    "time": 5.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.09985185185185164,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_14a0bc080327bf463995"
+  },
+  {
+    "frame": 153,
+    "time": 5.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.14949999999999952,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ff451046a8266e3f4e7f"
+  },
+  {
+    "frame": 154,
+    "time": 5.133333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.19881481481481544,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_1052d569c7beeccd8ca0"
+  },
+  {
+    "frame": 155,
+    "time": 5.166666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.24768518518518556,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e9d239cf62e4f3196c42"
+  },
+  {
+    "frame": 156,
+    "time": 5.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.29600000000000026,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7f29ff63605154718a54"
+  },
+  {
+    "frame": 157,
+    "time": 5.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.34364814814814837,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d77b9f1b75eb5d2737b4"
+  },
+  {
+    "frame": 158,
+    "time": 5.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.3905185185185185,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_833faa34f615f5c56b9f"
+  },
+  {
+    "frame": 159,
+    "time": 5.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.43649999999999967,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_68d6002d05214c55693c"
+  },
+  {
+    "frame": 160,
+    "time": 5.333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.4814814814814812,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ccdc2e07349f7d02d8bf"
+  },
+  {
+    "frame": 161,
+    "time": 5.366666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5253518518518514,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_5ce446bb5e3fe934d56d"
+  },
+  {
+    "frame": 162,
+    "time": 5.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5680000000000005,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9ea0f322d1a60b101fdb"
+  },
+  {
+    "frame": 163,
+    "time": 5.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6093148148148151,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_db56938892f8a6d94217"
+  },
+  {
+    "frame": 164,
+    "time": 5.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6491851851851855,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7032c0ba6c13435fb2ab"
+  },
+  {
+    "frame": 165,
+    "time": 5.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6875,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b5aac0aa6f4dafd1258f"
+  },
+  {
+    "frame": 166,
+    "time": 5.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7241481481481482,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_573a10168648a26a2dca"
+  },
+  {
+    "frame": 167,
+    "time": 5.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7590185185185181,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_596541e5ccbe877d50b9"
+  },
+  {
+    "frame": 168,
+    "time": 5.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7919999999999996,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_2d5365cd3842dda81afc"
+  },
+  {
+    "frame": 169,
+    "time": 5.633333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8229814814814818,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b41e0dddb2c085c731f6"
+  },
+  {
+    "frame": 170,
+    "time": 5.666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8518518518518519,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e1d9eb442e78986db07b"
+  },
+  {
+    "frame": 171,
+    "time": 5.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8785000000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_06866d713fe44919b58b"
+  },
+  {
+    "frame": 172,
+    "time": 5.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.902814814814815,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f162328bcc8ad7de16f1"
+  },
+  {
+    "frame": 173,
+    "time": 5.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9246851851851852,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_31a46621cf73aacac8ec"
+  },
+  {
+    "frame": 174,
+    "time": 5.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.944,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_035e813e24e563878270"
+  },
+  {
+    "frame": 175,
+    "time": 5.833333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9606481481481479,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e98bca04a94e65852521"
+  },
+  {
+    "frame": 176,
+    "time": 5.866666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9745185185185183,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_63a132bc8da160ff8489"
+  },
+  {
+    "frame": 177,
+    "time": 5.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9855,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c7fc752e1adcd893f739"
+  },
+  {
+    "frame": 178,
+    "time": 5.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9934814814814814,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c4041a4e775c6c00c6c1"
+  },
+  {
+    "frame": 179,
+    "time": 5.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9983518518518519,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_2f83e44284b648c01dfa"
+  },
+  {
+    "frame": 180,
+    "time": 6.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 181,
+    "time": 6.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 182,
+    "time": 6.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 183,
+    "time": 6.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 184,
+    "time": 6.133333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 185,
+    "time": 6.166666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 186,
+    "time": 6.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 187,
+    "time": 6.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 188,
+    "time": 6.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 189,
+    "time": 6.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 190,
+    "time": 6.333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 191,
+    "time": 6.366666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 192,
+    "time": 6.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 193,
+    "time": 6.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 194,
+    "time": 6.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 195,
+    "time": 6.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 196,
+    "time": 6.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 197,
+    "time": 6.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 198,
+    "time": 6.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 199,
+    "time": 6.633333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 200,
+    "time": 6.666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 201,
+    "time": 6.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 202,
+    "time": 6.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 203,
+    "time": 6.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 204,
+    "time": 6.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 205,
+    "time": 6.833333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 206,
+    "time": 6.866666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 207,
+    "time": 6.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 208,
+    "time": 6.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 209,
+    "time": 6.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 210,
+    "time": 7.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -1.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_4ace295f4a459d1f0c37"
+  },
+  {
+    "frame": 211,
+    "time": 7.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.999175925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_dab02c187611df3e9b7e"
+  },
+  {
+    "frame": 212,
+    "time": 7.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9967407407407408,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_510233d8ee9ed4ab0d9b"
+  },
+  {
+    "frame": 213,
+    "time": 7.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.99275,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7a3f088336ba0abb81d6"
+  },
+  {
+    "frame": 214,
+    "time": 7.133333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9872592592592592,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0de9e19ab4756e68c295"
+  },
+  {
+    "frame": 215,
+    "time": 7.166666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.980324074074074,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0a32843bacd56b32655d"
+  },
+  {
+    "frame": 216,
+    "time": 7.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.972,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f0a764cef4eeecb6495e"
+  },
+  {
+    "frame": 217,
+    "time": 7.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9623425925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7620a5ec55a34a920995"
+  },
+  {
+    "frame": 218,
+    "time": 7.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9514074074074075,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c0cf30ced44fb45e347e"
+  },
+  {
+    "frame": 219,
+    "time": 7.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.93925,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_11f2aac9ae4440421fa7"
+  },
+  {
+    "frame": 220,
+    "time": 7.333333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.925925925925926,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_feed4c144e5d9941a3cd"
+  },
+  {
+    "frame": 221,
+    "time": 7.366666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.9114907407407409,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ab228aaf15fa9e116d7e"
+  },
+  {
+    "frame": 222,
+    "time": 7.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8959999999999998,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_1626347b5e65e0b52123"
+  },
+  {
+    "frame": 223,
+    "time": 7.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8795092592592592,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_813731afe30295beaaac"
+  },
+  {
+    "frame": 224,
+    "time": 7.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.862074074074074,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9b39ef274896e4270a99"
+  },
+  {
+    "frame": 225,
+    "time": 7.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.84375,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ec7558c2847c32eaf416"
+  },
+  {
+    "frame": 226,
+    "time": 7.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8245925925925927,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0ecb4b4ba54a7662fb88"
+  },
+  {
+    "frame": 227,
+    "time": 7.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.8046574074074075,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_aa97c5de1e6f4f2ed888"
+  },
+  {
+    "frame": 228,
+    "time": 7.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7840000000000003,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_57c927c8d7244690c1f2"
+  },
+  {
+    "frame": 229,
+    "time": 7.633333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7626759259259257,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_75b52ba14cac96057a6f"
+  },
+  {
+    "frame": 230,
+    "time": 7.666666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7407407407407405,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7702efc75beba3f6f613"
+  },
+  {
+    "frame": 231,
+    "time": 7.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.7182499999999998,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_8703efbea907898b7734"
+  },
+  {
+    "frame": 232,
+    "time": 7.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6952592592592592,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_29234169355f14e8b2c3"
+  },
+  {
+    "frame": 233,
+    "time": 7.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6718240740740741,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_5d86350b0034934abde1"
+  },
+  {
+    "frame": 234,
+    "time": 7.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6480000000000001,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_7648e562d348c9d57279"
+  },
+  {
+    "frame": 235,
+    "time": 7.833333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.6238425925925928,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_36facfb40866dbb4a58b"
+  },
+  {
+    "frame": 236,
+    "time": 7.866666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5994074074074077,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9c9f773b7395b04f0bb1"
+  },
+  {
+    "frame": 237,
+    "time": 7.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5747499999999998,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9d92879df3863c4857a8"
+  },
+  {
+    "frame": 238,
+    "time": 7.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5499259259259257,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_44349fda920dc966e132"
+  },
+  {
+    "frame": 239,
+    "time": 7.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5249907407407406,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_18301d5b8937ba4f7208"
+  },
+  {
+    "frame": 240,
+    "time": 8.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.5,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_2c6ecacd92fea6a7f1d5"
+  },
+  {
+    "frame": 241,
+    "time": 8.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.4750092592592594,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d86bddb7d95dce4fa3b1"
+  },
+  {
+    "frame": 242,
+    "time": 8.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.4500740740740742,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_27434870e6c8c4e580ec"
+  },
+  {
+    "frame": 243,
+    "time": 8.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.42525000000000024,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_58d8eac5a9cf157a523a"
+  },
+  {
+    "frame": 244,
+    "time": 8.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.40059259259259294,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_699898df1711293d5d77"
+  },
+  {
+    "frame": 245,
+    "time": 8.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.3761574074074078,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_82f9d2f56422660c9cc9"
+  },
+  {
+    "frame": 246,
+    "time": 8.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.3520000000000004,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_fd8c99c872c2da07679c"
+  },
+  {
+    "frame": 247,
+    "time": 8.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.3281759259259265,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_bb2d04990e5514473183"
+  },
+  {
+    "frame": 248,
+    "time": 8.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.3047407407407402,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_322099a84ca4bb1c4c6d"
+  },
+  {
+    "frame": 249,
+    "time": 8.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.2817499999999995,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_932deea6b7178b840a4e"
+  },
+  {
+    "frame": 250,
+    "time": 8.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.25925925925925886,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b4f72733188a94e73dd5"
+  },
+  {
+    "frame": 251,
+    "time": 8.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.23732407407407374,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e4e16fafd87ce37c1673"
+  },
+  {
+    "frame": 252,
+    "time": 8.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.21599999999999975,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_99223762d3d431656982"
+  },
+  {
+    "frame": 253,
+    "time": 8.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.19534259259259246,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_060d93e609dd8b635e79"
+  },
+  {
+    "frame": 254,
+    "time": 8.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.17540740740740723,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_9369b2f824a2b3445075"
+  },
+  {
+    "frame": 255,
+    "time": 8.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.15625,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ac2871e454a6161ca2bb"
+  },
+  {
+    "frame": 256,
+    "time": 8.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.1379259259259259,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_b48d96b2eb507315df0b"
+  },
+  {
+    "frame": 257,
+    "time": 8.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.12049074074074095,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_2a35b8f2008c73a03c2a"
+  },
+  {
+    "frame": 258,
+    "time": 8.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.1040000000000002,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c63839a916f402021dc4"
+  },
+  {
+    "frame": 259,
+    "time": 8.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.08850925925925957,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_afa9ef596c8f47dca8ec"
+  },
+  {
+    "frame": 260,
+    "time": 8.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.07407407407407429,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_ec4dbd1653a16b4ed0bb"
+  },
+  {
+    "frame": 261,
+    "time": 8.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.060750000000000304,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_d1ca66d9360591190b5d"
+  },
+  {
+    "frame": 262,
+    "time": 8.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.048592592592592854,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_e500e1a2b0b5adb291b7"
+  },
+  {
+    "frame": 263,
+    "time": 8.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.037657407407407195,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_0d3f4a4cc21e0b3b0ed7"
+  },
+  {
+    "frame": 264,
+    "time": 8.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.027999999999999803,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_88fd7972004b2f642be6"
+  },
+  {
+    "frame": 265,
+    "time": 8.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.019675925925925708,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_732b6f4211441846dec9"
+  },
+  {
+    "frame": 266,
+    "time": 8.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.01274074074074072,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f2a511b23baebd1a393c"
+  },
+  {
+    "frame": 267,
+    "time": 8.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.007249999999999979,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_c3a71692d4c6f0a0e23d"
+  },
+  {
+    "frame": 268,
+    "time": 8.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.003259259259259295,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_f4b6edcb41de4a5d1943"
+  },
+  {
+    "frame": 269,
+    "time": 8.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": -0.0008240740740740327,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_38d2a18b015a4de88dd0"
+  },
+  {
+    "frame": 270,
+    "time": 9.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 271,
+    "time": 9.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0008240740740740683
+    },
+    "pose": "p_986cab2698b97c43c860"
+  },
+  {
+    "frame": 272,
+    "time": 9.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0032592592592592365
+    },
+    "pose": "p_b0faaa99d736e483d317"
+  },
+  {
+    "frame": 273,
+    "time": 9.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.007249999999999949
+    },
+    "pose": "p_40d588929c5b7b445e01"
+  },
+  {
+    "frame": 274,
+    "time": 9.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.012740740740740653
+    },
+    "pose": "p_bf63030465c9bfac35b0"
+  },
+  {
+    "frame": 275,
+    "time": 9.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.01967592592592579
+    },
+    "pose": "p_818de658a3be480d6d81"
+  },
+  {
+    "frame": 276,
+    "time": 9.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.02799999999999981
+    },
+    "pose": "p_1beab6091fd9ce53c13f"
+  },
+  {
+    "frame": 277,
+    "time": 9.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.037657407407407154
+    },
+    "pose": "p_7c5ecde6d0e0173fdcb7"
+  },
+  {
+    "frame": 278,
+    "time": 9.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.04859259259259288
+    },
+    "pose": "p_90d26d22b963d64f62c9"
+  },
+  {
+    "frame": 279,
+    "time": 9.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.06075000000000027
+    },
+    "pose": "p_372b7721e01a3016140f"
+  },
+  {
+    "frame": 280,
+    "time": 9.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.07407407407407432
+    },
+    "pose": "p_5afc614f3ae54fe572e7"
+  },
+  {
+    "frame": 281,
+    "time": 9.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.08850925925925947
+    },
+    "pose": "p_148bc23f9d0a2af73808"
+  },
+  {
+    "frame": 282,
+    "time": 9.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.10400000000000016
+    },
+    "pose": "p_1194f4f7850880428c1f"
+  },
+  {
+    "frame": 283,
+    "time": 9.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.12049074074074087
+    },
+    "pose": "p_16e745e4aa4e46c5e7d6"
+  },
+  {
+    "frame": 284,
+    "time": 9.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.13792592592592598
+    },
+    "pose": "p_bae7768cb5ca3996bc5a"
+  },
+  {
+    "frame": 285,
+    "time": 9.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.15625
+    },
+    "pose": "p_6b6fa1615016ac3b9f60"
+  },
+  {
+    "frame": 286,
+    "time": 9.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.17540740740740735
+    },
+    "pose": "p_0c533cea04742e069b61"
+  },
+  {
+    "frame": 287,
+    "time": 9.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.19534259259259246
+    },
+    "pose": "p_ad53689f8fba6636ccc8"
+  },
+  {
+    "frame": 288,
+    "time": 9.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.2159999999999998
+    },
+    "pose": "p_3dcd23b9977a67c0f359"
+  },
+  {
+    "frame": 289,
+    "time": 9.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.23732407407407377
+    },
+    "pose": "p_1ad86565b6ab50876cb1"
+  },
+  {
+    "frame": 290,
+    "time": 9.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.25925925925925886
+    },
+    "pose": "p_5a5a5e9d3fd3e5879a50"
+  },
+  {
+    "frame": 291,
+    "time": 9.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.2817499999999995
+    },
+    "pose": "p_b7ceed5ab100896bb37e"
+  },
+  {
+    "frame": 292,
+    "time": 9.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.30474074074074015
+    },
+    "pose": "p_a2d2f377cc5a58fb2fbd"
+  },
+  {
+    "frame": 293,
+    "time": 9.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.32817592592592654
+    },
+    "pose": "p_774615714ad06ddfcde6"
+  },
+  {
+    "frame": 294,
+    "time": 9.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.3520000000000005
+    },
+    "pose": "p_cbefbc5179cd97d98266"
+  },
+  {
+    "frame": 295,
+    "time": 9.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.37615740740740783
+    },
+    "pose": "p_0f45d1c111af202f8be2"
+  },
+  {
+    "frame": 296,
+    "time": 9.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.40059259259259294
+    },
+    "pose": "p_afe4287f1e0043cf692e"
+  },
+  {
+    "frame": 297,
+    "time": 9.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.42525000000000024
+    },
+    "pose": "p_cdadbefbdc5994a9fba0"
+  },
+  {
+    "frame": 298,
+    "time": 9.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.45007407407407424
+    },
+    "pose": "p_24343eda51fef6994e3b"
+  },
+  {
+    "frame": 299,
+    "time": 9.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.47500925925925935
+    },
+    "pose": "p_ffec991b07f4218986c1"
+  },
+  {
+    "frame": 300,
+    "time": 10.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5
+    },
+    "pose": "p_8f5ce0bdcce5831b0b62"
+  },
+  {
+    "frame": 301,
+    "time": 10.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5249907407407406
+    },
+    "pose": "p_259eefa23c2a7bab81b5"
+  },
+  {
+    "frame": 302,
+    "time": 10.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5499259259259258
+    },
+    "pose": "p_4ecda16604b2b506c2cd"
+  },
+  {
+    "frame": 303,
+    "time": 10.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5747499999999998
+    },
+    "pose": "p_eafd767ba08f772d4ca8"
+  },
+  {
+    "frame": 304,
+    "time": 10.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5994074074074071
+    },
+    "pose": "p_d55fec26a03b09530750"
+  },
+  {
+    "frame": 305,
+    "time": 10.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6238425925925922
+    },
+    "pose": "p_b5f96ddac98d3153ba97"
+  },
+  {
+    "frame": 306,
+    "time": 10.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6479999999999996
+    },
+    "pose": "p_a454dd04ee2cb59070c9"
+  },
+  {
+    "frame": 307,
+    "time": 10.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6718240740740735
+    },
+    "pose": "p_2b8974019b9851a7ce92"
+  },
+  {
+    "frame": 308,
+    "time": 10.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6952592592592598
+    },
+    "pose": "p_e942f339e0e9c843f1dc"
+  },
+  {
+    "frame": 309,
+    "time": 10.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7182500000000005
+    },
+    "pose": "p_53903f2a0d5201a22f29"
+  },
+  {
+    "frame": 310,
+    "time": 10.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7407407407407411
+    },
+    "pose": "p_12baec5b4521e32728ab"
+  },
+  {
+    "frame": 311,
+    "time": 10.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7626759259259263
+    },
+    "pose": "p_dd830e6c2f86f3a39f6f"
+  },
+  {
+    "frame": 312,
+    "time": 10.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7840000000000003
+    },
+    "pose": "p_3087d3d077a8ca9f25b2"
+  },
+  {
+    "frame": 313,
+    "time": 10.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8046574074074075
+    },
+    "pose": "p_de34631941019202d215"
+  },
+  {
+    "frame": 314,
+    "time": 10.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8245925925925928
+    },
+    "pose": "p_0437492d4f1ca08cd17c"
+  },
+  {
+    "frame": 315,
+    "time": 10.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.84375
+    },
+    "pose": "p_4b517fd0901e24de940c"
+  },
+  {
+    "frame": 316,
+    "time": 10.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8620740740740741
+    },
+    "pose": "p_f57995e5eb1f92549e8a"
+  },
+  {
+    "frame": 317,
+    "time": 10.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.879509259259259
+    },
+    "pose": "p_41c538b8aa242cacff0f"
+  },
+  {
+    "frame": 318,
+    "time": 10.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8959999999999998
+    },
+    "pose": "p_c5836702f81b16892fa5"
+  },
+  {
+    "frame": 319,
+    "time": 10.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9114907407407404
+    },
+    "pose": "p_d8c73e39535f052e13d4"
+  },
+  {
+    "frame": 320,
+    "time": 10.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9259259259259257
+    },
+    "pose": "p_01b4476cfd52d063bd5f"
+  },
+  {
+    "frame": 321,
+    "time": 10.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9392499999999997
+    },
+    "pose": "p_7a944a625c24a4cbc3a2"
+  },
+  {
+    "frame": 322,
+    "time": 10.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9514074074074071
+    },
+    "pose": "p_718a8cb986bf86195729"
+  },
+  {
+    "frame": 323,
+    "time": 10.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9623425925925928
+    },
+    "pose": "p_a572ee9bf2eb3b3256a2"
+  },
+  {
+    "frame": 324,
+    "time": 10.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9720000000000002
+    },
+    "pose": "p_f7204583d41494905f6b"
+  },
+  {
+    "frame": 325,
+    "time": 10.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9803240740740743
+    },
+    "pose": "p_cfa096c2b97293643d92"
+  },
+  {
+    "frame": 326,
+    "time": 10.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9872592592592593
+    },
+    "pose": "p_a5c87b84b29a50f6d601"
+  },
+  {
+    "frame": 327,
+    "time": 10.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.99275
+    },
+    "pose": "p_88f970f502c4e2fcb18f"
+  },
+  {
+    "frame": 328,
+    "time": 10.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9967407407407407
+    },
+    "pose": "p_38f3e12e20415b03cedf"
+  },
+  {
+    "frame": 329,
+    "time": 10.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.999175925925926
+    },
+    "pose": "p_4795eedc2071a0c6d5b3"
+  },
+  {
+    "frame": 330,
+    "time": 11.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 331,
+    "time": 11.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 332,
+    "time": 11.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 333,
+    "time": 11.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 334,
+    "time": 11.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 335,
+    "time": 11.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 336,
+    "time": 11.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 337,
+    "time": 11.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 338,
+    "time": 11.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 339,
+    "time": 11.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 340,
+    "time": 11.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 341,
+    "time": 11.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 342,
+    "time": 11.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 343,
+    "time": 11.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 344,
+    "time": 11.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 345,
+    "time": 11.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 346,
+    "time": 11.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 347,
+    "time": 11.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 348,
+    "time": 11.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 349,
+    "time": 11.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 350,
+    "time": 11.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 351,
+    "time": 11.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 352,
+    "time": 11.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 353,
+    "time": 11.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 354,
+    "time": 11.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 355,
+    "time": 11.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 356,
+    "time": 11.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 357,
+    "time": 11.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 358,
+    "time": 11.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 359,
+    "time": 11.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 360,
+    "time": 12.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 1.0
+    },
+    "pose": "p_63920d41eeadd329a1aa"
+  },
+  {
+    "frame": 361,
+    "time": 12.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9983518518518518
+    },
+    "pose": "p_b56fa501772ac9a9a747"
+  },
+  {
+    "frame": 362,
+    "time": 12.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9934814814814815
+    },
+    "pose": "p_f7952d797c0d18cf9cf2"
+  },
+  {
+    "frame": 363,
+    "time": 12.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9855000000000002
+    },
+    "pose": "p_30f22a26108a3cf11f5b"
+  },
+  {
+    "frame": 364,
+    "time": 12.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9745185185185187
+    },
+    "pose": "p_38d7b1edf2ec5841aa58"
+  },
+  {
+    "frame": 365,
+    "time": 12.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9606481481481484
+    },
+    "pose": "p_6873437651240f85e2db"
+  },
+  {
+    "frame": 366,
+    "time": 12.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9440000000000004
+    },
+    "pose": "p_dc364dfe9b866af6d920"
+  },
+  {
+    "frame": 367,
+    "time": 12.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9246851851851857
+    },
+    "pose": "p_52a1e1aaaa66f988fabf"
+  },
+  {
+    "frame": 368,
+    "time": 12.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.9028148148148143
+    },
+    "pose": "p_13741e440591b79d2894"
+  },
+  {
+    "frame": 369,
+    "time": 12.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8784999999999995
+    },
+    "pose": "p_0edfb8116eddfe72b2f0"
+  },
+  {
+    "frame": 370,
+    "time": 12.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8518518518518514
+    },
+    "pose": "p_5fa67137608746e286a8"
+  },
+  {
+    "frame": 371,
+    "time": 12.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.8229814814814811
+    },
+    "pose": "p_f3876a62d5709ce1c099"
+  },
+  {
+    "frame": 372,
+    "time": 12.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7919999999999997
+    },
+    "pose": "p_3c36fabb5a4d8dde973b"
+  },
+  {
+    "frame": 373,
+    "time": 12.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.7590185185185183
+    },
+    "pose": "p_1608a41ca2c894112cb7"
+  },
+  {
+    "frame": 374,
+    "time": 12.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.724148148148148
+    },
+    "pose": "p_f41a9396717fd112e537"
+  },
+  {
+    "frame": 375,
+    "time": 12.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6875
+    },
+    "pose": "p_5feeb5dcf65e7fc80d32"
+  },
+  {
+    "frame": 376,
+    "time": 12.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6491851851851853
+    },
+    "pose": "p_31658a7a2b266d82e4a0"
+  },
+  {
+    "frame": 377,
+    "time": 12.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.6093148148148151
+    },
+    "pose": "p_7489a29530ae74f12deb"
+  },
+  {
+    "frame": 378,
+    "time": 12.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5680000000000004
+    },
+    "pose": "p_ebf98bfcfa0647b4f755"
+  },
+  {
+    "frame": 379,
+    "time": 12.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.5253518518518525
+    },
+    "pose": "p_c41faffbb35d54395e7d"
+  },
+  {
+    "frame": 380,
+    "time": 12.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.4814814814814823
+    },
+    "pose": "p_d4dd4b5422b8ceb33846"
+  },
+  {
+    "frame": 381,
+    "time": 12.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.436500000000001
+    },
+    "pose": "p_86fc13bbc02d2882f03b"
+  },
+  {
+    "frame": 382,
+    "time": 12.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.3905185185185197
+    },
+    "pose": "p_1fec2d38aaadd3c72b0c"
+  },
+  {
+    "frame": 383,
+    "time": 12.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.3436481481481469
+    },
+    "pose": "p_3228f33f9c549dedf370"
+  },
+  {
+    "frame": 384,
+    "time": 12.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.29599999999999904
+    },
+    "pose": "p_8e9f9f68d4fb007bd226"
+  },
+  {
+    "frame": 385,
+    "time": 12.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.24768518518518434
+    },
+    "pose": "p_aec3167d9d1c57430533"
+  },
+  {
+    "frame": 386,
+    "time": 12.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.1988148148148141
+    },
+    "pose": "p_f4a677623cd9390751c7"
+  },
+  {
+    "frame": 387,
+    "time": 12.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.14949999999999952
+    },
+    "pose": "p_2554cd237674f68199de"
+  },
+  {
+    "frame": 388,
+    "time": 12.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.09985185185185153
+    },
+    "pose": "p_59c0fed4b03fa43eb6e7"
+  },
+  {
+    "frame": 389,
+    "time": 12.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.049981481481481294
+    },
+    "pose": "p_94993c9650adbac6786f"
+  },
+  {
+    "frame": 390,
+    "time": 13.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 391,
+    "time": 13.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.04998148148148118
+    },
+    "pose": "p_739249924b8831be4fff"
+  },
+  {
+    "frame": 392,
+    "time": 13.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.09985185185185164
+    },
+    "pose": "p_f2f6b861bb8ec6914d20"
+  },
+  {
+    "frame": 393,
+    "time": 13.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.14949999999999952
+    },
+    "pose": "p_a53d72c01325724bf320"
+  },
+  {
+    "frame": 394,
+    "time": 13.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.1988148148148141
+    },
+    "pose": "p_71914a3b5c576f73e905"
+  },
+  {
+    "frame": 395,
+    "time": 13.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.24768518518518445
+    },
+    "pose": "p_2c8560a93bd296637d73"
+  },
+  {
+    "frame": 396,
+    "time": 13.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.29599999999999915
+    },
+    "pose": "p_53df47ef65c1feba7d80"
+  },
+  {
+    "frame": 397,
+    "time": 13.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.34364814814814704
+    },
+    "pose": "p_05e314771d8de8a77882"
+  },
+  {
+    "frame": 398,
+    "time": 13.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.3905185185185196
+    },
+    "pose": "p_f990e94e58e4eca4b109"
+  },
+  {
+    "frame": 399,
+    "time": 13.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.436500000000001
+    },
+    "pose": "p_938cb5f55dbf4fcb7980"
+  },
+  {
+    "frame": 400,
+    "time": 13.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.4814814814814823
+    },
+    "pose": "p_8f6e44ed152d5ab380ca"
+  },
+  {
+    "frame": 401,
+    "time": 13.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5253518518518525
+    },
+    "pose": "p_44069640408946eb404d"
+  },
+  {
+    "frame": 402,
+    "time": 13.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5680000000000005
+    },
+    "pose": "p_bde9cba6c8459034c778"
+  },
+  {
+    "frame": 403,
+    "time": 13.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6093148148148151
+    },
+    "pose": "p_80f05547c422d1b09dc5"
+  },
+  {
+    "frame": 404,
+    "time": 13.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6491851851851855
+    },
+    "pose": "p_dd084d07775a49306076"
+  },
+  {
+    "frame": 405,
+    "time": 13.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6875
+    },
+    "pose": "p_837018201e7a7ef365ad"
+  },
+  {
+    "frame": 406,
+    "time": 13.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7241481481481482
+    },
+    "pose": "p_6c4b945fced1ffb02b62"
+  },
+  {
+    "frame": 407,
+    "time": 13.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7590185185185181
+    },
+    "pose": "p_65e7968ed8a4391e4ff0"
+  },
+  {
+    "frame": 408,
+    "time": 13.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7919999999999996
+    },
+    "pose": "p_ac8d244fbf92643a33b6"
+  },
+  {
+    "frame": 409,
+    "time": 13.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8229814814814809
+    },
+    "pose": "p_46e49b4b6a7d2889e4d2"
+  },
+  {
+    "frame": 410,
+    "time": 13.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8518518518518514
+    },
+    "pose": "p_30a74fb67f7ee975b8d0"
+  },
+  {
+    "frame": 411,
+    "time": 13.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8784999999999994
+    },
+    "pose": "p_78288e45008418f8fc3e"
+  },
+  {
+    "frame": 412,
+    "time": 13.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9028148148148143
+    },
+    "pose": "p_7905d8dcf8d53b6fca32"
+  },
+  {
+    "frame": 413,
+    "time": 13.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9246851851851856
+    },
+    "pose": "p_a8f9cabbfd49b44eaab8"
+  },
+  {
+    "frame": 414,
+    "time": 13.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9440000000000004
+    },
+    "pose": "p_f22ba28f96c46a6a07b0"
+  },
+  {
+    "frame": 415,
+    "time": 13.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9606481481481486
+    },
+    "pose": "p_db741950850c0f978e83"
+  },
+  {
+    "frame": 416,
+    "time": 13.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9745185185185186
+    },
+    "pose": "p_30e78ded2ed7ab468edd"
+  },
+  {
+    "frame": 417,
+    "time": 13.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9855
+    },
+    "pose": "p_7156a187e4dbf7713fbb"
+  },
+  {
+    "frame": 418,
+    "time": 13.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9934814814814814
+    },
+    "pose": "p_d1940e70425426a1d25b"
+  },
+  {
+    "frame": 419,
+    "time": 13.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9983518518518519
+    },
+    "pose": "p_f4cfbe999a6d8a9df4f2"
+  },
+  {
+    "frame": 420,
+    "time": 14.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 421,
+    "time": 14.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 422,
+    "time": 14.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 423,
+    "time": 14.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 424,
+    "time": 14.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 425,
+    "time": 14.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 426,
+    "time": 14.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 427,
+    "time": 14.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 428,
+    "time": 14.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 429,
+    "time": 14.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 430,
+    "time": 14.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 431,
+    "time": 14.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 432,
+    "time": 14.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 433,
+    "time": 14.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 434,
+    "time": 14.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 435,
+    "time": 14.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 436,
+    "time": 14.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 437,
+    "time": 14.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 438,
+    "time": 14.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 439,
+    "time": 14.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 440,
+    "time": 14.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 441,
+    "time": 14.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 442,
+    "time": 14.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 443,
+    "time": 14.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 444,
+    "time": 14.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 445,
+    "time": 14.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 446,
+    "time": 14.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 447,
+    "time": 14.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 448,
+    "time": 14.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 449,
+    "time": 14.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 450,
+    "time": 15.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -1.0
+    },
+    "pose": "p_24a2a65eea28b8ea341e"
+  },
+  {
+    "frame": 451,
+    "time": 15.033333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.999175925925926
+    },
+    "pose": "p_1accf23024fd038c8b0a"
+  },
+  {
+    "frame": 452,
+    "time": 15.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9967407407407408
+    },
+    "pose": "p_1f0592371460d2314aef"
+  },
+  {
+    "frame": 453,
+    "time": 15.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.99275
+    },
+    "pose": "p_73f1c82bb2cfab8c4901"
+  },
+  {
+    "frame": 454,
+    "time": 15.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9872592592592594
+    },
+    "pose": "p_ecf83774a35cbcdb0fea"
+  },
+  {
+    "frame": 455,
+    "time": 15.166666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9803240740740742
+    },
+    "pose": "p_9e85805d85677f43b48e"
+  },
+  {
+    "frame": 456,
+    "time": 15.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9720000000000002
+    },
+    "pose": "p_492b32184eb60738ac0e"
+  },
+  {
+    "frame": 457,
+    "time": 15.233333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9623425925925928
+    },
+    "pose": "p_ee502b1c84ce1ec9c683"
+  },
+  {
+    "frame": 458,
+    "time": 15.266666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9514074074074071
+    },
+    "pose": "p_fc75da6049edc475869b"
+  },
+  {
+    "frame": 459,
+    "time": 15.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9392499999999997
+    },
+    "pose": "p_2e4d7be3dc5eca34f819"
+  },
+  {
+    "frame": 460,
+    "time": 15.333333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9259259259259257
+    },
+    "pose": "p_d1c2ea66dac173397bf8"
+  },
+  {
+    "frame": 461,
+    "time": 15.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.9114907407407405
+    },
+    "pose": "p_acc9730d03e126f7e95d"
+  },
+  {
+    "frame": 462,
+    "time": 15.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8959999999999998
+    },
+    "pose": "p_339b2e1167d8eff6ec0c"
+  },
+  {
+    "frame": 463,
+    "time": 15.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8795092592592592
+    },
+    "pose": "p_24b0e41cb5c8ad126eb2"
+  },
+  {
+    "frame": 464,
+    "time": 15.466666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.862074074074074
+    },
+    "pose": "p_69be0155248084326a0a"
+  },
+  {
+    "frame": 465,
+    "time": 15.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.84375
+    },
+    "pose": "p_8f245776432c2036d455"
+  },
+  {
+    "frame": 466,
+    "time": 15.533333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8245925925925927
+    },
+    "pose": "p_fe19794da6cf5ff2b86d"
+  },
+  {
+    "frame": 467,
+    "time": 15.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.8046574074074075
+    },
+    "pose": "p_3fe2e64a10e83cf8c8bc"
+  },
+  {
+    "frame": 468,
+    "time": 15.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7840000000000003
+    },
+    "pose": "p_d84b687255b3a731a93f"
+  },
+  {
+    "frame": 469,
+    "time": 15.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7626759259259263
+    },
+    "pose": "p_094b4c2b6c64c3d931da"
+  },
+  {
+    "frame": 470,
+    "time": 15.666666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7407407407407411
+    },
+    "pose": "p_8f87ac0ff74c397c2392"
+  },
+  {
+    "frame": 471,
+    "time": 15.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.7182500000000005
+    },
+    "pose": "p_eaa937d180fb0db9aef3"
+  },
+  {
+    "frame": 472,
+    "time": 15.733333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6952592592592599
+    },
+    "pose": "p_a61cce26c19381b6b51e"
+  },
+  {
+    "frame": 473,
+    "time": 15.766666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6718240740740735
+    },
+    "pose": "p_4223d3da6d45083daade"
+  },
+  {
+    "frame": 474,
+    "time": 15.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6479999999999995
+    },
+    "pose": "p_b9b8f1ba84ed35c297be"
+  },
+  {
+    "frame": 475,
+    "time": 15.833333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.6238425925925921
+    },
+    "pose": "p_2b911942f3dd512140ca"
+  },
+  {
+    "frame": 476,
+    "time": 15.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5994074074074071
+    },
+    "pose": "p_2f6f9eb6548736b56dde"
+  },
+  {
+    "frame": 477,
+    "time": 15.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5747499999999998
+    },
+    "pose": "p_3d639700b06ca240d0bc"
+  },
+  {
+    "frame": 478,
+    "time": 15.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5499259259259257
+    },
+    "pose": "p_e72eba8eb4cc86b164a5"
+  },
+  {
+    "frame": 479,
+    "time": 15.966666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5249907407407406
+    },
+    "pose": "p_43f9112b9fbf77795aeb"
+  },
+  {
+    "frame": 480,
+    "time": 16.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.5
+    },
+    "pose": "p_f1a4a6628c1688229f48"
+  },
+  {
+    "frame": 481,
+    "time": 16.033333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.47500925925925797
+    },
+    "pose": "p_18351b389767bf0e85b5"
+  },
+  {
+    "frame": 482,
+    "time": 16.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.4500740740740742
+    },
+    "pose": "p_b504060424a5877c249d"
+  },
+  {
+    "frame": 483,
+    "time": 16.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.425249999999999
+    },
+    "pose": "p_debb93817d9cf2e95743"
+  },
+  {
+    "frame": 484,
+    "time": 16.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.40059259259259294
+    },
+    "pose": "p_cb3f9c107d73fe4255a5"
+  },
+  {
+    "frame": 485,
+    "time": 16.166666666666668,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.37615740740740655
+    },
+    "pose": "p_0826c6d1d91236b0d1fb"
+  },
+  {
+    "frame": 486,
+    "time": 16.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.3520000000000004
+    },
+    "pose": "p_389412b780f846e9dfd8"
+  },
+  {
+    "frame": 487,
+    "time": 16.233333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.32817592592592526
+    },
+    "pose": "p_016feb23a3102cf184db"
+  },
+  {
+    "frame": 488,
+    "time": 16.266666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.3047407407407414
+    },
+    "pose": "p_7c13a17a9267b4964269"
+  },
+  {
+    "frame": 489,
+    "time": 16.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.2817499999999995
+    },
+    "pose": "p_23e415d2f670fad2d181"
+  },
+  {
+    "frame": 490,
+    "time": 16.333333333333332,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.2592592592592601
+    },
+    "pose": "p_1e52fcd994ef7a111878"
+  },
+  {
+    "frame": 491,
+    "time": 16.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.23732407407407374
+    },
+    "pose": "p_84f853e2d91bfa46c031"
+  },
+  {
+    "frame": 492,
+    "time": 16.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.21600000000000097
+    },
+    "pose": "p_0c5e39bf6a4cb8a521b4"
+  },
+  {
+    "frame": 493,
+    "time": 16.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.19534259259259246
+    },
+    "pose": "p_ce287b207314a1fae3e3"
+  },
+  {
+    "frame": 494,
+    "time": 16.466666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.17540740740740834
+    },
+    "pose": "p_c41ef6bdcfd1267e0fae"
+  },
+  {
+    "frame": 495,
+    "time": 16.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.15625
+    },
+    "pose": "p_c747c65148714e77ceaf"
+  },
+  {
+    "frame": 496,
+    "time": 16.533333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.137925925925925
+    },
+    "pose": "p_37db82c48b06857ccd3e"
+  },
+  {
+    "frame": 497,
+    "time": 16.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.12049074074074095
+    },
+    "pose": "p_8c74a0369e3ee4fc359c"
+  },
+  {
+    "frame": 498,
+    "time": 16.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.10399999999999932
+    },
+    "pose": "p_454c8ba3cb7f41ef3ad4"
+  },
+  {
+    "frame": 499,
+    "time": 16.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.08850925925925957
+    },
+    "pose": "p_abc6a7637e8cdffa1c2e"
+  },
+  {
+    "frame": 500,
+    "time": 16.666666666666668,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.07407407407407363
+    },
+    "pose": "p_97926f565d0af4746ac7"
+  },
+  {
+    "frame": 501,
+    "time": 16.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.060750000000000304
+    },
+    "pose": "p_6255d566d052ddc9bbfd"
+  },
+  {
+    "frame": 502,
+    "time": 16.733333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.04859259259259219
+    },
+    "pose": "p_3013a3fb1baa2c44eeef"
+  },
+  {
+    "frame": 503,
+    "time": 16.766666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.03765740740740764
+    },
+    "pose": "p_6ead795e03d2354641a1"
+  },
+  {
+    "frame": 504,
+    "time": 16.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.027999999999999803
+    },
+    "pose": "p_e1db10d1f9ab389c19e6"
+  },
+  {
+    "frame": 505,
+    "time": 16.833333333333332,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.019675925925926263
+    },
+    "pose": "p_b7971a0ff33ad8ad9d34"
+  },
+  {
+    "frame": 506,
+    "time": 16.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.01274074074074072
+    },
+    "pose": "p_ef33070093fe8374553b"
+  },
+  {
+    "frame": 507,
+    "time": 16.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.007250000000000201
+    },
+    "pose": "p_7d533121528d48617f70"
+  },
+  {
+    "frame": 508,
+    "time": 16.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.003259259259259295
+    },
+    "pose": "p_840a7691a12a3bab8772"
+  },
+  {
+    "frame": 509,
+    "time": 16.966666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": -0.0008240740740741437
+    },
+    "pose": "p_abb15b185da048b5e80d"
+  },
+  {
+    "frame": 510,
+    "time": 17.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 511,
+    "time": 17.033333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 512,
+    "time": 17.066666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 513,
+    "time": 17.1,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 514,
+    "time": 17.133333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 515,
+    "time": 17.166666666666668,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 516,
+    "time": 17.2,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 517,
+    "time": 17.233333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 518,
+    "time": 17.266666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 519,
+    "time": 17.3,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 520,
+    "time": 17.333333333333332,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 521,
+    "time": 17.366666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 522,
+    "time": 17.4,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 523,
+    "time": 17.433333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 524,
+    "time": 17.466666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 525,
+    "time": 17.5,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 526,
+    "time": 17.533333333333335,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 527,
+    "time": 17.566666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 528,
+    "time": 17.6,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 529,
+    "time": 17.633333333333333,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 530,
+    "time": 17.666666666666668,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 531,
+    "time": 17.7,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 532,
+    "time": 17.733333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 533,
+    "time": 17.766666666666666,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 534,
+    "time": 17.8,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 535,
+    "time": 17.833333333333332,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 536,
+    "time": 17.866666666666667,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 537,
+    "time": 17.9,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 538,
+    "time": 17.933333333333334,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 539,
+    "time": 17.966666666666665,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  },
+  {
+    "frame": 540,
+    "time": 18.0,
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExTorsoTwist": 0.0,
+      "ExTorsoSideBend": 0.0
+    },
+    "pose": "p_72fc0a5a6efcf531e786"
+  }
+]

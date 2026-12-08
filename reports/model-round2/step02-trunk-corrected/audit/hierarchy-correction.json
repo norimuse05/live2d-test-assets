@@ -1,0 +1,193 @@
+{
+  "replaced_rigid_hierarchy": "Body_tilt -> warps -> Breath(rotation) -> original branches",
+  "corrected_hierarchy": "Body_tilt -> Breath(rotation) -> SideBend(rotation) -> Twist(warp) -> Shrug(neutral warp) -> original branches",
+  "reattached_original_children": [
+    {
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "axilla_wedge_l",
+      "guid": "1014ff4e-cc34-4b79-9fa2-9ecae73fac88",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "axilla_wedge_r",
+      "guid": "450e8200-c1d2-4a6a-babb-9c15205e5687",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_cardigan_front_r",
+      "guid": "ef8350a3-06ab-4908-b845-fb9266f1a65a",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_cardigan_shoulder_patch_r",
+      "guid": "905a0fa4-2171-445c-b572-ad0dd7b01780",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_axilla_wedge_r",
+      "guid": "a595f776-7ce1-4a7f-ac70-49ab600a10e6",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_cardigan_front_l",
+      "guid": "82dac51e-67ff-48c4-809c-4fd086135fe4",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_cardigan_shoulder_patch_l",
+      "guid": "7a11c441-d6cb-4a3f-aa52-fdd78e1a072a",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_polish_axilla_wedge_l",
+      "guid": "6e632303-1795-4470-94d2-afdffb1c85a3",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "torso_side_l_clean_ext",
+      "guid": "011c23cd-5866-4d65-9894-6d353c90df37",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_neutral_elbow",
+      "guid": "3b15c390-ea71-4b95-bf85-fd36bd563ed3",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_neutral_wrist",
+      "guid": "96540ff7-9b81-4efa-bb79-c6b169cfcf15",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_mid_elbow",
+      "guid": "b83efe0d-0d31-4eef-8d8a-ea738a7979b5",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_mid_wrist",
+      "guid": "3a56da7e-8508-44dd-a761-08633a428666",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_front_elbow",
+      "guid": "c24886c9-7123-4854-98b3-59325bb0aedc",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_front_wrist",
+      "guid": "28a3c160-79f7-41c3-adbe-8ba70ab69f70",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_shoulder_elbow",
+      "guid": "f04fbb35-11a9-4780-a402-f1228dedf717",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_r_shoulder_wrist",
+      "guid": "ef2893c9-967d-4289-8d3a-3d416a293375",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_neutral_elbow",
+      "guid": "47b80639-5e3c-4d48-b868-704e55813717",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_neutral_wrist",
+      "guid": "d435daee-a9fe-4eeb-9a04-de8c69b5ae50",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_mid_elbow",
+      "guid": "43b2e1f9-ad0d-4859-8adb-30cb980fb409",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_mid_wrist",
+      "guid": "e7ec5536-51c4-4bea-a6c0-c5c1e4c6a9ac",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_front_elbow",
+      "guid": "18b054ff-4b34-40ba-b155-ee83c6218717",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_front_wrist",
+      "guid": "de024a7d-8599-457f-b1c7-b8783c062283",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_shoulder_elbow",
+      "guid": "b0580b05-4e79-4c3b-90d2-9fc2e5c600b6",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_cap_l_shoulder_wrist",
+      "guid": "3614663b-43fc-4703-a92d-fe8361ece1e6",
+      "type": "CArtMeshSource"
+    },
+    {
+      "name": "Ep01_HeadYaw",
+      "guid": "6dff4896-34cd-42dc-8f06-6cb249433c39",
+      "type": "CWarpDeformerSource"
+    },
+    {
+      "name": "Exercise_shoulder_R",
+      "guid": "bfa9ef3d-eed9-4dfa-8f4c-55a9970a2d02",
+      "type": "CRotationDeformerSource"
+    },
+    {
+      "name": "Exercise_shoulder_L",
+      "guid": "e7912f7b-e87b-4390-8492-1d3c4ecda327",
+      "type": "CRotationDeformerSource"
+    },
+    {
+      "name": "Ep01_elbow_circle",
+      "guid": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6",
+      "type": "CWarpDeformerSource"
+    },
+    {
+      "name": "Anterior_upper_overlap_R",
+      "guid": "adac094b-de44-4fde-8eeb-0324b4c9376b",
+      "type": "CRotationDeformerSource"
+    },
+    {
+      "name": "Anterior_upper_overlap_L",
+      "guid": "8199a53f-3d06-4ab5-a483-51689c235319",
+      "type": "CRotationDeformerSource"
+    }
+  ],
+  "empty_archived_deformer": "a6152c4f-5dbd-4853-8d78-5562e3ef9810",
+  "all_character_materials_untouched": true
+}

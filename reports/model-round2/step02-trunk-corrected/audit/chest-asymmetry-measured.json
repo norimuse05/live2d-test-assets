@@ -1,0 +1,83 @@
+{
+  "method": "Actual Native shirt mesh canvas vertices, not planned warp control points. Same three nearest vertices to [820,680],[896,680],[970,680] tracked in all poses. Non-affine residual tests against the best single affine map of the actual neutral shirt mesh.",
+  "poses": [
+    {
+      "pose": "neutral",
+      "actual_shirt_vertex_indices": [
+        26,
+        58,
+        8
+      ],
+      "actual_vertex_points": [
+        [
+          822.0797,
+          693.43805
+        ],
+        [
+          891.3944,
+          681.2682
+        ],
+        [
+          958.38055,
+          663.3717
+        ]
+      ],
+      "left_half_span": 69.31470000000002,
+      "right_half_span": 66.98614999999995,
+      "non_affine_RMS_px": 1.9310859446031855e-13,
+      "non_affine_max_px": 3.410605131648481e-13
+    },
+    {
+      "pose": "twist_minus",
+      "actual_shirt_vertex_indices": [
+        26,
+        58,
+        8
+      ],
+      "actual_vertex_points": [
+        [
+          829.71234,
+          693.43805
+        ],
+        [
+          884.3684,
+          681.2682
+        ],
+        [
+          953.0748,
+          663.3717
+        ]
+      ],
+      "left_half_span": 54.65605999999991,
+      "right_half_span": 68.70640000000003,
+      "non_affine_RMS_px": 1.6862718912200263,
+      "non_affine_max_px": 5.749193476284518
+    },
+    {
+      "pose": "twist_plus",
+      "actual_shirt_vertex_indices": [
+        26,
+        58,
+        8
+      ],
+      "actual_vertex_points": [
+        [
+          826.9532,
+          693.43805
+        ],
+        [
+          899.1996,
+          681.2682
+        ],
+        [
+          952.9094,
+          663.3717
+        ]
+      ],
+      "left_half_span": 72.2464,
+      "right_half_span": 53.70979999999997,
+      "non_affine_RMS_px": 1.6918053132856077,
+      "non_affine_max_px": 5.9458168230204365
+    }
+  ]
+}
