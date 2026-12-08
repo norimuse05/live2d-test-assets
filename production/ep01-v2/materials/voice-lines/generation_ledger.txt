@@ -1,0 +1,41 @@
+VoxCPM2 ep01 narration production ledger
+date: 2026-12-07T23:46:14.869012
+script: script-ep01-v2.md (counts excluded; count-master-v1.wav is the fixed asset)
+ref_source: reference-voice-v2.wav = secchan_greeting_i_official_raw.wav (user-approved take)
+ref_text: おはようございます。セッちゃんのイス体操です。今日も一緒にやりましょう。無理せんでええよ、できた分だけ。
+ref_F0: 187.9 Hz, ref_dur: 7.85s
+params: cfg=2.0, timesteps=10, denoise=False, seeds=[42, 101, 202, 303, 404]
+mode: Hi-Fi cloning (reference_wav_path + prompt_wav_path + prompt_text), seed via torch.manual_seed
+gates: F0 169.0-207.0 Hz; rate 5.6-6.9 mora/s (target 6.24); ECAPA >= 0.6; F0-only lines: ['s02-posture-08']
+lines: 67/67 generated; fallback lines (no full-gate pass): ['s02-posture-05', 's02-posture-06', 's02-posture-07', 's03-neck-02', 's03-neck-03', 's04-shoulders-02', 's04-shoulders-03', 's05-wrists-02', 's05-wrists-03', 's05-wrists-04', 's05-wrists-05', 's06-arms-03', 's07-elbows-02', 's07-elbows-03', 's08-ankles-02', 's08-ankles-04', 's10-heels-02', 's10-heels-03', 's10-heels-04', 's11-cooldown-03', 's11-cooldown-04', 's12-closing-05']
+narration-raw duration: 295.92s; pauses: 0.5s default, 0.6s at segment boundaries, 0.3s after s02-posture-08
+
+[production notes - appended locally 2026-12-08]
+- narration track: rebuilt locally from the 67 line files with the same pause rules
+  (0.5s default / 0.6s segment boundaries / 0.3s after s02-posture-08); duration 295.92s,
+  identical to the kernel-built raw. Normalized with ffmpeg loudnorm (2-pass, linear)
+  to -15.00 LUFS integrated, TP -1.15 dB -> ep01-narration.wav (48kHz mono).
+- QC outcome: 45/67 lines passed all gates on a recorded attempt; 22 lines are fallback
+  adoptions (best attempt). Fallback reasons are systematic, not random:
+  * rate gate (5.6-6.9, calibrated on the reference's prose pace) misses on short /
+    stretched chant cues by design: breath cues, direction cues (右回りに四回 etc.),
+    2-word exercise cues (上げてー、下ろしてー etc.). F0 and ECAPA pass on all of these
+    except the breath cues below.
+  * breath cues (s02-posture-05/06/07, s11-cooldown-03/04): ECAPA 0.511 on every seed
+    (0.44-0.51 range) - speaker embedding is unreliable on elongated chant-like clips,
+    same caveat as the short interjection lines. Chosen takes are F0-in-gate.
+    All 5 occurrences are byte-identical files (same text + same seed = deterministic),
+    as are s08-ankles-02/04 and s09-knees-02/04.
+  * s07-elbows-03 is the ONLY F0-gate miss: all 5 production seeds landed at 211-231 Hz;
+    adopted seed 202 (F0 211.4 Hz, +2% over the 207 gate; rate 5.90 OK; ECAPA 0.831 OK).
+- supplementary run for s07-elbows-03 (seeds 505-909): first push (kernel v10) errored on
+  a notebook bug on my side (F0_ONLY undefined in the fix notebook; fixed immediately),
+  re-pushes (v11, v12) and a delete+recreate (new v1) then stayed in Kaggle QUEUED state
+  for 40+ minutes total (Kaggle-side queue congestion, free tier). As of this note the
+  queued run has not completed; if it does, swap s07-elbows-03.wav with the in-gate take
+  and rebuild ep01-narration.wav from the line files.
+- kernel history: production = v9 of norimuse05/voxcpm2-secchan-voice-test (COMPLETE,
+  ~29 min wall clock incl. model download, free GPU tier only, no charges). The kernel was
+  later deleted+recreated for the supplementary run (same slug), so its current version
+  numbering restarts at 1; all v9 outputs are preserved locally in
+  ~/workspace/voxcpm-kaggle/secchan-ep01-prod/output/.

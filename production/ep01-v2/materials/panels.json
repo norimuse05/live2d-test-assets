@@ -1,0 +1,27 @@
+[
+ {
+  "file": "/home/hatch/workspace/senior-health-channel/assembly/panels/panel-group-01-ankle-front.mp4",
+  "start": 354.57,
+  "end": 372.03
+ },
+ {
+  "file": "/home/hatch/workspace/senior-health-channel/assembly/panels/panel-group-02-heel.mp4",
+  "start": 374.03,
+  "end": 392.06
+ },
+ {
+  "file": "/home/hatch/workspace/senior-health-channel/assembly/panels/panel-group-03-knee.mp4",
+  "start": 414.6,
+  "end": 432.03
+ },
+ {
+  "file": "/home/hatch/workspace/senior-health-channel/assembly/panels/panel-group-04-knee-flipped.mp4",
+  "start": 444.6,
+  "end": 462.03
+ },
+ {
+  "file": "/home/hatch/workspace/senior-health-channel/assembly/panels/panel-group-05-heel.mp4",
+  "start": 474.57,
+  "end": 492.03
+ }
+]

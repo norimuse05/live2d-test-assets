@@ -1,0 +1,626 @@
+{
+  "segments": {
+    "seg02_breath": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 2893,
+          "onset_sec": 96.43,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 3125,
+          "onset_sec": 104.17,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 3365,
+          "onset_sec": 112.17,
+          "confidence": "high"
+        }
+      ],
+      "note": "吸気開始。フル解像度 胸幅/肩/頭の3信号が吸気完了を100.0/108.0/116.5sで一致確認。奇数番ハンプが吸気。"
+    },
+    "seg03_neck": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 4081,
+          "onset_sec": 136.03,
+          "confidence": "high",
+          "direction": "right"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 4140,
+          "onset_sec": 138.0,
+          "confidence": "high",
+          "direction": "right"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 4201,
+          "onset_sec": 140.03,
+          "confidence": "high",
+          "direction": "right"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 4261,
+          "onset_sec": 142.03,
+          "confidence": "high",
+          "direction": "right"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 4440,
+          "onset_sec": 148.0,
+          "confidence": "high",
+          "direction": "left"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 4500,
+          "onset_sec": 150.0,
+          "confidence": "high",
+          "direction": "left"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 4559,
+          "onset_sec": 151.97,
+          "confidence": "high",
+          "direction": "left"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 4620,
+          "onset_sec": 154.0,
+          "confidence": "high",
+          "direction": "left"
+        }
+      ],
+      "note": "頭部中心xの前向き通過点(右回しは上向き通過、左回しは下向き通過)。周期2.0s。"
+    },
+    "seg04_shoulder": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 5334,
+          "onset_sec": 177.8,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 5394,
+          "onset_sec": 179.8,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 5454,
+          "onset_sec": 181.8,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 5514,
+          "onset_sec": 183.8,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 5646,
+          "onset_sec": 188.2,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 5706,
+          "onset_sec": 190.2,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 5766,
+          "onset_sec": 192.2,
+          "confidence": "medium"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 5826,
+          "onset_sec": 194.2,
+          "confidence": "medium"
+        }
+      ],
+      "note": "前回し4+後ろ回し4。開始点は両手cyが静止170から離れる点+周期2.0s(両手cy極大間隔)。位相アンカー±0.2s。"
+    },
+    "seg05_wrist": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 6480,
+          "onset_sec": 216.0,
+          "confidence": "medium",
+          "direction": "right"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 6540,
+          "onset_sec": 218.0,
+          "confidence": "medium",
+          "direction": "right"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 6603,
+          "onset_sec": 220.1,
+          "confidence": "medium",
+          "direction": "right"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 6660,
+          "onset_sec": 222.0,
+          "confidence": "medium",
+          "direction": "right"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 6801,
+          "onset_sec": 226.7,
+          "confidence": "medium",
+          "direction": "left"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 6864,
+          "onset_sec": 228.8,
+          "confidence": "medium",
+          "direction": "left"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 6921,
+          "onset_sec": 230.7,
+          "confidence": "medium",
+          "direction": "left"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 6984,
+          "onset_sec": 232.8,
+          "confidence": "medium",
+          "direction": "left"
+        },
+        {
+          "cycle": 9,
+          "onset_frame": 7068,
+          "onset_sec": 235.6,
+          "confidence": "medium",
+          "kind": "gu-pa-close"
+        },
+        {
+          "cycle": 10,
+          "onset_frame": 7128,
+          "onset_sec": 237.6,
+          "confidence": "medium",
+          "kind": "gu-pa-close"
+        },
+        {
+          "cycle": 11,
+          "onset_frame": 7188,
+          "onset_sec": 239.6,
+          "confidence": "medium",
+          "kind": "gu-pa-close"
+        },
+        {
+          "cycle": 12,
+          "onset_frame": 7245,
+          "onset_sec": 241.5,
+          "confidence": "medium",
+          "kind": "gu-pa-close"
+        }
+      ],
+      "note": "手首回し:皮膚ピクセル数の減少開始(手が回り始める点)。グーパーは拳を握り始める点(カウント急落)。"
+    },
+    "seg06_arm_raise": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 7742,
+          "onset_sec": 258.07,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 7801,
+          "onset_sec": 260.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 7861,
+          "onset_sec": 262.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 7921,
+          "onset_sec": 264.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 7981,
+          "onset_sec": 266.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 8041,
+          "onset_sec": 268.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "挙上開始=下降→上昇の谷(腕が最下点)。1回目は静止からの立ち上がり。手位置cyの最下点258.0/260.0…と一致。"
+    },
+    "seg07_elbow": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 9242,
+          "onset_sec": 308.07,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 9301,
+          "onset_sec": 310.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 9361,
+          "onset_sec": 312.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 9421,
+          "onset_sec": 314.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 9481,
+          "onset_sec": 316.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 9541,
+          "onset_sec": 318.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "屈曲開始=伸展→屈曲の谷(前腕が前方水平の開始姿勢)。目視確認:310.0sで前腕前方水平。"
+    },
+    "seg08_ankle_toe": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 10682,
+          "onset_sec": 356.07,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 10740,
+          "onset_sec": 358.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 10801,
+          "onset_sec": 360.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 10861,
+          "onset_sec": 362.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 10921,
+          "onset_sec": 364.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 10980,
+          "onset_sec": 366.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 11041,
+          "onset_sec": 368.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 11101,
+          "onset_sec": 370.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "つま先上げ開始。靴cyの最下点(356/358/…)と一致。"
+    },
+    "seg08_ankle_heel": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 11266,
+          "onset_sec": 375.53,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 11341,
+          "onset_sec": 378.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 11400,
+          "onset_sec": 380.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 11461,
+          "onset_sec": 382.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 11520,
+          "onset_sec": 384.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 11581,
+          "onset_sec": 386.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 11640,
+          "onset_sec": 388.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 11701,
+          "onset_sec": 390.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "かかと上げ開始。第1回目が前半/後半の切替点。"
+    },
+    "seg09_knee_right": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 12483,
+          "onset_sec": 416.1,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 12600,
+          "onset_sec": 420.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 12721,
+          "onset_sec": 424.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 12841,
+          "onset_sec": 428.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "伸展開始。grey_minxの下降開始(416.0/420.0/424.0/428.0)と一致。"
+    },
+    "seg10_knee_left": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 13383,
+          "onset_sec": 446.1,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 13501,
+          "onset_sec": 450.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 13621,
+          "onset_sec": 454.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 13741,
+          "onset_sec": 458.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "伸展開始。grey_maxxの上昇開始と一致。"
+    },
+    "seg11_heel_raise": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 14282,
+          "onset_sec": 476.07,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 14340,
+          "onset_sec": 478.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 14401,
+          "onset_sec": 480.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 14461,
+          "onset_sec": 482.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 14521,
+          "onset_sec": 484.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 14581,
+          "onset_sec": 486.03,
+          "confidence": "high"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 14640,
+          "onset_sec": 488.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 14701,
+          "onset_sec": 490.03,
+          "confidence": "high"
+        }
+      ],
+      "note": "かかと上げ開始(左右同時)。靴cyの最下点と一致。"
+    },
+    "seg11_stepping": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 14940,
+          "onset_sec": 498.0,
+          "confidence": "high",
+          "foot": "left"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 14970,
+          "onset_sec": 499.0,
+          "confidence": "high",
+          "foot": "right"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 15000,
+          "onset_sec": 500.0,
+          "confidence": "high",
+          "foot": "left"
+        },
+        {
+          "cycle": 4,
+          "onset_frame": 15030,
+          "onset_sec": 501.0,
+          "confidence": "high",
+          "foot": "right"
+        },
+        {
+          "cycle": 5,
+          "onset_frame": 15060,
+          "onset_sec": 502.0,
+          "confidence": "high",
+          "foot": "left"
+        },
+        {
+          "cycle": 6,
+          "onset_frame": 15090,
+          "onset_sec": 503.0,
+          "confidence": "high",
+          "foot": "right"
+        },
+        {
+          "cycle": 7,
+          "onset_frame": 15120,
+          "onset_sec": 504.0,
+          "confidence": "high",
+          "foot": "left"
+        },
+        {
+          "cycle": 8,
+          "onset_frame": 15150,
+          "onset_sec": 505.0,
+          "confidence": "high",
+          "foot": "right"
+        }
+      ],
+      "note": "足踏み8歩。左右交互。各歩はlift+plantの二山ピークで、開始=最初のピークへの立ち上がり。"
+    },
+    "seg12_cooldown_breath": {
+      "cycles": [
+        {
+          "cycle": 1,
+          "onset_frame": 15755,
+          "onset_sec": 525.17,
+          "confidence": "high"
+        },
+        {
+          "cycle": 2,
+          "onset_frame": 15990,
+          "onset_sec": 533.0,
+          "confidence": "high"
+        },
+        {
+          "cycle": 3,
+          "onset_frame": 16230,
+          "onset_sec": 541.0,
+          "confidence": "high"
+        }
+      ],
+      "note": "吸気開始(腕の挙上開始)。arm_top_yが上腕到達527.6/535.6/543.6と一致。呼気ピーク530.77/538.77/546.77。"
+    }
+  },
+  "seg11_transition_frame": 14940,
+  "seg11_transition_sec": 498.0,
+  "seg08_transition_frame": 11266,
+  "seg08_transition_sec": 375.53,
+  "method": "480x270 G-channel frame diff (5-frame smoothing for onsets; 15-frame for peak/valley ID) + pose signals (head_cx, hand skin-count, shoe_cy, grey leg extent, arm_top_y) + full-res torso breathing phase check. Frame numbers are 0-based (frame 0 = 0.0s). Onset = valley (local min of diff) before the cycle's first velocity peak; for a cycle starting from still, the 15% rising-edge crossing. Segment-boundary single-frame cuts at 410.00/440.00/470.00s (diff spikes) are view-change cuts, not motion onsets.",
+  "notes": {
+    "seg04": "位相アンカー±0.2s (medium)。",
+    "seg05_wrist": "位相は皮膚カウントで確認 (medium)。グーパーは拳の握り始め。",
+    "seg02": "吸気/呼気の判定はフル解像度 胸幅・肩上端・頭位置の3信号で確認 (high)。",
+    "seg12": "3呼吸のみ。548sのピークは第3呼気(546.77)の一部であり第4の吸気ではない(arm_top_yは543.6-546.3のみ上腕到達)。",
+    "seg10_correction": "初回解析の狭いROIでは左膝が見えなかったが、横向きワイドROIで再計算し4回の伸展を確認(当初の「静止」はROI外れによる誤り)。",
+    "seg03": "首回しは360°回転ではなく±15°程度のヨー振動(2s周期)。開始点は頭部中心の前向き通過点。"
+  }
+}
