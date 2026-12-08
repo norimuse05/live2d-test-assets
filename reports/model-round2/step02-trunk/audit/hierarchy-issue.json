@@ -1,0 +1,108 @@
+{
+  "method": "Topmost opaque green silhouette within fixed shoulder ROIs at Native render 896x896; scaled to actual 1019x1019 placement in 1080p frame.",
+  "shoulders": [
+    {
+      "region": "red_shoulder",
+      "ROI": [
+        305,
+        220,
+        365,
+        325
+      ],
+      "neutral_y": 257,
+      "peak_y": 256,
+      "lift_native_render_px": 1,
+      "lift_1080p_px": 1.1372767857142858
+    },
+    {
+      "region": "blue_shoulder",
+      "ROI": [
+        525,
+        220,
+        585,
+        325
+      ],
+      "neutral_y": 254,
+      "peak_y": 253,
+      "lift_native_render_px": 1,
+      "lift_1080p_px": 1.1372767857142858
+    }
+  ],
+  "head": [
+    {
+      "name": "hair_front",
+      "median_delta_xy": [
+        0.0,
+        -2.0076899999999966
+      ],
+      "minimum_delta_xy": [
+        0.0,
+        -2.0077300000000378
+      ],
+      "maximum_delta_xy": [
+        0.0,
+        -2.007660000000044
+      ]
+    },
+    {
+      "name": "glasses",
+      "median_delta_xy": [
+        0.0,
+        -2.0077
+      ],
+      "minimum_delta_xy": [
+        0.0,
+        -2.007729999999981
+      ],
+      "maximum_delta_xy": [
+        0.0,
+        -2.0076700000000187
+      ]
+    },
+    {
+      "name": "face",
+      "median_delta_xy": [
+        0.0,
+        -2.007690000000025
+      ],
+      "minimum_delta_xy": [
+        0.0,
+        -2.0077499999999873
+      ],
+      "maximum_delta_xy": [
+        0.0,
+        -2.0076499999999555
+      ]
+    },
+    {
+      "name": "hair_back",
+      "median_delta_xy": [
+        0.0,
+        -2.0076899999999682
+      ],
+      "minimum_delta_xy": [
+        0.0,
+        -2.0077300000000378
+      ],
+      "maximum_delta_xy": [
+        0.0,
+        -2.007659999999987
+      ]
+    },
+    {
+      "name": "neck",
+      "median_delta_xy": [
+        0.0,
+        -2.007690000000025
+      ],
+      "minimum_delta_xy": [
+        0.0,
+        -2.0077499999999873
+      ],
+      "maximum_delta_xy": [
+        0.0,
+        -2.007659999999987
+      ]
+    }
+  ]
+}
