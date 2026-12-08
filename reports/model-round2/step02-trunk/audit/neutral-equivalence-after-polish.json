@@ -1,0 +1,238 @@
+{
+  "modified_parameter": "ExTorsoSideBend",
+  "modified_keys": [
+    -1,
+    -0.5,
+    0.5,
+    1
+  ],
+  "unchanged_zero_form_sha256": "73d9d9211e91cc68164c6829fb218ae6d25c431949a802f885eae62f55571738",
+  "zero_form_exact": true,
+  "other_objects_and_parameters_modified": false,
+  "existing_EP01_uses_new_parameter_default_zero": true,
+  "actual_native_rechecks": [
+    {
+      "name": "pose_33fe562dcb21afcf267d",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_36f406bbb2c2cdd1dd8a",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_39efe95c66a76b4ee85d",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_cd6ab4f45bcd170e7b62",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_c013498b4180f002175e",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_01d83abb875f7a993ee2",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_1def34c0f9dcb51499c9",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_3b26cb8847699cf80771",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_06622dbd237462fe4680",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_af605e77ac558d8552a3",
+      "rgba_exact": true
+    },
+    {
+      "name": "pose_3e9d66243d4d1d5482a4",
+      "rgba_exact": true
+    }
+  ],
+  "previous_model": {
+    "path": "C:\\live2d-test\\model-round2\\stage2\\secchan_round2_step02_front.cmo3",
+    "sha256": "fb170dc47c66bb24cb9c8eef93c11f2d5f8b625df9706f02f64d04475d3f76ad",
+    "stage": 2
+  },
+  "current_model": {
+    "path": "C:\\live2d-test\\model-round2\\stage2\\secchan_round2_step02_front_polished.cmo3",
+    "sha256": "8bcadb463f6331fad64ff37f39dd968f7cafdbb682cc45c33a1cef56710a4ea8",
+    "stage": 2,
+    "side_bend_nominal_degrees": 6
+  },
+  "reason": "12-degree extreme brought blue wrist near bright lower backboard rim: E1 median 14.40. Six-degree maximum chosen for readable, modest seated movement without changing character or chair textures.",
+  "segment_samples": [
+    {
+      "segment": "intro",
+      "sample": "start",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "intro",
+      "sample": "middle",
+      "pose": "pose_36f406bbb2c2cdd1dd8a"
+    },
+    {
+      "segment": "intro",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "01_breath",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "01_breath",
+      "sample": "middle",
+      "pose": "pose_36f406bbb2c2cdd1dd8a"
+    },
+    {
+      "segment": "01_breath",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "02_neck",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "02_neck",
+      "sample": "middle",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "02_neck",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "03_shoulders",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "03_shoulders",
+      "sample": "middle",
+      "pose": "pose_cd6ab4f45bcd170e7b62"
+    },
+    {
+      "segment": "03_shoulders",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "04_wrists_grip",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "04_wrists_grip",
+      "sample": "middle",
+      "pose": "pose_c013498b4180f002175e"
+    },
+    {
+      "segment": "04_wrists_grip",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "05_forward_raise",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "05_forward_raise",
+      "sample": "middle",
+      "pose": "pose_36f406bbb2c2cdd1dd8a"
+    },
+    {
+      "segment": "05_forward_raise",
+      "sample": "end",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "06_elbows",
+      "sample": "start",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "06_elbows",
+      "sample": "middle",
+      "pose": "pose_01d83abb875f7a993ee2"
+    },
+    {
+      "segment": "06_elbows",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "sample": "middle",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "sample": "end",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "09_heel_march",
+      "sample": "start",
+      "pose": "pose_39efe95c66a76b4ee85d"
+    },
+    {
+      "segment": "09_heel_march",
+      "sample": "middle",
+      "pose": "pose_36f406bbb2c2cdd1dd8a"
+    },
+    {
+      "segment": "09_heel_march",
+      "sample": "end",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "10_cooldown",
+      "sample": "start",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "10_cooldown",
+      "sample": "middle",
+      "pose": "pose_1def34c0f9dcb51499c9"
+    },
+    {
+      "segment": "10_cooldown",
+      "sample": "end",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "closing",
+      "sample": "start",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "closing",
+      "sample": "middle",
+      "pose": "pose_33fe562dcb21afcf267d"
+    },
+    {
+      "segment": "closing",
+      "sample": "end",
+      "pose": "pose_33fe562dcb21afcf267d"
+    }
+  ]
+}

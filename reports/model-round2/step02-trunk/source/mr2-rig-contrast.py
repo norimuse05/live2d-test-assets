@@ -1,0 +1,5 @@
+exec(open('tmp/mr2-common.py',encoding='utf-8').read())
+import subprocess
+stage=int(sys.argv[1]);T=O/f'stage{stage}';root=Path(read(T/'demo-render.json')['directory']) if (T/'demo-render.json').exists() else O/'renders'/f'stage{stage}-demo';poses=[dict(**p,image=str(root/(p['name']+'.png'))) for p in read(T/'demo-poses.json') if not p['name'].startswith('p_')];cfg=dict(output_directory=str(T),models=dict(front=dict(underlay=str(O/'renders/chair-shadow-v3b-underlay-front/chair_only.png'),model=read(T/'model.json'),poses=poses)));put(T/'contrast-config.json',cfg)
+with (T/'contrast-run.log').open('w',encoding='utf-8') as f:subprocess.run([sys.executable,'tmp/mr2-contrast.py','v3b',str(T/'contrast-config.json')],stdout=f,stderr=subprocess.STDOUT,check=True)
+d=read(T/'contrast-measurements.json');print('RIG CONTRAST',stage,'frames',len(d['frames']),'median_failures',[(f['name'],r['region'],r['kind'],round(r['E1_median'],2),round(r['E5_median'],2)) for f in d['frames'] for r in f['regions'] if not r['median_pass']],flush=True)
