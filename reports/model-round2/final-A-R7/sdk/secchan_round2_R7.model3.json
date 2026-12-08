@@ -1,0 +1,39 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "secchan_round2_R7.moc3",
+    "Textures": [
+      "secchan_round2_R7.4096/texture_00.png",
+      "secchan_round2_R7.4096/texture_01.png",
+      "secchan_round2_R7.4096/texture_02.png",
+      "secchan_round2_R7.4096/texture_03.png",
+      "secchan_round2_R7.4096/texture_04.png",
+      "secchan_round2_R7.4096/texture_05.png"
+    ],
+    "DisplayInfo": "secchan_round2_R7.cdi3.json",
+    "Motions": {
+      "body": [
+        {
+          "File": "motions/twist-body-12sec.motion3.json"
+        }
+      ],
+      "face": [
+        {
+          "File": "motions/twist-face-12sec.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}

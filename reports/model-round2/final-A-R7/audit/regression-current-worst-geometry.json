@@ -1,0 +1,17 @@
+[
+  {
+    "pose": "pose_87d60d67a71baa4a3cc8",
+    "max_active_geometry_delta_native": 5.85775000000001,
+    "max_part": "hair_front"
+  },
+  {
+    "pose": "pose_47a36a5b64722d2d2dc0",
+    "max_active_geometry_delta_native": 5.762699999999995,
+    "max_part": "hair_front"
+  },
+  {
+    "pose": "pose_748ff1afcfd269ef08cd",
+    "max_active_geometry_delta_native": 6.047480000000064,
+    "max_part": "hair_front"
+  }
+]

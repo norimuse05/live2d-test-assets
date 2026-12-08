@@ -1,0 +1,1043 @@
+{
+  "all_identical": true,
+  "count": 148,
+  "method": "Original ArtMesh RGBA source textures, not atlas layout",
+  "rows": [
+    {
+      "name": "hair_front",
+      "guid": "ae228b9f-712c-4970-b0d3-a5bf95a248c0",
+      "expected": "5329afba54249f22e36131dd02cc8635459609dc070dffc04ae7ebf9aff19953",
+      "actual": "5329afba54249f22e36131dd02cc8635459609dc070dffc04ae7ebf9aff19953",
+      "identical": true
+    },
+    {
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "expected": "da9b723ba98c9a65bec3fab53bb7019822009e8b3f5ab76ca6d4d0e2279b99e7",
+      "actual": "da9b723ba98c9a65bec3fab53bb7019822009e8b3f5ab76ca6d4d0e2279b99e7",
+      "identical": true
+    },
+    {
+      "name": "brow_l",
+      "guid": "40aee9b9-60bc-4274-b028-0a3d29e7e096",
+      "expected": "d17bc4b16d83f6594eb46db2b6bf5bdf6dbcadd5a258ab702bc1201d721f4f35",
+      "actual": "d17bc4b16d83f6594eb46db2b6bf5bdf6dbcadd5a258ab702bc1201d721f4f35",
+      "identical": true
+    },
+    {
+      "name": "brow_r",
+      "guid": "0141135d-a17e-41c3-a96d-c26430e233bd",
+      "expected": "768a9410c105fe6fd0e21c325560672855795692725f1bd949824c189d3edf34",
+      "actual": "768a9410c105fe6fd0e21c325560672855795692725f1bd949824c189d3edf34",
+      "identical": true
+    },
+    {
+      "name": "eyelid_closed_l",
+      "guid": "288bd003-5b66-4ff8-ad1f-9ad56192338c",
+      "expected": "591eaf09e1de6bc222e033ec02d7f55021cc17d8524a334e79e810b3c7cc45e5",
+      "actual": "591eaf09e1de6bc222e033ec02d7f55021cc17d8524a334e79e810b3c7cc45e5",
+      "identical": true
+    },
+    {
+      "name": "eyelid_closed_r",
+      "guid": "d794c3f8-1267-4c8f-9518-6faa4dbb8ae8",
+      "expected": "eb95f0df4502e126206646228415c8a7e3e8b18f939ca02c08f24ed7df007edb",
+      "actual": "eb95f0df4502e126206646228415c8a7e3e8b18f939ca02c08f24ed7df007edb",
+      "identical": true
+    },
+    {
+      "name": "eyelid_lower_l",
+      "guid": "e0c9b3ef-b8d2-4b6a-936a-04ef8f7343d1",
+      "expected": "5ca13c9e5adfc2d6fc5c764f2d1dd1e98a342583816b4a258a8d23cb07d87c48",
+      "actual": "5ca13c9e5adfc2d6fc5c764f2d1dd1e98a342583816b4a258a8d23cb07d87c48",
+      "identical": true
+    },
+    {
+      "name": "eyelid_lower_r",
+      "guid": "56f3435e-21d5-452c-bcbc-42f234572bab",
+      "expected": "4f8654beefbc88f9ea63e72542b1282d025d9a55adc1b7d6a67a04b62ad6d687",
+      "actual": "4f8654beefbc88f9ea63e72542b1282d025d9a55adc1b7d6a67a04b62ad6d687",
+      "identical": true
+    },
+    {
+      "name": "eyelid_upper_l",
+      "guid": "4708c8c3-67e3-4c83-9b0c-f23164fd1d68",
+      "expected": "78cd75d9a5d2d88fae0fc6597a9215d59e59a338230e887fe5af1072b6de6e04",
+      "actual": "78cd75d9a5d2d88fae0fc6597a9215d59e59a338230e887fe5af1072b6de6e04",
+      "identical": true
+    },
+    {
+      "name": "eyelid_upper_r",
+      "guid": "e4028ff2-94d7-472b-bfcd-9e2eeb3cc50f",
+      "expected": "2fef6c28b6b9c2ec1014745c2d17083635ce529ede4389eec304f330ff275222",
+      "actual": "2fef6c28b6b9c2ec1014745c2d17083635ce529ede4389eec304f330ff275222",
+      "identical": true
+    },
+    {
+      "name": "mouth_inside",
+      "guid": "082e23fe-558d-4d2f-8b00-fd7c1b6f20be",
+      "expected": "7790cc932df7a79b44038515d11b4e176a3fdce90384d797237f37c34cfa456f",
+      "actual": "7790cc932df7a79b44038515d11b4e176a3fdce90384d797237f37c34cfa456f",
+      "identical": true
+    },
+    {
+      "name": "mouth_lower",
+      "guid": "ced69caa-70d8-4395-ac94-8917e705afc7",
+      "expected": "8a8e3eb6bbfacf364fc7c6154e181f4583be27e8bf3065ddc49543e4dc57f6c1",
+      "actual": "8a8e3eb6bbfacf364fc7c6154e181f4583be27e8bf3065ddc49543e4dc57f6c1",
+      "identical": true
+    },
+    {
+      "name": "mouth_upper",
+      "guid": "0b735545-fe46-480c-be11-b26409fc8108",
+      "expected": "3796dcddc6917d24eb38d812ad3c1f950c9612f0f6613024666948c83f356074",
+      "actual": "3796dcddc6917d24eb38d812ad3c1f950c9612f0f6613024666948c83f356074",
+      "identical": true
+    },
+    {
+      "name": "nose",
+      "guid": "54d31152-272a-4f6b-be7d-89035c5d70d5",
+      "expected": "92285d097da0c9e43ae81048e4381964c4ac7fba5304649a87c0f06754c712f8",
+      "actual": "92285d097da0c9e43ae81048e4381964c4ac7fba5304649a87c0f06754c712f8",
+      "identical": true
+    },
+    {
+      "name": "iris_l",
+      "guid": "09c38269-5f31-45c4-b797-c0154578df01",
+      "expected": "586b2b7b916e8331707c65bc8f41bdec408d949b63d90ab58f98880320b0ec18",
+      "actual": "586b2b7b916e8331707c65bc8f41bdec408d949b63d90ab58f98880320b0ec18",
+      "identical": true
+    },
+    {
+      "name": "iris_r",
+      "guid": "5bfbb30b-2aec-4df3-9fdb-003a26f267c3",
+      "expected": "f7ef0742f494d180ac0a720baa2a6cd1ca8bca3084901d9c756acc85e203d9f6",
+      "actual": "f7ef0742f494d180ac0a720baa2a6cd1ca8bca3084901d9c756acc85e203d9f6",
+      "identical": true
+    },
+    {
+      "name": "eye_white_l",
+      "guid": "d60d5481-f70c-416c-89a2-e0925fd05fa0",
+      "expected": "1099f482b62a0b838c7427b4018ea0712eda6ad533c2ba9102a7fe0c3d215508",
+      "actual": "1099f482b62a0b838c7427b4018ea0712eda6ad533c2ba9102a7fe0c3d215508",
+      "identical": true
+    },
+    {
+      "name": "eye_white_r",
+      "guid": "20691c56-60e7-4499-9a2e-33430f19ce3e",
+      "expected": "7e2f9f911d8782076c118c8b67a6ad51cef12183c70aad0a6ae3cba0d3591fad",
+      "actual": "7e2f9f911d8782076c118c8b67a6ad51cef12183c70aad0a6ae3cba0d3591fad",
+      "identical": true
+    },
+    {
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "expected": "66776bcbb4479aecde0ab843dbe9d22b6d257ca677ae55dea947e2e186816d5a",
+      "actual": "66776bcbb4479aecde0ab843dbe9d22b6d257ca677ae55dea947e2e186816d5a",
+      "identical": true
+    },
+    {
+      "name": "ear_l",
+      "guid": "316964c4-86b4-4609-a174-94bacaab9f8b",
+      "expected": "e856e42cbd9428a3ba6c81db0aae6c04ab46c08a01753b85afe24f0b4da510d2",
+      "actual": "e856e42cbd9428a3ba6c81db0aae6c04ab46c08a01753b85afe24f0b4da510d2",
+      "identical": true
+    },
+    {
+      "name": "ear_r",
+      "guid": "d90bc149-15b0-4daf-88a2-c6881977759a",
+      "expected": "c48355f50549dc003627b314ab50d1f3795de92c53b6a1e498f22656e6fd1b9c",
+      "actual": "c48355f50549dc003627b314ab50d1f3795de92c53b6a1e498f22656e6fd1b9c",
+      "identical": true
+    },
+    {
+      "name": "hair_back",
+      "guid": "ff5a5d70-a096-4290-bbf5-93c1b4684211",
+      "expected": "b26bfc3acee1d681e6d53468bd9b8270a4ca57400dd4a3206d64f57476605ef0",
+      "actual": "b26bfc3acee1d681e6d53468bd9b8270a4ca57400dd4a3206d64f57476605ef0",
+      "identical": true
+    },
+    {
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "expected": "0332f315321d25d7b2e60576be9379ed1742ed4f759aa084c8ef5660fb3db943",
+      "actual": "0332f315321d25d7b2e60576be9379ed1742ed4f759aa084c8ef5660fb3db943",
+      "identical": true
+    },
+    {
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "expected": "d384679bfc3de1d4b92d5433e558a4de98d10a7ee75577a351def189c18a0f5d",
+      "actual": "d384679bfc3de1d4b92d5433e558a4de98d10a7ee75577a351def189c18a0f5d",
+      "identical": true
+    },
+    {
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "expected": "ffc1714214db59bf4a51ab4c2cb0947d69a4b84da64fd406ebe5356fddbfd313",
+      "actual": "ffc1714214db59bf4a51ab4c2cb0947d69a4b84da64fd406ebe5356fddbfd313",
+      "identical": true
+    },
+    {
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "expected": "582b15a208015af3af5995fd2f54959fea1b70aa9d4a7267900a1ccfda71df11",
+      "actual": "582b15a208015af3af5995fd2f54959fea1b70aa9d4a7267900a1ccfda71df11",
+      "identical": true
+    },
+    {
+      "name": "upperarm_l",
+      "guid": "f6d282d5-1088-440b-9ff9-b746012ad355",
+      "expected": "2301f7e0ff0cff7554a106673c7e86e673559bc62edb10413a9fc80c41280ab8",
+      "actual": "2301f7e0ff0cff7554a106673c7e86e673559bc62edb10413a9fc80c41280ab8",
+      "identical": true
+    },
+    {
+      "name": "upperarm_r",
+      "guid": "eb952abe-8eab-4103-9f59-a6668e66816e",
+      "expected": "449e21297841ca6518296aa4d93c4e7f2d85f1c92bd650afc5898f6353b43dad",
+      "actual": "449e21297841ca6518296aa4d93c4e7f2d85f1c92bd650afc5898f6353b43dad",
+      "identical": true
+    },
+    {
+      "name": "forearm_l",
+      "guid": "6d2633d8-f525-4203-8c5b-492dbff98fba",
+      "expected": "859313658d99fac7aa511470c0fa683e2c581c4c620a51c04ddc4226b6832bd5",
+      "actual": "859313658d99fac7aa511470c0fa683e2c581c4c620a51c04ddc4226b6832bd5",
+      "identical": true
+    },
+    {
+      "name": "forearm_r",
+      "guid": "0952baf1-d942-49d0-bb78-4a4ca83fdc80",
+      "expected": "a390ff4308ae3a40285b2e93fa03ddf89d2af7aa57a1b5a3ee03e0a54206e3b3",
+      "actual": "a390ff4308ae3a40285b2e93fa03ddf89d2af7aa57a1b5a3ee03e0a54206e3b3",
+      "identical": true
+    },
+    {
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "expected": "53a55663e354e97d35f3c04d5622369ac5a41c76226b20b0702e94a2b0f0ce23",
+      "actual": "53a55663e354e97d35f3c04d5622369ac5a41c76226b20b0702e94a2b0f0ce23",
+      "identical": true
+    },
+    {
+      "name": "hand_l",
+      "guid": "59cd8f4f-9949-4100-b9af-61953ea6e86e",
+      "expected": "1e65cda0f3841fe965b11878f16c59245047e2a383da6308e53f736b7b2e8241",
+      "actual": "1e65cda0f3841fe965b11878f16c59245047e2a383da6308e53f736b7b2e8241",
+      "identical": true
+    },
+    {
+      "name": "hand_r",
+      "guid": "646b1983-a4eb-43db-bb0d-6daa5f4c9de6",
+      "expected": "a8b2dfd621e732041f165f7005be6cd56201fca99efb1738f9d89b5e60306ffa",
+      "actual": "a8b2dfd621e732041f165f7005be6cd56201fca99efb1738f9d89b5e60306ffa",
+      "identical": true
+    },
+    {
+      "name": "axilla_wedge_l",
+      "guid": "1014ff4e-cc34-4b79-9fa2-9ecae73fac88",
+      "expected": "7fef2ddb361f20b198690b66cabaef258a8a79c78ba47e6d760898913cf087d2",
+      "actual": "7fef2ddb361f20b198690b66cabaef258a8a79c78ba47e6d760898913cf087d2",
+      "identical": true
+    },
+    {
+      "name": "axilla_wedge_r",
+      "guid": "450e8200-c1d2-4a6a-babb-9c15205e5687",
+      "expected": "dd696e6d5d6503b254d1478db30c4f06e84f03ab1c58a9987abf4131dd01af55",
+      "actual": "dd696e6d5d6503b254d1478db30c4f06e84f03ab1c58a9987abf4131dd01af55",
+      "identical": true
+    },
+    {
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "expected": "9c992543c84eaebf1c1d1c4031659882a2daba1dd039de0fea279ecb14c6a161",
+      "actual": "9c992543c84eaebf1c1d1c4031659882a2daba1dd039de0fea279ecb14c6a161",
+      "identical": true
+    },
+    {
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "expected": "29b0eb6bd1bf01814d22f81c89aba0e24466af61f79974ebaf649e0e7008a925",
+      "actual": "29b0eb6bd1bf01814d22f81c89aba0e24466af61f79974ebaf649e0e7008a925",
+      "identical": true
+    },
+    {
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "expected": "688120fb171b46b1b86b16503573e7bbcc46398add0d9a78e4bd420b5ed2713c",
+      "actual": "688120fb171b46b1b86b16503573e7bbcc46398add0d9a78e4bd420b5ed2713c",
+      "identical": true
+    },
+    {
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "expected": "cef29f03520fca392e43cad2c3d494b4d2c449a1df42a867370a5b926ef903d6",
+      "actual": "cef29f03520fca392e43cad2c3d494b4d2c449a1df42a867370a5b926ef903d6",
+      "identical": true
+    },
+    {
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "expected": "5d9b6c269ed602f62003e509b40fe75fe785e42e1447abc1fe692dcb84f33016",
+      "actual": "5d9b6c269ed602f62003e509b40fe75fe785e42e1447abc1fe692dcb84f33016",
+      "identical": true
+    },
+    {
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "expected": "9b1e40b70c99ea63e624cc6b8fdb7924cd9ff43d4a69bdf87c121a43b956d146",
+      "actual": "9b1e40b70c99ea63e624cc6b8fdb7924cd9ff43d4a69bdf87c121a43b956d146",
+      "identical": true
+    },
+    {
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "expected": "22413d48d280a4b602e819e50c9ac56f17d537f45c1616bb0ece939207dc52b5",
+      "actual": "22413d48d280a4b602e819e50c9ac56f17d537f45c1616bb0ece939207dc52b5",
+      "identical": true
+    },
+    {
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "expected": "b35fc21c01a48eff23051cd5b0effbd57b24d46b983fbcb055c534ba04f57289",
+      "actual": "b35fc21c01a48eff23051cd5b0effbd57b24d46b983fbcb055c534ba04f57289",
+      "identical": true
+    },
+    {
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "expected": "99b3c2768e78aa1e6336e24589b819a4c431451a96fafa22f44c1db24d1a8c80",
+      "actual": "99b3c2768e78aa1e6336e24589b819a4c431451a96fafa22f44c1db24d1a8c80",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_upperarm_r",
+      "guid": "4a869137-41e5-48e1-9465-5022b10bd7c7",
+      "expected": "7852dd31e624607135bee1fd1edb8e424708a495fd75666ba8d709e6a527e67d",
+      "actual": "7852dd31e624607135bee1fd1edb8e424708a495fd75666ba8d709e6a527e67d",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_cardigan_front_r",
+      "guid": "ef8350a3-06ab-4908-b845-fb9266f1a65a",
+      "expected": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+      "actual": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_cardigan_shoulder_patch_r",
+      "guid": "905a0fa4-2171-445c-b572-ad0dd7b01780",
+      "expected": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+      "actual": "8c31796a40d2b7a22a75026282e3c2ff75f517c39b0f668344a0773ded142e42",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_axilla_wedge_r",
+      "guid": "a595f776-7ce1-4a7f-ac70-49ab600a10e6",
+      "expected": "5d86e5a6f8838af1607c64d502fff94fcd4490e0066579b3dc3b80b16ac4e003",
+      "actual": "5d86e5a6f8838af1607c64d502fff94fcd4490e0066579b3dc3b80b16ac4e003",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_upperarm_l",
+      "guid": "167ebf5b-b851-415b-a04f-7449ecdaaf1b",
+      "expected": "ad2cffbbdc523f72f2993eadaaa439f7186970b5581b114d5a7d57e958aac217",
+      "actual": "ad2cffbbdc523f72f2993eadaaa439f7186970b5581b114d5a7d57e958aac217",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_cardigan_front_l",
+      "guid": "82dac51e-67ff-48c4-809c-4fd086135fe4",
+      "expected": "7e417f5d84e880dd7b26a106a5c0672406a89f7670fc16170d43ec32250342d1",
+      "actual": "7e417f5d84e880dd7b26a106a5c0672406a89f7670fc16170d43ec32250342d1",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_cardigan_shoulder_patch_l",
+      "guid": "7a11c441-d6cb-4a3f-aa52-fdd78e1a072a",
+      "expected": "51a774d9b68adecbca7ca7c3d60dd162c925fbe3ddd135efbb5e8f71bab1fbeb",
+      "actual": "51a774d9b68adecbca7ca7c3d60dd162c925fbe3ddd135efbb5e8f71bab1fbeb",
+      "identical": true
+    },
+    {
+      "name": "Ep01_polish_axilla_wedge_l",
+      "guid": "6e632303-1795-4470-94d2-afdffb1c85a3",
+      "expected": "014c2df13b183d4d98534758d6718d9f50b856e11afc6148af67c746d7034ca3",
+      "actual": "014c2df13b183d4d98534758d6718d9f50b856e11afc6148af67c746d7034ca3",
+      "identical": true
+    },
+    {
+      "name": "upperarm_l_inner_base",
+      "guid": "de3fd9ea-0fa5-4e59-a0e1-b5e511c2703d",
+      "expected": "4569a45640a76e0cea28a2f9614d72e424b27f258373954c9383432e0dc1bb5a",
+      "actual": "4569a45640a76e0cea28a2f9614d72e424b27f258373954c9383432e0dc1bb5a",
+      "identical": true
+    },
+    {
+      "name": "torso_side_l_clean_ext",
+      "guid": "011c23cd-5866-4d65-9894-6d353c90df37",
+      "expected": "04f63a22298f03502b9e6d8b1de14ddd82c3f6839e7264d8ba294028e067f077",
+      "actual": "04f63a22298f03502b9e6d8b1de14ddd82c3f6839e7264d8ba294028e067f077",
+      "identical": true
+    },
+    {
+      "name": "fist_r_ext",
+      "guid": "7fd541b2-0290-4b1d-a6e0-b8a6ede94c05",
+      "expected": "060c8c62dda19be5bb422d011b0944e481f6c1953d0b1e7c0e3c7c8124a83679",
+      "actual": "060c8c62dda19be5bb422d011b0944e481f6c1953d0b1e7c0e3c7c8124a83679",
+      "identical": true
+    },
+    {
+      "name": "fist_l_ext",
+      "guid": "2a87a80d-e351-462d-9d3b-bb96e88c1353",
+      "expected": "8a3dca19aeae6d0e7ebf9821662afad6e96f0c2ce0d9fd17146a3240dd03163c",
+      "actual": "8a3dca19aeae6d0e7ebf9821662afad6e96f0c2ce0d9fd17146a3240dd03163c",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_neutral_upper",
+      "guid": "a36a97d8-da45-4c4a-910b-c8dcdb804729",
+      "expected": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+      "actual": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_neutral_fore",
+      "guid": "3ac57ea6-4ec0-48fb-a346-8aa91244bcc7",
+      "expected": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+      "actual": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_neutral_hand",
+      "guid": "c970c66c-054d-4665-b69b-eeb9fc6f9fde",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_neutral_elbow",
+      "guid": "3b15c390-ea71-4b95-bf85-fd36bd563ed3",
+      "expected": "59e0cf612fe7769a5b870e71169bfe956bc05dcb39f7bf9aa19328aec88ac2d9",
+      "actual": "59e0cf612fe7769a5b870e71169bfe956bc05dcb39f7bf9aa19328aec88ac2d9",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_neutral_wrist",
+      "guid": "96540ff7-9b81-4efa-bb79-c6b169cfcf15",
+      "expected": "b398c912c4d56327b4c0570230a8810eb779ea05195e2b12590c3a80dd1320f7",
+      "actual": "b398c912c4d56327b4c0570230a8810eb779ea05195e2b12590c3a80dd1320f7",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_mid_upper",
+      "guid": "4aff578a-c1f8-4066-ab71-e3bfacd2ef36",
+      "expected": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+      "actual": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_mid_fore",
+      "guid": "b26da146-08e9-481c-9f79-79b78154b598",
+      "expected": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+      "actual": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_mid_hand",
+      "guid": "c9475973-c246-42a3-8c43-b23777d94a6a",
+      "expected": "1cf8be40b11dc821e305602c027560dab3cddfb03330e6099891abc2f593bc01",
+      "actual": "1cf8be40b11dc821e305602c027560dab3cddfb03330e6099891abc2f593bc01",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_mid_elbow",
+      "guid": "b83efe0d-0d31-4eef-8d8a-ea738a7979b5",
+      "expected": "ac141d0b34e788f693f01588b05ca79a692b8d8f5946c2a1c2f43ed978b432fb",
+      "actual": "ac141d0b34e788f693f01588b05ca79a692b8d8f5946c2a1c2f43ed978b432fb",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_mid_wrist",
+      "guid": "3a56da7e-8508-44dd-a761-08633a428666",
+      "expected": "fdefa0437b25fb424d0905ee926bb84b8e1d559bf55a064b7c7029ba72f82885",
+      "actual": "fdefa0437b25fb424d0905ee926bb84b8e1d559bf55a064b7c7029ba72f82885",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_front_upper",
+      "guid": "56f62040-9467-4cb7-a3f1-f463ae6fabed",
+      "expected": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+      "actual": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_front_fore",
+      "guid": "85657cb4-fb23-4732-ba8b-58801e368232",
+      "expected": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+      "actual": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_front_hand",
+      "guid": "e8b80d92-9619-428e-8ccc-fac68a9a026d",
+      "expected": "e58448b310506c2ff16452d5414f0f4436dd0ff5eeb02295102f8a7c3c64dd06",
+      "actual": "e58448b310506c2ff16452d5414f0f4436dd0ff5eeb02295102f8a7c3c64dd06",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_front_elbow",
+      "guid": "c24886c9-7123-4854-98b3-59325bb0aedc",
+      "expected": "347181b75d1b2d2fffa6581940c2f53d425893ca9a0de1ef816dde1cf4675ec7",
+      "actual": "347181b75d1b2d2fffa6581940c2f53d425893ca9a0de1ef816dde1cf4675ec7",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_front_wrist",
+      "guid": "28a3c160-79f7-41c3-adbe-8ba70ab69f70",
+      "expected": "f20a5fd82e5799186836b19930ab0ca91fd58c3a779da8c2106b2491b414d673",
+      "actual": "f20a5fd82e5799186836b19930ab0ca91fd58c3a779da8c2106b2491b414d673",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_upper",
+      "guid": "fe1848e3-fb4f-44b1-9609-202a2867eb30",
+      "expected": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+      "actual": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_fore",
+      "guid": "72a4b5fe-cc74-4418-9dae-2c74a46a1cfc",
+      "expected": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+      "actual": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_shoulder_hand",
+      "guid": "04fe5986-0623-4dd4-9934-a395b1467d7f",
+      "expected": "843a83aefd8be2dace20eebe67400ee861872bfcd33fc34d9a3e098fa670e95f",
+      "actual": "843a83aefd8be2dace20eebe67400ee861872bfcd33fc34d9a3e098fa670e95f",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_shoulder_elbow",
+      "guid": "f04fbb35-11a9-4780-a402-f1228dedf717",
+      "expected": "789fcf1e86135b2c163423eb9ad90acfd441233860fe29ea3749abd3ee23e962",
+      "actual": "789fcf1e86135b2c163423eb9ad90acfd441233860fe29ea3749abd3ee23e962",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_r_shoulder_wrist",
+      "guid": "ef2893c9-967d-4289-8d3a-3d416a293375",
+      "expected": "3e5437b81e24552182fba9e98d233e4829e7ce967cc8befaa629aa31b49aefae",
+      "actual": "3e5437b81e24552182fba9e98d233e4829e7ce967cc8befaa629aa31b49aefae",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_neutral_upper",
+      "guid": "177a1914-a7b2-4250-85d2-070a4db4ebe2",
+      "expected": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+      "actual": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_neutral_fore",
+      "guid": "e663aecc-8b5e-4284-83bd-3f845f9d5521",
+      "expected": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+      "actual": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_neutral_hand",
+      "guid": "0d8cab21-2e25-4e02-bc6f-a3671788980c",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_neutral_elbow",
+      "guid": "47b80639-5e3c-4d48-b868-704e55813717",
+      "expected": "19402a9fbbb251157d0fc027c744b3b8bfb220c42a6c2dcf9739a944e352b1a6",
+      "actual": "19402a9fbbb251157d0fc027c744b3b8bfb220c42a6c2dcf9739a944e352b1a6",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_neutral_wrist",
+      "guid": "d435daee-a9fe-4eeb-9a04-de8c69b5ae50",
+      "expected": "6386bd5fc2f528dd4392fa7560f3905faa036d91483b1c55947be9349e8509c3",
+      "actual": "6386bd5fc2f528dd4392fa7560f3905faa036d91483b1c55947be9349e8509c3",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_mid_upper",
+      "guid": "18204447-cd94-4781-ab96-0a9a0f727b2e",
+      "expected": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+      "actual": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_mid_fore",
+      "guid": "9a159a79-b3bb-43ac-bc04-8cd17de14d48",
+      "expected": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+      "actual": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_mid_hand",
+      "guid": "59bc5c3c-3697-4894-8f4d-246cb51e63f1",
+      "expected": "2da779e19cea66382ee560ebcf26bf3576991780116cb2f646440e52a80df965",
+      "actual": "2da779e19cea66382ee560ebcf26bf3576991780116cb2f646440e52a80df965",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_mid_elbow",
+      "guid": "43b2e1f9-ad0d-4859-8adb-30cb980fb409",
+      "expected": "1c14fb070aa7dfc494405ed5ae85c8283e608b9daec806bf489dabe24a523928",
+      "actual": "1c14fb070aa7dfc494405ed5ae85c8283e608b9daec806bf489dabe24a523928",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_mid_wrist",
+      "guid": "e7ec5536-51c4-4bea-a6c0-c5c1e4c6a9ac",
+      "expected": "61574657e65d9e68b5eaca71fef9a85260a5f7aa26c16999adc0baa9a37c68b6",
+      "actual": "61574657e65d9e68b5eaca71fef9a85260a5f7aa26c16999adc0baa9a37c68b6",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_front_upper",
+      "guid": "091ad962-ad40-4f59-95d4-816d7e239e0b",
+      "expected": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+      "actual": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_front_fore",
+      "guid": "098110cc-477b-4b34-9278-f99bdf811550",
+      "expected": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+      "actual": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_front_hand",
+      "guid": "b15f353d-0531-4747-b842-8cff7218d68e",
+      "expected": "e5fb334ca16d0d9b299257e1a52181658229f91fec96149fd1910f28f180e645",
+      "actual": "e5fb334ca16d0d9b299257e1a52181658229f91fec96149fd1910f28f180e645",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_front_elbow",
+      "guid": "18b054ff-4b34-40ba-b155-ee83c6218717",
+      "expected": "8617892eccaf58e741cc45a33220050b37b8925c52c188c99bfa68c4ef672aee",
+      "actual": "8617892eccaf58e741cc45a33220050b37b8925c52c188c99bfa68c4ef672aee",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_front_wrist",
+      "guid": "de024a7d-8599-457f-b1c7-b8783c062283",
+      "expected": "2e3bf87283b4afe7dc692efe4da44089652bf3c8bf0f8eee4195b2b5b0eac3ea",
+      "actual": "2e3bf87283b4afe7dc692efe4da44089652bf3c8bf0f8eee4195b2b5b0eac3ea",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_upper",
+      "guid": "063a4432-6d2e-43bf-bd88-5f6f9c5b49b9",
+      "expected": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+      "actual": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_fore",
+      "guid": "93d97999-3261-4cff-b891-1ac6ef8f7810",
+      "expected": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+      "actual": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_shoulder_hand",
+      "guid": "a604b1e0-2980-44bb-9886-a0c2baa4f748",
+      "expected": "c9d4e878c89e58ee0a4a0c3f1de301fe772a0e3dc819b42e04b5debf280e7f4a",
+      "actual": "c9d4e878c89e58ee0a4a0c3f1de301fe772a0e3dc819b42e04b5debf280e7f4a",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_shoulder_elbow",
+      "guid": "b0580b05-4e79-4c3b-90d2-9fc2e5c600b6",
+      "expected": "45e6c76912b215caa0063e7e04140a6728ad06e5bccc393b5262847baa6f3de8",
+      "actual": "45e6c76912b215caa0063e7e04140a6728ad06e5bccc393b5262847baa6f3de8",
+      "identical": true
+    },
+    {
+      "name": "Ep01_cap_l_shoulder_wrist",
+      "guid": "3614663b-43fc-4703-a92d-fe8361ece1e6",
+      "expected": "bf49c2157d2ccbd536e865ed6e2c3ee6f137a47de106725af7b710cf2c554550",
+      "actual": "bf49c2157d2ccbd536e865ed6e2c3ee6f137a47de106725af7b710cf2c554550",
+      "identical": true
+    },
+    {
+      "name": "Ep01_joint_r_elbow",
+      "guid": "24da076a-a507-4d35-9c99-7df60e479daf",
+      "expected": "7d1f92471953c0107fc5dc568cb0eedf73cd2788b31e5e8d34e13bd3356e208c",
+      "actual": "7d1f92471953c0107fc5dc568cb0eedf73cd2788b31e5e8d34e13bd3356e208c",
+      "identical": true
+    },
+    {
+      "name": "Ep01_joint_r_wrist",
+      "guid": "d1dde44a-edbb-4dd6-b465-42c5d0565bbe",
+      "expected": "999fb920ee2fd7f8475ff19c565f4c45ccab5fa5dbd14b795111d1aa4cdbf552",
+      "actual": "999fb920ee2fd7f8475ff19c565f4c45ccab5fa5dbd14b795111d1aa4cdbf552",
+      "identical": true
+    },
+    {
+      "name": "Ep01_joint_l_elbow",
+      "guid": "f86a5e51-812f-482c-9493-a63b7cafbce4",
+      "expected": "f942dff624c6d1df09265709e6607fe27ae4af5df13bb7916456ead8bfd362bd",
+      "actual": "f942dff624c6d1df09265709e6607fe27ae4af5df13bb7916456ead8bfd362bd",
+      "identical": true
+    },
+    {
+      "name": "Ep01_joint_l_wrist",
+      "guid": "090c3c4e-a586-4abb-8d52-011abc60a818",
+      "expected": "9797700daf5fb3c107f8e4a0e953bad0577d914104b6a50831098101466a29d0",
+      "actual": "9797700daf5fb3c107f8e4a0e953bad0577d914104b6a50831098101466a29d0",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_lap_upper",
+      "guid": "427a2cb1-d223-41d6-968d-cfaabdde1c5a",
+      "expected": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+      "actual": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_lap_fore",
+      "guid": "b655cac2-4a31-4e00-b33d-3d52d9fda3c2",
+      "expected": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+      "actual": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_r_lap_hand",
+      "guid": "b1ee77f8-922e-433e-aa7a-0edf89c9f816",
+      "expected": "1d1dd80a4d402a588b83bbf4b1a7bb1592411a4411ff9c8a5e6a27dd943c3795",
+      "actual": "1d1dd80a4d402a588b83bbf4b1a7bb1592411a4411ff9c8a5e6a27dd943c3795",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_lap_upper",
+      "guid": "fbac12b1-ea4c-4981-8ba9-cbc7fbd9aa22",
+      "expected": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+      "actual": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_lap_fore",
+      "guid": "372c60be-5f07-404f-bb7c-7c7728f75e59",
+      "expected": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+      "actual": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+      "identical": true
+    },
+    {
+      "name": "Ep01_arm_l_lap_hand",
+      "guid": "a47287d0-ff34-4ace-b916-7cf024c01566",
+      "expected": "408e981c6f2803ed1a96489d3fbb40dc8be4495e47ad7014413f2fd04a067e9c",
+      "actual": "408e981c6f2803ed1a96489d3fbb40dc8be4495e47ad7014413f2fd04a067e9c",
+      "identical": true
+    },
+    {
+      "name": "Ep01_front_fist_r",
+      "guid": "bd22e250-fee9-4a98-9b3c-02e239ad8843",
+      "expected": "e87267c13784f5a77dfeaaa9aed64f84ad325d1b8256b32428828c6955bf0277",
+      "actual": "e87267c13784f5a77dfeaaa9aed64f84ad325d1b8256b32428828c6955bf0277",
+      "identical": true
+    },
+    {
+      "name": "Ep01_front_fist_l",
+      "guid": "31397cfd-8c50-40a1-abc4-fe624809e0b7",
+      "expected": "70968c23ed31ad1f878c801e7efa1f661e6962efe80d252605b86bde205c4b5a",
+      "actual": "70968c23ed31ad1f878c801e7efa1f661e6962efe80d252605b86bde205c4b5a",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "expected": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+      "actual": "a381d1d068f31a2523683417ae0387ac0905064237c7abbd08e55e1975995a4c",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_mid_upper",
+      "guid": "37c848f6-b3ea-490c-b469-f6c5da633265",
+      "expected": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+      "actual": "4e93e577add9050db45bed3659d896b6195ee3f800182e42a8c94d236b8cea48",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_front_upper",
+      "guid": "afdb8e3b-b1cf-43f4-af94-d21a1f55b762",
+      "expected": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+      "actual": "5b4450519e8933edc4a798b752b3983a6dcae60b7334290be32e441c2ef0ff49",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_shoulder_upper",
+      "guid": "7a4c2a3d-9575-480c-834c-67186c4b9ba6",
+      "expected": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+      "actual": "3cb1c0d6cdcebc1a34861ad6a535035d646e5a3827a5d94142357df266613f5f",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_lap_upper",
+      "guid": "54bea1b4-318e-4e23-a045-22aebb752b8e",
+      "expected": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+      "actual": "eb2b38b8e8e6be2d1c60c306b8adb2f653429eca79177cb2d32ebbc15f7249c6",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "expected": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+      "actual": "aca81abcaa3895c3af92b2d07c2532b0a266346c538c05f76bcd3fa588b9abd9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_mid_fore",
+      "guid": "fbe0bee4-45e0-4c63-8c99-c18e11a170cb",
+      "expected": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+      "actual": "2ea137d6d65dc0c13ef9d56d6811e09619fa1f925debdf59894547d82ad95927",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_front_fore",
+      "guid": "19fbc12d-1bd5-4e87-8923-70ec6f84df10",
+      "expected": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+      "actual": "9a94ee8f7eb9e22d2007a7fff48dabcf0ed15a33c4f75d28beaea94481f2c29e",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_shoulder_fore",
+      "guid": "7d32d88c-1765-42f0-826d-c01a4a8d05d2",
+      "expected": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+      "actual": "2ddc802d28d383719f1fb20dc9772ee77c36d1f26f08d1c1fc59591762fe4ef9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_lap_fore",
+      "guid": "e070921b-32db-4c10-976d-791f2e0c6486",
+      "expected": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+      "actual": "5c9b9371210522e3215612fea455ee614885b9b87dbe533882fbb0b9fe5d3025",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_neutral_hand",
+      "guid": "48ffd4b1-7d2f-462e-8e49-a1e4012577ce",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_mid_hand",
+      "guid": "e7d04558-8e4e-40be-a6bf-9acc6448c6f5",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_front_hand",
+      "guid": "35cf3728-9bed-48ef-b289-cda5c4ecc705",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_shoulder_hand",
+      "guid": "4fa6081e-b435-4f27-9aab-3f985d530c9c",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_r_lap_hand",
+      "guid": "f01ba7a1-f6f7-4733-b662-2e4122c05a1a",
+      "expected": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "actual": "abf2e2f9364f9e2c33732b39c1e5602689c45d4f17fe73daf917e3c80481ced9",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "expected": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+      "actual": "262ac8ae65b6e8c91d3aa11e2efd433d2f915a262a9a6f3ec72615ba8671becf",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_mid_upper",
+      "guid": "bbb267d8-aa1d-4428-aad4-91e40f0d7d78",
+      "expected": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+      "actual": "8bd8d788b0f8dac5ec17ed4390cfe782eff4bb70c57fcb57c870acd9c17ae43e",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_front_upper",
+      "guid": "00bc1c9d-6060-4782-8f21-2b3459932259",
+      "expected": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+      "actual": "c01b7ae3b1b1a4b2566f1584f4fdb19498052822514876b9b2f8b415d182948c",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_shoulder_upper",
+      "guid": "b1992f7f-4b2e-4169-bf8f-ef4a0b4e3024",
+      "expected": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+      "actual": "55ef40688e9b56306684e273898a51e53b96fbece372979d39369bd91b13c84b",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_lap_upper",
+      "guid": "5b08181e-477b-436a-992b-da57e9549b5e",
+      "expected": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+      "actual": "6d07bab06dbe26bc540a43b6c62069ab8a7bc6b90316b642a102c3f5315d1ec2",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "expected": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+      "actual": "6edb2a9547a72c1cf300785bdc0c48713cb322557deed4212a8bed3dcbf19a8b",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_mid_fore",
+      "guid": "48e46433-cdc7-4162-9fd6-5fa03a198355",
+      "expected": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+      "actual": "3a22b827dda6155fc531fd1aa6654bb5d505225d8feb8df7465e398e34a3cb64",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_front_fore",
+      "guid": "4f9a9336-37e4-4375-b6ef-126b07092b29",
+      "expected": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+      "actual": "1840fcb5a51e17d7b62848ebf31edcab3e35eb8909cb18a53cd3a3b06dcfecec",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_shoulder_fore",
+      "guid": "0534c5d5-2c8f-4d04-83f8-4ea478357b4f",
+      "expected": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+      "actual": "047557f68b8c6aadd9d3760d7d406f73a7ec177ea514901b725204918c9efe85",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_lap_fore",
+      "guid": "14523c1d-a7a2-48c6-abf8-de3b6d5e3791",
+      "expected": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+      "actual": "7b4be6efd7b83271b81f1fa704b5664127236beb3fe4848089fdb4e702a1cd23",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_neutral_hand",
+      "guid": "23bca3ab-4a83-4a94-99a6-0d4048f6072a",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_mid_hand",
+      "guid": "d490ab4e-9dea-4980-a7da-7319069ebcde",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_front_hand",
+      "guid": "f84a7014-7a14-4a28-9f5b-abcd7998095e",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_shoulder_hand",
+      "guid": "9f86fd67-fa9d-4cdd-9cfd-386fb381fba3",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "EP01_selected_l_lap_hand",
+      "guid": "659bd86d-2419-4ff0-b0f9-a7c95fd915cd",
+      "expected": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "actual": "9b90292912bd051dccded973ca6d30c23f33df0d8637e4feeb00c9e4582f16e4",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_r_front",
+      "guid": "756c632a-6a99-459e-9f90-21d19943774f",
+      "expected": "0f6786de298188d7d897a8eaf8b31e42264be63a5e5d825b09a731423825d972",
+      "actual": "0f6786de298188d7d897a8eaf8b31e42264be63a5e5d825b09a731423825d972",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "expected": "6e708ae915b70cdadcc43d6a4a14851f20d3b725a3ccbf4df772e070a0ef320a",
+      "actual": "6e708ae915b70cdadcc43d6a4a14851f20d3b725a3ccbf4df772e070a0ef320a",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_r_mid",
+      "guid": "7dfd6c5a-6c24-4425-91a8-dee724362d04",
+      "expected": "cf49ac09c01f8dba8e353414ec97da7e94c66effce42d011c37523d4e2f89170",
+      "actual": "cf49ac09c01f8dba8e353414ec97da7e94c66effce42d011c37523d4e2f89170",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_r_shoulder",
+      "guid": "326fcb38-b11e-4a76-88de-2b3577764fc3",
+      "expected": "b7b89323bb9dc043cb7da515def749d0079de92bd689d3304071dd562089f0bc",
+      "actual": "b7b89323bb9dc043cb7da515def749d0079de92bd689d3304071dd562089f0bc",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_r_lap",
+      "guid": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+      "expected": "b4570ad209eb362e375513d90a1b9bda65c8320ed90f827fb49b0e7010094c3b",
+      "actual": "b4570ad209eb362e375513d90a1b9bda65c8320ed90f827fb49b0e7010094c3b",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "expected": "024b17db871e17c89518d8ede9b7e6427f3179e6c582f49339fac76a5cd31438",
+      "actual": "024b17db871e17c89518d8ede9b7e6427f3179e6c582f49339fac76a5cd31438",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_l_mid",
+      "guid": "7a9f4039-4b94-4727-917c-58c8a1c7b306",
+      "expected": "d70dadfef963df6b27813f155a81ba96c25605a7f86d033e99b90ab8846f794f",
+      "actual": "d70dadfef963df6b27813f155a81ba96c25605a7f86d033e99b90ab8846f794f",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_l_front",
+      "guid": "61eb706a-1363-4b32-8077-c7943a37cca7",
+      "expected": "23f04455fb34ae982c78b46c4cacadb1a3dd6950695c398e7319e303e76c3150",
+      "actual": "23f04455fb34ae982c78b46c4cacadb1a3dd6950695c398e7319e303e76c3150",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_l_shoulder",
+      "guid": "bacbda56-cf82-42f5-916c-a17d2ee62c94",
+      "expected": "70243cfaaeb2f010a4759d86407c90fe567610bbbe5bc1c380dd339bd7c272b0",
+      "actual": "70243cfaaeb2f010a4759d86407c90fe567610bbbe5bc1c380dd339bd7c272b0",
+      "identical": true
+    },
+    {
+      "name": "EP01_flat_hand_l_lap",
+      "guid": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+      "expected": "34301423fefe4a757446552e2b4e122b9d05679c1dc84ec1ecddf78a584c2f58",
+      "actual": "34301423fefe4a757446552e2b4e122b9d05679c1dc84ec1ecddf78a584c2f58",
+      "identical": true
+    }
+  ]
+}

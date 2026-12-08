@@ -1,0 +1,267 @@
+{
+  "pose": {
+    "name": "compound_ExTorsoTwist_0_5_1",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 0,
+      "ExArmArtR": 0,
+      "ExArmArtL": 0,
+      "ExShoulderShrug": 1,
+      "ExTorsoTwist": 0.5
+    }
+  },
+  "objects": [
+    {
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_ratio": 0.018866034208060097,
+      "triangle": 390,
+      "neutral_double_area_native": 33.06597566399812
+    },
+    {
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_ratio": 0.22520105443110033,
+      "triangle": 2325,
+      "neutral_double_area_native": 14.050229999999942
+    },
+    {
+      "name": "cardigan_front_l",
+      "minimum_ratio": 0.278270038934908,
+      "triangle": 65,
+      "neutral_double_area_native": 238.97244439440112
+    },
+    {
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_ratio": 0.27881338519188414,
+      "triangle": 232,
+      "neutral_double_area_native": 126.48107960000118
+    },
+    {
+      "name": "cardigan_front_r",
+      "minimum_ratio": 0.32843544367179967,
+      "triangle": 100,
+      "neutral_double_area_native": 1059.1455399674003
+    },
+    {
+      "name": "cardigan_back",
+      "minimum_ratio": 0.38162175962123823,
+      "triangle": 84,
+      "neutral_double_area_native": 1318.248568349204
+    },
+    {
+      "name": "shirt",
+      "minimum_ratio": 0.3822087276070474,
+      "triangle": 67,
+      "neutral_double_area_native": 1463.535743161
+    },
+    {
+      "name": "neck",
+      "minimum_ratio": 0.490910239583132,
+      "triangle": 5,
+      "neutral_double_area_native": 772.4961022424995
+    },
+    {
+      "name": "face",
+      "minimum_ratio": 0.6039713618139804,
+      "triangle": 17,
+      "neutral_double_area_native": 1267.751967064004
+    },
+    {
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_ratio": 0.7421151860173338,
+      "triangle": 80,
+      "neutral_double_area_native": 167.28295643999917
+    },
+    {
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_ratio": 0.7425321127001648,
+      "triangle": 230,
+      "neutral_double_area_native": 130.3774961489002
+    },
+    {
+      "name": "hair_front",
+      "minimum_ratio": 0.8941787794382926,
+      "triangle": 0,
+      "neutral_double_area_native": 917.6878459096002
+    },
+    {
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_ratio": 0.9481901780633626,
+      "triangle": 1,
+      "neutral_double_area_native": 15580.000599996005
+    },
+    {
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_ratio": 0.9721707452780252,
+      "triangle": 1,
+      "neutral_double_area_native": 15389.927840027984
+    },
+    {
+      "name": "hair_back",
+      "minimum_ratio": 0.9757828633551785,
+      "triangle": 12,
+      "neutral_double_area_native": 1287.2152496060023
+    },
+    {
+      "name": "ear_r",
+      "minimum_ratio": 0.9871077766410431,
+      "triangle": 1,
+      "neutral_double_area_native": 438.79117573400106
+    },
+    {
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_ratio": 0.990050098961502,
+      "triangle": 30,
+      "neutral_double_area_native": 132.9370465575981
+    },
+    {
+      "name": "glasses",
+      "minimum_ratio": 0.9964742822212633,
+      "triangle": 7,
+      "neutral_double_area_native": 958.1067357055038
+    },
+    {
+      "name": "eyelid_upper_l",
+      "minimum_ratio": 0.9996575536762863,
+      "triangle": 8,
+      "neutral_double_area_native": 393.11568230619866
+    },
+    {
+      "name": "eyelid_lower_r",
+      "minimum_ratio": 0.9999629525103719,
+      "triangle": 6,
+      "neutral_double_area_native": 12.294606322999776
+    },
+    {
+      "name": "eyelid_lower_l",
+      "minimum_ratio": 0.9999777777777834,
+      "triangle": 16,
+      "neutral_double_area_native": 18.0
+    },
+    {
+      "name": "brow_r",
+      "minimum_ratio": 0.9999913596554362,
+      "triangle": 2,
+      "neutral_double_area_native": 196.80816993600095
+    },
+    {
+      "name": "eye_white_l",
+      "minimum_ratio": 0.9999924235811506,
+      "triangle": 11,
+      "neutral_double_area_native": 287.2692289039986
+    },
+    {
+      "name": "eye_white_r",
+      "minimum_ratio": 0.9999930709397218,
+      "triangle": 9,
+      "neutral_double_area_native": 128.99627999999962
+    },
+    {
+      "name": "brow_l",
+      "minimum_ratio": 0.9999943739102317,
+      "triangle": 2,
+      "neutral_double_area_native": 345.8020364669986
+    },
+    {
+      "name": "iris_l",
+      "minimum_ratio": 0.9999969275190334,
+      "triangle": 3,
+      "neutral_double_area_native": 823.8853313719981
+    },
+    {
+      "name": "eyelid_upper_r",
+      "minimum_ratio": 0.9999972557780539,
+      "triangle": 2,
+      "neutral_double_area_native": 379.6475000000006
+    },
+    {
+      "name": "iris_r",
+      "minimum_ratio": 0.9999972629182257,
+      "triangle": 2,
+      "neutral_double_area_native": 901.0589382341996
+    },
+    {
+      "name": "ear_l",
+      "minimum_ratio": 0.9999973056161052,
+      "triangle": 6,
+      "neutral_double_area_native": 713.2751218369993
+    },
+    {
+      "name": "pelvis",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1390.1063999999994
+    },
+    {
+      "name": "thigh_l",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1185.4733981460008
+    },
+    {
+      "name": "thigh_r",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1222.6030922389998
+    },
+    {
+      "name": "shin_l",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1440.0
+    },
+    {
+      "name": "shin_r",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1260.0
+    },
+    {
+      "name": "foot_l",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1452.5522353499964
+    },
+    {
+      "name": "foot_r",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1331.5009429120005
+    },
+    {
+      "name": "chair_seat",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 480.6969483300013
+    },
+    {
+      "name": "chair_back",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 1260.0
+    },
+    {
+      "name": "EP01_chair_legs_splayed_static",
+      "minimum_ratio": 1.0,
+      "triangle": 0,
+      "neutral_double_area_native": 279312.0
+    },
+    {
+      "name": "nose",
+      "minimum_ratio": 1.0030798437552295,
+      "triangle": 4,
+      "neutral_double_area_native": 574.0659200000007
+    },
+    {
+      "name": "mouth_upper",
+      "minimum_ratio": 1.0046365754747173,
+      "triangle": 2,
+      "neutral_double_area_native": 436.71644068800015
+    },
+    {
+      "name": "mouth_lower",
+      "minimum_ratio": 1.0079705160956993,
+      "triangle": 2,
+      "neutral_double_area_native": 324.88778803139843
+    }
+  ]
+}

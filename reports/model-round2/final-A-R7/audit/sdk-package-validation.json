@@ -1,0 +1,10 @@
+{
+  "moc3_signature": true,
+  "texture_references_resolved": true,
+  "motion_groups": [
+    "body",
+    "face"
+  ],
+  "runtime_player_tested": false,
+  "source_model": "sdk-atlas-only-guard.json"
+}

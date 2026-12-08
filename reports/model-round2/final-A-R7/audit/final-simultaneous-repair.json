@@ -1,0 +1,143 @@
+[
+  {
+    "mesh": "cardigan_front_l",
+    "q": -1,
+    "iteration": 0,
+    "bad_before": [
+      1,
+      2
+    ],
+    "largest_nominal_move": 0.9366256226399732
+  },
+  {
+    "mesh": "cardigan_front_l",
+    "q": -0.75,
+    "iteration": 0,
+    "bad_before": [
+      1,
+      2
+    ],
+    "largest_nominal_move": 0.6911615021512516
+  },
+  {
+    "mesh": "cardigan_front_l",
+    "q": -0.5,
+    "iteration": 0,
+    "bad_before": [
+      1,
+      2
+    ],
+    "largest_nominal_move": 0.45452097282394766
+  },
+  {
+    "mesh": "cardigan_front_l",
+    "q": -0.25,
+    "iteration": 0,
+    "bad_before": [
+      1,
+      2
+    ],
+    "largest_nominal_move": 0.22617383623595744
+  },
+  {
+    "mesh": "cardigan_front_r",
+    "q": 0.25,
+    "iteration": 0,
+    "bad_before": [
+      128
+    ],
+    "largest_nominal_move": 0.07355851450487054
+  },
+  {
+    "mesh": "cardigan_front_r",
+    "q": 0.5,
+    "iteration": 0,
+    "bad_before": [
+      128
+    ],
+    "largest_nominal_move": 0.14655866301973242
+  },
+  {
+    "mesh": "cardigan_front_r",
+    "q": 0.75,
+    "iteration": 0,
+    "bad_before": [
+      128
+    ],
+    "largest_nominal_move": 0.03307660152232019
+  },
+  {
+    "mesh": "cardigan_front_r",
+    "q": 1,
+    "iteration": 0,
+    "bad_before": [
+      125,
+      128
+    ],
+    "largest_nominal_move": 0.16498739139544413
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": -1,
+    "iteration": 0,
+    "bad_before": [
+      225
+    ],
+    "largest_nominal_move": 1.5145137534091728
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": -0.75,
+    "iteration": 0,
+    "bad_before": [
+      233
+    ],
+    "largest_nominal_move": 0.6222043896928557
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": -0.5,
+    "iteration": 0,
+    "bad_before": [
+      233,
+      235
+    ],
+    "largest_nominal_move": 0.7496530376545839
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": -0.25,
+    "iteration": 0,
+    "bad_before": [
+      233
+    ],
+    "largest_nominal_move": 0.6156593354373866
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": 0.5,
+    "iteration": 0,
+    "bad_before": [
+      232
+    ],
+    "largest_nominal_move": 0.8879121520700812
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": 0.75,
+    "iteration": 0,
+    "bad_before": [
+      232
+    ],
+    "largest_nominal_move": 0.42660790894586736
+  },
+  {
+    "mesh": "EP01_selected_l_neutral_fore",
+    "q": 1,
+    "iteration": 0,
+    "bad_before": [
+      234
+    ],
+    "largest_nominal_move": 0.3208672148303983
+  }
+]

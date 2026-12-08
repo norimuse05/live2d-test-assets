@@ -1,0 +1,197 @@
+{
+  "method": "Opaque material boundary AND opaque mesh boundary, anatomical outer shoulder ROIs identical to B; actual waist rows850/940, mapped to 1080p",
+  "rows": [
+    {
+      "q": -1,
+      "shoulders": {
+        "r": {
+          "owner": "cardigan_front_r",
+          "source_pixel": [
+            727.0,
+            511.0
+          ],
+          "point_1080p": [
+            854.5991764236961,
+            323.0301527559913
+          ],
+          "dy_1080p": 2.4559353830231117
+        },
+        "l": {
+          "owner": "cardigan_shoulder_patch_l",
+          "source_pixel": [
+            1051.0,
+            505.0
+          ],
+          "point_1080p": [
+            1003.1402700094607,
+            315.380098750081
+          ],
+          "dy_1080p": -1.7823067019279344
+        }
+      },
+      "waist": {
+        "r_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            850.0
+          ],
+          "dx_1080p": -20.71009010950475
+        },
+        "r_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            940.0
+          ],
+          "dx_1080p": -2.4010529929022395
+        },
+        "l_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            850.0
+          ],
+          "dx_1080p": -20.816092654144388
+        },
+        "l_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            940.0
+          ],
+          "dx_1080p": -2.4104873131958278
+        }
+      },
+      "shoulder_line_degrees": -2.948200298341797
+    },
+    {
+      "q": 0,
+      "shoulders": {
+        "r": {
+          "owner": "cardigan_front_r",
+          "source_pixel": [
+            727.0,
+            511.0
+          ],
+          "point_1080p": [
+            863.4001340886327,
+            320.5742173729682
+          ],
+          "dy_1080p": 0.0
+        },
+        "l": {
+          "owner": "cardigan_shoulder_patch_l",
+          "source_pixel": [
+            1051.0,
+            505.0
+          ],
+          "point_1080p": [
+            1047.6389508928573,
+            317.16240545200895
+          ],
+          "dy_1080p": 0.0
+        }
+      },
+      "waist": {
+        "r_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            850.0
+          ],
+          "dx_1080p": 0.0
+        },
+        "r_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            940.0
+          ],
+          "dx_1080p": 0.0
+        },
+        "l_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            850.0
+          ],
+          "dx_1080p": 0.0
+        },
+        "l_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            940.0
+          ],
+          "dx_1080p": 0.0
+        }
+      },
+      "shoulder_line_degrees": -1.0609060882527495
+    },
+    {
+      "q": 1,
+      "shoulders": {
+        "r": {
+          "owner": "cardigan_front_r",
+          "source_pixel": [
+            727.0,
+            511.0
+          ],
+          "point_1080p": [
+            902.6871175931333,
+            318.71097022204054
+          ],
+          "dy_1080p": -1.8632471509276343
+        },
+        "l": {
+          "owner": "cardigan_shoulder_patch_l",
+          "source_pixel": [
+            1051.0,
+            505.0
+          ],
+          "point_1080p": [
+            1057.9637982670429,
+            319.59864512947433
+          ],
+          "dy_1080p": 2.4362396774653976
+        }
+      },
+      "waist": {
+        "r_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            850.0
+          ],
+          "dx_1080p": 20.062201403197268
+        },
+        "r_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            895.0,
+            940.0
+          ],
+          "dx_1080p": 2.226916396727302
+        },
+        "l_abdomen": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            850.0
+          ],
+          "dx_1080p": 20.049218114175982
+        },
+        "l_hem": {
+          "owner": "cardigan_back",
+          "source_pixel": [
+            897.0,
+            940.0
+          ],
+          "dx_1080p": 2.2189786658656305
+        }
+      },
+      "shoulder_line_degrees": 0.3275409515034248
+    }
+  ]
+}

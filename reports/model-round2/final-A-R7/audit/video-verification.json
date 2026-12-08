@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "body",
+    "width": 1920,
+    "height": 1080,
+    "decoded_frames": 360,
+    "fps": "30/1",
+    "duration_seconds": 12,
+    "audio_streams": 0,
+    "sha256": "e813a0cefb48e58f4cafc4eef8f89d6e4540593d7648576de3c91624be98f833",
+    "background_sha256": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276",
+    "labels_in_video": false
+  },
+  {
+    "kind": "face",
+    "width": 1920,
+    "height": 1080,
+    "decoded_frames": 360,
+    "fps": "30/1",
+    "duration_seconds": 12,
+    "audio_streams": 0,
+    "sha256": "ab2c71cf33590c8265af662e2b01864232e63719d7bc78f5f09d141aa3701698",
+    "background_sha256": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276",
+    "labels_in_video": false
+  }
+]

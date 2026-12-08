@@ -1,0 +1,33 @@
+{
+  "method": "Opaque inner upper-arm mesh boundary at source y490..700; barycentric inverse into deformed torso texture, alpha>200. Occlusion draw order separately recorded.",
+  "rows": [
+    {
+      "q": -1,
+      "far_arm": "EP01_selected_r_neutral_upper",
+      "inner_opaque_boundary_samples": 546,
+      "inside_opaque_torso_count": 398,
+      "inside_opaque_torso_1080p": [
+        857.1383235094722,
+        857.2468956790866,
+        857.3554678487008,
+        858.1154730360006,
+        858.2240452056147
+      ],
+      "overlap_confirmed": true
+    },
+    {
+      "q": 1,
+      "far_arm": "EP01_selected_l_neutral_upper",
+      "inner_opaque_boundary_samples": 668,
+      "inside_opaque_torso_count": 379,
+      "inside_opaque_torso_1080p": [
+        1054.9249744004692,
+        1055.0042440504808,
+        1055.0835137004924,
+        1055.1627833505036,
+        1055.2420530005152
+      ],
+      "overlap_confirmed": true
+    }
+  ]
+}

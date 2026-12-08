@@ -1,0 +1,85 @@
+{
+  "method": "Actual 1920x1080 PNG; blue envelope rows371..530, x700..1349, all neutral widths>=17px; same retained rows at every key. Includes AA threshold effects.",
+  "rows": [
+    {
+      "name": "key_m1_0",
+      "q": -1,
+      "minimum_ratio": 0.66,
+      "row_1080p": 452,
+      "neutral_width_px": 50.0,
+      "width_px": 33.0
+    },
+    {
+      "name": "key_m1_1",
+      "q": -1,
+      "minimum_ratio": 0.66,
+      "row_1080p": 452,
+      "neutral_width_px": 50.0,
+      "width_px": 33.0
+    },
+    {
+      "name": "key_m0_5_0",
+      "q": -0.5,
+      "minimum_ratio": 0.82,
+      "row_1080p": 451,
+      "neutral_width_px": 50.0,
+      "width_px": 41.0
+    },
+    {
+      "name": "key_m0_5_1",
+      "q": -0.5,
+      "minimum_ratio": 0.82,
+      "row_1080p": 451,
+      "neutral_width_px": 50.0,
+      "width_px": 41.0
+    },
+    {
+      "name": "key_0_0",
+      "q": 0,
+      "minimum_ratio": 1.0,
+      "row_1080p": 371,
+      "neutral_width_px": 35.0,
+      "width_px": 35.0
+    },
+    {
+      "name": "key_0_1",
+      "q": 0,
+      "minimum_ratio": 1.0,
+      "row_1080p": 371,
+      "neutral_width_px": 35.0,
+      "width_px": 35.0
+    },
+    {
+      "name": "key_0_5_0",
+      "q": 0.5,
+      "minimum_ratio": 0.86,
+      "row_1080p": 454,
+      "neutral_width_px": 50.0,
+      "width_px": 43.0
+    },
+    {
+      "name": "key_0_5_1",
+      "q": 0.5,
+      "minimum_ratio": 0.86,
+      "row_1080p": 454,
+      "neutral_width_px": 50.0,
+      "width_px": 43.0
+    },
+    {
+      "name": "key_1_0",
+      "q": 1,
+      "minimum_ratio": 0.74,
+      "row_1080p": 451,
+      "neutral_width_px": 50.0,
+      "width_px": 37.0
+    },
+    {
+      "name": "key_1_1",
+      "q": 1,
+      "minimum_ratio": 0.74,
+      "row_1080p": 451,
+      "neutral_width_px": 50.0,
+      "width_px": 37.0
+    }
+  ]
+}

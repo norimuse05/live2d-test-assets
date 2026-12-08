@@ -1,0 +1,26 @@
+{
+  "document_uid": "7e36e478fa944438bd83ad29f63512f7",
+  "document_type": "animation_scene",
+  "file": null,
+  "scene_guid": "1bd14b9f-37af-46f6-9844-55c268cf14a1",
+  "name": "Twist_resculpt_body",
+  "fps": 30.0,
+  "start_frame": 0,
+  "duration_frames": 361,
+  "loop": false,
+  "fade_in_seconds": -0.001,
+  "fade_out_seconds": -0.001,
+  "tracks": [
+    {
+      "guid": "9c8e091e-05c8-498d-af98-b24dc1204227",
+      "name": "secchan_round2_R7",
+      "start_frame": 0,
+      "duration_frames": 361,
+      "internal_offset": 0
+    }
+  ],
+  "modified": true,
+  "undo_position": 0,
+  "revision": "7e36e478fa944438bd83ad29f63512f7:1796765955098:0:0",
+  "model_track_guid": "9c8e091e-05c8-498d-af98-b24dc1204227"
+}

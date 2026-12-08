@@ -1,0 +1,43 @@
+{
+  "model": {
+    "path": "C:\\live2d-test\\model-round2\\final-instructions\\R7-final-r4\\secchan_round2_R7.cmo3",
+    "sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+    "official_revision": "R7",
+    "source": {
+      "path": "C:\\live2d-test\\model-round2\\final-instructions\\R6-final-r2\\secchan_round2_R6.cmo3",
+      "sha256": "c0589965b5555b116b7c3a0da965fa91015408c2edb5ee4a2dc2f4765e2ca540",
+      "official_revision": "R6",
+      "status": "Re-demo candidate: geometry repaired; neck ratio condition not met; no unconditional acceptance"
+    },
+    "status": "Final candidate; continuous and regression audits in progress"
+  },
+  "head_timing": "head 3 frames ahead of trunk; body delayed 0.1s, face-led interpretation; angle range unchanged",
+  "scenes": [
+    {
+      "kind": "body",
+      "maximum_parameter_error": 0,
+      "maximum_error_vs_unquantized_render_curve": 0,
+      "native_key_decimals": 3,
+      "frames_sampled": 361,
+      "fps": 30,
+      "duration": 12,
+      "can3": "twist-body-12sec.can3",
+      "can3_sha256": "89fa93a9268ee7e4fda270ec81381feba28f12d63c4cead77bb4ba783432b7d0",
+      "motion3": "twist-body-12sec.motion3.json",
+      "motion3_sha256": "ad7a13dbe7d3b4e8aed691baee98cc43b8e3c99763d07b0a163bc15c04cd9099"
+    },
+    {
+      "kind": "face",
+      "maximum_parameter_error": 0,
+      "maximum_error_vs_unquantized_render_curve": 0.0004000000000000392,
+      "native_key_decimals": 3,
+      "frames_sampled": 361,
+      "fps": 30,
+      "duration": 12,
+      "can3": "twist-face-12sec.can3",
+      "can3_sha256": "e137e31594c8fb104f6331c12154cddd153493e389d7174d66cb98642227c9f2",
+      "motion3": "twist-face-12sec.motion3.json",
+      "motion3_sha256": "6e4a27fa551aacf4d4a5fb4c5af18771edb883912443030f9e8bed03b3160d4f"
+    }
+  ]
+}

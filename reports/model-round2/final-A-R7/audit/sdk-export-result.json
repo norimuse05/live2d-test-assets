@@ -1,0 +1,51 @@
+{
+  "job_id": "9f2d0ec2-832c-45de-a345-7f2740062636",
+  "request_id": "R7_final_fc8cf7a7_export02",
+  "operation": "export_runtime_model",
+  "document_uid": "7196a1351fd64fb6a7cc98b8ec2b44c9",
+  "state": "succeeded",
+  "result": {
+    "directory": "C:\\live2d-test\\model-round2\\final-instructions\\R7-work\\sdk-native-r2",
+    "model3": "C:\\live2d-test\\model-round2\\final-instructions\\R7-work\\sdk-native-r2\\secchan_round2_R7.model3.json",
+    "files": [
+      {
+        "path": "secchan_round2_R7.4096/texture_00.png",
+        "bytes": 1628095
+      },
+      {
+        "path": "secchan_round2_R7.4096/texture_01.png",
+        "bytes": 312314
+      },
+      {
+        "path": "secchan_round2_R7.4096/texture_02.png",
+        "bytes": 89308
+      },
+      {
+        "path": "secchan_round2_R7.4096/texture_03.png",
+        "bytes": 4528573
+      },
+      {
+        "path": "secchan_round2_R7.4096/texture_04.png",
+        "bytes": 3231546
+      },
+      {
+        "path": "secchan_round2_R7.4096/texture_05.png",
+        "bytes": 293580
+      },
+      {
+        "path": "secchan_round2_R7.cdi3.json",
+        "bytes": 5649
+      },
+      {
+        "path": "secchan_round2_R7.moc3",
+        "bytes": 10413888
+      },
+      {
+        "path": "secchan_round2_R7.model3.json",
+        "bytes": 565
+      }
+    ],
+    "sdk_version": "5.3"
+  },
+  "error": null
+}

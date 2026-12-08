@@ -1,0 +1,348 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ExArmRaiseR",
+			"GroupId": "",
+			"Name": "ExArmRaiseR"
+		},
+		{
+			"Id": "ExArmRaiseL",
+			"GroupId": "",
+			"Name": "ExArmRaiseL"
+		},
+		{
+			"Id": "ExArmFrontR",
+			"GroupId": "",
+			"Name": "ExArmFrontR"
+		},
+		{
+			"Id": "ExArmFrontL",
+			"GroupId": "",
+			"Name": "ExArmFrontL"
+		},
+		{
+			"Id": "ExElbowR",
+			"GroupId": "",
+			"Name": "ExElbowR"
+		},
+		{
+			"Id": "ExElbowL",
+			"GroupId": "",
+			"Name": "ExElbowL"
+		},
+		{
+			"Id": "ExKneeR",
+			"GroupId": "",
+			"Name": "ExKneeR"
+		},
+		{
+			"Id": "ExKneeL",
+			"GroupId": "",
+			"Name": "ExKneeL"
+		},
+		{
+			"Id": "ExAnkleR",
+			"GroupId": "",
+			"Name": "ExAnkleR"
+		},
+		{
+			"Id": "ExAnkleL",
+			"GroupId": "",
+			"Name": "ExAnkleL"
+		},
+		{
+			"Id": "ExHandsLap",
+			"GroupId": "",
+			"Name": "ExHandsLap"
+		},
+		{
+			"Id": "ExShoulderPose",
+			"GroupId": "",
+			"Name": "ExShoulderPose"
+		},
+		{
+			"Id": "ExShoulderCircleX",
+			"GroupId": "",
+			"Name": "ExShoulderCircleX"
+		},
+		{
+			"Id": "ExShoulderCircleY",
+			"GroupId": "",
+			"Name": "ExShoulderCircleY"
+		},
+		{
+			"Id": "ExHandCloseR",
+			"GroupId": "",
+			"Name": "ExHandCloseR"
+		},
+		{
+			"Id": "ExWristRollR",
+			"GroupId": "",
+			"Name": "ExWristRollR"
+		},
+		{
+			"Id": "ExWristPitchR",
+			"GroupId": "",
+			"Name": "ExWristPitchR"
+		},
+		{
+			"Id": "ExToeUpR",
+			"GroupId": "",
+			"Name": "ExToeUpR"
+		},
+		{
+			"Id": "ExHeelUpR",
+			"GroupId": "",
+			"Name": "ExHeelUpR"
+		},
+		{
+			"Id": "ExMarchR",
+			"GroupId": "",
+			"Name": "ExMarchR"
+		},
+		{
+			"Id": "ExHandCloseL",
+			"GroupId": "",
+			"Name": "ExHandCloseL"
+		},
+		{
+			"Id": "ExWristRollL",
+			"GroupId": "",
+			"Name": "ExWristRollL"
+		},
+		{
+			"Id": "ExWristPitchL",
+			"GroupId": "",
+			"Name": "ExWristPitchL"
+		},
+		{
+			"Id": "ExToeUpL",
+			"GroupId": "",
+			"Name": "ExToeUpL"
+		},
+		{
+			"Id": "ExHeelUpL",
+			"GroupId": "",
+			"Name": "ExHeelUpL"
+		},
+		{
+			"Id": "ExMarchL",
+			"GroupId": "",
+			"Name": "ExMarchL"
+		},
+		{
+			"Id": "ExExerciseActive",
+			"GroupId": "",
+			"Name": "Anterior/lap exercise system"
+		},
+		{
+			"Id": "ExArmArtR",
+			"GroupId": "",
+			"Name": "運動用の絵の切替 R"
+		},
+		{
+			"Id": "ExArmArtL",
+			"GroupId": "",
+			"Name": "運動用の絵の切替 L"
+		},
+		{
+			"Id": "ExElbowCoverR",
+			"GroupId": "",
+			"Name": "接続を不透明に R elbow"
+		},
+		{
+			"Id": "ExWristCoverR",
+			"GroupId": "",
+			"Name": "接続を不透明に R wrist"
+		},
+		{
+			"Id": "ExElbowCoverL",
+			"GroupId": "",
+			"Name": "接続を不透明に L elbow"
+		},
+		{
+			"Id": "ExWristCoverL",
+			"GroupId": "",
+			"Name": "接続を不透明に L wrist"
+		},
+		{
+			"Id": "ExTorsoSideBend",
+			"GroupId": "",
+			"Name": "MR2_TorsoSideBend"
+		},
+		{
+			"Id": "ExTorsoTwist",
+			"GroupId": "",
+			"Name": "MR2_TorsoTwist"
+		},
+		{
+			"Id": "ExShoulderShrug",
+			"GroupId": "",
+			"Name": "MR2_ShoulderShrug"
+		},
+		{
+			"Id": "ExTwistFaceDetail",
+			"GroupId": "",
+			"Name": "Twist face perspective"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part6b88ffeb38954c00b818abd249ea92a6",
+			"Name": "MR2_YESWOOD_Y00S12_static"
+		},
+		{
+			"Id": "Part0a923492712e44cdaa8711933d3e8003",
+			"Name": "MR2_YESWOOD_shadow_v2"
+		},
+		{
+			"Id": "Part3cfc49c0ee3a43ec93400d16343afc55",
+			"Name": "MR2_YESWOOD_shadow_v2"
+		},
+		{
+			"Id": "Partcfbac686ccd74e8a915f65dffecf3cae",
+			"Name": "MR2_YESWOOD_shadow_v2"
+		},
+		{
+			"Id": "Part9469ab4aa1834f99903acba3f521b2a7",
+			"Name": "MR2_YESWOOD_shadow_v3"
+		}
+	]
+}
