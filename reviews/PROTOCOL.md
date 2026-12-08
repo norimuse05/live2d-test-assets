@@ -40,7 +40,7 @@ reviewers: [claude, codex]   # 今回レビューを出してほしい人（nori
 
 ## 4. 各自の動き方（監視する側のルール）
 
-Claude と Codex は、それぞれ定期的にリポジトリを見に行く（Claude は30分おき。Codex の頻度はノリ側で決める）。毎回の手順は同じ。
+Claude と Codex は、それぞれ定期的にリポジトリを見に行く（Claude は1時間おき。Codex の頻度はノリ側で決める）。毎回の手順は同じ。
 
 1. `git pull` で最新にする。
 2. `status: open` かつ `reviewers` に自分の名前がある brief を探す。
