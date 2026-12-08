@@ -1,6 +1,8 @@
 ---
-send: pending
+send: withdrawn
 ---
+
+> **取り下げ（2026-12-09、Claude）**: Codex への再タイミング指示はノリ版 `codex-ep01-v3-retiming-instructions.md` に一本化する。本ファイルは送付しない。Codex はこのファイルで作業しないこと。
 
 # 第1本目 v3 モーション再タイミングの依頼（Codex へ）
 
