@@ -1,0 +1,4988 @@
+{
+  "method": "sRGB D65 L*. E1=abs(L*foreground-L*actual Native chair+room underlayer), E5=same after recovered yellow transform. Core masks eroded 1 pixel. Median and p5 reported; trim/seat exceptions kept separately. Character never hidden for underlay; separate Native chair-only model used.",
+  "yellow_affine": [
+    [
+      0.9999999999999962,
+      0.0401482933833371,
+      -0.0003312370048832164
+    ],
+    [
+      -1.903791380067364e-16,
+      0.9561289327964618,
+      0.10232908986491557
+    ],
+    [
+      -1.8830623790516713e-16,
+      0.0052653509867994774,
+      0.546543268512612
+    ],
+    [
+      -5.530046355672102e-15,
+      -0.6060648760288528,
+      -0.14831835344540883
+    ]
+  ],
+  "yellow_fit_max_rgb_error": 2.0,
+  "yellow_fit_mean_rgb_error": 0.05243312757201646,
+  "frames": [
+    {
+      "name": "front-neutral",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 69,
+          "pixel_bbox": [
+            844,
+            553,
+            851,
+            570
+          ],
+          "foreground_median_rgb": [
+            215.0,
+            78.0,
+            67.0
+          ],
+          "E1_median": 26.935256607813358,
+          "E1_p5": 20.02294074390521,
+          "E1_min": 18.273924468360512,
+          "E5_median": 27.75091187305277,
+          "E5_p5": 20.704859572651905,
+          "E5_min": 18.996836780776206,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 69
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 196,
+          "pixel_bbox": [
+            846,
+            547,
+            873,
+            570
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            79.0,
+            68.0
+          ],
+          "E1_median": 25.175617591576504,
+          "E1_p5": 22.651258311801186,
+          "E1_min": 17.978527851749945,
+          "E5_median": 25.96464544694271,
+          "E5_p5": 23.423123648927934,
+          "E5_min": 18.613064652852806,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 196
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "near_visible_chair_12px",
+          "pixels": 11,
+          "pixel_bbox": [
+            1065,
+            559,
+            1067,
+            568
+          ],
+          "foreground_median_rgb": [
+            51.0,
+            109.0,
+            222.0
+          ],
+          "E1_median": 22.249080807781063,
+          "E1_p5": 16.79147754340035,
+          "E1_min": 15.693327474468141,
+          "E5_median": 17.183593115760573,
+          "E5_p5": 11.42797872141509,
+          "E5_min": 10.588889579654442,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                76,
+                57,
+                41
+              ],
+              "pixels": 9
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 2
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 172,
+          "pixel_bbox": [
+            1038,
+            549,
+            1067,
+            571
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            112.0,
+            236.0
+          ],
+          "E1_median": 22.918133643355304,
+          "E1_p5": 19.14808255183851,
+          "E1_min": 6.434143063069037,
+          "E5_median": 17.07147331370284,
+          "E5_p5": 12.607795646895346,
+          "E5_min": 0.819290997229082,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 172
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 18452,
+          "pixel_bbox": [
+            798,
+            432,
+            1111,
+            574
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.2295586799773,
+          "E1_p5": 16.55466801092635,
+          "E1_min": 0.00017657698923301268,
+          "E5_median": 57.45888979366674,
+          "E5_p5": 16.163630667901298,
+          "E5_min": 0.026754726932864514,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15979
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 149
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 57
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 52
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 46
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                42
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 42
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 5378,
+          "pixel_bbox": [
+            798,
+            423,
+            1111,
+            574
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            130.0
+          ],
+          "E1_median": 54.3162069684445,
+          "E1_p5": 13.334023605560034,
+          "E1_min": 0.003860746442271079,
+          "E5_median": 53.55974564231575,
+          "E5_p5": 13.074593635544913,
+          "E5_min": 0.02283801495529758,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3688
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 212
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 151
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                126
+              ],
+              "pixels": 109
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 85
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 83
+            },
+            {
+              "rgb": [
+                101,
+                80,
+                60
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                122
+              ],
+              "pixels": 70
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 23419,
+          "pixel_bbox": [
+            814,
+            304,
+            1093,
+            565
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            136.0
+          ],
+          "E1_median": 56.74289691550224,
+          "E1_p5": 42.00552939470757,
+          "E1_min": 13.339508655217251,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.34597939064609,
+          "E5_min": 12.987078262764697,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 23109
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 117
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 64
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 38
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 30
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 13
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 12
+            },
+            {
+              "rgb": [
+                81,
+                60,
+                40
+              ],
+              "pixels": 11
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 8685,
+          "pixel_bbox": [
+            799,
+            432,
+            1111,
+            574
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 58.0955984585097,
+          "E1_p5": 16.930096160339296,
+          "E1_min": 0.00017657698923301268,
+          "E5_median": 57.33054425554134,
+          "E5_p5": 16.53479409250342,
+          "E5_min": 0.09351370008491244,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 7608
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 84
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 56
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 32
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 24
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 23
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3735,
+          "pixel_bbox": [
+            799,
+            431,
+            1111,
+            574
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 56.62714513172274,
+          "E1_p5": 14.361243392221809,
+          "E1_min": 0.017177210728334558,
+          "E5_median": 55.86875476386352,
+          "E5_p5": 14.021107956346214,
+          "E5_min": 0.06274429424460948,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2492
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 212
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 151
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                101,
+                80,
+                60
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                122
+              ],
+              "pixels": 52
+            },
+            {
+              "rgb": [
+                173,
+                150,
+                117
+              ],
+              "pixels": 50
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                126
+              ],
+              "pixels": 47
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 144,
+          "pixel_bbox": [
+            814,
+            431,
+            872,
+            545
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 55.80934045421394,
+          "E1_p5": 31.44162399678248,
+          "E1_min": 22.307772927753533,
+          "E5_median": 55.03891397473576,
+          "E5_p5": 30.795256402303117,
+          "E5_min": 22.008405631136725,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 100
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 18
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 8
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_0_5",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 0.5
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 77,
+          "pixel_bbox": [
+            844,
+            548,
+            852,
+            565
+          ],
+          "foreground_median_rgb": [
+            215.0,
+            79.0,
+            69.0
+          ],
+          "E1_median": 27.14499499248892,
+          "E1_p5": 20.125278153910568,
+          "E1_min": 17.53459664581115,
+          "E5_median": 27.93341739795038,
+          "E5_p5": 20.805425829498382,
+          "E5_min": 18.34962286990919,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 77
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 193,
+          "pixel_bbox": [
+            846,
+            543,
+            873,
+            565
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            79.0,
+            68.0
+          ],
+          "E1_median": 25.189283198654664,
+          "E1_p5": 22.761984715521546,
+          "E1_min": 17.788395336539388,
+          "E5_median": 25.959694813550072,
+          "E5_p5": 23.528571745460887,
+          "E5_min": 18.430494930699368,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 193
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "near_visible_chair_12px",
+          "pixels": 16,
+          "pixel_bbox": [
+            1065,
+            554,
+            1067,
+            564
+          ],
+          "foreground_median_rgb": [
+            51.5,
+            109.0,
+            230.5
+          ],
+          "E1_median": 23.178971340574847,
+          "E1_p5": 17.284197052188656,
+          "E1_min": 15.713535676551508,
+          "E5_median": 17.405316846457733,
+          "E5_p5": 11.897932763336993,
+          "E5_min": 10.137169627999555,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 12
+            },
+            {
+              "rgb": [
+                76,
+                57,
+                41
+              ],
+              "pixels": 4
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 171,
+          "pixel_bbox": [
+            1037,
+            544,
+            1067,
+            566
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            111.0,
+            236.0
+          ],
+          "E1_median": 22.69647031380721,
+          "E1_p5": 19.707058010653675,
+          "E1_min": 7.705209468498104,
+          "E5_median": 16.878455977376632,
+          "E5_p5": 13.651680817403765,
+          "E5_min": 2.039638210480099,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 171
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 18152,
+          "pixel_bbox": [
+            798,
+            432,
+            1111,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 16.637540993089534,
+          "E1_min": 0.01115948580228121,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 16.204151858858836,
+          "E5_min": 0.02233849889798023,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15851
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 145
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 67
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 57
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 49
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 41
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 5228,
+          "pixel_bbox": [
+            798,
+            423,
+            1111,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            130.0
+          ],
+          "E1_median": 53.671234639141716,
+          "E1_p5": 13.169228133050522,
+          "E1_min": 0.1520657681367794,
+          "E5_median": 52.94905423601105,
+          "E5_p5": 12.82078656144897,
+          "E5_min": 0.38172125745988694,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3662
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 192
+            },
+            {
+              "rgb": [
+                76,
+                57,
+                41
+              ],
+              "pixels": 183
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 117
+            },
+            {
+              "rgb": [
+                192,
+                168,
+                130
+              ],
+              "pixels": 114
+            },
+            {
+              "rgb": [
+                190,
+                166,
+                129
+              ],
+              "pixels": 98
+            },
+            {
+              "rgb": [
+                120,
+                99,
+                75
+              ],
+              "pixels": 93
+            },
+            {
+              "rgb": [
+                189,
+                164,
+                128
+              ],
+              "pixels": 86
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 24028,
+          "pixel_bbox": [
+            813,
+            303,
+            1094,
+            565
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.74289691550224,
+          "E1_p5": 42.4715224472653,
+          "E1_min": 13.131450386365593,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.75577809805789,
+          "E5_min": 12.756100093062294,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 23733
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 114
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 59
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 33
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 30
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 12
+            },
+            {
+              "rgb": [
+                81,
+                60,
+                40
+              ],
+              "pixels": 11
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 11
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 8308,
+          "pixel_bbox": [
+            799,
+            432,
+            1111,
+            568
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 58.13463048003658,
+          "E1_p5": 18.29992013673698,
+          "E1_min": 0.04281404949675505,
+          "E5_median": 57.38971342920114,
+          "E5_p5": 17.88271940881069,
+          "E5_min": 0.04416564959569769,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 7360
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 81
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 47
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 29
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 24
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3659,
+          "pixel_bbox": [
+            799,
+            431,
+            1111,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            130.0
+          ],
+          "E1_median": 56.17219553250831,
+          "E1_p5": 14.502877966977934,
+          "E1_min": 0.21195314461245118,
+          "E5_median": 55.42274199472436,
+          "E5_p5": 14.164052152722974,
+          "E5_min": 0.4635690871427727,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2518
+            },
+            {
+              "rgb": [
+                76,
+                57,
+                41
+              ],
+              "pixels": 183
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 108
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 99
+            },
+            {
+              "rgb": [
+                120,
+                99,
+                75
+              ],
+              "pixels": 93
+            },
+            {
+              "rgb": [
+                184,
+                159,
+                124
+              ],
+              "pixels": 83
+            },
+            {
+              "rgb": [
+                189,
+                164,
+                128
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                105,
+                85,
+                64
+              ],
+              "pixels": 59
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 104,
+          "pixel_bbox": [
+            813,
+            431,
+            872,
+            541
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 56.178736243080806,
+          "E1_p5": 37.600824733102584,
+          "E1_min": 21.545604068839125,
+          "E5_median": 55.39172276329809,
+          "E5_p5": 36.95560175377746,
+          "E5_min": 21.24074985427643,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 64
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 15
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 8
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 4
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_1",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 1
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 69,
+          "pixel_bbox": [
+            844,
+            544,
+            851,
+            561
+          ],
+          "foreground_median_rgb": [
+            215.0,
+            78.0,
+            67.0
+          ],
+          "E1_median": 26.811590497699186,
+          "E1_p5": 20.094147825164903,
+          "E1_min": 18.08887219348953,
+          "E5_median": 27.5864265783851,
+          "E5_p5": 20.84503800982308,
+          "E5_min": 18.81993929189312,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 69
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 197,
+          "pixel_bbox": [
+            846,
+            538,
+            873,
+            561
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            79.0,
+            68.0
+          ],
+          "E1_median": 25.047326492181284,
+          "E1_p5": 22.651258311801186,
+          "E1_min": 18.29823823184114,
+          "E5_median": 25.830601202057252,
+          "E5_p5": 23.42342610600606,
+          "E5_min": 18.950696957281778,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 197
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "near_visible_chair_12px",
+          "pixels": 12,
+          "pixel_bbox": [
+            1065,
+            550,
+            1067,
+            559
+          ],
+          "foreground_median_rgb": [
+            51.0,
+            109.0,
+            225.0
+          ],
+          "E1_median": 23.41324131043696,
+          "E1_p5": 16.841433065211596,
+          "E1_min": 15.703640954208637,
+          "E5_median": 18.108405086131484,
+          "E5_p5": 11.44920495030063,
+          "E5_min": 10.70621024028047,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 8
+            },
+            {
+              "rgb": [
+                74,
+                55,
+                39
+              ],
+              "pixels": 4
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 167,
+          "pixel_bbox": [
+            1037,
+            540,
+            1067,
+            562
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            112.0,
+            236.0
+          ],
+          "E1_median": 22.894587445259944,
+          "E1_p5": 19.027402762305776,
+          "E1_min": 6.726721016682475,
+          "E5_median": 16.957050066915897,
+          "E5_p5": 12.956302220712647,
+          "E5_min": 1.182838741471933,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 167
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 17721,
+          "pixel_bbox": [
+            798,
+            432,
+            1111,
+            564
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 17.02636859051691,
+          "E1_min": 0.04963428056545638,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 16.62402632119783,
+          "E5_min": 0.022653753913573382,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15563
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 139
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 60
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 54
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 41
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 40
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 39
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 4754,
+          "pixel_bbox": [
+            798,
+            422,
+            1111,
+            564
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            130.0
+          ],
+          "E1_median": 55.31983487209318,
+          "E1_p5": 13.275159215568266,
+          "E1_min": 0.05408218771461293,
+          "E5_median": 54.57931667885093,
+          "E5_p5": 12.896452784062022,
+          "E5_min": 0.024126405638696724,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3617
+            },
+            {
+              "rgb": [
+                168,
+                146,
+                113
+              ],
+              "pixels": 178
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 175
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 135
+            },
+            {
+              "rgb": [
+                70,
+                52,
+                37
+              ],
+              "pixels": 99
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 85
+            },
+            {
+              "rgb": [
+                81,
+                63,
+                45
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 41
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 24632,
+          "pixel_bbox": [
+            812,
+            301,
+            1095,
+            560
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.74289691550224,
+          "E1_p5": 42.19735938304101,
+          "E1_min": 13.58470365931084,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.48839948316602,
+          "E5_min": 13.23316974889618,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 24363
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 103
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 58
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 23
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 12
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 11
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 10
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 7916,
+          "pixel_bbox": [
+            799,
+            432,
+            1111,
+            564
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 58.08132193408214,
+          "E1_p5": 22.196817419844454,
+          "E1_min": 0.1201499756767106,
+          "E5_median": 57.320915877395876,
+          "E5_p5": 21.856216289217187,
+          "E5_min": 0.10117141779655014,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 7047
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 79
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 41
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 24
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 24
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 22
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 22
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3276,
+          "pixel_bbox": [
+            799,
+            431,
+            1111,
+            564
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 56.872897150634216,
+          "E1_p5": 16.485482725273414,
+          "E1_min": 0.05408218771461293,
+          "E5_median": 56.12589112719232,
+          "E5_p5": 16.11507669436051,
+          "E5_min": 0.1746442056806501,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2539
+            },
+            {
+              "rgb": [
+                168,
+                146,
+                113
+              ],
+              "pixels": 178
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 117
+            },
+            {
+              "rgb": [
+                70,
+                52,
+                37
+              ],
+              "pixels": 98
+            },
+            {
+              "rgb": [
+                81,
+                63,
+                45
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 40
+            },
+            {
+              "rgb": [
+                78,
+                60,
+                43
+              ],
+              "pixels": 30
+            },
+            {
+              "rgb": [
+                187,
+                163,
+                126
+              ],
+              "pixels": 29
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 83,
+          "pixel_bbox": [
+            812,
+            431,
+            872,
+            536
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 56.13880547786777,
+          "E1_p5": 37.53139947397506,
+          "E1_min": 36.31978988923203,
+          "E5_median": 55.364173879368366,
+          "E5_p5": 36.89611362867341,
+          "E5_min": 35.682463498282665,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 51
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 15
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 4
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_combo_ExTorsoTwistm0_5",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 1,
+        "ExTorsoTwist": -0.5
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 47,
+          "pixel_bbox": [
+            850,
+            542,
+            855,
+            556
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            77.0,
+            67.0
+          ],
+          "E1_median": 27.239024991233983,
+          "E1_p5": 20.372809906054695,
+          "E1_min": 18.463982908746758,
+          "E5_median": 28.046978755062973,
+          "E5_p5": 21.200453689423465,
+          "E5_min": 19.143868066761826,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                55,
+                40
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 5
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 184,
+          "pixel_bbox": [
+            850,
+            535,
+            875,
+            556
+          ],
+          "foreground_median_rgb": [
+            213.0,
+            78.0,
+            67.0
+          ],
+          "E1_median": 25.014919378369306,
+          "E1_p5": 22.030041949450116,
+          "E1_min": 16.24266455867359,
+          "E5_median": 25.787297500164023,
+          "E5_p5": 22.810751656842985,
+          "E5_min": 16.885530893094845,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 174
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 4
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 182,
+          "pixel_bbox": [
+            1032,
+            542,
+            1062,
+            564
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            112.0,
+            236.0
+          ],
+          "E1_median": 22.875903963000667,
+          "E1_p5": 19.569015327669575,
+          "E1_min": 11.313373521872627,
+          "E5_median": 17.090935856873333,
+          "E5_p5": 13.34601681439522,
+          "E5_min": 5.930047171200023,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 182
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 17179,
+          "pixel_bbox": [
+            806,
+            432,
+            1108,
+            536
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 17.037838662411794,
+          "E1_min": 0.04095306025131151,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 16.637791070263564,
+          "E5_min": 0.02082645814321893,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15226
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 94
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 55
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 47
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 40
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 37
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 36
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 34
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 4898,
+          "pixel_bbox": [
+            806,
+            423,
+            1108,
+            559
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 57.03981649160822,
+          "E1_p5": 13.952921834028922,
+          "E1_min": 0.05408218771461293,
+          "E5_median": 56.31081185884031,
+          "E5_p5": 13.589345420627886,
+          "E5_min": 0.014710360950076051,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3974
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 132
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 67
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 61
+            },
+            {
+              "rgb": [
+                96,
+                76,
+                56
+              ],
+              "pixels": 56
+            },
+            {
+              "rgb": [
+                109,
+                89,
+                67
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                144,
+                122,
+                93
+              ],
+              "pixels": 43
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 23712,
+          "pixel_bbox": [
+            817,
+            300,
+            1090,
+            561
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.72795608180262,
+          "E1_p5": 42.183432874362246,
+          "E1_min": 13.081980397264246,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.46622839190445,
+          "E5_min": 12.634739435574595,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 23466
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 91
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 52
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 22
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 13
+            },
+            {
+              "rgb": [
+                81,
+                60,
+                40
+              ],
+              "pixels": 10
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 9
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 7641,
+          "pixel_bbox": [
+            806,
+            432,
+            1108,
+            533
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            131.0
+          ],
+          "E1_median": 58.13463048003658,
+          "E1_p5": 28.693227414442745,
+          "E1_min": 0.17527665904192702,
+          "E5_median": 57.38971342920114,
+          "E5_p5": 28.11315185452004,
+          "E5_min": 0.07918683087564204,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 6986
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 40
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 25
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 21
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 18
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 16
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3228,
+          "pixel_bbox": [
+            806,
+            431,
+            1108,
+            559
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            130.0
+          ],
+          "E1_median": 57.58853179150307,
+          "E1_p5": 16.518158719279445,
+          "E1_min": 0.05408218771461293,
+          "E5_median": 56.828557171042256,
+          "E5_p5": 16.113614468746366,
+          "E5_min": 0.014710360950076051,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2759
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 78
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 61
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 60
+            },
+            {
+              "rgb": [
+                109,
+                89,
+                67
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                144,
+                122,
+                93
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                102,
+                81,
+                60
+              ],
+              "pixels": 32
+            },
+            {
+              "rgb": [
+                188,
+                164,
+                127
+              ],
+              "pixels": 31
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 75,
+          "pixel_bbox": [
+            817,
+            431,
+            864,
+            559
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 56.17247396627414,
+          "E1_p5": 38.08851105706335,
+          "E1_min": 36.36934380250457,
+          "E5_median": 55.37380225751383,
+          "E5_p5": 37.46485669546579,
+          "E5_min": 35.71676598653436,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 49
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 14
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_combo_ExTorsoTwist0_5",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 1,
+        "ExTorsoTwist": 0.5
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 55,
+          "pixel_bbox": [
+            848,
+            549,
+            854,
+            564
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            76.0,
+            67.0
+          ],
+          "E1_median": 26.945941221920478,
+          "E1_p5": 19.10322579652389,
+          "E1_min": 18.038429705373346,
+          "E5_median": 27.71273988822616,
+          "E5_p5": 19.784077686761297,
+          "E5_min": 18.83220936829047,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                55,
+                39
+              ],
+              "pixels": 39
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 10
+            },
+            {
+              "rgb": [
+                73,
+                56,
+                40
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 218,
+          "pixel_bbox": [
+            848,
+            541,
+            879,
+            564
+          ],
+          "foreground_median_rgb": [
+            213.0,
+            78.0,
+            68.0
+          ],
+          "E1_median": 25.10989324925866,
+          "E1_p5": 22.65835117122349,
+          "E1_min": 15.796080012505072,
+          "E5_median": 25.90293824596987,
+          "E5_p5": 23.42250160692851,
+          "E5_min": 16.57387219462349,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 218
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 152,
+          "pixel_bbox": [
+            1037,
+            537,
+            1061,
+            558
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            112.0,
+            236.0
+          ],
+          "E1_median": 22.890309749980013,
+          "E1_p5": 19.75183715692145,
+          "E1_min": 11.524480991324303,
+          "E5_median": 17.111821878051884,
+          "E5_p5": 13.901769821384361,
+          "E5_min": 6.182323983821313,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 144
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 3
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 17066,
+          "pixel_bbox": [
+            802,
+            432,
+            1103,
+            536
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 16.87384806287061,
+          "E1_min": 0.030485719139761613,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 16.46609997529804,
+          "E5_min": 0.04712090558558657,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15080
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 106
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 60
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 50
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                77,
+                59,
+                42
+              ],
+              "pixels": 39
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 38
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 36
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 4843,
+          "pixel_bbox": [
+            802,
+            423,
+            1103,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 56.47603894904991,
+          "E1_p5": 14.209760143133234,
+          "E1_min": 0.00017657698923301268,
+          "E5_median": 55.71931970209877,
+          "E5_p5": 13.845569792059212,
+          "E5_min": 0.0526176250131698,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3741
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 135
+            },
+            {
+              "rgb": [
+                145,
+                123,
+                94
+              ],
+              "pixels": 72
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                45
+              ],
+              "pixels": 57
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 56
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                40
+              ],
+              "pixels": 53
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                42
+              ],
+              "pixels": 47
+            },
+            {
+              "rgb": [
+                126,
+                105,
+                79
+              ],
+              "pixels": 44
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 23712,
+          "pixel_bbox": [
+            816,
+            301,
+            1089,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.72795608180262,
+          "E1_p5": 42.054680098440585,
+          "E1_min": 13.141007123724151,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.36391626784522,
+          "E5_min": 12.810294806333907,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 23454
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 95
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 56
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 29
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 23
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 11
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 10
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 10
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 7566,
+          "pixel_bbox": [
+            802,
+            432,
+            1103,
+            533
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 58.13463048003658,
+          "E1_p5": 21.739377960599434,
+          "E1_min": 0.030485719139761613,
+          "E5_median": 57.38971342920114,
+          "E5_p5": 21.3236162393572,
+          "E5_min": 0.16518626317667895,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 6831
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 47
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 25
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 20
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 19
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3330,
+          "pixel_bbox": [
+            802,
+            431,
+            1103,
+            568
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 57.335838460555024,
+          "E1_p5": 15.344492101786884,
+          "E1_min": 0.18218903342155102,
+          "E5_median": 56.547963131502115,
+          "E5_p5": 14.989105262922479,
+          "E5_min": 0.07980346473064515,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2554
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                45
+              ],
+              "pixels": 57
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                40
+              ],
+              "pixels": 53
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                42
+              ],
+              "pixels": 47
+            },
+            {
+              "rgb": [
+                190,
+                165,
+                128
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                78,
+                60,
+                43
+              ],
+              "pixels": 41
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 96,
+          "pixel_bbox": [
+            816,
+            431,
+            869,
+            568
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 55.93738200066424,
+          "E1_p5": 36.89694748735855,
+          "E1_min": 35.15579400179625,
+          "E5_median": 55.147197325484925,
+          "E5_p5": 36.27428757745269,
+          "E5_min": 34.48548740116044,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 60
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 17
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_combo_ExTorsoSideBendm0_5",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 1,
+        "ExTorsoSideBend": -0.5
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "under_chair",
+          "pixels": 34,
+          "pixel_bbox": [
+            840,
+            552,
+            844,
+            567
+          ],
+          "foreground_median_rgb": [
+            213.0,
+            74.0,
+            65.0
+          ],
+          "E1_median": 26.277063765487014,
+          "E1_p5": 19.09789603242295,
+          "E1_min": 17.362868731128714,
+          "E5_median": 27.067300728643524,
+          "E5_p5": 19.793284335067675,
+          "E5_min": 18.16881775278779,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 14
+            },
+            {
+              "rgb": [
+                74,
+                55,
+                39
+              ],
+              "pixels": 8
+            },
+            {
+              "rgb": [
+                73,
+                56,
+                40
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                74,
+                55,
+                40
+              ],
+              "pixels": 1
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                40
+              ],
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 66,
+          "pixel_bbox": [
+            840,
+            551,
+            846,
+            567
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            77.0,
+            67.0
+          ],
+          "E1_median": 26.87610303617555,
+          "E1_p5": 19.950402838322763,
+          "E1_min": 17.362868731128714,
+          "E5_median": 27.666608339298186,
+          "E5_p5": 20.738602563206513,
+          "E5_min": 18.16881775278779,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 66
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 146,
+          "pixel_bbox": [
+            846,
+            543,
+            868,
+            559
+          ],
+          "foreground_median_rgb": [
+            213.0,
+            79.0,
+            67.5
+          ],
+          "E1_median": 25.01987481099765,
+          "E1_p5": 22.839870781841725,
+          "E1_min": 20.55986412739101,
+          "E5_median": 25.796129870922805,
+          "E5_p5": 23.597862286222437,
+          "E5_min": 21.25008422500312,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 146
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 171,
+          "pixel_bbox": [
+            1032,
+            535,
+            1062,
+            556
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            111.0,
+            236.0
+          ],
+          "E1_median": 22.718089776657024,
+          "E1_p5": 19.02184099800253,
+          "E1_min": 10.714631244977156,
+          "E5_median": 16.843548348573194,
+          "E5_p5": 13.295727515545472,
+          "E5_min": 5.202900643486409,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 153
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 7
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 17493,
+          "pixel_bbox": [
+            795,
+            432,
+            1102,
+            571
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 15.804542296370172,
+          "E1_min": 0.010015940348779395,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 15.427396856121115,
+          "E5_min": 0.03152480659346679,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 14953
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 134
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 82
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 79
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 53
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 48
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 42
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 42
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 4131,
+          "pixel_bbox": [
+            796,
+            423,
+            1102,
+            571
+          ],
+          "foreground_median_rgb": [
+            187.0,
+            216.0,
+            129.0
+          ],
+          "E1_median": 55.484596839322535,
+          "E1_p5": 9.001772806246848,
+          "E1_min": 0.11588708520510238,
+          "E5_median": 54.727961601205905,
+          "E5_p5": 8.41330580624117,
+          "E5_min": 0.0007764691526688239,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3352
+            },
+            {
+              "rgb": [
+                185,
+                162,
+                125
+              ],
+              "pixels": 161
+            },
+            {
+              "rgb": [
+                77,
+                59,
+                42
+              ],
+              "pixels": 74
+            },
+            {
+              "rgb": [
+                183,
+                158,
+                122
+              ],
+              "pixels": 71
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 69
+            },
+            {
+              "rgb": [
+                186,
+                162,
+                126
+              ],
+              "pixels": 68
+            },
+            {
+              "rgb": [
+                186,
+                161,
+                126
+              ],
+              "pixels": 48
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                129
+              ],
+              "pixels": 44
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 24732,
+          "pixel_bbox": [
+            791,
+            300,
+            1087,
+            563
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.72795608180262,
+          "E1_p5": 42.669987291499474,
+          "E1_min": 13.30676573722279,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 41.947366759927725,
+          "E5_min": 12.975255211398803,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 24429
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 108
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 68
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 29
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 29
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 13
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 12
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 12
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 7920,
+          "pixel_bbox": [
+            799,
+            432,
+            1102,
+            571
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 57.98624343939281,
+          "E1_p5": 16.125838595264153,
+          "E1_min": 0.010015940348779395,
+          "E5_median": 57.202486353926474,
+          "E5_p5": 15.738368561520318,
+          "E5_min": 0.14589194554751828,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 6751
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 88
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 49
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 33
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 31
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 25
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 24
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 24
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 2912,
+          "pixel_bbox": [
+            799,
+            431,
+            1102,
+            571
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 57.175900276336094,
+          "E1_p5": 14.608205705662755,
+          "E1_min": 0.12421247554563308,
+          "E5_median": 56.412177908372755,
+          "E5_p5": 14.255019464796419,
+          "E5_min": 0.0007764691526688239,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2481
+            },
+            {
+              "rgb": [
+                185,
+                162,
+                125
+              ],
+              "pixels": 150
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                129
+              ],
+              "pixels": 44
+            },
+            {
+              "rgb": [
+                186,
+                161,
+                126
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                190,
+                165,
+                128
+              ],
+              "pixels": 39
+            },
+            {
+              "rgb": [
+                77,
+                59,
+                42
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                101,
+                82,
+                61
+              ],
+              "pixels": 21
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 236,
+          "pixel_bbox": [
+            799,
+            431,
+            872,
+            546
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 56.225629240692825,
+          "E1_p5": 41.334703463433,
+          "E1_min": 20.31728342822869,
+          "E5_median": 55.43297143117363,
+          "E5_p5": 40.65858220650771,
+          "E5_min": 20.029587122406298,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 162
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 20
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 9
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 7
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 4
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "front-shrug_combo_ExTorsoSideBend0_5",
+      "parameters": {
+        "ExExerciseActive": 1,
+        "ExHandsLap": 1,
+        "ExArmArtR": 4,
+        "ExArmArtL": 4,
+        "ExShoulderShrug": 1,
+        "ExTorsoSideBend": 0.5
+      },
+      "regions": [
+        {
+          "region": "red",
+          "kind": "near_visible_chair_12px",
+          "pixels": 61,
+          "pixel_bbox": [
+            849,
+            539,
+            855,
+            555
+          ],
+          "foreground_median_rgb": [
+            215.0,
+            77.0,
+            67.0
+          ],
+          "E1_median": 27.071981311951852,
+          "E1_p5": 19.983282494846584,
+          "E1_min": 18.444454791925914,
+          "E5_median": 27.880970961601896,
+          "E5_p5": 20.647033067465685,
+          "E5_min": 19.09986470800031,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                55,
+                40
+              ],
+              "pixels": 31
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 20
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 10
+            }
+          ]
+        },
+        {
+          "region": "red",
+          "kind": "wall_or_room",
+          "pixels": 196,
+          "pixel_bbox": [
+            849,
+            535,
+            878,
+            555
+          ],
+          "foreground_median_rgb": [
+            214.0,
+            78.0,
+            68.0
+          ],
+          "E1_median": 25.03228606668842,
+          "E1_p5": 22.313763173057033,
+          "E1_min": 16.078299567623716,
+          "E5_median": 25.798089866820348,
+          "E5_p5": 23.107363371312466,
+          "E5_min": 16.716417241157856,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 172
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 10
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 6
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                42
+              ],
+              "pixels": 1
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "near_visible_chair_12px",
+          "pixels": 68,
+          "pixel_bbox": [
+            1065,
+            550,
+            1071,
+            567
+          ],
+          "foreground_median_rgb": [
+            54.0,
+            112.0,
+            235.0
+          ],
+          "E1_median": 24.5669134842649,
+          "E1_p5": 15.665585606400713,
+          "E1_min": 12.923733412870163,
+          "E5_median": 18.769070998520625,
+          "E5_p5": 9.954645028824393,
+          "E5_min": 7.346981513379873,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 50
+            },
+            {
+              "rgb": [
+                76,
+                57,
+                41
+              ],
+              "pixels": 18
+            }
+          ]
+        },
+        {
+          "region": "blue",
+          "kind": "wall_or_room",
+          "pixels": 181,
+          "pixel_bbox": [
+            1042,
+            544,
+            1071,
+            567
+          ],
+          "foreground_median_rgb": [
+            52.0,
+            112.0,
+            236.0
+          ],
+          "E1_median": 22.940054964347013,
+          "E1_p5": 19.30307521261244,
+          "E1_min": 11.564980127144402,
+          "E5_median": 17.07371867478384,
+          "E5_p5": 12.505705723482322,
+          "E5_min": 5.954215851037695,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 181
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "under_chair",
+          "pixels": 17730,
+          "pixel_bbox": [
+            807,
+            432,
+            1120,
+            536
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            219.0,
+            132.0
+          ],
+          "E1_median": 58.23079731007685,
+          "E1_p5": 16.766482520221434,
+          "E1_min": 0.041390916774105335,
+          "E5_median": 57.46849116532222,
+          "E5_p5": 16.37335274871706,
+          "E5_min": 0.07072372297929519,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 15477
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 121
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 68
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 67
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 45
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 45
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 41
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 40
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "near_visible_chair_12px",
+          "pixels": 4740,
+          "pixel_bbox": [
+            807,
+            422,
+            1120,
+            559
+          ],
+          "foreground_median_rgb": [
+            187.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 52.688970219564595,
+          "E1_p5": 10.644187587262744,
+          "E1_min": 0.051959457221258276,
+          "E5_median": 51.96435745571682,
+          "E5_p5": 10.465990518669908,
+          "E5_min": 0.12778262679674413,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 3383
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 137
+            },
+            {
+              "rgb": [
+                186,
+                162,
+                126
+              ],
+              "pixels": 131
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 99
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 82
+            },
+            {
+              "rgb": [
+                188,
+                164,
+                127
+              ],
+              "pixels": 66
+            },
+            {
+              "rgb": [
+                181,
+                157,
+                122
+              ],
+              "pixels": 58
+            },
+            {
+              "rgb": [
+                187,
+                162,
+                127
+              ],
+              "pixels": 56
+            }
+          ]
+        },
+        {
+          "region": "sleeve_green",
+          "kind": "wall_or_room",
+          "pixels": 24756,
+          "pixel_bbox": [
+            820,
+            299,
+            1105,
+            562
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            220.0,
+            135.0
+          ],
+          "E1_median": 56.72795608180262,
+          "E1_p5": 41.41697897885754,
+          "E1_min": 13.594526470610454,
+          "E5_median": 55.888997876182486,
+          "E5_p5": 40.71924483570224,
+          "E5_min": 13.284859625440859,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 24486
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 106
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 54
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 29
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                42
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 13
+            },
+            {
+              "rgb": [
+                81,
+                62,
+                41
+              ],
+              "pixels": 11
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 9
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "under_chair",
+          "pixels": 7718,
+          "pixel_bbox": [
+            807,
+            432,
+            1120,
+            536
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 58.054522399966686,
+          "E1_p5": 17.018177720261306,
+          "E1_min": 0.11170069903226931,
+          "E5_median": 57.311410776379034,
+          "E5_p5": 16.631758350197153,
+          "E5_min": 0.1022456102466549,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 6763
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 61
+            },
+            {
+              "rgb": [
+                184,
+                160,
+                124
+              ],
+              "pixels": 43
+            },
+            {
+              "rgb": [
+                76,
+                58,
+                41
+              ],
+              "pixels": 33
+            },
+            {
+              "rgb": [
+                183,
+                159,
+                123
+              ],
+              "pixels": 27
+            },
+            {
+              "rgb": [
+                201,
+                175,
+                136
+              ],
+              "pixels": 26
+            },
+            {
+              "rgb": [
+                73,
+                55,
+                39
+              ],
+              "pixels": 24
+            },
+            {
+              "rgb": [
+                189,
+                165,
+                128
+              ],
+              "pixels": 23
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "near_visible_chair_12px",
+          "pixels": 3243,
+          "pixel_bbox": [
+            807,
+            431,
+            1120,
+            559
+          ],
+          "foreground_median_rgb": [
+            188.0,
+            217.0,
+            129.0
+          ],
+          "E1_median": 55.40197110994578,
+          "E1_p5": 14.354566647795323,
+          "E1_min": 0.22667195163839438,
+          "E5_median": 54.65827299934166,
+          "E5_p5": 13.993773598179075,
+          "E5_min": 0.12778262679674413,
+          "median_pass": true,
+          "p5_pass": false,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                74,
+                56,
+                40
+              ],
+              "pixels": 2195
+            },
+            {
+              "rgb": [
+                75,
+                57,
+                41
+              ],
+              "pixels": 93
+            },
+            {
+              "rgb": [
+                185,
+                161,
+                125
+              ],
+              "pixels": 91
+            },
+            {
+              "rgb": [
+                182,
+                158,
+                123
+              ],
+              "pixels": 79
+            },
+            {
+              "rgb": [
+                186,
+                162,
+                126
+              ],
+              "pixels": 74
+            },
+            {
+              "rgb": [
+                188,
+                164,
+                127
+              ],
+              "pixels": 66
+            },
+            {
+              "rgb": [
+                181,
+                157,
+                122
+              ],
+              "pixels": 58
+            },
+            {
+              "rgb": [
+                187,
+                162,
+                127
+              ],
+              "pixels": 56
+            }
+          ]
+        },
+        {
+          "region": "sleeve_local",
+          "kind": "wall_or_room",
+          "pixels": 88,
+          "pixel_bbox": [
+            820,
+            431,
+            870,
+            559
+          ],
+          "foreground_median_rgb": [
+            189.0,
+            218.0,
+            130.0
+          ],
+          "E1_median": 56.20633324885758,
+          "E1_p5": 37.24278527440941,
+          "E1_min": 34.6772133489206,
+          "E5_median": 55.420513253360504,
+          "E5_p5": 36.60792037582499,
+          "E5_min": 33.97177854731126,
+          "median_pass": true,
+          "p5_pass": true,
+          "underlayer_colors": [
+            {
+              "rgb": [
+                80,
+                60,
+                40
+              ],
+              "pixels": 57
+            },
+            {
+              "rgb": [
+                80,
+                61,
+                41
+              ],
+              "pixels": 17
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                41
+              ],
+              "pixels": 5
+            },
+            {
+              "rgb": [
+                82,
+                62,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                80,
+                60,
+                41
+              ],
+              "pixels": 3
+            },
+            {
+              "rgb": [
+                82,
+                61,
+                41
+              ],
+              "pixels": 2
+            },
+            {
+              "rgb": [
+                81,
+                61,
+                40
+              ],
+              "pixels": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

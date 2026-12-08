@@ -1,0 +1,403 @@
+{
+  "model": {
+    "path": "C:\\live2d-test\\model-round2\\twist-resculpt\\secchan_twist_resculpt_r5.cmo3",
+    "sha256": "e73a9fa8160ae931dc5fd68ad62133baef67cb6f5b4e510fab7a790a912da75a"
+  },
+  "artifacts": [
+    {
+      "path": "report.md",
+      "bytes": 4978,
+      "sha256": "a8c905ab168ca4e1de029ac905d4f81a94e42dfc59d30f47ea8db4abb85cf837"
+    },
+    {
+      "path": "audit/contrast-config.json",
+      "bytes": 3039,
+      "sha256": "b039bac102b9edb324adbefea6b870348bfc6fbf4c35a044182f4a4c78fb26d3"
+    },
+    {
+      "path": "audit/contrast-measurements.json",
+      "bytes": 109066,
+      "sha256": "aa4f4b76751c806bc2f0e479c9f329e377bee57fa2e126c9e891d9938dcf9e6c"
+    },
+    {
+      "path": "audit/demo-geometry.json",
+      "bytes": 34164,
+      "sha256": "d4e398e81b88f4e98f9ffd52489a360621b946b336fd73c8e75f45cb27e02765"
+    },
+    {
+      "path": "audit/demo-poses.json",
+      "bytes": 18054,
+      "sha256": "8173f4455915add3aacb798ec61a6d0f252a989b948994b692bbdb855b075981"
+    },
+    {
+      "path": "audit/demo-timeline.json",
+      "bytes": 66925,
+      "sha256": "76558841ff13c527b9cc5f7568e515f2768d8a7d54cd96dabb95aab8fe0dda50"
+    },
+    {
+      "path": "audit/demo-video-verification.json",
+      "bytes": 201,
+      "sha256": "980022e4fa881d654c50021b9135e53ae65420ebde49895ce71f905f473cb0dc"
+    },
+    {
+      "path": "audit/model.json",
+      "bytes": 174,
+      "sha256": "4e541074e852e26ae09950f22d30425e70b19c027e896216a485f2e8b161329b"
+    },
+    {
+      "path": "audit/shoulder-lift.json",
+      "bytes": 1987,
+      "sha256": "e91a0572c2efb1777291b38c06daf5aa0e92f2540ccaa0431fdb9c51f292daac"
+    },
+    {
+      "path": "audit/shrug-keyform-preservation.json",
+      "bytes": 629,
+      "sha256": "23d61ead67ac6a3db79da98e7873d751b0e54ae8344b3d941768f990406e2b26"
+    },
+    {
+      "path": "evidence/encoded-contact.png",
+      "bytes": 392006,
+      "sha256": "5a2e2d1bb719c726447cd3e58df4f5f96ea9b704be465e580bc97573f90733f4"
+    },
+    {
+      "path": "evidence/key-pose-contact.png",
+      "bytes": 222942,
+      "sha256": "db670335f95ebf5abb1bcf5e174f61afd26bec9922ba8f5eb09385c9025881a2"
+    },
+    {
+      "path": "evidence/neutral.png",
+      "bytes": 193995,
+      "sha256": "aacf3375c29aa2b21e753ba5312008f3d1e067d42bdc25062ed5a13c5a03d05f"
+    },
+    {
+      "path": "evidence/shoulder-neck-compare.png",
+      "bytes": 405254,
+      "sha256": "c2d6963bcf53757e4127a490507333d9c7bf41f4810e80bee6feaf405adeec9c"
+    },
+    {
+      "path": "evidence/shrug-demo-9sec-1080p.mp4",
+      "bytes": 295005,
+      "sha256": "09864b0b51d86f3081ea4862e5ad26130cdde54bd0836f8291243c714e222573"
+    },
+    {
+      "path": "evidence/shrug_0_5.png",
+      "bytes": 195873,
+      "sha256": "f984b90d4c23cd86fb31edb665fb5adcfb185e8ef344610958b6f5237212634f"
+    },
+    {
+      "path": "evidence/shrug_1.png",
+      "bytes": 195969,
+      "sha256": "941b233fd04a8978f27def80022f6928b55cda01789a26a1a7423b9841d3d52d"
+    },
+    {
+      "path": "evidence/shrug_combo_ExTorsoSideBend0_5.png",
+      "bytes": 196344,
+      "sha256": "355d0c89b4fbd650306af56857a920b4aefcb6464e79c9db068c6a788ea20f06"
+    },
+    {
+      "path": "evidence/shrug_combo_ExTorsoSideBendm0_5.png",
+      "bytes": 195832,
+      "sha256": "bec436d6cdf2526f4f11064663864d3a2a51681942cfd6de9d43000715caa9bf"
+    },
+    {
+      "path": "evidence/shrug_combo_ExTorsoTwist0_5.png",
+      "bytes": 193012,
+      "sha256": "c504891ade2e35c6a9123da8a30df2d9cd01878bde8efcd1e676d5a29a71348f"
+    },
+    {
+      "path": "evidence/shrug_combo_ExTorsoTwistm0_5.png",
+      "bytes": 193736,
+      "sha256": "aaac230c0fca72ee9d37e98b16c47e83baef5b869603d82ef99c74cb993e32e1"
+    },
+    {
+      "path": "source/mr2-common.py",
+      "bytes": 2729,
+      "sha256": "2d8c2a5a62028ac40fb07a80f19723974347017611970a9c58c1cb230e35460b"
+    },
+    {
+      "path": "source/mr2-contrast.py",
+      "bytes": 6174,
+      "sha256": "8fcb6884bd6a65e81c2b0c04007b5ac5e1a71abf2cb0833f3c13a61e5f0459e6"
+    },
+    {
+      "path": "source/mr2-demo-audit.py",
+      "bytes": 5824,
+      "sha256": "402a8c2cc491542c0678080b58b94ded64b2d6ba7d73079c8c9cb7c1a4026170"
+    },
+    {
+      "path": "source/mr2-rig-contrast.py",
+      "bytes": 1032,
+      "sha256": "3b38fc8d9bcebc69351669831e2a1f2e68b6accc92211d6a1cdee75c346d5f56"
+    },
+    {
+      "path": "source/mr2-rig-correct.py",
+      "bytes": 5146,
+      "sha256": "65263a31526ba7a05f694375af23ae1105e1ee4b655ff7f10c39b441b846bcbf"
+    },
+    {
+      "path": "source/mr2-shoulder-inspect.py",
+      "bytes": 2419,
+      "sha256": "051a6a3559fa17db6389c8e2b102c52ff215e14de1a224a429c39602ac914719"
+    },
+    {
+      "path": "source/mr2-shrug-correct.py",
+      "bytes": 1680,
+      "sha256": "7da1467c5b7ff2285b779fc0a11a279baf19e4534dac1a21f55c604285a1b147"
+    },
+    {
+      "path": "source/mr2-shrug-final-check.py",
+      "bytes": 1130,
+      "sha256": "22ead822491139f29d0525c4647b0620ec6fd3690df951ce8487db58fc37c78b"
+    },
+    {
+      "path": "evidence/contrast/actual-composite-contact.png",
+      "bytes": 199282,
+      "sha256": "25e4a24c43913ce5976ad0bbc5ff9384dd9cb320d1a341a90eb8000451ab3a6b"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-240w.png",
+      "bytes": 15194,
+      "sha256": "c55d318f710be6012d7765a3d186010e25cfb8c43774ecc98aac810480dc5ca5"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-blue-actual-4x.png",
+      "bytes": 55942,
+      "sha256": "7bb5220f51375039a165514c38d667122114ef249515b91df4c5c995ebf5b152"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-mask.png",
+      "bytes": 250629,
+      "sha256": "2806b5c5557762238e7c7fd2814c9be6827e0837142d1edee802a23a3086a40c"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-red-actual-4x.png",
+      "bytes": 60725,
+      "sha256": "49564dcbce45005ac62bc3e5d9d24ec7620dc24f887c470e89f14df8a8420ec8"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-yellow-240w.png",
+      "bytes": 14777,
+      "sha256": "b0e6d6f845e26ea3d6bfd71b2b15584cbeb31607f0990894e629918c67f8799a"
+    },
+    {
+      "path": "evidence/contrast/front-neutral-yellow.png",
+      "bytes": 283919,
+      "sha256": "c59eeb178aadfe7f20e3dc56da9954dd7c2ae84572fb430d6f7a54ac983c29fa"
+    },
+    {
+      "path": "evidence/contrast/front-neutral.png",
+      "bytes": 296891,
+      "sha256": "66916fc081565879816d29782fd95c24c65d33108e797152a83d04c1d729e327"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-240w.png",
+      "bytes": 15181,
+      "sha256": "9d60e7e3883925ffb251c515aa7e06721d3be0662863dc5d4892a52319b123da"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-blue-actual-4x.png",
+      "bytes": 57520,
+      "sha256": "70bf516f74bb4fe45fb48d6b274e4d80b8aeea7c50d0a864da1ffa7c2a273ab2"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-mask.png",
+      "bytes": 252498,
+      "sha256": "6fd78f20e99c5cb82c204b46ec3a4347a4abfc41bf26fc1e2b8ec5c92f733058"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-red-actual-4x.png",
+      "bytes": 59683,
+      "sha256": "8e40ece0a62054d2483953ae37c285af67eda67b6577cdbe8b72bbeab68fb7cf"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-yellow-240w.png",
+      "bytes": 14738,
+      "sha256": "fcad7802c05c27e4442c8ddd85b5d140154f54a7b0264f5d09878c789c429c01"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5-yellow.png",
+      "bytes": 286182,
+      "sha256": "1c663c862a199ba9fb398c5e0d1d6323d203562dedc3a5f79e0196717be524a3"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_0_5.png",
+      "bytes": 299247,
+      "sha256": "f5f9290b6048b2f18a3c33f8410e529ba2bc916e052caf2596a5c109b2d06e9a"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-240w.png",
+      "bytes": 15220,
+      "sha256": "68be118f919989417d699630a830e8e6c5d3698ae74897908d804a67937b8361"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-blue-actual-4x.png",
+      "bytes": 57199,
+      "sha256": "6cf5eeb72e9ec375d472109794c73154d5656dda96ba60976eb89f85fb8cd68c"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-mask.png",
+      "bytes": 252858,
+      "sha256": "8dc5291275bd8e6d2d1421ae865e851b1ff2597f9f4e64e5625b3f5bae9434c1"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-red-actual-4x.png",
+      "bytes": 61312,
+      "sha256": "07bbdfb5d2400604093a0f8a619c99b97e300a31aa8af8342d72202b530082d5"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-yellow-240w.png",
+      "bytes": 14781,
+      "sha256": "1c3c74193ced803ea673d4d93fc30ec530c90a4a088c4b2ce30f2c96557ee0cc"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1-yellow.png",
+      "bytes": 286858,
+      "sha256": "2be03fa1bb3e57054de7a424c403f9ed723c7f7725e9277a8edc4655330e2857"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_1.png",
+      "bytes": 299794,
+      "sha256": "823dfa67e7095ebfd817ad6c38dea345813dc315222142336409e5031fe99346"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-240w.png",
+      "bytes": 15216,
+      "sha256": "afb15dd2fd4aed6131b9ae76329ba351ff1842392c0dce7e785641f1eddd4947"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-blue-actual-4x.png",
+      "bytes": 58926,
+      "sha256": "5ed62ed34f2855cabb30e79e717c86e3c3f58fa10c9058590b51431df6a85611"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-mask.png",
+      "bytes": 251118,
+      "sha256": "aa3160fb688ab31dce5915e9430c2f8c0e06c820f04cbdf2c9f849d4466e1a3c"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-red-actual-4x.png",
+      "bytes": 58650,
+      "sha256": "f7f171abda639ca34a9a180b9fd772e85df2ef54da6e84f25e37c53b02a7a6f5"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-yellow-240w.png",
+      "bytes": 14777,
+      "sha256": "0b6e60c4123ae394487dfafbd98d62e66772fde000f73b7de5a06cb9d06904b2"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5-yellow.png",
+      "bytes": 284571,
+      "sha256": "54c31c71c9223406632d2815ddd0aa7d0500e9245d9e46dffb61b6f0dee5fe76"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBend0_5.png",
+      "bytes": 297554,
+      "sha256": "28af306f8e8557656ee6cc23c3c5b70f02dc3c9eada2d4bab1f5008ffd2e87ba"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-240w.png",
+      "bytes": 15265,
+      "sha256": "d57e4caece9d2c4315e41d56edacbd98b8c98a6c09dbc63aacb739b6a859d87d"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-blue-actual-4x.png",
+      "bytes": 57482,
+      "sha256": "0760f733fc06462690054c38d61bf379682ef5fb3f961d9a39e8605dc66c401e"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-mask.png",
+      "bytes": 250448,
+      "sha256": "1e16b63d920bcb7f2a204e76e1fb299c5d44fcf6b90542ee0aecec36bdf18613"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-red-actual-4x.png",
+      "bytes": 59167,
+      "sha256": "5a01df2a2787318f3c90682380302dec9146b2d4432ffce0de07b5418cb6dcf7"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-yellow-240w.png",
+      "bytes": 14797,
+      "sha256": "9856eb4e12b2c1caf3ec1cca2e283d2fde4b2d2512f72c4cfbd129257bd191ce"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5-yellow.png",
+      "bytes": 283667,
+      "sha256": "202a55ce655b29b2ec6e20c22d8a71cdfaaf1ad38778da4b9dd7928d8aa1f62e"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoSideBendm0_5.png",
+      "bytes": 296735,
+      "sha256": "e0ff3cbe9c966c8db0b50baabec2d48dc3b882144d5c8c1a5977aa72f0772d89"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-240w.png",
+      "bytes": 15192,
+      "sha256": "423fa4d47d0b021bac1e02a6fa0421293d9c691697fd44057dee5196cf17e63b"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-blue-actual-4x.png",
+      "bytes": 54546,
+      "sha256": "1146f772199165c02f9c45c1a5cc4f353221699897d4d420e614f3d9613c03ef"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-mask.png",
+      "bytes": 249643,
+      "sha256": "82d4eeff110b7fb36f85edab0f8d0abccf45dd4e75e8e72d34c3a5b0782f1d4c"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-red-actual-4x.png",
+      "bytes": 62298,
+      "sha256": "bbc883862702e1a7fae3694afa26e8c85daab2988d25bec637949867411e98e5"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-yellow-240w.png",
+      "bytes": 14748,
+      "sha256": "068494447fb57a6ccd5f5e1b50364cdabb02320eb5e49290d4762477a10f625b"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5-yellow.png",
+      "bytes": 281013,
+      "sha256": "c7db22eca4ddb194d3215abf8a093785356a1614889f8730b4647c7c2106613c"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwist0_5.png",
+      "bytes": 293651,
+      "sha256": "59cd94474b5f56c1fe2d0fee3ae6a5431472f9b1244005c4b8782eaae09e7f1e"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-240w.png",
+      "bytes": 15216,
+      "sha256": "7380e917581f99b444f17d6243c8ef679fca9244e6c16d6cf51d224dbc917b06"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-blue-actual-4x.png",
+      "bytes": 58323,
+      "sha256": "d77bd03860699967c6133bad620cee83d66ba7fa9d87765f20c7ca3acf21b46b"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-mask.png",
+      "bytes": 250540,
+      "sha256": "ea59faf5c4489aef972b2763976a550f29db0ac84d881cad30e7b3b54b14572c"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-red-actual-4x.png",
+      "bytes": 56240,
+      "sha256": "bca704560cf9eae2c70f4628927d3fc9cb91c86873469fc7777f58100e67f8b6"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-yellow-240w.png",
+      "bytes": 14779,
+      "sha256": "02505b0bf2f19f51fc2638ef0526a2a3b1fd32a3d23a08216acb61d5ef3f0d36"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5-yellow.png",
+      "bytes": 282286,
+      "sha256": "bb5576deb007fc3714baa58258b86c5d71967900696a83e52f865d73c92101b8"
+    },
+    {
+      "path": "evidence/contrast/front-shrug_combo_ExTorsoTwistm0_5.png",
+      "bytes": 294946,
+      "sha256": "b36351f4ecb2aa1375d3f45c0a0dddc328a51aedaffdcace55ec2d62c40eb908"
+    }
+  ]
+}

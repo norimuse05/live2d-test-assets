@@ -1,0 +1,14 @@
+{
+  "same_forms": true,
+  "before_forms_sha256": "fd497cd9586958e2c2268742d36b4fc1ce591c04714dc4f10f453c6b152a5b9b",
+  "after_forms_sha256": "fd497cd9586958e2c2268742d36b4fc1ce591c04714dc4f10f453c6b152a5b9b",
+  "source_model": {
+    "path": "C:\\live2d-test\\model-round2\\stage3c\\secchan_round2_step03_final_front.cmo3",
+    "sha256": "f077dc459205d96f6f920232c0a057c2badbbe69d0fc297f30ebaed258ea1582",
+    "stage": "3c"
+  },
+  "current_model": {
+    "path": "C:\\live2d-test\\model-round2\\twist-resculpt\\secchan_twist_resculpt_r5.cmo3",
+    "sha256": "e73a9fa8160ae931dc5fd68ad62133baef67cb6f5b4e510fab7a790a912da75a"
+  }
+}
