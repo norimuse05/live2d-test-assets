@@ -1,0 +1,14 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 18000,
+  "container_duration_seconds": 600.0,
+  "stream_duration_seconds": 600.0,
+  "start_time": 0,
+  "time_base": "1/15360",
+  "audio_streams": 0,
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "source_model_hash_unchanged": true
+}

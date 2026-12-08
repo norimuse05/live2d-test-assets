@@ -1,0 +1,93 @@
+[
+  {
+    "segment": "intro",
+    "global_frame": 1350,
+    "local_frame": 1350,
+    "source_pose": "pose_36f406bbb2c2cdd1dd8a",
+    "model": "front"
+  },
+  {
+    "segment": "01_breath",
+    "global_frame": 2700,
+    "local_frame": 0,
+    "source_pose": "pose_39efe95c66a76b4ee85d",
+    "model": "front"
+  },
+  {
+    "segment": "02_neck",
+    "global_frame": 4098,
+    "local_frame": 198,
+    "source_pose": "pose_3ec35d208d24debe4aa0",
+    "model": "front"
+  },
+  {
+    "segment": "03_shoulders",
+    "global_frame": 5250,
+    "local_frame": 150,
+    "source_pose": "pose_3f44478e941620932ffe",
+    "model": "front"
+  },
+  {
+    "segment": "04_wrists_grip",
+    "global_frame": 7066,
+    "local_frame": 766,
+    "source_pose": "pose_9de6555038f2d2dc2631",
+    "model": "front"
+  },
+  {
+    "segment": "05_forward_raise",
+    "global_frame": 7770,
+    "local_frame": 270,
+    "source_pose": "pose_01d83abb875f7a993ee2",
+    "model": "front"
+  },
+  {
+    "segment": "06_elbows",
+    "global_frame": 9750,
+    "local_frame": 750,
+    "source_pose": "pose_01d83abb875f7a993ee2",
+    "model": "front"
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "global_frame": 10710,
+    "local_frame": 210,
+    "source_pose": "pose_677e03debf45703965fd",
+    "model": "front"
+  },
+  {
+    "segment": "08_knee_right",
+    "global_frame": 12540,
+    "local_frame": 240,
+    "source_pose": "pose_2c007d0d55ccfcbdca73",
+    "model": "right"
+  },
+  {
+    "segment": "08_knee_left",
+    "global_frame": 13650,
+    "local_frame": 450,
+    "source_pose": "pose_82f6cb4a9236cb85618d",
+    "model": "left"
+  },
+  {
+    "segment": "09_heel_march",
+    "global_frame": 14310,
+    "local_frame": 210,
+    "source_pose": "pose_139bfefac9dd21309815",
+    "model": "front"
+  },
+  {
+    "segment": "10_cooldown",
+    "global_frame": 15870,
+    "local_frame": 270,
+    "source_pose": "pose_e634df0900fe7c22aa8b",
+    "model": "front"
+  },
+  {
+    "segment": "closing",
+    "global_frame": 17400,
+    "local_frame": 600,
+    "source_pose": "pose_33fe562dcb21afcf267d",
+    "model": "front"
+  }
+]
