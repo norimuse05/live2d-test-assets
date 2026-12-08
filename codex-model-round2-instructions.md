@@ -18,7 +18,7 @@
 - 第1本目のモーション13セグメントすべてで、イスが座位の支えとして読めること。特に側面の膝伸ばし（Seg 9/10）で脚の動きとイスが衝突しないこと。
 - 報告には中立姿勢と側面膝伸展の合成フレームを含める。
 
-参考: 商品ページ https://item.rakuten.co.jp/yeswoodhome/y00s12/（寸法図: 座面高45.5cm、全高78cm、座面幅42×奥行42cm）
+参考資料: `refs/yeswood-y00s12/` に商品写真と寸法図を同梱した（main-photo.jpg＝全体写真、dimensions.jpg＝寸法図、gallery-01/02.jpg＝別角度）。商品ページ https://item.rakuten.co.jp/yeswoodhome/y00s12/（寸法図: 座面高45.5cm、全高78cm、座面幅42×奥行42cm）
 
 ## 工程2: 体幹リグの追加（第5本目までに必要）
 
