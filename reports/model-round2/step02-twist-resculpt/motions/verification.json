@@ -1,0 +1,35 @@
+{
+  "model": {
+    "path": "C:\\live2d-test\\model-round2\\twist-resculpt\\secchan_twist_resculpt_r5.cmo3",
+    "sha256": "e73a9fa8160ae931dc5fd68ad62133baef67cb6f5b4e510fab7a790a912da75a"
+  },
+  "head_timing": "head 3 frames ahead of trunk; body delayed 0.1s, face-led interpretation; angle range unchanged",
+  "scenes": [
+    {
+      "kind": "body",
+      "maximum_parameter_error": 0,
+      "maximum_error_vs_unquantized_render_curve": 0.0004910000000000192,
+      "native_key_decimals": 3,
+      "frames_sampled": 361,
+      "fps": 30,
+      "duration": 12,
+      "can3": "twist-body-12sec.can3",
+      "can3_sha256": "6c97744554f3efcdbbfb3d6d25c4b676ace5337c3c37b1ebb71a54885780463a",
+      "motion3": "twist-body-12sec.motion3.json",
+      "motion3_sha256": "a1c94a1f0a4e259d7f8a31e3473078ecb9d2b9faff5900418a7444804d7e4146"
+    },
+    {
+      "kind": "face",
+      "maximum_parameter_error": 0,
+      "maximum_error_vs_unquantized_render_curve": 0.0005000000000000004,
+      "native_key_decimals": 3,
+      "frames_sampled": 361,
+      "fps": 30,
+      "duration": 12,
+      "can3": "twist-face-12sec.can3",
+      "can3_sha256": "b6ba27f80488b89432a1a38a5d0a3a766f89d9771b3944dfb28ed2cd2e136cb8",
+      "motion3": "twist-face-12sec.motion3.json",
+      "motion3_sha256": "de0a3f05d1c23fbb445e900e2d59ab674053dc1534fe89a3e7457e117c636b4d"
+    }
+  ]
+}

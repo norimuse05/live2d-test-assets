@@ -1,0 +1,555 @@
+{
+  "method": "Visible current art keyforms compared to ExTorsoTwist=0; excludes neutral triangles <=0.05 canvas pixel squared double-area",
+  "rows": [
+    {
+      "pose": "0",
+      "name": "glasses",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "face",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "neck",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_front_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_front_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "shirt",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "pelvis",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "thigh_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "thigh_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "shin_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "shin_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "foot_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "foot_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_back",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "glasses",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9651563448051498
+    },
+    {
+      "pose": "-1",
+      "name": "face",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.49371234425426774
+    },
+    {
+      "pose": "-1",
+      "name": "neck",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.21038941377977485
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_front_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.2136575901339967
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_front_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.2173357282136528
+    },
+    {
+      "pose": "-1",
+      "name": "shirt",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.1987414366888464
+    },
+    {
+      "pose": "-1",
+      "name": "pelvis",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "thigh_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "thigh_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "shin_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "shin_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "foot_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "foot_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_back",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.21890283024809795
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.21350633909742137
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7327957681911214
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.6310056991309724
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8196197933536032
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999851352320317
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9992417271254139
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.982523262041718
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.005100874459452
+    },
+    {
+      "pose": "-0.5",
+      "name": "glasses",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9838859883088238
+    },
+    {
+      "pose": "-0.5",
+      "name": "face",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8110654083336458
+    },
+    {
+      "pose": "-0.5",
+      "name": "neck",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7281356057975024
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_front_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.6773677120131457
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_front_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7298644830604681
+    },
+    {
+      "pose": "-0.5",
+      "name": "shirt",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7224360104647168
+    },
+    {
+      "pose": "-0.5",
+      "name": "pelvis",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "thigh_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "thigh_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "shin_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "shin_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "foot_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "foot_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_back",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7259713332135496
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7267581901134872
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8964539653383952
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8237213987286905
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.900645288589071
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999796810030123
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999667155619598
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9915793488169675
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0040036428307202
+    },
+    {
+      "pose": "0.5",
+      "name": "glasses",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9969700529898378
+    },
+    {
+      "pose": "0.5",
+      "name": "face",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8403503781225853
+    },
+    {
+      "pose": "0.5",
+      "name": "neck",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7404251621326973
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_front_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.6887345047024259
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_front_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.05454825377542
+    },
+    {
+      "pose": "0.5",
+      "name": "shirt",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7288406362749481
+    },
+    {
+      "pose": "0.5",
+      "name": "pelvis",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "thigh_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "thigh_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "shin_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "shin_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "foot_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "foot_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_back",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7160772196689854
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8973435176379054
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7291340338269676
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999915991537194
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999601861925146
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8219914922726849
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.8886593047725712
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.001525462701331
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9781693825807739
+    },
+    {
+      "pose": "1",
+      "name": "glasses",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9896452779191869
+    },
+    {
+      "pose": "1",
+      "name": "face",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.5434843013076653
+    },
+    {
+      "pose": "1",
+      "name": "neck",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.26734822618081516
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_front_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.1252204431157812
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_front_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.098978311477364
+    },
+    {
+      "pose": "1",
+      "name": "shirt",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.21704534403696643
+    },
+    {
+      "pose": "1",
+      "name": "pelvis",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "thigh_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "thigh_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "shin_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "shin_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "foot_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "foot_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_back",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.20687038591602078
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_shoulder_patch_r",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7348951472715718
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_shoulder_patch_l",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.21580859278201028
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_r_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999955298018004
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_r_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9999749283251363
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_l_neutral_upper",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.6262067820152094
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_l_neutral_fore",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.7808489672535647
+    },
+    {
+      "pose": "1",
+      "name": "EP01_flat_hand_r_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 1.0019211685125997
+    },
+    {
+      "pose": "1",
+      "name": "EP01_flat_hand_l_neutral",
+      "minimum_triangle_area_ratio_to_current_neutral": 0.9547528539957522
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "output_directory": "C:\\live2d-test\\model-round2\\stage2v",
+  "models": {
+    "front": {
+      "underlay": "C:\\live2d-test\\model-round2\\renders\\chair-shadow-v3b-underlay-front\\chair_only.png",
+      "model": {
+        "path": "C:\\live2d-test\\model-round2\\twist-resculpt\\secchan_twist_resculpt_r5.cmo3",
+        "sha256": "e73a9fa8160ae931dc5fd68ad62133baef67cb6f5b4e510fab7a790a912da75a"
+      },
+      "poses": [
+        {
+          "name": "key_m1_0",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": -1,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_m1_0.png"
+        },
+        {
+          "name": "key_m1_1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": -1,
+            "ParamAngleX": -30
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_m1_1.png"
+        },
+        {
+          "name": "key_m0_5_0",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": -0.5,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_m0_5_0.png"
+        },
+        {
+          "name": "key_m0_5_1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": -0.5,
+            "ParamAngleX": -15.0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_m0_5_1.png"
+        },
+        {
+          "name": "key_0_0",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 0,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_0_0.png"
+        },
+        {
+          "name": "key_0_1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 0,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_0_1.png"
+        },
+        {
+          "name": "key_0_5_0",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 0.5,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_0_5_0.png"
+        },
+        {
+          "name": "key_0_5_1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 0.5,
+            "ParamAngleX": 15.0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_0_5_1.png"
+        },
+        {
+          "name": "key_1_0",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 1,
+            "ParamAngleX": 0
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_1_0.png"
+        },
+        {
+          "name": "key_1_1",
+          "parameters": {
+            "ExExerciseActive": 1,
+            "ExHandsLap": 0,
+            "ExArmArtR": 0,
+            "ExArmArtL": 0,
+            "ExTorsoSideBend": 0,
+            "ExShoulderShrug": 0,
+            "ExTorsoTwist": 1,
+            "ParamAngleX": 30
+          },
+          "image": "C:\\live2d-test\\model-round2\\renders\\stage2v-demo\\key_1_1.png"
+        }
+      ]
+    }
+  }
+}

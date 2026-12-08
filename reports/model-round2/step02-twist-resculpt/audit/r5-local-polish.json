@@ -1,0 +1,67 @@
+{
+  "object_guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+  "name": "cardigan_front_l",
+  "reason": "Triangle 24 almost collinear at +1; moves its middle boundary vertex slightly outward without touching UV/material pixels.",
+  "edits": [
+    {
+      "form_guid": "5dd33890-43be-44e2-9f39-612d0f1127a5",
+      "keys": {
+        "ExArmRaiseL": 0.0,
+        "ExTorsoTwist": 1.0
+      },
+      "vertex_index": 22,
+      "local_delta_xy": [
+        0.0015,
+        0
+      ]
+    },
+    {
+      "form_guid": "eb2b3058-ca50-473b-9143-0148b6e48375",
+      "keys": {
+        "ExArmRaiseL": 15.0,
+        "ExTorsoTwist": 1.0
+      },
+      "vertex_index": 22,
+      "local_delta_xy": [
+        0.0015,
+        0
+      ]
+    },
+    {
+      "form_guid": "eb43821a-4eee-4732-9d82-71c011fbeddc",
+      "keys": {
+        "ExArmRaiseL": 22.0,
+        "ExTorsoTwist": 1.0
+      },
+      "vertex_index": 22,
+      "local_delta_xy": [
+        0.0015,
+        0
+      ]
+    },
+    {
+      "form_guid": "f7fd7979-7fac-48d1-924e-996adb19663f",
+      "keys": {
+        "ExArmRaiseL": 26.0,
+        "ExTorsoTwist": 1.0
+      },
+      "vertex_index": 22,
+      "local_delta_xy": [
+        0.0015,
+        0
+      ]
+    },
+    {
+      "form_guid": "84f85356-1fb5-4c6d-a1e6-30b555f246a9",
+      "keys": {
+        "ExArmRaiseL": 30.0,
+        "ExTorsoTwist": 1.0
+      },
+      "vertex_index": 22,
+      "local_delta_xy": [
+        0.0015,
+        0
+      ]
+    }
+  ]
+}

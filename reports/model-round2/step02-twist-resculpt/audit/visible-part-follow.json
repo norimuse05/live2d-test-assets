@@ -1,0 +1,885 @@
+{
+  "units": "native canvas pixels; only visible_in_hierarchy source meshes with evaluated opacity >=0.99; corresponding vertices; no hidden arm proxy substituted",
+  "rows": [
+    {
+      "pose": "0",
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0",
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "median_dx": -36.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 36.77229999999997
+    },
+    {
+      "pose": "-1",
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "median_dx": -36.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 65.0829
+    },
+    {
+      "pose": "-1",
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "median_dx": -49.67003999999997,
+      "median_dy": -0.29656999999997424,
+      "max_coordinate_delta": 64.15237000000002
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "median_dx": -52.57759999999996,
+      "median_dy": 4.37954000000002,
+      "max_coordinate_delta": 76.40784999999994
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "median_dx": -0.5508199999999874,
+      "median_dy": -8.11282,
+      "max_coordinate_delta": 66.55374999999992
+    },
+    {
+      "pose": "-1",
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "median_dx": -42.35365999999999,
+      "median_dy": -0.2015999999999849,
+      "max_coordinate_delta": 76.62639999999999
+    },
+    {
+      "pose": "-1",
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "median_dx": -27.25191499999994,
+      "median_dy": -0.5793700000000399,
+      "max_coordinate_delta": 73.26980000000003
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "median_dx": 18.275699999999915,
+      "median_dy": -10.84272999999996,
+      "max_coordinate_delta": 67.15440000000001
+    },
+    {
+      "pose": "-1",
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "median_dx": -32.08140000000003,
+      "median_dy": 10.522699999999986,
+      "max_coordinate_delta": 73.87059999999997
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "median_dx": 26.913599999999974,
+      "median_dy": -12.578550000000064,
+      "max_coordinate_delta": 34.000099999999975
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "median_dx": 33.99995000000001,
+      "median_dy": -14.0,
+      "max_coordinate_delta": 34.000099999999975
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "median_dx": -24.913400000000138,
+      "median_dy": 12.243800000000078,
+      "max_coordinate_delta": 36.97429999999997
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "median_dx": -18.000099999999975,
+      "median_dy": 14.0,
+      "max_coordinate_delta": 24.702400000000125
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "median_dx": 33.38044000000002,
+      "median_dy": -13.820700000000045,
+      "max_coordinate_delta": 34.164660000000026
+    },
+    {
+      "pose": "-1",
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "median_dx": -18.087750000000142,
+      "median_dy": 13.43101999999999,
+      "max_coordinate_delta": 18.445199999999886
+    },
+    {
+      "pose": "-0.5",
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "median_dx": -18.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 18.25739999999996
+    },
+    {
+      "pose": "-0.5",
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "median_dx": -18.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 27.501499999999965
+    },
+    {
+      "pose": "-0.5",
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "median_dx": -21.051399999999944,
+      "median_dy": -0.1483199999999556,
+      "max_coordinate_delta": 26.726999999999975
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "median_dx": -21.61519999999996,
+      "median_dy": 2.189769999999953,
+      "max_coordinate_delta": 31.353200000000015
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "median_dx": -3.2629399999999578,
+      "median_dy": -4.056400000000053,
+      "max_coordinate_delta": 28.037799999999947
+    },
+    {
+      "pose": "-0.5",
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "median_dx": -18.056569999999965,
+      "median_dy": -0.10079999999993561,
+      "max_coordinate_delta": 31.52455000000009
+    },
+    {
+      "pose": "-0.5",
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "median_dx": -10.934099999999944,
+      "median_dy": -0.28962000000001353,
+      "max_coordinate_delta": 30.22589999999991
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "median_dx": 5.2128999999999905,
+      "median_dy": -5.421359999999993,
+      "max_coordinate_delta": 28.24580000000003
+    },
+    {
+      "pose": "-0.5",
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "median_dx": -12.524900000000116,
+      "median_dy": 5.2613999999999805,
+      "max_coordinate_delta": 30.32239000000004
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "median_dx": 10.039899999999989,
+      "median_dy": -6.289300000000026,
+      "max_coordinate_delta": 14.000139999999988
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "median_dx": 13.999940000000038,
+      "median_dy": -7.0,
+      "max_coordinate_delta": 14.000099999999975
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "median_dx": -9.216699999999946,
+      "median_dy": 6.121899999999982,
+      "max_coordinate_delta": 14.66579999999999
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "median_dx": -6.000099999999975,
+      "median_dy": 7.0,
+      "max_coordinate_delta": 9.153999999999996
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "median_dx": 13.699820000000045,
+      "median_dy": -6.9103300000000445,
+      "max_coordinate_delta": 14.087260000000015
+    },
+    {
+      "pose": "-0.5",
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "median_dx": -6.1040000000001555,
+      "median_dy": 6.715419999999995,
+      "max_coordinate_delta": 7.007049999999936
+    },
+    {
+      "pose": "0.5",
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "median_dx": 18.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 18.25744999999995
+    },
+    {
+      "pose": "0.5",
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "median_dx": 18.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 27.277600000000007
+    },
+    {
+      "pose": "0.5",
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "median_dx": 20.13530000000003,
+      "median_dy": 0.1482300000000123,
+      "max_coordinate_delta": 27.421770000000038
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "median_dx": 12.49054000000001,
+      "median_dy": -2.189769999999953,
+      "max_coordinate_delta": 30.656540000000064
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "median_dx": 16.47035999999997,
+      "median_dy": 4.056400000000053,
+      "max_coordinate_delta": 30.092300000000023
+    },
+    {
+      "pose": "0.5",
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "median_dx": 18.79003,
+      "median_dy": 0.1008000000000493,
+      "max_coordinate_delta": 31.77114999999992
+    },
+    {
+      "pose": "0.5",
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "median_dx": 11.059925000000021,
+      "median_dy": 0.2897249999999758,
+      "max_coordinate_delta": 31.14580000000001
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "median_dx": 12.002539999999954,
+      "median_dy": 5.421369999999968,
+      "max_coordinate_delta": 30.19243999999992
+    },
+    {
+      "pose": "0.5",
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "median_dx": -4.273200000000088,
+      "median_dy": -5.2613999999999805,
+      "max_coordinate_delta": 28.51576
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "median_dx": 8.66387999999995,
+      "median_dy": 6.289199999999937,
+      "max_coordinate_delta": 14.546060000000011
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "median_dx": 6.0,
+      "median_dy": 7.0,
+      "max_coordinate_delta": 8.807039999999915
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "median_dx": -9.214699999999993,
+      "median_dy": -6.121999999999957,
+      "max_coordinate_delta": 14.00019999999995
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "median_dx": -14.0,
+      "median_dy": -7.0,
+      "max_coordinate_delta": 14.000300000000152
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "median_dx": 6.00723000000005,
+      "median_dy": 6.910374999999988,
+      "max_coordinate_delta": 7.002640000000042
+    },
+    {
+      "pose": "0.5",
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "median_dx": -13.178350000000023,
+      "median_dy": -6.7156799999999635,
+      "max_coordinate_delta": 14.098700000000008
+    },
+    {
+      "pose": "1",
+      "name": "glasses",
+      "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+      "median_dx": 36.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 36.77239999999995
+    },
+    {
+      "pose": "1",
+      "name": "face",
+      "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+      "median_dx": 36.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 64.34712999999999
+    },
+    {
+      "pose": "1",
+      "name": "neck",
+      "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+      "median_dx": 47.88849000000005,
+      "median_dy": 0.29651000000001204,
+      "max_coordinate_delta": 67.07876999999996
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_front_l",
+      "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+      "median_dx": 24.30334000000005,
+      "median_dy": -4.37954000000002,
+      "max_coordinate_delta": 74.11900000000003
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_front_r",
+      "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+      "median_dx": 40.660030000000006,
+      "median_dy": 8.112824999999987,
+      "max_coordinate_delta": 73.30410000000006
+    },
+    {
+      "pose": "1",
+      "name": "shirt",
+      "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+      "median_dx": 42.51455999999996,
+      "median_dy": 0.2016000000000986,
+      "max_coordinate_delta": 77.43644999999992
+    },
+    {
+      "pose": "1",
+      "name": "pelvis",
+      "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "thigh_l",
+      "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "thigh_r",
+      "guid": "4c964735-df00-4106-b503-eafb9f397765",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "shin_l",
+      "guid": "f05094a8-0282-49df-bded-e826775fa995",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "shin_r",
+      "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "foot_l",
+      "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "foot_r",
+      "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+      "median_dx": 0.0,
+      "median_dy": 0.0,
+      "max_coordinate_delta": 0.0
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_back",
+      "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+      "median_dx": 27.363699999999938,
+      "median_dy": 0.5794149999999831,
+      "max_coordinate_delta": 75.89750000000004
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_shoulder_patch_r",
+      "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+      "median_dx": 30.92349999999999,
+      "median_dy": 10.84277000000003,
+      "max_coordinate_delta": 73.55053999999996
+    },
+    {
+      "pose": "1",
+      "name": "cardigan_shoulder_patch_l",
+      "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+      "median_dx": -16.288400000000138,
+      "median_dy": -10.522770000000037,
+      "max_coordinate_delta": 67.93446000000006
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_r_neutral_upper",
+      "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+      "median_dx": 23.7192,
+      "median_dy": 12.578399999999988,
+      "max_coordinate_delta": 36.706950000000006
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_r_neutral_fore",
+      "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+      "median_dx": 18.0,
+      "median_dy": 14.0,
+      "max_coordinate_delta": 24.02947999999992
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_l_neutral_upper",
+      "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+      "median_dx": -25.24570000000017,
+      "median_dy": -12.243999999999915,
+      "max_coordinate_delta": 34.00019999999995
+    },
+    {
+      "pose": "1",
+      "name": "EP01_selected_l_neutral_fore",
+      "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+      "median_dx": -34.0,
+      "median_dy": -13.999950000000013,
+      "max_coordinate_delta": 34.00030000000015
+    },
+    {
+      "pose": "1",
+      "name": "EP01_flat_hand_r_neutral",
+      "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+      "median_dx": 17.96420500000005,
+      "median_dy": 13.820899999999881,
+      "max_coordinate_delta": 18.46771000000001
+    },
+    {
+      "pose": "1",
+      "name": "EP01_flat_hand_l_neutral",
+      "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+      "median_dx": -32.2867500000001,
+      "median_dy": -13.431179999999983,
+      "max_coordinate_delta": 34.18730000000005
+    }
+  ]
+}

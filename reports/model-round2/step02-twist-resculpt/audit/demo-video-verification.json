@@ -1,0 +1,16 @@
+{
+  "body": {
+    "decoded_frames": 360,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sha256": "5397ff39881fc5b75bee6f3aefb7d6a9c19ff4b428c251ebb7cf430d7d79aa03"
+  },
+  "face": {
+    "decoded_frames": 360,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "sha256": "585ea9b374a4bfb8d162541bff4a223809ac9244511a571353f02fc68ca13219"
+  }
+}
