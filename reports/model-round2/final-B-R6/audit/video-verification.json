@@ -1,0 +1,11 @@
+{
+  "decoded_frames": 270,
+  "fps": "30/1",
+  "duration_seconds": 9,
+  "width": 1920,
+  "height": 1080,
+  "audio_streams": 0,
+  "sha256": "484c9c272c9a175615e39f47369dd6616e3aac244f73188f9f0f52fb7d0bcbf1",
+  "background_sha256": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276",
+  "labels_in_video": false
+}

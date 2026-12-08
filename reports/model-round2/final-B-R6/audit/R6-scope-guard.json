@@ -1,0 +1,17 @@
+{
+  "changed_object_names": [
+    "MR2_ShoulderShrug"
+  ],
+  "all_other_object_definitions_identical": true,
+  "original": {
+    "path": "C:\\live2d-test\\model-round2\\twist-resculpt\\secchan_twist_resculpt_r5.cmo3",
+    "sha256": "e73a9fa8160ae931dc5fd68ad62133baef67cb6f5b4e510fab7a790a912da75a"
+  },
+  "revised": {
+    "path": "C:\\live2d-test\\model-round2\\final-instructions\\R6-final-r2\\secchan_round2_R6.cmo3",
+    "sha256": "c0589965b5555b116b7c3a0da965fa91015408c2edb5ee4a2dc2f4765e2ca540",
+    "official_revision": "R6",
+    "status": "Re-demo candidate: geometry repaired; neck ratio condition not met; no unconditional acceptance"
+  },
+  "zero_form_identical": true
+}

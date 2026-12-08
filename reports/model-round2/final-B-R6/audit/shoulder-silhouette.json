@@ -1,0 +1,38 @@
+{
+  "method": "Actual alpha>200 top silhouette in isolated anatomical shoulder ROIs, 1019px placement in 1920x1080",
+  "rows": [
+    {
+      "q": 0,
+      "shoulder_y_1080p": {
+        "right": 321,
+        "left": 317
+      },
+      "shoulder_rise_1080p": {
+        "right": 0,
+        "left": 0
+      }
+    },
+    {
+      "q": 0.5,
+      "shoulder_y_1080p": {
+        "right": 309,
+        "left": 306
+      },
+      "shoulder_rise_1080p": {
+        "right": 12,
+        "left": 11
+      }
+    },
+    {
+      "q": 1,
+      "shoulder_y_1080p": {
+        "right": 297,
+        "left": 295
+      },
+      "shoulder_rise_1080p": {
+        "right": 24,
+        "left": 22
+      }
+    }
+  ]
+}

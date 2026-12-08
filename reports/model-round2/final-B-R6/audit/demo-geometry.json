@@ -1,0 +1,1114 @@
+{
+  "poses": 85,
+  "canonical_geometry_groups": 88,
+  "inverted": 0,
+  "degenerate": 0,
+  "lower_body_max_delta": 0,
+  "rows": [
+    {
+      "name": "p_485b286212f5a28b2e21",
+      "minimum_area_ratio": 0.11099453691685261,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0,
+        "glasses": 0.0,
+        "face": 0.0,
+        "hair_back": 0.0,
+        "neck": 0.0
+      },
+      "issues": []
+    },
+    {
+      "name": "p_2b3efdfe3518720c0d9d",
+      "minimum_area_ratio": 0.11088287672263615,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0013099999999894862,
+        "glasses": 0.0009200000000078035,
+        "face": 0.02294000000000551,
+        "hair_back": 0.02220999999997275,
+        "neck": 0.0969000000000051
+      },
+      "issues": []
+    },
+    {
+      "name": "p_768ee544d7d3794108ed",
+      "minimum_area_ratio": 0.11053209288927254,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0050999999999703505,
+        "glasses": 0.0034999999999740794,
+        "face": 0.08911000000000513,
+        "hair_back": 0.0865699999999947,
+        "neck": 0.377399999999966
+      },
+      "issues": []
+    },
+    {
+      "name": "p_3cb8632783ac587ec4bc",
+      "minimum_area_ratio": 0.10997544463662894,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.011169999999992797,
+        "glasses": 0.007699999999999818,
+        "face": 0.19498000000004367,
+        "hair_back": 0.18939000000000306,
+        "neck": 0.8257499999999709
+      },
+      "issues": []
+    },
+    {
+      "name": "p_58082ffe2b96c33c2ae0",
+      "minimum_area_ratio": 0.1092354371977921,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.019259999999974298,
+        "glasses": 0.013199999999983447,
+        "face": 0.33674000000002025,
+        "hair_back": 0.3271699999999669,
+        "neck": 1.4264599999999064
+      },
+      "issues": []
+    },
+    {
+      "name": "p_0434276dd916778a4a87",
+      "minimum_area_ratio": 0.1083182512532131,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0292699999999968,
+        "glasses": 0.020080000000007203,
+        "face": 0.5107399999999984,
+        "hair_back": 0.49629999999996244,
+        "neck": 2.163759999999911
+      },
+      "issues": []
+    },
+    {
+      "name": "p_2504c815e4ed6276c0ef",
+      "minimum_area_ratio": 0.10725293508490627,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.04086000000000922,
+        "glasses": 0.02800000000002001,
+        "face": 0.7134100000000103,
+        "hair_back": 0.6931399999999712,
+        "neck": 3.0221599999999853
+      },
+      "issues": []
+    },
+    {
+      "name": "p_a975a0bdaca12eb12388",
+      "minimum_area_ratio": 0.106068784372656,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.05389999999999873,
+        "glasses": 0.036960000000021864,
+        "face": 0.9409200000000055,
+        "hair_back": 0.9142099999999687,
+        "neck": 3.985969999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_af7e38d62ac72296d6c6",
+      "minimum_area_ratio": 0.10476662189576831,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.06812999999999647,
+        "glasses": 0.04671999999999343,
+        "face": 1.189640000000054,
+        "hair_back": 1.155869999999993,
+        "neck": 5.039499999999975
+      },
+      "issues": []
+    },
+    {
+      "name": "p_9efcd0a2a30a34530c5e",
+      "minimum_area_ratio": 0.10336276757901948,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.08340999999995802,
+        "glasses": 0.05720000000002301,
+        "face": 1.4558700000000044,
+        "hair_back": 1.414609999999982,
+        "neck": 6.167299999999955
+      },
+      "issues": []
+    },
+    {
+      "name": "p_149235a5b28bd3dc5472",
+      "minimum_area_ratio": 0.10189903661177824,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.09942999999998392,
+        "glasses": 0.06817999999998392,
+        "face": 1.735900000000015,
+        "hair_back": 1.6866999999999734,
+        "neck": 7.3537000000000035
+      },
+      "issues": []
+    },
+    {
+      "name": "p_8991c90399001ed9d8bc",
+      "minimum_area_ratio": 0.10038266349474037,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1160899999999856,
+        "glasses": 0.07956000000001495,
+        "face": 2.026100000000042,
+        "hair_back": 1.9686199999999872,
+        "neck": 8.582949999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_ae431daef396c50ab83e",
+      "minimum_area_ratio": 0.0988283474323479,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1330600000000004,
+        "glasses": 0.09120000000001482,
+        "face": 2.3227000000000544,
+        "hair_back": 2.2568899999999985,
+        "neck": 9.839599999999905
+      },
+      "issues": []
+    },
+    {
+      "name": "p_0e066c1e8d6cfc930f98",
+      "minimum_area_ratio": 0.09725779214068811,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.15020999999995865,
+        "glasses": 0.10297000000002754,
+        "face": 2.622070000000008,
+        "hair_back": 2.5478200000000015,
+        "neck": 11.107999999999947
+      },
+      "issues": []
+    },
+    {
+      "name": "p_df9671c395b6bbcc8fd0",
+      "minimum_area_ratio": 0.09569485787094317,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.16732999999999265,
+        "glasses": 0.11470000000002756,
+        "face": 2.920600000000036,
+        "hair_back": 2.8378299999999967,
+        "neck": 12.372439999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_2fec15fd737600998f36",
+      "minimum_area_ratio": 0.09414846711911133,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.18412999999998192,
+        "glasses": 0.12621999999998934,
+        "face": 3.2144800000000373,
+        "hair_back": 3.1234099999999785,
+        "neck": 13.617399999999975
+      },
+      "issues": []
+    },
+    {
+      "name": "p_d9ee75972da32fd63615",
+      "minimum_area_ratio": 0.09265277277405234,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2005299999999579,
+        "glasses": 0.13745000000000118,
+        "face": 3.5000400000000127,
+        "hair_back": 3.4008699999999976,
+        "neck": 14.82714999999996
+      },
+      "issues": []
+    },
+    {
+      "name": "p_96756f84c40dd1630e90",
+      "minimum_area_ratio": 0.09122322599945397,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.21618999999998323,
+        "glasses": 0.14819999999997435,
+        "face": 3.773620000000051,
+        "hair_back": 3.6667400000000043,
+        "neck": 15.986149999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_b6d3cc22c03f2b307cf0",
+      "minimum_area_ratio": 0.08986832937939426,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.23095999999998185,
+        "glasses": 0.1583299999999781,
+        "face": 4.031540000000007,
+        "hair_back": 3.9173700000000053,
+        "neck": 17.0788
+      },
+      "issues": []
+    },
+    {
+      "name": "p_391590aea3e50cc4d924",
+      "minimum_area_ratio": 0.08862162033594946,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.24462999999997237,
+        "glasses": 0.16766000000001213,
+        "face": 4.270110000000045,
+        "hair_back": 4.14916999999997,
+        "neck": 18.08949999999993
+      },
+      "issues": []
+    },
+    {
+      "name": "p_eb98736fdb1046898fd3",
+      "minimum_area_ratio": 0.0874881240330494,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2569899999999734,
+        "glasses": 0.1761500000000069,
+        "face": 4.485640000000046,
+        "hair_back": 4.358609999999999,
+        "neck": 19.00249999999994
+      },
+      "issues": []
+    },
+    {
+      "name": "p_b113716d72ea533731bf",
+      "minimum_area_ratio": 0.086501695148211,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.26783000000000357,
+        "glasses": 0.18353000000001884,
+        "face": 4.674380000000042,
+        "hair_back": 4.542049999999961,
+        "neck": 19.802299999999946
+      },
+      "issues": []
+    },
+    {
+      "name": "p_b4a13dfdf33ad3312283",
+      "minimum_area_ratio": 0.08566974696325046,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2768899999999803,
+        "glasses": 0.1897599999999784,
+        "face": 4.832840000000033,
+        "hair_back": 4.695920000000001,
+        "neck": 20.473299999999995
+      },
+      "issues": []
+    },
+    {
+      "name": "p_9f94407be5a3c6925c23",
+      "minimum_area_ratio": 0.08502126911689258,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2839999999999918,
+        "glasses": 0.1946399999999926,
+        "face": 4.957100000000025,
+        "hair_back": 4.816669999999988,
+        "neck": 20.999759999999924
+      },
+      "issues": []
+    },
+    {
+      "name": "p_deb0e37664bffa08f831",
+      "minimum_area_ratio": 0.08456877044250755,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.28897000000000617,
+        "glasses": 0.19805999999999813,
+        "face": 5.043520000000001,
+        "hair_back": 4.9007499999999595,
+        "neck": 21.366149999999948
+      },
+      "issues": []
+    },
+    {
+      "name": "p_42c73acbe0f457cd8ecb",
+      "minimum_area_ratio": 0.08173583816383097,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2915299999999661,
+        "glasses": 0.199799999999982,
+        "face": 5.088570000000004,
+        "hair_back": 4.9443899999999985,
+        "neck": 21.556799999999953
+      },
+      "issues": []
+    },
+    {
+      "name": "p_c8ba46523482690fbb08",
+      "minimum_area_ratio": 0.08069296468233245,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.29186999999996033,
+        "glasses": 0.20004000000000133,
+        "face": 5.0943600000000515,
+        "hair_back": 4.9501300000000015,
+        "neck": 21.581359999999904
+      },
+      "issues": []
+    },
+    {
+      "name": "p_b2f334c6a65ffd80c953",
+      "minimum_area_ratio": 0.08447789462366738,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.28994999999997617,
+        "glasses": 0.19873000000001184,
+        "face": 5.060820000000035,
+        "hair_back": 4.917539999999974,
+        "neck": 21.439199999999914
+      },
+      "issues": []
+    },
+    {
+      "name": "p_62a5f2c8cb6dfcabef1e",
+      "minimum_area_ratio": 0.0857820378614197,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2756999999999721,
+        "glasses": 0.18896000000000868,
+        "face": 4.812170000000037,
+        "hair_back": 4.675970000000007,
+        "neck": 20.385899999999992
+      },
+      "issues": []
+    },
+    {
+      "name": "p_df6d878aaf2a51a91d40",
+      "minimum_area_ratio": 0.08811808903363538,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.250129999999956,
+        "glasses": 0.1714200000000119,
+        "face": 4.365510000000029,
+        "hair_back": 4.241870000000006,
+        "neck": 18.493659999999977
+      },
+      "issues": []
+    },
+    {
+      "name": "p_13b1bc4c22fd4dd3b22a",
+      "minimum_area_ratio": 0.09122322599945397,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.21618999999998323,
+        "glasses": 0.14819999999997435,
+        "face": 3.773620000000051,
+        "hair_back": 3.6667400000000043,
+        "neck": 15.986149999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_958f2a6539efdd7ab9e2",
+      "minimum_area_ratio": 0.09481370545924081,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.17699999999996407,
+        "glasses": 0.12130000000001928,
+        "face": 3.0893400000000497,
+        "hair_back": 3.001800000000003,
+        "neck": 13.087199999999939
+      },
+      "issues": []
+    },
+    {
+      "name": "p_aa82fc701f0d2c7143de",
+      "minimum_area_ratio": 0.0986065674834715,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.13549999999997908,
+        "glasses": 0.092899999999986,
+        "face": 2.3653900000000476,
+        "hair_back": 2.298339999999996,
+        "neck": 10.020449999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_71e4b0fb54eaaf2e919e",
+      "minimum_area_ratio": 0.1023268567090904,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.09478999999998905,
+        "glasses": 0.06497000000001663,
+        "face": 1.65467000000001,
+        "hair_back": 1.6078099999999722,
+        "neck": 7.009649999999965
+      },
+      "issues": []
+    },
+    {
+      "name": "p_726478a0486b7cf05fb7",
+      "minimum_area_ratio": 0.1057005925242069,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.05786000000000513,
+        "glasses": 0.03967000000000098,
+        "face": 1.0099400000000287,
+        "hair_back": 0.9813199999999824,
+        "neck": 4.278449999999907
+      },
+      "issues": []
+    },
+    {
+      "name": "p_c859ab79b305ef2a621e",
+      "minimum_area_ratio": 0.10845815728790001,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.02772999999996273,
+        "glasses": 0.019000000000005457,
+        "face": 0.4841000000000122,
+        "hair_back": 0.4703299999999899,
+        "neck": 2.0505999999999176
+      },
+      "issues": []
+    },
+    {
+      "name": "p_5272ed6abc3c1ce4ce99",
+      "minimum_area_ratio": 0.1103122163163179,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.00745000000000573,
+        "glasses": 0.005130000000008295,
+        "face": 0.1298400000000015,
+        "hair_back": 0.1260899999999765,
+        "neck": 0.5498999999999796
+      },
+      "issues": []
+    },
+    {
+      "name": "p_66b0f2bcfc3ff79a9ee3",
+      "minimum_area_ratio": 0.11099453691685261,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0,
+        "glasses": 0.0,
+        "face": 0.0,
+        "hair_back": 0.0,
+        "neck": 0.0
+      },
+      "issues": []
+    },
+    {
+      "name": "p_d3d15ad9def408c9b033",
+      "minimum_area_ratio": 0.11088287672263615,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0013099999999894862,
+        "glasses": 0.0009200000000078035,
+        "face": 0.02294000000000551,
+        "hair_back": 0.02220999999997275,
+        "neck": 0.0969000000000051
+      },
+      "issues": []
+    },
+    {
+      "name": "p_586880bce320c4410e2c",
+      "minimum_area_ratio": 0.11053209288927254,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0050999999999703505,
+        "glasses": 0.0034999999999740794,
+        "face": 0.08911000000000513,
+        "hair_back": 0.0865699999999947,
+        "neck": 0.377399999999966
+      },
+      "issues": []
+    },
+    {
+      "name": "p_a4b289061b67c98556dd",
+      "minimum_area_ratio": 0.10997544463662894,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.011169999999992797,
+        "glasses": 0.007699999999999818,
+        "face": 0.19498000000004367,
+        "hair_back": 0.18939000000000306,
+        "neck": 0.8257499999999709
+      },
+      "issues": []
+    },
+    {
+      "name": "p_c927ddf9aa56c844cfb9",
+      "minimum_area_ratio": 0.1092354371977921,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.019259999999974298,
+        "glasses": 0.013199999999983447,
+        "face": 0.33674000000002025,
+        "hair_back": 0.3271699999999669,
+        "neck": 1.4264599999999064
+      },
+      "issues": []
+    },
+    {
+      "name": "p_560d302b1ecf336c1c28",
+      "minimum_area_ratio": 0.1083182512532131,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0292699999999968,
+        "glasses": 0.020080000000007203,
+        "face": 0.5107399999999984,
+        "hair_back": 0.49629999999996244,
+        "neck": 2.163759999999911
+      },
+      "issues": []
+    },
+    {
+      "name": "p_bcb56da5f0ef7deceae9",
+      "minimum_area_ratio": 0.10725293508490627,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.04086000000000922,
+        "glasses": 0.02800000000002001,
+        "face": 0.7134100000000103,
+        "hair_back": 0.6931399999999712,
+        "neck": 3.0221599999999853
+      },
+      "issues": []
+    },
+    {
+      "name": "p_adfe8858ef9518f486d7",
+      "minimum_area_ratio": 0.106068784372656,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.05389999999999873,
+        "glasses": 0.036960000000021864,
+        "face": 0.9409200000000055,
+        "hair_back": 0.9142099999999687,
+        "neck": 3.985969999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_0a3b5e6a19631ef00378",
+      "minimum_area_ratio": 0.10476662189576831,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.06812999999999647,
+        "glasses": 0.04671999999999343,
+        "face": 1.189640000000054,
+        "hair_back": 1.155869999999993,
+        "neck": 5.039499999999975
+      },
+      "issues": []
+    },
+    {
+      "name": "p_3a835ccb218060957adf",
+      "minimum_area_ratio": 0.10336276757901948,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.08340999999995802,
+        "glasses": 0.05720000000002301,
+        "face": 1.4558700000000044,
+        "hair_back": 1.414609999999982,
+        "neck": 6.167299999999955
+      },
+      "issues": []
+    },
+    {
+      "name": "p_510c5bd06288a797fafd",
+      "minimum_area_ratio": 0.10189903661177824,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.09942999999998392,
+        "glasses": 0.06817999999998392,
+        "face": 1.735900000000015,
+        "hair_back": 1.6866999999999734,
+        "neck": 7.3537000000000035
+      },
+      "issues": []
+    },
+    {
+      "name": "p_ff8988da3c67d6be413d",
+      "minimum_area_ratio": 0.10038266349474037,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1160899999999856,
+        "glasses": 0.07956000000001495,
+        "face": 2.026100000000042,
+        "hair_back": 1.9686199999999872,
+        "neck": 8.582949999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_538975c22701e07c9714",
+      "minimum_area_ratio": 0.0988283474323479,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1330600000000004,
+        "glasses": 0.09120000000001482,
+        "face": 2.3227000000000544,
+        "hair_back": 2.2568899999999985,
+        "neck": 9.839599999999905
+      },
+      "issues": []
+    },
+    {
+      "name": "p_c8915d1d3e931333139b",
+      "minimum_area_ratio": 0.09725779214068811,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.15020999999995865,
+        "glasses": 0.10297000000002754,
+        "face": 2.622070000000008,
+        "hair_back": 2.5478200000000015,
+        "neck": 11.107999999999947
+      },
+      "issues": []
+    },
+    {
+      "name": "p_8a05be687e4569b5e4da",
+      "minimum_area_ratio": 0.09569485787094317,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.16732999999999265,
+        "glasses": 0.11470000000002756,
+        "face": 2.920600000000036,
+        "hair_back": 2.8378299999999967,
+        "neck": 12.372439999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_24b30b418fa2da1ff897",
+      "minimum_area_ratio": 0.09265277277405234,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2005299999999579,
+        "glasses": 0.13745000000000118,
+        "face": 3.5000400000000127,
+        "hair_back": 3.4008699999999976,
+        "neck": 14.82714999999996
+      },
+      "issues": []
+    },
+    {
+      "name": "p_51e3b379659e8ef76140",
+      "minimum_area_ratio": 0.09122322599945397,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.21618999999998323,
+        "glasses": 0.14819999999997435,
+        "face": 3.773620000000051,
+        "hair_back": 3.6667400000000043,
+        "neck": 15.986149999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_e45df1edcf9f82db9317",
+      "minimum_area_ratio": 0.086501695148211,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.26783000000000357,
+        "glasses": 0.18353000000001884,
+        "face": 4.674380000000042,
+        "hair_back": 4.542049999999961,
+        "neck": 19.802299999999946
+      },
+      "issues": []
+    },
+    {
+      "name": "p_a9731fb4e31795ed5bdb",
+      "minimum_area_ratio": 0.08566974696325046,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2768899999999803,
+        "glasses": 0.1897599999999784,
+        "face": 4.832840000000033,
+        "hair_back": 4.695920000000001,
+        "neck": 20.473299999999995
+      },
+      "issues": []
+    },
+    {
+      "name": "p_55268a897dcd0c584147",
+      "minimum_area_ratio": 0.08502126911689258,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2839999999999918,
+        "glasses": 0.1946399999999926,
+        "face": 4.957100000000025,
+        "hair_back": 4.816669999999988,
+        "neck": 20.999759999999924
+      },
+      "issues": []
+    },
+    {
+      "name": "p_f7a072ec7b24d62c37c8",
+      "minimum_area_ratio": 0.08447789462366738,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.28994999999997617,
+        "glasses": 0.19873000000001184,
+        "face": 5.060820000000035,
+        "hair_back": 4.917539999999974,
+        "neck": 21.439199999999914
+      },
+      "issues": []
+    },
+    {
+      "name": "p_7af367866d39cad398a1",
+      "minimum_area_ratio": 0.0857820378614197,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2756999999999721,
+        "glasses": 0.18896000000000868,
+        "face": 4.812170000000037,
+        "hair_back": 4.675970000000007,
+        "neck": 20.385899999999992
+      },
+      "issues": []
+    },
+    {
+      "name": "p_8bb1c26cae6483838fdd",
+      "minimum_area_ratio": 0.08811808903363538,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.250129999999956,
+        "glasses": 0.1714200000000119,
+        "face": 4.365510000000029,
+        "hair_back": 4.241870000000006,
+        "neck": 18.493659999999977
+      },
+      "issues": []
+    },
+    {
+      "name": "p_cc7b78ffab8aa0e9dad7",
+      "minimum_area_ratio": 0.0986065674834715,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.13549999999997908,
+        "glasses": 0.092899999999986,
+        "face": 2.3653900000000476,
+        "hair_back": 2.298339999999996,
+        "neck": 10.020449999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_c5dbe3af57a6393523b8",
+      "minimum_area_ratio": 0.1023268567090904,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.09478999999998905,
+        "glasses": 0.06497000000001663,
+        "face": 1.65467000000001,
+        "hair_back": 1.6078099999999722,
+        "neck": 7.009649999999965
+      },
+      "issues": []
+    },
+    {
+      "name": "p_f7f0c458392414fd223d",
+      "minimum_area_ratio": 0.1057005925242069,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.05786000000000513,
+        "glasses": 0.03967000000000098,
+        "face": 1.0099400000000287,
+        "hair_back": 0.9813199999999824,
+        "neck": 4.278449999999907
+      },
+      "issues": []
+    },
+    {
+      "name": "p_1a2b2da62b6973a5d3c1",
+      "minimum_area_ratio": 0.10845815728790001,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.02772999999996273,
+        "glasses": 0.019000000000005457,
+        "face": 0.4841000000000122,
+        "hair_back": 0.4703299999999899,
+        "neck": 2.0505999999999176
+      },
+      "issues": []
+    },
+    {
+      "name": "p_d33e275cfb8e718ed26c",
+      "minimum_area_ratio": 0.1103122163163179,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.00745000000000573,
+        "glasses": 0.005130000000008295,
+        "face": 0.1298400000000015,
+        "hair_back": 0.1260899999999765,
+        "neck": 0.5498999999999796
+      },
+      "issues": []
+    },
+    {
+      "name": "p_43c8e3a3e572c4884c51",
+      "minimum_area_ratio": 0.11053209288927254,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0050999999999703505,
+        "glasses": 0.0034999999999740794,
+        "face": 0.08911000000000513,
+        "hair_back": 0.0865699999999947,
+        "neck": 0.377399999999966
+      },
+      "issues": []
+    },
+    {
+      "name": "p_8180b94c67ec57c5c647",
+      "minimum_area_ratio": 0.10997544463662894,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.011169999999992797,
+        "glasses": 0.007699999999999818,
+        "face": 0.19498000000004367,
+        "hair_back": 0.18939000000000306,
+        "neck": 0.8257499999999709
+      },
+      "issues": []
+    },
+    {
+      "name": "p_1475b9d1379113f291b0",
+      "minimum_area_ratio": 0.1092354371977921,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.019259999999974298,
+        "glasses": 0.013199999999983447,
+        "face": 0.33674000000002025,
+        "hair_back": 0.3271699999999669,
+        "neck": 1.4264599999999064
+      },
+      "issues": []
+    },
+    {
+      "name": "p_0e05b63eb61ce7652e71",
+      "minimum_area_ratio": 0.1083182512532131,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0292699999999968,
+        "glasses": 0.020080000000007203,
+        "face": 0.5107399999999984,
+        "hair_back": 0.49629999999996244,
+        "neck": 2.163759999999911
+      },
+      "issues": []
+    },
+    {
+      "name": "p_7607fdfc16e5867b4f5c",
+      "minimum_area_ratio": 0.10189903661177824,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.09942999999998392,
+        "glasses": 0.06817999999998392,
+        "face": 1.735900000000015,
+        "hair_back": 1.6866999999999734,
+        "neck": 7.3537000000000035
+      },
+      "issues": []
+    },
+    {
+      "name": "p_5a5391e2b9c5cdc65139",
+      "minimum_area_ratio": 0.10038266349474037,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1160899999999856,
+        "glasses": 0.07956000000001495,
+        "face": 2.026100000000042,
+        "hair_back": 1.9686199999999872,
+        "neck": 8.582949999999983
+      },
+      "issues": []
+    },
+    {
+      "name": "p_18d8cc5d2afbb83b4365",
+      "minimum_area_ratio": 0.0988283474323479,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.1330600000000004,
+        "glasses": 0.09120000000001482,
+        "face": 2.3227000000000544,
+        "hair_back": 2.2568899999999985,
+        "neck": 9.839599999999905
+      },
+      "issues": []
+    },
+    {
+      "name": "p_7213543b91d5ad8e1d03",
+      "minimum_area_ratio": 0.09725779214068811,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.15020999999995865,
+        "glasses": 0.10297000000002754,
+        "face": 2.622070000000008,
+        "hair_back": 2.5478200000000015,
+        "neck": 11.107999999999947
+      },
+      "issues": []
+    },
+    {
+      "name": "p_978862854f8d86877090",
+      "minimum_area_ratio": 0.09122322599945397,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.21618999999998323,
+        "glasses": 0.14819999999997435,
+        "face": 3.773620000000051,
+        "hair_back": 3.6667400000000043,
+        "neck": 15.986149999999952
+      },
+      "issues": []
+    },
+    {
+      "name": "p_6ec8b274505f3862d392",
+      "minimum_area_ratio": 0.08986832937939426,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.23095999999998185,
+        "glasses": 0.1583299999999781,
+        "face": 4.031540000000007,
+        "hair_back": 3.9173700000000053,
+        "neck": 17.0788
+      },
+      "issues": []
+    },
+    {
+      "name": "p_33b3fa7f49820ff068e9",
+      "minimum_area_ratio": 0.08862162033594946,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.24462999999997237,
+        "glasses": 0.16766000000001213,
+        "face": 4.270110000000045,
+        "hair_back": 4.14916999999997,
+        "neck": 18.08949999999993
+      },
+      "issues": []
+    },
+    {
+      "name": "p_7d92e409cf658a35f3de",
+      "minimum_area_ratio": 0.0874881240330494,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2569899999999734,
+        "glasses": 0.1761500000000069,
+        "face": 4.485640000000046,
+        "hair_back": 4.358609999999999,
+        "neck": 19.00249999999994
+      },
+      "issues": []
+    },
+    {
+      "name": "p_0dd5302665cc8e177502",
+      "minimum_area_ratio": 0.08173583816383097,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.2915299999999661,
+        "glasses": 0.199799999999982,
+        "face": 5.088570000000004,
+        "hair_back": 4.9443899999999985,
+        "neck": 21.556799999999953
+      },
+      "issues": []
+    },
+    {
+      "name": "neutral",
+      "minimum_area_ratio": 0.11099453691685261,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.0,
+        "glasses": 0.0,
+        "face": 0.0,
+        "hair_back": 0.0,
+        "neck": 0.0
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_0_5",
+      "minimum_area_ratio": 0.09765039579703295,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.14592999999996437,
+        "glasses": 0.10003999999997859,
+        "face": 2.547240000000045,
+        "hair_back": 2.474999999999966,
+        "neck": 10.790649999999914
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_1",
+      "minimum_area_ratio": 0.08069296468233245,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 0.29186999999996033,
+        "glasses": 0.20004000000000133,
+        "face": 5.0943600000000515,
+        "hair_back": 4.9501300000000015,
+        "neck": 21.581359999999904
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_combo_ExTorsoTwistm0_5",
+      "minimum_area_ratio": 0.039215545573935494,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 18.143200000000093,
+        "glasses": 18.276500000000055,
+        "face": 26.99750000000006,
+        "hair_back": 23.64945,
+        "neck": 26.689840000000004
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_combo_ExTorsoTwist0_5",
+      "minimum_area_ratio": 0.08878772937174498,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 18.056500000000028,
+        "glasses": 18.276500000000055,
+        "face": 26.647699999999986,
+        "hair_back": 24.201560000000086,
+        "neck": 27.21169999999995
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_combo_ExTorsoSideBendm0_5",
+      "minimum_area_ratio": 0.08068484016850895,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 49.38835000000006,
+        "glasses": 41.18273999999997,
+        "face": 45.313839999999914,
+        "hair_back": 41.73455000000001,
+        "neck": 34.20394999999996
+      },
+      "issues": []
+    },
+    {
+      "name": "shrug_combo_ExTorsoSideBend0_5",
+      "minimum_area_ratio": 0.08068301690463726,
+      "fixed_lower_body_max_delta": 0,
+      "head_max_coordinate_deltas": {
+        "hair_front": 49.40059999999994,
+        "glasses": 41.11632999999995,
+        "face": 45.22741000000008,
+        "hair_back": 41.738500000000045,
+        "neck": 34.10635000000002
+      },
+      "issues": []
+    }
+  ]
+}

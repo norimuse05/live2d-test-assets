@@ -1,0 +1,323 @@
+{
+  "method": "Opaque material landmarks located in original source pixels; barycentric embedding into the actual Native evaluated mesh; projected to the exact 1019px model placement in the real 1920x1080 composite. Source jaw/neckline points correspond to alpha>200 boundary in original embedded face/neck textures.",
+  "rows": [
+    {
+      "pose": "0",
+      "landmarks": {
+        "jaw": {
+          "native_canvas": [
+            894.0,
+            463.0000193283728
+          ],
+          "image_1080p": [
+            958.3627232142858,
+            293.279586883712
+          ],
+          "source_pixel": [
+            894,
+            463
+          ]
+        },
+        "collar": {
+          "native_canvas": [
+            893.999990315599,
+            540.0
+          ],
+          "image_1080p": [
+            958.3627177073636,
+            337.06473214285717
+          ],
+          "source_pixel": [
+            894,
+            540
+          ]
+        },
+        "clavicle_r": {
+          "native_canvas": [
+            853.9999999999999,
+            515.0
+          ],
+          "image_1080p": [
+            935.6171875,
+            322.8487723214286
+          ],
+          "source_pixel": [
+            854,
+            515
+          ]
+        },
+        "clavicle_l": {
+          "native_canvas": [
+            933.9999963261706,
+            514.9999964564577
+          ],
+          "image_1080p": [
+            981.108256839491,
+            322.8487703064344
+          ],
+          "source_pixel": [
+            934,
+            515
+          ]
+        }
+      },
+      "head_dy": {
+        "face": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "neck": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "glasses": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "eye_white_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "eye_white_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        }
+      },
+      "visible_neck_length_1080p": 43.78514525914517,
+      "neck_length_ratio": 1.0,
+      "landmark_rise_1080p": {
+        "jaw": 0.0,
+        "collar": 0.0,
+        "clavicle_r": 0.0,
+        "clavicle_l": 0.0
+      }
+    },
+    {
+      "pose": "0.5",
+      "landmarks": {
+        "jaw": {
+          "native_canvas": [
+            894.0,
+            462.99997377037664
+          ],
+          "image_1080p": [
+            958.3627232142858,
+            293.2795609776863
+          ],
+          "source_pixel": [
+            894,
+            463
+          ]
+        },
+        "collar": {
+          "native_canvas": [
+            893.999990315599,
+            530.5036280845169
+          ],
+          "image_1080p": [
+            958.3627177073636,
+            331.66473047886313
+          ],
+          "source_pixel": [
+            894,
+            540
+          ]
+        },
+        "clavicle_r": {
+          "native_canvas": [
+            853.9999999999999,
+            507.5625197081875
+          ],
+          "image_1080p": [
+            935.6171875,
+            318.61953548138564
+          ],
+          "source_pixel": [
+            854,
+            515
+          ]
+        },
+        "clavicle_l": {
+          "native_canvas": [
+            933.9999454530652,
+            506.58932620672334
+          ],
+          "image_1080p": [
+            981.1082279110901,
+            318.0661402927741
+          ],
+          "source_pixel": [
+            934,
+            515
+          ]
+        }
+      },
+      "head_dy": {
+        "face": {
+          "minimum": -1.4484584598214543,
+          "maximum": 1.3881884765625143,
+          "median": 0.0
+        },
+        "neck": {
+          "minimum": -6.13597787388388,
+          "maximum": 1.3918505078124808,
+          "median": -3.1055276004464005
+        },
+        "glasses": {
+          "minimum": 0.0,
+          "maximum": 0.056886584821416404,
+          "median": 0.0
+        },
+        "eye_white_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "eye_white_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        }
+      },
+      "visible_neck_length_1080p": 38.38516950117685,
+      "neck_length_ratio": 0.876671055308639,
+      "landmark_rise_1080p": {
+        "jaw": 2.5906025712174596e-05,
+        "collar": 5.400001663994033,
+        "clavicle_r": 4.229236840042972,
+        "clavicle_l": 4.7826300136603095
+      }
+    },
+    {
+      "pose": "1",
+      "landmarks": {
+        "jaw": {
+          "native_canvas": [
+            894.0,
+            463.00006554148786
+          ],
+          "image_1080p": [
+            958.3627232142858,
+            293.2796131622635
+          ],
+          "source_pixel": [
+            894,
+            463
+          ]
+        },
+        "collar": {
+          "native_canvas": [
+            893.999990315599,
+            521.0072706956353
+          ],
+          "image_1080p": [
+            958.3627177073636,
+            326.26473707525247
+          ],
+          "source_pixel": [
+            894,
+            540
+          ]
+        },
+        "clavicle_r": {
+          "native_canvas": [
+            853.9999999999999,
+            500.125080066059
+          ],
+          "image_1080p": [
+            935.6171875,
+            314.3903217563137
+          ],
+          "source_pixel": [
+            854,
+            515
+          ]
+        },
+        "clavicle_l": {
+          "native_canvas": [
+            933.9999454530652,
+            498.17868317436063
+          ],
+          "image_1080p": [
+            981.1082279110901,
+            313.2835257559562
+          ],
+          "source_pixel": [
+            934,
+            515
+          ]
+        }
+      },
+      "head_dy": {
+        "face": {
+          "minimum": -2.896848683035744,
+          "maximum": 2.7764622488839357,
+          "median": 0.0
+        },
+        "neck": {
+          "minimum": -12.271989866071376,
+          "maximum": 2.7837749386160726,
+          "median": -6.211009709821423
+        },
+        "glasses": {
+          "minimum": 0.0,
+          "maximum": 0.11375042410714362,
+          "median": 0.0
+        },
+        "eye_white_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "eye_white_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_l": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        },
+        "iris_r": {
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "median": 0.0
+        }
+      },
+      "visible_neck_length_1080p": 32.98512391298897,
+      "neck_length_ratio": 0.7533405157791395,
+      "landmark_rise_1080p": {
+        "jaw": -2.6278551501945913e-05,
+        "collar": 10.799995067604698,
+        "clavicle_r": 8.458450565114902,
+        "clavicle_l": 9.565244550478212
+      }
+    }
+  ]
+}

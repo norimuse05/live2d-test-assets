@@ -1,0 +1,855 @@
+[
+  {
+    "name": "p_485b286212f5a28b2e21",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.0
+    }
+  },
+  {
+    "name": "p_2b3efdfe3518720c0d9d",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.004492992891120308
+    }
+  },
+  {
+    "name": "p_768ee544d7d3794108ed",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.017489502529193148
+    }
+  },
+  {
+    "name": "p_3cb8632783ac587ec4bc",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.038265825361286386
+    }
+  },
+  {
+    "name": "p_58082ffe2b96c33c2ae0",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.06609825783446789
+    }
+  },
+  {
+    "name": "p_0434276dd916778a4a87",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.10026309639580554
+    }
+  },
+  {
+    "name": "p_2504c815e4ed6276c0ef",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.1400366374923672
+    }
+  },
+  {
+    "name": "p_a975a0bdaca12eb12388",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.18469517757122078
+    }
+  },
+  {
+    "name": "p_af7e38d62ac72296d6c6",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.233515013079434
+    }
+  },
+  {
+    "name": "p_9efcd0a2a30a34530c5e",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.2857724404640749
+    }
+  },
+  {
+    "name": "p_149235a5b28bd3dc5472",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.3407437561722113
+    }
+  },
+  {
+    "name": "p_8991c90399001ed9d8bc",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.39770525665091094
+    }
+  },
+  {
+    "name": "p_ae431daef396c50ab83e",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.45593323834724203
+    }
+  },
+  {
+    "name": "p_0e066c1e8d6cfc930f98",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5147039977082721
+    }
+  },
+  {
+    "name": "p_df9671c395b6bbcc8fd0",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5732938311810692
+    }
+  },
+  {
+    "name": "p_2fec15fd737600998f36",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.630979035212701
+    }
+  },
+  {
+    "name": "p_d9ee75972da32fd63615",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.6870359062502356
+    }
+  },
+  {
+    "name": "p_96756f84c40dd1630e90",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7407407407407407
+    }
+  },
+  {
+    "name": "p_b6d3cc22c03f2b307cf0",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7913698351312844
+    }
+  },
+  {
+    "name": "p_391590aea3e50cc4d924",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8381994858689342
+    }
+  },
+  {
+    "name": "p_eb98736fdb1046898fd3",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8805059894007583
+    }
+  },
+  {
+    "name": "p_b113716d72ea533731bf",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9175656421738245
+    }
+  },
+  {
+    "name": "p_b4a13dfdf33ad3312283",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9486547406352006
+    }
+  },
+  {
+    "name": "p_9f94407be5a3c6925c23",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9730495812319546
+    }
+  },
+  {
+    "name": "p_deb0e37664bffa08f831",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.990026460411154
+    }
+  },
+  {
+    "name": "p_42c73acbe0f457cd8ecb",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9988616746198672
+    }
+  },
+  {
+    "name": "p_c8ba46523482690fbb08",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1
+    }
+  },
+  {
+    "name": "p_b2f334c6a65ffd80c953",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9934132383111975
+    }
+  },
+  {
+    "name": "p_62a5f2c8cb6dfcabef1e",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9446064139941694
+    }
+  },
+  {
+    "name": "p_df6d878aaf2a51a91d40",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8569268977432245
+    }
+  },
+  {
+    "name": "p_13b1bc4c22fd4dd3b22a",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7407407407407414
+    }
+  },
+  {
+    "name": "p_958f2a6539efdd7ab9e2",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.6064139941690966
+    }
+  },
+  {
+    "name": "p_aa82fc701f0d2c7143de",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.46431270921066836
+    }
+  },
+  {
+    "name": "p_71e4b0fb54eaaf2e919e",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.32480293704783547
+    }
+  },
+  {
+    "name": "p_726478a0486b7cf05fb7",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.1982507288629738
+    }
+  },
+  {
+    "name": "p_c859ab79b305ef2a621e",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.09502213583846275
+    }
+  },
+  {
+    "name": "p_5272ed6abc3c1ce4ce99",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.025483209156678455
+    }
+  },
+  {
+    "name": "p_66b0f2bcfc3ff79a9ee3",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0
+    }
+  },
+  {
+    "name": "p_d3d15ad9def408c9b033",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.004492992891120276
+    }
+  },
+  {
+    "name": "p_586880bce320c4410e2c",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.017489502529193256
+    }
+  },
+  {
+    "name": "p_a4b289061b67c98556dd",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.038265825361286455
+    }
+  },
+  {
+    "name": "p_c927ddf9aa56c844cfb9",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.06609825783446786
+    }
+  },
+  {
+    "name": "p_560d302b1ecf336c1c28",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.10026309639580538
+    }
+  },
+  {
+    "name": "p_bcb56da5f0ef7deceae9",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.14003663749236742
+    }
+  },
+  {
+    "name": "p_adfe8858ef9518f486d7",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.1846951775712208
+    }
+  },
+  {
+    "name": "p_0a3b5e6a19631ef00378",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.23351501307943393
+    }
+  },
+  {
+    "name": "p_3a835ccb218060957adf",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.28577244046407463
+    }
+  },
+  {
+    "name": "p_510c5bd06288a797fafd",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.34074375617221153
+    }
+  },
+  {
+    "name": "p_ff8988da3c67d6be413d",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.39770525665091105
+    }
+  },
+  {
+    "name": "p_538975c22701e07c9714",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.45593323834724186
+    }
+  },
+  {
+    "name": "p_c8915d1d3e931333139b",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5147039977082717
+    }
+  },
+  {
+    "name": "p_8a05be687e4569b5e4da",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5732938311810694
+    }
+  },
+  {
+    "name": "p_24b30b418fa2da1ff897",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.6870359062502354
+    }
+  },
+  {
+    "name": "p_51e3b379659e8ef76140",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7407407407407411
+    }
+  },
+  {
+    "name": "p_e45df1edcf9f82db9317",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9175656421738246
+    }
+  },
+  {
+    "name": "p_a9731fb4e31795ed5bdb",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9486547406352007
+    }
+  },
+  {
+    "name": "p_55268a897dcd0c584147",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9730495812319545
+    }
+  },
+  {
+    "name": "p_f7a072ec7b24d62c37c8",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9934132383111979
+    }
+  },
+  {
+    "name": "p_7af367866d39cad398a1",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9446064139941686
+    }
+  },
+  {
+    "name": "p_8bb1c26cae6483838fdd",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8569268977432238
+    }
+  },
+  {
+    "name": "p_cc7b78ffab8aa0e9dad7",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.46431270921066914
+    }
+  },
+  {
+    "name": "p_c5dbe3af57a6393523b8",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.32480293704783625
+    }
+  },
+  {
+    "name": "p_f7f0c458392414fd223d",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.19825072886297535
+    }
+  },
+  {
+    "name": "p_1a2b2da62b6973a5d3c1",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.09502213583846142
+    }
+  },
+  {
+    "name": "p_d33e275cfb8e718ed26c",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.025483209156678233
+    }
+  },
+  {
+    "name": "p_43c8e3a3e572c4884c51",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.017489502529193023
+    }
+  },
+  {
+    "name": "p_8180b94c67ec57c5c647",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.03826582536128612
+    }
+  },
+  {
+    "name": "p_1475b9d1379113f291b0",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.06609825783446828
+    }
+  },
+  {
+    "name": "p_0e05b63eb61ce7652e71",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.10026309639580587
+    }
+  },
+  {
+    "name": "p_7607fdfc16e5867b4f5c",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.3407437561722108
+    }
+  },
+  {
+    "name": "p_5a5391e2b9c5cdc65139",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.3977052566509103
+    }
+  },
+  {
+    "name": "p_18d8cc5d2afbb83b4365",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.45593323834724264
+    }
+  },
+  {
+    "name": "p_7213543b91d5ad8e1d03",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5147039977082726
+    }
+  },
+  {
+    "name": "p_978862854f8d86877090",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7407407407407404
+    }
+  },
+  {
+    "name": "p_6ec8b274505f3862d392",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.7913698351312838
+    }
+  },
+  {
+    "name": "p_33b3fa7f49820ff068e9",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8381994858689348
+    }
+  },
+  {
+    "name": "p_7d92e409cf658a35f3de",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.8805059894007587
+    }
+  },
+  {
+    "name": "p_0dd5302665cc8e177502",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.9988616746198671
+    }
+  },
+  {
+    "name": "neutral",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4
+    }
+  },
+  {
+    "name": "shrug_0_5",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 0.5
+    }
+  },
+  {
+    "name": "shrug_1",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1
+    }
+  },
+  {
+    "name": "shrug_combo_ExTorsoTwistm0_5",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1,
+      "ExTorsoTwist": -0.5
+    }
+  },
+  {
+    "name": "shrug_combo_ExTorsoTwist0_5",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1,
+      "ExTorsoTwist": 0.5
+    }
+  },
+  {
+    "name": "shrug_combo_ExTorsoSideBendm0_5",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1,
+      "ExTorsoSideBend": -0.5
+    }
+  },
+  {
+    "name": "shrug_combo_ExTorsoSideBend0_5",
+    "parameters": {
+      "ExExerciseActive": 1,
+      "ExHandsLap": 1,
+      "ExArmArtR": 4,
+      "ExArmArtL": 4,
+      "ExShoulderShrug": 1,
+      "ExTorsoSideBend": 0.5
+    }
+  }
+]
