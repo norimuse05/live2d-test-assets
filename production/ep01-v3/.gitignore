@@ -1,0 +1,5 @@
+build/*.wav
+build/count-beats/
+build/count-beats-v2names/
+build/overlays/*.mp4
+build/overlays/*.png

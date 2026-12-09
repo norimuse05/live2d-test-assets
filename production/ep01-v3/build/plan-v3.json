@@ -1,0 +1,2430 @@
+{
+ "total": 604.0,
+ "audio": [
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-01.wav",
+   "start": 0.3,
+   "src_in": 0.0,
+   "src_out": 3.52,
+   "label": "s00-opening-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-02.wav",
+   "start": 4.32,
+   "src_in": 0.0,
+   "src_out": 4.64,
+   "label": "s00-opening-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-03.wav",
+   "start": 9.46,
+   "src_in": 0.0,
+   "src_out": 1.92,
+   "label": "s00-opening-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-04.wav",
+   "start": 11.88,
+   "src_in": 0.0,
+   "src_out": 5.92,
+   "label": "s00-opening-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-05.wav",
+   "start": 18.3,
+   "src_in": 0.0,
+   "src_out": 5.76,
+   "label": "s00-opening-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-06.wav",
+   "start": 24.56,
+   "src_in": 0.0,
+   "src_out": 7.68,
+   "label": "s00-opening-06"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-07.wav",
+   "start": 32.74,
+   "src_in": 0.0,
+   "src_out": 5.12,
+   "label": "s00-opening-07"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s00-opening-08.wav",
+   "start": 38.36,
+   "src_in": 0.0,
+   "src_out": 7.04,
+   "label": "s00-opening-08"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-01.wav",
+   "start": 47.0,
+   "src_in": 0.0,
+   "src_out": 3.04,
+   "label": "s01-cautions-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-02.wav",
+   "start": 50.54,
+   "src_in": 0.0,
+   "src_out": 5.76,
+   "label": "s01-cautions-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-03.wav",
+   "start": 56.8,
+   "src_in": 0.0,
+   "src_out": 4.64,
+   "label": "s01-cautions-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-04.wav",
+   "start": 61.94,
+   "src_in": 0.0,
+   "src_out": 6.88,
+   "label": "s01-cautions-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-05.wav",
+   "start": 69.32,
+   "src_in": 0.0,
+   "src_out": 7.04,
+   "label": "s01-cautions-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s01-cautions-06.wav",
+   "start": 76.86,
+   "src_in": 0.0,
+   "src_out": 5.6,
+   "label": "s01-cautions-06"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-01.wav",
+   "start": 85.3,
+   "src_in": 0.0,
+   "src_out": 4.16,
+   "label": "s02-posture-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-02.wav",
+   "start": 89.96,
+   "src_in": 0.0,
+   "src_out": 4.8,
+   "label": "s02-posture-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-03.wav",
+   "start": 95.26,
+   "src_in": 0.0,
+   "src_out": 3.52,
+   "label": "s02-posture-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-04.wav",
+   "start": 99.28,
+   "src_in": 0.0,
+   "src_out": 5.92,
+   "label": "s02-posture-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-05.wav",
+   "start": 105.21,
+   "src_in": 0.0,
+   "src_out": 1.35,
+   "label": "s02-posture-05/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-05.wav",
+   "start": 109.52,
+   "src_in": 1.35,
+   "src_out": 2.4,
+   "label": "s02-posture-05/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-06.wav",
+   "start": 113.21,
+   "src_in": 0.0,
+   "src_out": 1.35,
+   "label": "s02-posture-06/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-06.wav",
+   "start": 117.52,
+   "src_in": 1.35,
+   "src_out": 2.4,
+   "label": "s02-posture-06/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-07.wav",
+   "start": 121.21,
+   "src_in": 0.0,
+   "src_out": 1.35,
+   "label": "s02-posture-07/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-07.wav",
+   "start": 125.52,
+   "src_in": 1.35,
+   "src_out": 2.4,
+   "label": "s02-posture-07/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-08.wav",
+   "start": 129.9,
+   "src_in": 0.0,
+   "src_out": 0.8,
+   "label": "s02-posture-08"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s02-posture-09.wav",
+   "start": 131.2,
+   "src_in": 0.0,
+   "src_out": 2.24,
+   "label": "s02-posture-09"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/materials/s03-neck-01-v3.wav",
+   "start": 135.34,
+   "src_in": 0.0,
+   "src_out": 6.24,
+   "label": "s03-neck-01-v3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/materials/s03-neck-02-v3.wav",
+   "start": 142.08,
+   "src_in": 0.0,
+   "src_out": 1.92,
+   "label": "s03-neck-02-v3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 144,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-r1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 149,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-r2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 154,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-r3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 159,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-r4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/materials/s03-neck-03-v3.wav",
+   "start": 164.4,
+   "src_in": 0.0,
+   "src_out": 2.08,
+   "label": "s03-neck-03-v3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 167,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-l1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 172,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-l2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 177,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-l3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 182,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-neck-l4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/materials/s03-neck-04-v3.wav",
+   "start": 187.5,
+   "src_in": 0.0,
+   "src_out": 4.64,
+   "label": "s03-neck-04-v3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s04-shoulders-01.wav",
+   "start": 193.5,
+   "src_in": 0.0,
+   "src_out": 6.08,
+   "label": "s04-shoulders-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s04-shoulders-02.wav",
+   "start": 200.08,
+   "src_in": 0.0,
+   "src_out": 1.92,
+   "label": "s04-shoulders-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 202,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-f1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 206,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-f2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 210,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-f3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 214,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-f4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s04-shoulders-03.wav",
+   "start": 218.6,
+   "src_in": 0.0,
+   "src_out": 1.92,
+   "label": "s04-shoulders-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 221,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-b1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 225,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-b2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 229,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-b3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 233,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-shoulder-b4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s04-shoulders-04.wav",
+   "start": 237.5,
+   "src_in": 0.0,
+   "src_out": 1.92,
+   "label": "s04-shoulders-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-01.wav",
+   "start": 241.74,
+   "src_in": 0.0,
+   "src_out": 3.52,
+   "label": "s05-wrists-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-02.wav",
+   "start": 245.76,
+   "src_in": 0.0,
+   "src_out": 2.24,
+   "label": "s05-wrists-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 248,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-r1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 252,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-r2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 256,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-r3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 260,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-r4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-03.wav",
+   "start": 264.2,
+   "src_in": 0.0,
+   "src_out": 2.08,
+   "label": "s05-wrists-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-01.wav",
+   "start": 266.5,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-l1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-02.wav",
+   "start": 270.5,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-l2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-03.wav",
+   "start": 274.5,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-l3"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v3/build/count-beats/count-04.wav",
+   "start": 278.5,
+   "src_in": 0.0,
+   "src_out": null,
+   "label": "count-wrist-l4"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-04.wav",
+   "start": 282.5,
+   "src_in": 0.0,
+   "src_out": 4.48,
+   "label": "s05-wrists-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-05.wav",
+   "start": 286.69,
+   "src_in": 0.0,
+   "src_out": 4.16,
+   "label": "s05-wrists-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s05-wrists-05.wav",
+   "start": 290.69,
+   "src_in": 0.0,
+   "src_out": 4.16,
+   "label": "s05-wrists-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-01.wav",
+   "start": 297.94,
+   "src_in": 0.0,
+   "src_out": 4.0,
+   "label": "s06-arms-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-02.wav",
+   "start": 302.44,
+   "src_in": 0.0,
+   "src_out": 3.36,
+   "label": "s06-arms-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 305.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s06-arms-03/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 308.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s06-arms-03/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 311.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s06-arms-03/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 314.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s06-arms-03/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 317.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s06-arms-03/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 320.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s06-arms-03/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 323.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s06-arms-03/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-03.wav",
+   "start": 326.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s06-arms-03/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s06-arms-04.wav",
+   "start": 330.5,
+   "src_in": 0.0,
+   "src_out": 5.28,
+   "label": "s06-arms-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-01.wav",
+   "start": 338.36,
+   "src_in": 0.0,
+   "src_out": 5.44,
+   "label": "s07-elbows-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 343.73,
+   "src_in": 0.0,
+   "src_out": 0.96,
+   "label": "s07-elbows-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 346.97,
+   "src_in": 0.96,
+   "src_out": 1.92,
+   "label": "s07-elbows-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 349.73,
+   "src_in": 0.0,
+   "src_out": 0.96,
+   "label": "s07-elbows-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 352.97,
+   "src_in": 0.96,
+   "src_out": 1.92,
+   "label": "s07-elbows-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 355.73,
+   "src_in": 0.0,
+   "src_out": 0.96,
+   "label": "s07-elbows-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 358.97,
+   "src_in": 0.96,
+   "src_out": 1.92,
+   "label": "s07-elbows-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 361.73,
+   "src_in": 0.0,
+   "src_out": 0.96,
+   "label": "s07-elbows-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-02.wav",
+   "start": 364.97,
+   "src_in": 0.96,
+   "src_out": 1.92,
+   "label": "s07-elbows-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s07-elbows-03.wav",
+   "start": 368.5,
+   "src_in": 0.0,
+   "src_out": 2.88,
+   "label": "s07-elbows-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-01.wav",
+   "start": 373.68,
+   "src_in": 0.0,
+   "src_out": 5.12,
+   "label": "s08-ankles-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 378.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 381.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 383.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 386.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 388.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 391.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 393.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-02.wav",
+   "start": 396.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-03.wav",
+   "start": 399.58,
+   "src_in": 0.0,
+   "src_out": 5.12,
+   "label": "s08-ankles-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 404.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 407.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 409.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 412.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 414.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 417.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 419.69,
+   "src_in": 0.0,
+   "src_out": 0.81,
+   "label": "s08-ankles-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s08-ankles-04.wav",
+   "start": 422.51,
+   "src_in": 0.81,
+   "src_out": 1.6,
+   "label": "s08-ankles-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-01.wav",
+   "start": 431.4,
+   "src_in": 0.0,
+   "src_out": 6.4,
+   "label": "s09-knees-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 437.97,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 440.9,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 443.97,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 446.9,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 449.97,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-02.wav",
+   "start": 452.9,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-03.wav",
+   "start": 460.3,
+   "src_in": 0.0,
+   "src_out": 1.76,
+   "label": "s09-knees-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 462.47,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 465.4,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 468.47,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 471.4,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 474.47,
+   "src_in": 0.0,
+   "src_out": 0.77,
+   "label": "s09-knees-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-04.wav",
+   "start": 477.4,
+   "src_in": 0.77,
+   "src_out": 1.6,
+   "label": "s09-knees-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s09-knees-05.wav",
+   "start": 481.0,
+   "src_in": 0.0,
+   "src_out": 4.16,
+   "label": "s09-knees-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-01.wav",
+   "start": 491.52,
+   "src_in": 0.0,
+   "src_out": 5.28,
+   "label": "s10-heels-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 496.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s10-heels-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 499.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s10-heels-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 502.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s10-heels-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 505.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s10-heels-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 508.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s10-heels-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 511.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s10-heels-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 514.69,
+   "src_in": 0.0,
+   "src_out": 0.97,
+   "label": "s10-heels-02/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-02.wav",
+   "start": 517.94,
+   "src_in": 0.97,
+   "src_out": 1.76,
+   "label": "s10-heels-02/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-03.wav",
+   "start": 524.74,
+   "src_in": 0.0,
+   "src_out": 5.44,
+   "label": "s10-heels-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-04.wav",
+   "start": 531.57,
+   "src_in": 0.0,
+   "src_out": 2.88,
+   "label": "s10-heels-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-05.wav",
+   "start": 535.5,
+   "src_in": 0.0,
+   "src_out": 1.6,
+   "label": "s10-heels-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-01.wav",
+   "start": 540.05,
+   "src_in": 0.0,
+   "src_out": 5.76,
+   "label": "s11-cooldown-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-02.wav",
+   "start": 548.97,
+   "src_in": 0.0,
+   "src_out": 1.76,
+   "label": "s11-cooldown-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-03.wav",
+   "start": 552.51,
+   "src_in": 0.0,
+   "src_out": 1.35,
+   "label": "s11-cooldown-03/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-03.wav",
+   "start": 556.82,
+   "src_in": 1.35,
+   "src_out": 2.4,
+   "label": "s11-cooldown-03/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-04.wav",
+   "start": 560.51,
+   "src_in": 0.0,
+   "src_out": 1.35,
+   "label": "s11-cooldown-04/1"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-04.wav",
+   "start": 564.82,
+   "src_in": 1.35,
+   "src_out": 2.4,
+   "label": "s11-cooldown-04/2"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s11-cooldown-05.wav",
+   "start": 569.5,
+   "src_in": 0.0,
+   "src_out": 4.64,
+   "label": "s11-cooldown-05"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s12-closing-01.wav",
+   "start": 576.0,
+   "src_in": 0.0,
+   "src_out": 2.56,
+   "label": "s12-closing-01"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s12-closing-02.wav",
+   "start": 578.86,
+   "src_in": 0.0,
+   "src_out": 3.68,
+   "label": "s12-closing-02"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s12-closing-03.wav",
+   "start": 582.84,
+   "src_in": 0.0,
+   "src_out": 7.68,
+   "label": "s12-closing-03"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s12-closing-04.wav",
+   "start": 590.82,
+   "src_in": 0.0,
+   "src_out": 8.0,
+   "label": "s12-closing-04"
+  },
+  {
+   "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s12-closing-05.wav",
+   "start": 599.12,
+   "src_in": 0.0,
+   "src_out": 4.8,
+   "label": "s12-closing-05"
+  }
+ ],
+ "subtitles": [
+  {
+   "label": "s00-opening-01",
+   "units": [
+    [
+     "おはようございます。セッちゃんのイス体操です。",
+     0.3,
+     3.82
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-02",
+   "units": [
+    [
+     "今日は、座ったまま全身10分。私と一緒に動きましょう。",
+     4.32,
+     8.96
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-03",
+   "units": [
+    [
+     "はじめまして、節子です。",
+     9.46,
+     11.38
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-04",
+   "units": [
+    [
+     "節子の「せつ」は、節々の「ふし」と同じ字です。セッちゃんと呼んでくださいね。",
+     11.88,
+     17.8
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-05",
+   "units": [
+    [
+     "節々の友だちで、「ふし友」。みなさんのことを、そう呼ばせてくださいね。",
+     18.3,
+     24.06
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-06",
+   "units": [
+    [
+     "私は74歳。一人だと、体操もつい後回し。だから、ご一緒できるとうれしいです。",
+     24.56,
+     32.24
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-07",
+   "units": [
+    [
+     "私の体は、朝はまだ寝ぼけています。ゆっくり起こしましょう。",
+     32.74,
+     37.86
+    ]
+   ]
+  },
+  {
+   "label": "s00-opening-08",
+   "units": [
+    [
+     "難しいことはしません。無理せんでええよ、できた分だけ。それが、この体操の合言葉です。",
+     38.36,
+     45.4
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-01",
+   "units": [
+    [
+     "始める前に、三つだけお約束です。",
+     47.0,
+     50.04
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-02",
+   "units": [
+    [
+     "一つ目。痛みがあるところは動かしません。痛い動きは、今日はお休みです。",
+     50.54,
+     56.3
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-03",
+   "units": [
+    [
+     "二つ目。気分が悪くなったら、すぐにやめて休んでください。",
+     56.8,
+     61.44
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-04",
+   "units": [
+    [
+     "三つ目。ご病気の治療中の方は、かかりつけのお医者さんに相談してからにしてください。",
+     61.94,
+     68.82
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-05",
+   "units": [
+    [
+     "イスは、ぐらぐらしない、しっかりしたイスを使ってください。足の裏が床につく高さが目安です。",
+     69.32,
+     76.36
+    ]
+   ]
+  },
+  {
+   "label": "s01-cautions-06",
+   "units": [
+    [
+     "お水も近くに置いてくださいね。のどが渇く前に、少しずつ飲みましょう。",
+     76.86,
+     82.46
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-01",
+   "units": [
+    [
+     "では、イスに浅く座って、背筋をすっと伸ばしましょう。",
+     85.3,
+     89.46
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-02",
+   "units": [
+    [
+     "足は肩幅くらいに開いて、足の裏を床にぺったりつけます。",
+     89.96,
+     94.76
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-03",
+   "units": [
+    [
+     "両手は太ももの上に、楽に置いてください。",
+     95.26,
+     98.78
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-04",
+   "units": [
+    [
+     "まず、深呼吸を三回します。鼻からゆっくり吸って、口からゆっくり吐きます。",
+     99.28,
+     105.2
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-05",
+   "units": [
+    [
+     "吸ってー、",
+     105.73,
+     109.6
+    ],
+    [
+     "吐いてー。",
+     109.73,
+     113.6
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-06",
+   "units": [
+    [
+     "吸ってー、",
+     113.73,
+     117.6
+    ],
+    [
+     "吐いてー。",
+     117.73,
+     121.6
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-07",
+   "units": [
+    [
+     "吸ってー、",
+     121.73,
+     125.6
+    ],
+    [
+     "吐いてー。",
+     125.73,
+     129.6
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-08",
+   "units": [
+    [
+     "はい。",
+     129.9,
+     130.7
+    ]
+   ]
+  },
+  {
+   "label": "s02-posture-09",
+   "units": [
+    [
+     "ひと息つくのは、得意なんです。",
+     131.2,
+     133.44
+    ]
+   ]
+  },
+  {
+   "label": "s03-neck-01-v3",
+   "units": [
+    [
+     "首をゆっくり動かします。後ろには倒さずに、前だけで、小さく動かしましょう。",
+     135.34,
+     141.58
+    ]
+   ]
+  },
+  {
+   "label": "s03-neck-02-v3",
+   "units": [
+    [
+     "右から、四回。",
+     142.08,
+     144.0
+    ]
+   ]
+  },
+  {
+   "label": "s03-neck-03-v3",
+   "units": [
+    [
+     "反対、左から、四回。",
+     164.4,
+     166.48
+    ]
+   ]
+  },
+  {
+   "label": "s03-neck-04-v3",
+   "units": [
+    [
+     "首が痛い方は、お休みして、肩の力を抜いておきましょう。",
+     187.5,
+     192.14
+    ]
+   ]
+  },
+  {
+   "label": "s04-shoulders-01",
+   "units": [
+    [
+     "次は肩です。両手を肩にのせて、肘で大きな円を描くように回します。",
+     193.5,
+     199.58
+    ]
+   ]
+  },
+  {
+   "label": "s04-shoulders-02",
+   "units": [
+    [
+     "前に四回。",
+     200.08,
+     202.0
+    ]
+   ]
+  },
+  {
+   "label": "s04-shoulders-03",
+   "units": [
+    [
+     "後ろに四回。",
+     218.6,
+     220.52
+    ]
+   ]
+  },
+  {
+   "label": "s04-shoulders-04",
+   "units": [
+    [
+     "はい、肩はここまでです。",
+     237.5,
+     239.42
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-01",
+   "units": [
+    [
+     "手を前に出して、手首をぐるぐる回します。",
+     241.74,
+     245.26
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-02",
+   "units": [
+    [
+     "右回りに四回。",
+     245.76,
+     248.0
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-03",
+   "units": [
+    [
+     "左回りに四回。",
+     264.2,
+     266.28
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-04",
+   "units": [
+    [
+     "指も、グーパーします。大きく開いて、ぎゅっと握って。",
+     282.5,
+     286.98
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-05",
+   "units": [
+    [
+     "開いて、握って。開いて、握って。",
+     287.03,
+     290.95
+    ]
+   ]
+  },
+  {
+   "label": "s05-wrists-05",
+   "units": [
+    [
+     "開いて、握って。開いて、握って。",
+     291.03,
+     294.85
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-01",
+   "units": [
+    [
+     "腕を前に上げます。肩の高さまでで十分です。",
+     297.94,
+     301.94
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-02",
+   "units": [
+    [
+     "息を吐きながら上げて、吸いながら下ろします。",
+     302.44,
+     305.8
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-03",
+   "units": [
+    [
+     "上げてー、",
+     306.03,
+     308.95
+    ],
+    [
+     "下ろしてー。",
+     309.03,
+     311.85
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-03",
+   "units": [
+    [
+     "上げてー、",
+     312.03,
+     314.95
+    ],
+    [
+     "下ろしてー。",
+     315.03,
+     317.85
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-03",
+   "units": [
+    [
+     "上げてー、",
+     318.03,
+     320.95
+    ],
+    [
+     "下ろしてー。",
+     321.03,
+     323.85
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-03",
+   "units": [
+    [
+     "上げてー、",
+     324.03,
+     326.95
+    ],
+    [
+     "下ろしてー。",
+     327.03,
+     329.85
+    ]
+   ]
+  },
+  {
+   "label": "s06-arms-04",
+   "units": [
+    [
+     "肩が痛い方は、上がるところまでで止めてください。無理せんでええよ。",
+     330.5,
+     335.78
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-01",
+   "units": [
+    [
+     "肘を曲げて、手を肩に近づけます。次に、前にすっと伸ばします。",
+     338.36,
+     343.8
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-02",
+   "units": [
+    [
+     "曲げてー、",
+     344.03,
+     346.95
+    ],
+    [
+     "伸ばしてー。",
+     347.03,
+     349.85
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-02",
+   "units": [
+    [
+     "曲げてー、",
+     350.03,
+     352.95
+    ],
+    [
+     "伸ばしてー。",
+     353.03,
+     355.85
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-02",
+   "units": [
+    [
+     "曲げてー、",
+     356.03,
+     358.95
+    ],
+    [
+     "伸ばしてー。",
+     359.03,
+     361.85
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-02",
+   "units": [
+    [
+     "曲げてー、",
+     362.03,
+     364.95
+    ],
+    [
+     "伸ばしてー。",
+     365.03,
+     367.85
+    ]
+   ]
+  },
+  {
+   "label": "s07-elbows-03",
+   "units": [
+    [
+     "指先まで、気持ちよく伸ばしましょう。",
+     368.5,
+     371.38
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-01",
+   "units": [
+    [
+     "ここからは足です。かかとを床につけたまま、つま先を上げ下げします。",
+     373.68,
+     378.8
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-02",
+   "units": [
+    [
+     "上げてー、",
+     379.03,
+     381.45
+    ],
+    [
+     "下げてー。",
+     381.53,
+     383.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-02",
+   "units": [
+    [
+     "上げてー、",
+     384.03,
+     386.45
+    ],
+    [
+     "下げてー。",
+     386.53,
+     388.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-02",
+   "units": [
+    [
+     "上げてー、",
+     389.03,
+     391.45
+    ],
+    [
+     "下げてー。",
+     391.53,
+     393.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-02",
+   "units": [
+    [
+     "上げてー、",
+     394.03,
+     396.45
+    ],
+    [
+     "下げてー。",
+     396.53,
+     398.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-03",
+   "units": [
+    [
+     "次は反対に、つま先を床につけて、かかとを上げ下げします。",
+     399.58,
+     404.7
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-04",
+   "units": [
+    [
+     "上げてー、",
+     405.03,
+     407.45
+    ],
+    [
+     "下げてー。",
+     407.53,
+     409.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-04",
+   "units": [
+    [
+     "上げてー、",
+     410.03,
+     412.45
+    ],
+    [
+     "下げてー。",
+     412.53,
+     414.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-04",
+   "units": [
+    [
+     "上げてー、",
+     415.03,
+     417.45
+    ],
+    [
+     "下げてー。",
+     417.53,
+     419.85
+    ]
+   ]
+  },
+  {
+   "label": "s08-ankles-04",
+   "units": [
+    [
+     "上げてー、",
+     420.03,
+     422.45
+    ],
+    [
+     "下げてー。",
+     422.53,
+     424.85
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-01",
+   "units": [
+    [
+     "右足の膝を伸ばして、足を前に上げます。太ももに力が入るのを感じてください。",
+     431.4,
+     437.8
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-02",
+   "units": [
+    [
+     "伸ばしてー、",
+     438.03,
+     440.95
+    ],
+    [
+     "戻してー。",
+     441.03,
+     443.85
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-02",
+   "units": [
+    [
+     "伸ばしてー、",
+     444.03,
+     446.95
+    ],
+    [
+     "戻してー。",
+     447.03,
+     449.85
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-02",
+   "units": [
+    [
+     "伸ばしてー、",
+     450.03,
+     452.95
+    ],
+    [
+     "戻してー。",
+     453.03,
+     455.85
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-03",
+   "units": [
+    [
+     "左足も同じです。",
+     460.3,
+     462.06
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-04",
+   "units": [
+    [
+     "伸ばしてー、",
+     462.53,
+     465.45
+    ],
+    [
+     "戻してー。",
+     465.53,
+     468.35
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-04",
+   "units": [
+    [
+     "伸ばしてー、",
+     468.53,
+     471.45
+    ],
+    [
+     "戻してー。",
+     471.53,
+     474.35
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-04",
+   "units": [
+    [
+     "伸ばしてー、",
+     474.53,
+     477.45
+    ],
+    [
+     "戻してー。",
+     477.53,
+     480.35
+    ]
+   ]
+  },
+  {
+   "label": "s09-knees-05",
+   "units": [
+    [
+     "膝の裏が痛い方は、伸ばし切らなくて大丈夫です。",
+     481.0,
+     485.16
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-01",
+   "units": [
+    [
+     "両足のかかとを、ゆっくり上げます。イスの座面を持っても大丈夫です。",
+     491.52,
+     496.8
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-02",
+   "units": [
+    [
+     "上げてー、",
+     497.03,
+     499.95
+    ],
+    [
+     "下ろしてー。",
+     500.03,
+     502.85
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-02",
+   "units": [
+    [
+     "上げてー、",
+     503.03,
+     505.95
+    ],
+    [
+     "下ろしてー。",
+     506.03,
+     508.85
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-02",
+   "units": [
+    [
+     "上げてー、",
+     509.03,
+     511.95
+    ],
+    [
+     "下ろしてー。",
+     512.03,
+     514.85
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-02",
+   "units": [
+    [
+     "上げてー、",
+     515.03,
+     517.95
+    ],
+    [
+     "下ろしてー。",
+     518.03,
+     520.85
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-03",
+   "units": [
+    [
+     "最後に、座ったまま足踏みをします。右、左、右、左。",
+     524.74,
+     530.18
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-04",
+   "units": [
+    [
+     "右、左、右、左。",
+     531.57,
+     534.45
+    ]
+   ]
+  },
+  {
+   "label": "s10-heels-05",
+   "units": [
+    [
+     "はい、よく動きました。",
+     535.5,
+     537.1
+    ]
+   ]
+  },
+  {
+   "label": "s11-cooldown-01",
+   "units": [
+    [
+     "仕上げに、深呼吸を三回します。両手を大きく回しながら、吸ってー。",
+     540.05,
+     545.81
+    ]
+   ]
+  },
+  {
+   "label": "s11-cooldown-02",
+   "units": [
+    [
+     "吐いてー、手を下ろします。",
+     549.03,
+     552.9
+    ]
+   ]
+  },
+  {
+   "label": "s11-cooldown-03",
+   "units": [
+    [
+     "吸ってー、",
+     553.03,
+     556.9
+    ],
+    [
+     "吐いてー。",
+     557.03,
+     560.9
+    ]
+   ]
+  },
+  {
+   "label": "s11-cooldown-04",
+   "units": [
+    [
+     "吸ってー、",
+     561.03,
+     564.9
+    ],
+    [
+     "吐いてー。",
+     565.03,
+     568.9
+    ]
+   ]
+  },
+  {
+   "label": "s11-cooldown-05",
+   "units": [
+    [
+     "両手を太ももに戻して、目を閉じて、少し休みましょう。",
+     569.5,
+     574.14
+    ]
+   ]
+  },
+  {
+   "label": "s12-closing-01",
+   "units": [
+    [
+     "今日の体操は、これでおしまいです。",
+     576.0,
+     578.56
+    ]
+   ]
+  },
+  {
+   "label": "s12-closing-02",
+   "units": [
+    [
+     "今日も、できたね。ご一緒できて、うれしかったです。",
+     578.86,
+     582.54
+    ]
+   ]
+  },
+  {
+   "label": "s12-closing-03",
+   "units": [
+    [
+     "ふし友のみなさん、よかったら、コメントに「やったよ」と教えてください。一言だけでも、うれしいです。",
+     582.84,
+     590.52
+    ]
+   ]
+  },
+  {
+   "label": "s12-closing-04",
+   "units": [
+    [
+     "次回は、肩と首をゆっくり動かす10分です。月・水・金の朝7時、いつもの時間に会いましょう。",
+     590.82,
+     598.82
+    ]
+   ]
+  },
+  {
+   "label": "s12-closing-05",
+   "units": [
+    [
+     "それでは、セッちゃんでした。今日も一日、元気でね。",
+     599.12,
+     603.92
+    ]
+   ]
+  }
+ ],
+ "digits": [
+  {
+   "start": 144,
+   "end": 149,
+   "text": "1",
+   "seg": "neck-r"
+  },
+  {
+   "start": 149,
+   "end": 154,
+   "text": "2",
+   "seg": "neck-r"
+  },
+  {
+   "start": 154,
+   "end": 159,
+   "text": "3",
+   "seg": "neck-r"
+  },
+  {
+   "start": 159,
+   "end": 164,
+   "text": "4",
+   "seg": "neck-r"
+  },
+  {
+   "start": 167,
+   "end": 172,
+   "text": "1",
+   "seg": "neck-l"
+  },
+  {
+   "start": 172,
+   "end": 177,
+   "text": "2",
+   "seg": "neck-l"
+  },
+  {
+   "start": 177,
+   "end": 182,
+   "text": "3",
+   "seg": "neck-l"
+  },
+  {
+   "start": 182,
+   "end": 187,
+   "text": "4",
+   "seg": "neck-l"
+  },
+  {
+   "start": 202,
+   "end": 206,
+   "text": "1",
+   "seg": "shoulder-f"
+  },
+  {
+   "start": 206,
+   "end": 210,
+   "text": "2",
+   "seg": "shoulder-f"
+  },
+  {
+   "start": 210,
+   "end": 214,
+   "text": "3",
+   "seg": "shoulder-f"
+  },
+  {
+   "start": 214,
+   "end": 218,
+   "text": "4",
+   "seg": "shoulder-f"
+  },
+  {
+   "start": 221,
+   "end": 225,
+   "text": "1",
+   "seg": "shoulder-b"
+  },
+  {
+   "start": 225,
+   "end": 229,
+   "text": "2",
+   "seg": "shoulder-b"
+  },
+  {
+   "start": 229,
+   "end": 233,
+   "text": "3",
+   "seg": "shoulder-b"
+  },
+  {
+   "start": 233,
+   "end": 237,
+   "text": "4",
+   "seg": "shoulder-b"
+  },
+  {
+   "start": 248,
+   "end": 252,
+   "text": "1",
+   "seg": "wrist-r"
+  },
+  {
+   "start": 252,
+   "end": 256,
+   "text": "2",
+   "seg": "wrist-r"
+  },
+  {
+   "start": 256,
+   "end": 260,
+   "text": "3",
+   "seg": "wrist-r"
+  },
+  {
+   "start": 260,
+   "end": 264,
+   "text": "4",
+   "seg": "wrist-r"
+  },
+  {
+   "start": 266.5,
+   "end": 270.5,
+   "text": "1",
+   "seg": "wrist-l"
+  },
+  {
+   "start": 270.5,
+   "end": 274.5,
+   "text": "2",
+   "seg": "wrist-l"
+  },
+  {
+   "start": 274.5,
+   "end": 278.5,
+   "text": "3",
+   "seg": "wrist-l"
+  },
+  {
+   "start": 278.5,
+   "end": 282.5,
+   "text": "4",
+   "seg": "wrist-l"
+  }
+ ],
+ "telops": [
+  {
+   "style": "ExerciseName",
+   "start": 85.0,
+   "end": 88.0,
+   "text": "深呼吸"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 136.0,
+   "end": 139.0,
+   "text": "首の運動"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 194.0,
+   "end": 197.0,
+   "text": "肩回し"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 242.0,
+   "end": 245.0,
+   "text": "手首回し・グーパー"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 298.0,
+   "end": 301.0,
+   "text": "腕上げ（前）"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 338.0,
+   "end": 341.0,
+   "text": "肘の曲げ伸ばし"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 373.0,
+   "end": 376.0,
+   "text": "足首パンプ"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 431.0,
+   "end": 434.0,
+   "text": "膝の伸ばし"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 491.0,
+   "end": 494.0,
+   "text": "かかと上げ・足踏み"
+  },
+  {
+   "style": "ExerciseName",
+   "start": 539.0,
+   "end": 542.0,
+   "text": "クールダウン"
+  },
+  {
+   "style": "NeckNote",
+   "start": 136.0,
+   "end": 193.4,
+   "text": "後ろには倒さないでね。前だけで、小さく"
+  }
+ ],
+ "panels": [
+  {
+   "clip": "ankle-front",
+   "flipped": false,
+   "preview": 1.5,
+   "onsets": [
+    379,
+    384,
+    389,
+    394
+   ],
+   "period": 5,
+   "peak_offset": 1.5,
+   "lower_offset": 2.5
+  },
+  {
+   "clip": "heel",
+   "flipped": false,
+   "preview": 1.5,
+   "onsets": [
+    405,
+    410,
+    415,
+    420
+   ],
+   "period": 5,
+   "peak_offset": 1.5,
+   "lower_offset": 2.5
+  },
+  {
+   "clip": "knee",
+   "flipped": false,
+   "preview": 1.5,
+   "onsets": [
+    438,
+    444,
+    450
+   ],
+   "period": 6,
+   "peak_offset": 2,
+   "lower_offset": 3
+  },
+  {
+   "clip": "knee",
+   "flipped": true,
+   "preview": 1.5,
+   "onsets": [
+    462.5,
+    468.5,
+    474.5
+   ],
+   "period": 6,
+   "peak_offset": 2.0,
+   "lower_offset": 3.0
+  },
+  {
+   "clip": "heel",
+   "flipped": false,
+   "preview": 1.5,
+   "onsets": [
+    497,
+    503,
+    509,
+    515
+   ],
+   "period": 6,
+   "peak_offset": 2,
+   "lower_offset": 3
+  }
+ ],
+ "windows": [
+  {
+   "scene": "02_neck",
+   "kind": "preview",
+   "start": 138.8,
+   "end": 143.8,
+   "src_local": 8,
+   "speed": 1,
+   "src_dur": 5,
+   "group": 1,
+   "crop": {
+    "x": 660,
+    "y": 100,
+    "width": 720,
+    "height": 720,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/02_neck-clean-2048.mp4"
+  },
+  {
+   "scene": "02_neck",
+   "kind": "sync",
+   "start": 166.7,
+   "end": 172,
+   "src_local": 30.7,
+   "speed": 1.0,
+   "src_dur": 5.3,
+   "group": 2,
+   "crop": {
+    "x": 660,
+    "y": 100,
+    "width": 720,
+    "height": 720,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/02_neck-clean-2048.mp4"
+  },
+  {
+   "scene": "03_shoulders",
+   "kind": "preview",
+   "start": 196.467,
+   "end": 201.8,
+   "src_local": 8,
+   "speed": 0.75,
+   "src_dur": 4,
+   "group": 1,
+   "crop": {
+    "x": 480,
+    "y": 320,
+    "width": 1088,
+    "height": 1088,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/03_shoulders-clean-2048.mp4"
+  },
+  {
+   "scene": "03_shoulders",
+   "kind": "sync",
+   "start": 220.7,
+   "end": 225,
+   "src_local": 26.7,
+   "speed": 1.0,
+   "src_dur": 4.3,
+   "group": 2,
+   "crop": {
+    "x": 480,
+    "y": 320,
+    "width": 1088,
+    "height": 1088,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/03_shoulders-clean-2048.mp4"
+  },
+  {
+   "scene": "04_wrists_grip",
+   "kind": "preview",
+   "start": 242.467,
+   "end": 247.8,
+   "src_local": 6,
+   "speed": 0.75,
+   "src_dur": 4,
+   "group": 1,
+   "crop": {
+    "x": 500,
+    "y": 330,
+    "width": 1048,
+    "height": 1048,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/04_wrists_grip-clean-2048.mp4"
+  },
+  {
+   "scene": "04_wrists_grip",
+   "kind": "sync",
+   "start": 266.2,
+   "end": 270.5,
+   "src_local": 24.2,
+   "speed": 1.0,
+   "src_dur": 4.3,
+   "group": 2,
+   "crop": {
+    "x": 500,
+    "y": 330,
+    "width": 1048,
+    "height": 1048,
+    "output_window": 460,
+    "baked_into_delivery": false
+   },
+   "clean": "video/04_wrists_grip-clean-2048.mp4"
+  }
+ ],
+ "notes": [
+  "足踏み: 「右、左、右、左」は語の間隔（約0.67秒）が歩幅（1秒）より短いので、4語のまとまりの中心を4歩の中心に合わせた。",
+  "結び: 5行を文間0.3秒で 576.00〜603.92 秒に配置（枠 576〜604）。"
+ ]
+}

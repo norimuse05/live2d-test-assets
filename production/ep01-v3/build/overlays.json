@@ -1,0 +1,124 @@
+[
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/panel-01-ankle-front.mp4",
+  "start": 377.5,
+  "end": 399,
+  "kind": "panel",
+  "retimed": false,
+  "clip": "ankle-front",
+  "flipped": false,
+  "file_dur": 21.5
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/panel-02-heel.mp4",
+  "start": 403.5,
+  "end": 425,
+  "kind": "panel",
+  "retimed": true,
+  "clip": "heel",
+  "flipped": false,
+  "file_dur": 21.5
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/panel-03-knee.mp4",
+  "start": 436.5,
+  "end": 456,
+  "kind": "panel",
+  "retimed": false,
+  "clip": "knee",
+  "flipped": false,
+  "file_dur": 19.5
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/panel-04-knee-flipped.mp4",
+  "start": 461.0,
+  "end": 480.5,
+  "kind": "panel",
+  "retimed": false,
+  "clip": "knee",
+  "flipped": true,
+  "file_dur": 19.5
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/panel-05-heel.mp4",
+  "start": 495.5,
+  "end": 521,
+  "kind": "panel",
+  "retimed": false,
+  "clip": "heel",
+  "flipped": false,
+  "file_dur": 25.5
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-01-02_neck-preview.mp4",
+  "start": 138.8,
+  "end": 143.8,
+  "kind": "window",
+  "scene": "02_neck",
+  "type": "preview",
+  "speed": 1,
+  "src_local": 8,
+  "overlay": "02_neck-g1-short-arc.png",
+  "file_dur": 5.0
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-02-02_neck-sync.mp4",
+  "start": 166.7,
+  "end": 172,
+  "kind": "window",
+  "scene": "02_neck",
+  "type": "sync",
+  "speed": 1.0,
+  "src_local": 30.7,
+  "overlay": "02_neck-g2-short-arc.png",
+  "file_dur": 5.3
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-03-03_shoulders-preview.mp4",
+  "start": 196.467,
+  "end": 201.8,
+  "kind": "window",
+  "scene": "03_shoulders",
+  "type": "preview",
+  "speed": 0.75,
+  "src_local": 8,
+  "overlay": "03_shoulders-g1-integrated.png",
+  "file_dur": 5.333
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-04-03_shoulders-sync.mp4",
+  "start": 220.7,
+  "end": 225,
+  "kind": "window",
+  "scene": "03_shoulders",
+  "type": "sync",
+  "speed": 1.0,
+  "src_local": 26.7,
+  "overlay": "03_shoulders-g2-integrated.png",
+  "file_dur": 4.3
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-05-04_wrists_grip-preview.mp4",
+  "start": 242.467,
+  "end": 247.8,
+  "kind": "window",
+  "scene": "04_wrists_grip",
+  "type": "preview",
+  "speed": 0.75,
+  "src_local": 6,
+  "overlay": "04_wrists_grip-g1-integrated.png",
+  "file_dur": 5.333
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep01-v3/build/overlays/window-06-04_wrists_grip-sync.mp4",
+  "start": 266.2,
+  "end": 270.5,
+  "kind": "window",
+  "scene": "04_wrists_grip",
+  "type": "sync",
+  "speed": 1.0,
+  "src_local": 24.2,
+  "overlay": "04_wrists_grip-g2-integrated.png",
+  "file_dur": 4.3
+ }
+]
