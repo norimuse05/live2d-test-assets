@@ -1,0 +1,227 @@
+{
+  "period_measurements": [
+    {
+      "scene": "02_neck",
+      "group": 1,
+      "local_start_seconds": 8.0,
+      "global_start_seconds": 144.0,
+      "local_end_seconds": 28.0,
+      "measured_periods_seconds": [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "repetitions": 4.0,
+      "maximum_phase_error_radians": 0.0
+    },
+    {
+      "scene": "02_neck",
+      "group": 2,
+      "local_start_seconds": 31.0,
+      "global_start_seconds": 167.0,
+      "local_end_seconds": 51.0,
+      "measured_periods_seconds": [
+        5.000000000000001,
+        5.000000000000001,
+        5.000000000000002,
+        4.9999999999999964
+      ],
+      "repetitions": 3.9999999999999996,
+      "maximum_phase_error_radians": 0.0
+    },
+    {
+      "scene": "03_shoulders",
+      "group": 1,
+      "local_start_seconds": 8.0,
+      "global_start_seconds": 202.0,
+      "local_end_seconds": 24.0,
+      "measured_periods_seconds": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "repetitions": 4.0,
+      "maximum_phase_error_radians": 0.0
+    },
+    {
+      "scene": "03_shoulders",
+      "group": 2,
+      "local_start_seconds": 27.0,
+      "global_start_seconds": 221.0,
+      "local_end_seconds": 43.0,
+      "measured_periods_seconds": [
+        3.9999999999999996,
+        3.9999999999999996,
+        3.999999999999999,
+        4.0
+      ],
+      "repetitions": 4.000000000000001,
+      "maximum_phase_error_radians": 0.0
+    },
+    {
+      "scene": "04_wrists_grip",
+      "group": 1,
+      "local_start_seconds": 6.0,
+      "global_start_seconds": 248.0,
+      "local_end_seconds": 22.0,
+      "measured_periods_seconds": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "repetitions": 4.0,
+      "maximum_phase_error_radians": 6.712626614557848e-07
+    },
+    {
+      "scene": "04_wrists_grip",
+      "group": 2,
+      "local_start_seconds": 24.5,
+      "global_start_seconds": 266.5,
+      "local_end_seconds": 40.5,
+      "measured_periods_seconds": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "repetitions": 4.0,
+      "maximum_phase_error_radians": 6.712626614557848e-07
+    }
+  ],
+  "neck_and_protected_controls": [
+    {
+      "scene": "02_neck",
+      "parameter": "ParamAngleX",
+      "minimum": -23.922,
+      "maximum": 23.922,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "02_neck",
+      "parameter": "ParamAngleY",
+      "minimum": -9.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "02_neck",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "02_neck",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "02_neck",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "02_neck",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ParamAngleX",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ParamAngleY",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "03_shoulders",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ParamAngleX",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ParamAngleY",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    },
+    {
+      "scene": "04_wrists_grip",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "exactly_equal_to_main": true
+    }
+  ],
+  "neck_full_parameter_dicts_identical": true,
+  "note": "All neck parameter dictionaries tested below, not only extrema",
+  "all_neck_parameter_dicts_identical": true,
+  "geometry_poses": 81,
+  "visible_triangle_sign_reversals": 0
+}
