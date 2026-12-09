@@ -4,7 +4,7 @@
 import json, os, subprocess, sys, numpy as np
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(HERE))
-MP4 = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "ep01-assembled-v3-1.mp4")
+MP4 = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "ep01-assembled-v3-2.mp4")
 TAG = os.path.basename(MP4)[len("ep01-assembled-"):-4]
 VD = os.path.join(HERE, "verify-" + TAG); os.makedirs(VD, exist_ok=True)
 res = {}
