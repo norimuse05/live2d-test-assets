@@ -1,0 +1,2272 @@
+{
+  "total_seconds": 604,
+  "timeline_samples": 18133,
+  "maximum_native_readback_error": 1.7763568394002505e-15,
+  "groups": [
+    {
+      "segment": "01_breath",
+      "group": 1,
+      "target_period_seconds": 8,
+      "expected_repetitions": 3,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ParamBreath",
+      "actual_repetitions": 3,
+      "measured_periods": [
+        8.0,
+        8.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "02_neck",
+      "group": 1,
+      "target_period_seconds": 5,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 4.0,
+      "measured_periods": [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "02_neck",
+      "group": 2,
+      "target_period_seconds": 5,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 3.9999999999999996,
+      "measured_periods": [
+        5.000000000000001,
+        5.000000000000001,
+        5.000000000000002,
+        4.9999999999999964
+      ],
+      "maximum_period_relative_error": 6.661338147750939e-16
+    },
+    {
+      "segment": "03_shoulders",
+      "group": 1,
+      "target_period_seconds": 4,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 4.0,
+      "measured_periods": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "03_shoulders",
+      "group": 2,
+      "target_period_seconds": 4,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 4.000000000000001,
+      "measured_periods": [
+        3.9999999999999996,
+        3.9999999999999996,
+        3.999999999999999,
+        4.0
+      ],
+      "maximum_period_relative_error": 2.220446049250313e-16
+    },
+    {
+      "segment": "04_wrists_grip",
+      "group": 1,
+      "target_period_seconds": 4,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 4.0,
+      "measured_periods": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "04_wrists_grip",
+      "group": 2,
+      "target_period_seconds": 4,
+      "expected_repetitions": 4,
+      "method": "Unwrapped atan2 of both Native circle controls",
+      "actual_repetitions": 4.0,
+      "measured_periods": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "04_wrists_grip",
+      "group": 3,
+      "target_period_seconds": 2,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExHandCloseR",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "05_forward_raise",
+      "group": 1,
+      "target_period_seconds": 6,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExArmFrontR",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 4,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "06_elbows",
+      "group": 1,
+      "target_period_seconds": 6,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExShoulderPose",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 4,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "group": 1,
+      "target_period_seconds": 5,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExToeUpR",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 4,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "group": 2,
+      "target_period_seconds": 5,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExHeelUpR",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        },
+        {
+          "repetition": 4,
+          "raise_seconds": 1.5,
+          "hold_seconds": 1.0,
+          "lower_seconds": 2.5
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "08_knee_right",
+      "group": 1,
+      "target_period_seconds": 6,
+      "expected_repetitions": 3,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExKneeR",
+      "actual_repetitions": 3,
+      "measured_periods": [
+        6.0,
+        6.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "08_knee_left",
+      "group": 1,
+      "target_period_seconds": 6,
+      "expected_repetitions": 3,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExKneeR",
+      "actual_repetitions": 3,
+      "measured_periods": [
+        6.0,
+        6.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "09_heel_march",
+      "group": 1,
+      "target_period_seconds": 6,
+      "expected_repetitions": 4,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExHeelUpR",
+      "actual_repetitions": 4,
+      "measured_periods": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "phase_measurements": [
+        {
+          "repetition": 1,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 2,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 3,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        },
+        {
+          "repetition": 4,
+          "raise_seconds": 2.0,
+          "hold_seconds": 1.0,
+          "lower_seconds": 3.0
+        }
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "09_heel_march",
+      "group": 2,
+      "target_period_seconds": 1,
+      "expected_repetitions": 8,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ExMarchR+ExMarchL",
+      "actual_repetitions": 8,
+      "measured_periods": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "maximum_period_relative_error": 0.0
+    },
+    {
+      "segment": "10_cooldown",
+      "group": 1,
+      "target_period_seconds": 8,
+      "expected_repetitions": 3,
+      "method": "Native peak plateaux / successive peak centers",
+      "parameter": "ParamBreath",
+      "actual_repetitions": 3,
+      "measured_periods": [
+        8.0,
+        8.0
+      ],
+      "maximum_period_relative_error": 0.0
+    }
+  ],
+  "march_peak_order": [
+    "R",
+    "L",
+    "R",
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+  ],
+  "range_checks": [
+    {
+      "segment": "intro",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "intro",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "01_breath",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ParamAngleX",
+      "minimum": -23.922,
+      "maximum": 23.922,
+      "source_minimum": -24.0,
+      "source_maximum": 24.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ParamAngleY",
+      "minimum": -9.0,
+      "maximum": 0.0,
+      "source_minimum": -9.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "02_neck",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExArmArtL",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExArmArtR",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExHandsLap",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExShoulderCircleX",
+      "minimum": -1.0,
+      "maximum": 1.0,
+      "source_minimum": -1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExShoulderCircleY",
+      "minimum": -1.0,
+      "maximum": 0.0,
+      "source_minimum": -1.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExShoulderPose",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "03_shoulders",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExArmArtL",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExArmArtR",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExArmFrontL",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExArmFrontR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExHandCloseL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExHandCloseR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExHandsLap",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristPitchL",
+      "minimum": -0.75,
+      "maximum": 0.0,
+      "source_minimum": -0.75,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristPitchR",
+      "minimum": -0.75,
+      "maximum": 0.0,
+      "source_minimum": -0.75,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristRollL",
+      "minimum": -18.0,
+      "maximum": 18.0,
+      "source_minimum": -18.0,
+      "source_maximum": 18.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ExWristRollR",
+      "minimum": -18.0,
+      "maximum": 18.0,
+      "source_minimum": -18.0,
+      "source_maximum": 18.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "04_wrists_grip",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExArmArtL",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExArmArtR",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExArmFrontL",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExArmFrontR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExHandsLap",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "05_forward_raise",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExArmArtL",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExArmArtR",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExArmFrontL",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExArmFrontR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExHandsLap",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExShoulderPose",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "06_elbows",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExHeelUpL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExHeelUpR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExToeUpL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExToeUpR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_right",
+      "parameter": "ExKneeR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_right",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_right",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_right",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_left",
+      "parameter": "ExKneeR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_left",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_left",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "08_knee_left",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExHeelUpL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExHeelUpR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExMarchL",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExMarchR",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "09_heel_march",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExArmArtL",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExArmArtR",
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "source_minimum": 0.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExArmRaiseL",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExArmRaiseR",
+      "minimum": 0.0,
+      "maximum": 30.0,
+      "source_minimum": 0.0,
+      "source_maximum": 30.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExElbowL",
+      "minimum": 0.0,
+      "maximum": 6.0,
+      "source_minimum": 0.0,
+      "source_maximum": 6.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExElbowR",
+      "minimum": 0.0,
+      "maximum": 6.0,
+      "source_minimum": 0.0,
+      "source_maximum": 6.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExExerciseActive",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExHandsLap",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "10_cooldown",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExArmArtL",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExArmArtR",
+      "minimum": 4.0,
+      "maximum": 4.0,
+      "source_minimum": 4.0,
+      "source_maximum": 4.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExElbowCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExElbowCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExExerciseActive",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExHandsLap",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "source_minimum": 1.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExShoulderShrug",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExTorsoSideBend",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExTorsoTwist",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExTwistFaceDetail",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExWristCoverL",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ExWristCoverR",
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "source_minimum": 0.0,
+      "source_maximum": 0.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ParamBreath",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ParamEyeLOpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    },
+    {
+      "segment": "closing",
+      "parameter": "ParamEyeROpen",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "source_minimum": 0.0,
+      "source_maximum": 1.0,
+      "within_source_amplitude": true
+    }
+  ],
+  "all_source_amplitudes_preserved": true
+}

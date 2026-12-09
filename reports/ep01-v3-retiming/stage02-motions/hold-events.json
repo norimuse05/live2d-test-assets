@@ -1,0 +1,236 @@
+[
+  {
+    "segment": "05_forward_raise",
+    "model": "front",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 300,
+    "last_frame": 330,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "05_forward_raise",
+    "model": "front",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 480,
+    "last_frame": 510,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "05_forward_raise",
+    "model": "front",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 660,
+    "last_frame": 690,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "05_forward_raise",
+    "model": "front",
+    "group": 1,
+    "repetition": 4,
+    "first_frame": 840,
+    "last_frame": 870,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "06_elbows",
+    "model": "front",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 240,
+    "last_frame": 270,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "06_elbows",
+    "model": "front",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 420,
+    "last_frame": 450,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "06_elbows",
+    "model": "front",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 600,
+    "last_frame": 630,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "06_elbows",
+    "model": "front",
+    "group": 1,
+    "repetition": 4,
+    "first_frame": 780,
+    "last_frame": 810,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 225,
+    "last_frame": 255,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 375,
+    "last_frame": 405,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 525,
+    "last_frame": 555,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 1,
+    "repetition": 4,
+    "first_frame": 675,
+    "last_frame": 705,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 2,
+    "repetition": 1,
+    "first_frame": 1005,
+    "last_frame": 1035,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 2,
+    "repetition": 2,
+    "first_frame": 1155,
+    "last_frame": 1185,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 2,
+    "repetition": 3,
+    "first_frame": 1305,
+    "last_frame": 1335,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "model": "front",
+    "group": 2,
+    "repetition": 4,
+    "first_frame": 1455,
+    "last_frame": 1485,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_right",
+    "model": "right",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 270,
+    "last_frame": 300,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_right",
+    "model": "right",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 450,
+    "last_frame": 480,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_right",
+    "model": "right",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 630,
+    "last_frame": 660,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_left",
+    "model": "left",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 135,
+    "last_frame": 165,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_left",
+    "model": "left",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 315,
+    "last_frame": 345,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "08_knee_left",
+    "model": "left",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 495,
+    "last_frame": 525,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "09_heel_march",
+    "model": "front",
+    "group": 1,
+    "repetition": 1,
+    "first_frame": 240,
+    "last_frame": 270,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "09_heel_march",
+    "model": "front",
+    "group": 1,
+    "repetition": 2,
+    "first_frame": 420,
+    "last_frame": 450,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "09_heel_march",
+    "model": "front",
+    "group": 1,
+    "repetition": 3,
+    "first_frame": 600,
+    "last_frame": 630,
+    "expected_hold_seconds": 1
+  },
+  {
+    "segment": "09_heel_march",
+    "model": "front",
+    "group": 1,
+    "repetition": 4,
+    "first_frame": 780,
+    "last_frame": 810,
+    "expected_hold_seconds": 1
+  }
+]
