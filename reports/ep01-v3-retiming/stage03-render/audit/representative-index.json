@@ -1,0 +1,67 @@
+[
+  {
+    "segment": "intro",
+    "local_frame": 1275,
+    "global_frame": 1275
+  },
+  {
+    "segment": "01_breath",
+    "local_frame": 741,
+    "global_frame": 3291
+  },
+  {
+    "segment": "02_neck",
+    "local_frame": 315,
+    "global_frame": 4395
+  },
+  {
+    "segment": "03_shoulders",
+    "local_frame": 300,
+    "global_frame": 6120
+  },
+  {
+    "segment": "04_wrists_grip",
+    "local_frame": 240,
+    "global_frame": 7500
+  },
+  {
+    "segment": "05_forward_raise",
+    "local_frame": 330,
+    "global_frame": 9270
+  },
+  {
+    "segment": "06_elbows",
+    "local_frame": 270,
+    "global_frame": 10410
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "local_frame": 255,
+    "global_frame": 11445
+  },
+  {
+    "segment": "08_knee_right",
+    "local_frame": 300,
+    "global_frame": 13230
+  },
+  {
+    "segment": "08_knee_left",
+    "local_frame": 165,
+    "global_frame": 13965
+  },
+  {
+    "segment": "09_heel_march",
+    "local_frame": 270,
+    "global_frame": 15000
+  },
+  {
+    "segment": "10_cooldown",
+    "local_frame": 300,
+    "global_frame": 16470
+  },
+  {
+    "segment": "closing",
+    "local_frame": 420,
+    "global_frame": 17700
+  }
+]

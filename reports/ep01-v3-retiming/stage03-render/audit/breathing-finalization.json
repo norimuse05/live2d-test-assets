@@ -1,0 +1,15 @@
+{
+  "video_sha256": "712272589003503ec945e4e1ead809c7cf675cc241b4538af0001b8f714d49d2",
+  "idle_breathing": "normal 4sec loop, first1sec blended with preceding segment; C1 joins to8sec exercise at20.7s and back to4sec at44.7s",
+  "exercise_inhale_global": [
+    105.7,
+    113.7,
+    121.7
+  ],
+  "exercise_exhale_global": [
+    109.7,
+    117.7,
+    125.7
+  ],
+  "duration_seconds": 51
+}

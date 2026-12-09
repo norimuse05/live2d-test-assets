@@ -1,0 +1,14 @@
+segment,model,start_seconds,start_frame,duration_seconds,frames
+intro,front,0,0,85,2550
+01_breath,front,85,2550,51,1530
+02_neck,front,136,4080,58,1740
+03_shoulders,front,194,5820,48,1440
+04_wrists_grip,front,242,7260,56,1680
+05_forward_raise,front,298,8940,40,1200
+06_elbows,front,338,10140,35,1050
+07_ankle_pumps,front,373,11190,58,1740
+08_knee_right,right,431,12930,29,870
+08_knee_left,left,460,13800,31,930
+09_heel_march,front,491,14730,48,1440
+10_cooldown,front,539,16170,37,1110
+closing,front,576,17280,28,840

@@ -1,0 +1,618 @@
+[
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 105.7,
+    "onset_global_frame": 3171,
+    "period": 8,
+    "inhale_global": 105.7,
+    "exhale_global": 109.7
+  },
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 113.7,
+    "onset_global_frame": 3411,
+    "period": 8,
+    "inhale_global": 113.7,
+    "exhale_global": 117.7
+  },
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 121.7,
+    "onset_global_frame": 3651,
+    "period": 8,
+    "inhale_global": 121.7,
+    "exhale_global": 125.7
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 144,
+    "onset_global_frame": 4320,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 149,
+    "onset_global_frame": 4470,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 154,
+    "onset_global_frame": 4620,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 159,
+    "onset_global_frame": 4770,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 1,
+    "onset_global": 167,
+    "onset_global_frame": 5010,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 2,
+    "onset_global": 172,
+    "onset_global_frame": 5160,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 3,
+    "onset_global": 177,
+    "onset_global_frame": 5310,
+    "period": 5
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 4,
+    "onset_global": 182,
+    "onset_global_frame": 5460,
+    "period": 5
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 202,
+    "onset_global_frame": 6060,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 206,
+    "onset_global_frame": 6180,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 210,
+    "onset_global_frame": 6300,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 214,
+    "onset_global_frame": 6420,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 1,
+    "onset_global": 221,
+    "onset_global_frame": 6630,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 2,
+    "onset_global": 225,
+    "onset_global_frame": 6750,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 3,
+    "onset_global": 229,
+    "onset_global_frame": 6870,
+    "period": 4
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 4,
+    "onset_global": 233,
+    "onset_global_frame": 6990,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 248,
+    "onset_global_frame": 7440,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 252,
+    "onset_global_frame": 7560,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 256,
+    "onset_global_frame": 7680,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 260,
+    "onset_global_frame": 7800,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 1,
+    "onset_global": 266.5,
+    "onset_global_frame": 7995,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 2,
+    "onset_global": 270.5,
+    "onset_global_frame": 8115,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 3,
+    "onset_global": 274.5,
+    "onset_global_frame": 8235,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 4,
+    "onset_global": 278.5,
+    "onset_global_frame": 8355,
+    "period": 4
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 1,
+    "onset_global": 287,
+    "onset_global_frame": 8610,
+    "period": 2
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 2,
+    "onset_global": 289,
+    "onset_global_frame": 8670,
+    "period": 2
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 3,
+    "onset_global": 291,
+    "onset_global_frame": 8730,
+    "period": 2
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 4,
+    "onset_global": 293,
+    "onset_global_frame": 8790,
+    "period": 2
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 306,
+    "onset_global_frame": 9180,
+    "period": 6,
+    "peak_global": 308,
+    "lower_global": 309
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 312,
+    "onset_global_frame": 9360,
+    "period": 6,
+    "peak_global": 314,
+    "lower_global": 315
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 318,
+    "onset_global_frame": 9540,
+    "period": 6,
+    "peak_global": 320,
+    "lower_global": 321
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 324,
+    "onset_global_frame": 9720,
+    "period": 6,
+    "peak_global": 326,
+    "lower_global": 327
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 344,
+    "onset_global_frame": 10320,
+    "period": 6,
+    "peak_global": 346,
+    "lower_global": 347
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 350,
+    "onset_global_frame": 10500,
+    "period": 6,
+    "peak_global": 352,
+    "lower_global": 353
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 356,
+    "onset_global_frame": 10680,
+    "period": 6,
+    "peak_global": 358,
+    "lower_global": 359
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 362,
+    "onset_global_frame": 10860,
+    "period": 6,
+    "peak_global": 364,
+    "lower_global": 365
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 379,
+    "onset_global_frame": 11370,
+    "period": 5,
+    "peak_global": 380.5,
+    "lower_global": 381.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 384,
+    "onset_global_frame": 11520,
+    "period": 5,
+    "peak_global": 385.5,
+    "lower_global": 386.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 389,
+    "onset_global_frame": 11670,
+    "period": 5,
+    "peak_global": 390.5,
+    "lower_global": 391.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 394,
+    "onset_global_frame": 11820,
+    "period": 5,
+    "peak_global": 395.5,
+    "lower_global": 396.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 1,
+    "onset_global": 405,
+    "onset_global_frame": 12150,
+    "period": 5,
+    "peak_global": 406.5,
+    "lower_global": 407.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 2,
+    "onset_global": 410,
+    "onset_global_frame": 12300,
+    "period": 5,
+    "peak_global": 411.5,
+    "lower_global": 412.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 3,
+    "onset_global": 415,
+    "onset_global_frame": 12450,
+    "period": 5,
+    "peak_global": 416.5,
+    "lower_global": 417.5
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 4,
+    "onset_global": 420,
+    "onset_global_frame": 12600,
+    "period": 5,
+    "peak_global": 421.5,
+    "lower_global": 422.5
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 438,
+    "onset_global_frame": 13140,
+    "period": 6,
+    "peak_global": 440,
+    "lower_global": 441
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 444,
+    "onset_global_frame": 13320,
+    "period": 6,
+    "peak_global": 446,
+    "lower_global": 447
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 450,
+    "onset_global_frame": 13500,
+    "period": 6,
+    "peak_global": 452,
+    "lower_global": 453
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 462.5,
+    "onset_global_frame": 13875,
+    "period": 6,
+    "peak_global": 464.5,
+    "lower_global": 465.5
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 468.5,
+    "onset_global_frame": 14055,
+    "period": 6,
+    "peak_global": 470.5,
+    "lower_global": 471.5
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 474.5,
+    "onset_global_frame": 14235,
+    "period": 6,
+    "peak_global": 476.5,
+    "lower_global": 477.5
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 497,
+    "onset_global_frame": 14910,
+    "period": 6,
+    "peak_global": 499,
+    "lower_global": 500
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 503,
+    "onset_global_frame": 15090,
+    "period": 6,
+    "peak_global": 505,
+    "lower_global": 506
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 509,
+    "onset_global_frame": 15270,
+    "period": 6,
+    "peak_global": 511,
+    "lower_global": 512
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 4,
+    "onset_global": 515,
+    "onset_global_frame": 15450,
+    "period": 6,
+    "peak_global": 517,
+    "lower_global": 518
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 1,
+    "onset_global": 527,
+    "onset_global_frame": 15810,
+    "period": 1,
+    "foot": "R"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 2,
+    "onset_global": 528,
+    "onset_global_frame": 15840,
+    "period": 1,
+    "foot": "L"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 3,
+    "onset_global": 529,
+    "onset_global_frame": 15870,
+    "period": 1,
+    "foot": "R"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 4,
+    "onset_global": 530,
+    "onset_global_frame": 15900,
+    "period": 1,
+    "foot": "L"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 5,
+    "onset_global": 531,
+    "onset_global_frame": 15930,
+    "period": 1,
+    "foot": "R"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 6,
+    "onset_global": 532,
+    "onset_global_frame": 15960,
+    "period": 1,
+    "foot": "L"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 7,
+    "onset_global": 533,
+    "onset_global_frame": 15990,
+    "period": 1,
+    "foot": "R"
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 8,
+    "onset_global": 534,
+    "onset_global_frame": 16020,
+    "period": 1,
+    "foot": "L"
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 1,
+    "onset_global": 545,
+    "onset_global_frame": 16350,
+    "period": 8,
+    "inhale_global": 545,
+    "exhale_global": 549
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 2,
+    "onset_global": 553,
+    "onset_global_frame": 16590,
+    "period": 8,
+    "inhale_global": 553,
+    "exhale_global": 557
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 3,
+    "onset_global": 561,
+    "onset_global_frame": 16830,
+    "period": 8,
+    "inhale_global": 561,
+    "exhale_global": 565
+  }
+]

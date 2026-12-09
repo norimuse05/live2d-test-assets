@@ -1,0 +1,17 @@
+{
+  "front": {
+    "path": "C:\\live2d-test\\assets\\reports\\model-round2\\final-A-R7\\secchan_round2_R7.cmo3",
+    "sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+    "uid": "9bd9dee1395e4edc9a4c40310f8085fc"
+  },
+  "right": {
+    "path": "C:\\live2d-test\\model-round2\\stage1r3\\secchan_round2_step01_color_right.cmo3",
+    "sha256": "ed268f4a3365fff2abfa2ddd39a5bae65131f28f622875e5b3d48457438c8161",
+    "uid": "c302852b4d0e4379b05c08fa60dbb0db"
+  },
+  "left": {
+    "path": "C:\\live2d-test\\model-round2\\stage1r3\\secchan_round2_step01_color_left.cmo3",
+    "sha256": "72a71546078a1e26e1caa19151941f3b7817c8354af3f733c5b8afeccb9162c2",
+    "uid": "10a70287ab084c61a4cf3febcd0b7b0e"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "segments": [
+    {
+      "segment": "intro",
+      "frames": 2550,
+      "start_seconds": 0,
+      "duration_seconds": 85,
+      "sha256": "9404679612cc3f41f0ff73e6ee4351acfdfa40fdbf04475b9e6c8f99487eb84e"
+    },
+    {
+      "segment": "01_breath",
+      "frames": 1530,
+      "start_seconds": 85,
+      "duration_seconds": 51,
+      "sha256": "712272589003503ec945e4e1ead809c7cf675cc241b4538af0001b8f714d49d2"
+    },
+    {
+      "segment": "02_neck",
+      "frames": 1740,
+      "start_seconds": 136,
+      "duration_seconds": 58,
+      "sha256": "d5b30468fc0ac70092a5ec58cf0410d1d8d6b4bb0d348d90d09436b0f638a0a9"
+    },
+    {
+      "segment": "03_shoulders",
+      "frames": 1440,
+      "start_seconds": 194,
+      "duration_seconds": 48,
+      "sha256": "34654a71775be17fb64bf5f080c1fef1e807f83a4daafd646b25bd94e81b6dc9"
+    },
+    {
+      "segment": "04_wrists_grip",
+      "frames": 1680,
+      "start_seconds": 242,
+      "duration_seconds": 56,
+      "sha256": "8c1c879bf7b8ec9d4bd5adcd9b6c8188dbe5c18a6820f511b79719da3be81c1b"
+    },
+    {
+      "segment": "05_forward_raise",
+      "frames": 1200,
+      "start_seconds": 298,
+      "duration_seconds": 40,
+      "sha256": "5d6687ce8d58495bf24ea719ea19e6538228e13b47dd5c0d5a5f946241f0ce52"
+    },
+    {
+      "segment": "06_elbows",
+      "frames": 1050,
+      "start_seconds": 338,
+      "duration_seconds": 35,
+      "sha256": "0fbcf99ce7d742233d3c318b05c74ae7d0eb1126c5605eab5f321d25a0bc2fce"
+    },
+    {
+      "segment": "07_ankle_pumps",
+      "frames": 1740,
+      "start_seconds": 373,
+      "duration_seconds": 58,
+      "sha256": "821642c13bb1a75b97003653c7eb292a62f1026c05d69622c233a8d3954b8243"
+    },
+    {
+      "segment": "08_knee_right",
+      "frames": 870,
+      "start_seconds": 431,
+      "duration_seconds": 29,
+      "sha256": "d3c90712b18c9186ee41f83ef21010ea9532c1671d294e102eea389e85572b5b"
+    },
+    {
+      "segment": "08_knee_left",
+      "frames": 930,
+      "start_seconds": 460,
+      "duration_seconds": 31,
+      "sha256": "ead2797eabae2b285ce8f679cd01b81da84816707b8c410d0db2f59e0eb8302a"
+    },
+    {
+      "segment": "09_heel_march",
+      "frames": 1440,
+      "start_seconds": 491,
+      "duration_seconds": 48,
+      "sha256": "2a744894d171aa1f3d0022728739c614d8175bbacfff16aaf70798e266a4c20d"
+    },
+    {
+      "segment": "10_cooldown",
+      "frames": 1110,
+      "start_seconds": 539,
+      "duration_seconds": 37,
+      "sha256": "0485306d8533f0ddb7bfac86aef1aa1fc10652a48ca5c36489610f67e162b857"
+    },
+    {
+      "segment": "closing",
+      "frames": 840,
+      "start_seconds": 576,
+      "duration_seconds": 28,
+      "sha256": "13752106c04883d532370fc3d2c01a5d9aa9fad845fc5d94c9cee42b42917676"
+    }
+  ],
+  "composed_pngs_verified": 4603,
+  "corrupt_intermediates_preserved_and_rebuilt": [
+    {
+      "preserved_corrupt_png_sha256": "4fc58e4cb0ba91b0b9b87d8fc8d063710ba2929ced06e7580a396d37fdf1ae7e",
+      "name": "front_p_87e638c489c24c6803b461e5.png",
+      "error": "broken PNG file (incomplete checksum in b'IDAT')",
+      "repaired_png_sha256": "b856e703c4ef4bfcb8c1e9d54de9b6a22bb8349ce91d797191e55d67f04f6d59"
+    }
+  ],
+  "all_source_models_unchanged": true,
+  "full_video_sha256": "f9d20ce3dd4b0bcaa655b838678ec4bc6aeb819ca0db80aeb1558c5472568d1c"
+}
