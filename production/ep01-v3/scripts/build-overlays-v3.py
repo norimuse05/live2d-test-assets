@@ -83,11 +83,20 @@ CROP_Y = {"03_shoulders": 240, "04_wrists_grip": 250}
 def window(i, w):
     scene = w["scene"]; c = dict(w["crop"])
     c["y"] = CROP_Y.get(scene, c["y"])
-    ov = os.path.join(ZW, "overlays", f"{scene}-g{w['group']}-{'short-arc' if scene == '02_neck' else 'integrated'}.png")
+    # 首: v3-2 から Codex の short-arc（頭頂で小さく見えない）をやめ、make-neck-arrow.py の大きい矢印を縮小後に重ねる
+    neck_big = scene == "02_neck" and os.environ.get("NECK_ARROW", "big") == "big"
+    if neck_big:
+        ov = os.path.join(ZW, "overlays", f"{scene}-g{w['group']}-head-only.png")  # 2048 側には何も足さない（下で透明化）
+    else:
+        ov = os.path.join(ZW, "overlays", f"{scene}-g{w['group']}-{'short-arc' if scene == '02_neck' else 'integrated'}.png")
+    big = os.path.join(OUT, f"neck-arrow-g{w['group']}.png")
     dur = w["end"] - w["start"]
     speed = w["speed"]
-    chain = (f"[0:v]trim={w['src_local']}:{w['src_local'] + w['src_dur']},setpts=PTS-STARTPTS[s];"
-             f"[s][1:v]overlay=0:0:shortest=1,crop={c['width']}:{c['height']}:{c['x']}:{c['y']},scale=460:460:flags=lanczos")
+    ovf = "format=rgba,colorchannelmixer=aa=0" if neck_big else "format=rgba"
+    chain = (f"[0:v]trim={w['src_local']}:{w['src_local'] + w['src_dur']},setpts=PTS-STARTPTS[s];[1:v]{ovf}[ov];"
+             f"[s][ov]overlay=0:0:shortest=1,crop={c['width']}:{c['height']}:{c['x']}:{c['y']},scale=460:460:flags=lanczos")
+    if neck_big:
+        chain += f"[sc];movie='{big}',loop=-1:1[ar];[sc][ar]overlay=0:0:shortest=1"
     if speed != 1.0:
         chain += f",setpts=PTS/{speed},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1"
     chain += (f",fps={FPS},tpad=stop_mode=clone:stop_duration=2,trim=0:{dur:.3f},setpts=PTS-STARTPTS,"
@@ -99,6 +108,7 @@ def window(i, w):
             "speed": speed, "src_local": w["src_local"], "overlay": os.path.basename(ov)}
 
 def main():
+    subprocess.run(["python3", os.path.join(HERE, "scripts", "make-neck-arrow.py")], check=True)
     kf = flipped_knee()
     meta = [panel_group(i, g, kf) for i, g in enumerate(PLAN["panels"])]
     meta += [window(i, w) for i, w in enumerate(PLAN["windows"])]

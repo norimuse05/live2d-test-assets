@@ -58,7 +58,7 @@
   "type": "preview",
   "speed": 1,
   "src_local": 8,
-  "overlay": "02_neck-g1-short-arc.png",
+  "overlay": "02_neck-g1-head-only.png",
   "file_dur": 5.0
  },
  {
@@ -70,7 +70,7 @@
   "type": "sync",
   "speed": 1.0,
   "src_local": 30.7,
-  "overlay": "02_neck-g2-short-arc.png",
+  "overlay": "02_neck-g2-head-only.png",
   "file_dur": 5.3
  },
  {
