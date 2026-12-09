@@ -1,0 +1,111 @@
+{
+  "segments": [
+    {
+      "scene": "01_breath",
+      "frames_including_endpoint": 1531,
+      "non_arm_controls_exactly_unchanged": true,
+      "maximum_native_readback_error": 3.552713678800501e-15,
+      "events": [
+        {
+          "repetition": 1,
+          "inhale_local": 20.7,
+          "exhale_local": 24.7,
+          "end_local": 28.7,
+          "inhale_global": 105.7,
+          "exhale_global": 109.7
+        },
+        {
+          "repetition": 2,
+          "inhale_local": 28.7,
+          "exhale_local": 32.7,
+          "end_local": 36.7,
+          "inhale_global": 113.7,
+          "exhale_global": 117.7
+        },
+        {
+          "repetition": 3,
+          "inhale_local": 36.7,
+          "exhale_local": 40.7,
+          "end_local": 44.7,
+          "inhale_global": 121.7,
+          "exhale_global": 125.7
+        }
+      ]
+    },
+    {
+      "scene": "10_cooldown",
+      "frames_including_endpoint": 1111,
+      "non_arm_controls_exactly_unchanged": true,
+      "maximum_native_readback_error": 3.552713678800501e-15,
+      "events": [
+        {
+          "repetition": 1,
+          "inhale_local": 6,
+          "exhale_local": 10,
+          "end_local": 14,
+          "inhale_global": 545,
+          "exhale_global": 549
+        },
+        {
+          "repetition": 2,
+          "inhale_local": 14,
+          "exhale_local": 18,
+          "end_local": 22,
+          "inhale_global": 553,
+          "exhale_global": 557
+        },
+        {
+          "repetition": 3,
+          "inhale_local": 22,
+          "exhale_local": 26,
+          "end_local": 30,
+          "inhale_global": 561,
+          "exhale_global": 565
+        }
+      ]
+    }
+  ],
+  "allowed_changed_controls": [
+    "ExArmArtL",
+    "ExArmArtR",
+    "ExArmFrontL",
+    "ExArmFrontR",
+    "ExArmRaiseL",
+    "ExArmRaiseR",
+    "ExElbowL",
+    "ExElbowR",
+    "ExExerciseActive",
+    "ExHandCloseL",
+    "ExHandCloseR",
+    "ExHandsLap",
+    "ExShoulderPose"
+  ],
+  "maximum_hand_step_1080p": 9.996760690497101,
+  "material_switches": [
+    {
+      "frame": 661,
+      "side": "R",
+      "movement_1080p": 4.782673312168766,
+      "material_switch": true
+    },
+    {
+      "frame": 661,
+      "side": "L",
+      "movement_1080p": 1.0095378935122958,
+      "material_switch": true
+    },
+    {
+      "frame": 821,
+      "side": "R",
+      "movement_1080p": 4.762394820039475,
+      "material_switch": true
+    },
+    {
+      "frame": 821,
+      "side": "L",
+      "movement_1080p": 0.9288247279055796,
+      "material_switch": true
+    }
+  ],
+  "all_exercise_active_keys_binary": true
+}

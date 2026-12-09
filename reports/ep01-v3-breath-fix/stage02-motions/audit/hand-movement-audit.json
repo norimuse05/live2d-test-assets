@@ -1,0 +1,314 @@
+{
+  "method": "Actual opaque material centroid embedded barycentrically in Native evaluated mesh; final1080p affine 1019/1792 + (450,30)",
+  "measurements": [
+    {
+      "scene": "01_breath",
+      "repetition": 1,
+      "inhale_local": 20.7,
+      "exhale_local": 24.7,
+      "end_local": 28.7,
+      "inhale_global": 105.7,
+      "exhale_global": 109.7,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    },
+    {
+      "scene": "01_breath",
+      "repetition": 2,
+      "inhale_local": 28.7,
+      "exhale_local": 32.7,
+      "end_local": 36.7,
+      "inhale_global": 113.7,
+      "exhale_global": 117.7,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    },
+    {
+      "scene": "01_breath",
+      "repetition": 3,
+      "inhale_local": 36.7,
+      "exhale_local": 40.7,
+      "end_local": 44.7,
+      "inhale_global": 121.7,
+      "exhale_global": 125.7,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    },
+    {
+      "scene": "10_cooldown",
+      "repetition": 1,
+      "inhale_local": 6,
+      "exhale_local": 10,
+      "end_local": 14,
+      "inhale_global": 545,
+      "exhale_global": 549,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    },
+    {
+      "scene": "10_cooldown",
+      "repetition": 2,
+      "inhale_local": 14,
+      "exhale_local": 18,
+      "end_local": 22,
+      "inhale_global": 553,
+      "exhale_global": 557,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    },
+    {
+      "scene": "10_cooldown",
+      "repetition": 3,
+      "inhale_local": 22,
+      "exhale_local": 26,
+      "end_local": 30,
+      "inhale_global": 561,
+      "exhale_global": 565,
+      "hands": {
+        "R": {
+          "movement_1080p": 374.63206820114584,
+          "rest": {
+            "material": "EP01_flat_hand_r_lap",
+            "point_1080p": [
+              881.5166240739404,
+              589.5555358440457
+            ]
+          },
+          "peak": {
+            "material": "hand_r",
+            "point_1080p": [
+              616.7936904651498,
+              324.46884257894834
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        },
+        "L": {
+          "movement_1080p": 373.66435092242153,
+          "rest": {
+            "material": "EP01_flat_hand_l_lap",
+            "point_1080p": [
+              1029.3745140391502,
+              589.062489405197
+            ]
+          },
+          "peak": {
+            "material": "hand_l",
+            "point_1080p": [
+              1302.9053396486797,
+              334.4923918060411
+            ]
+          },
+          "return_to_rest_1080p": 0.0
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "guid": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+      "name": "EP01_flat_hand_r_lap",
+      "texture_sha256": "5bcfb73e2b8cace285d190fc0b0d57bd73b78e70d372abfdc06f7eb205eb3805",
+      "sampled_opaque_points": 1157
+    },
+    {
+      "guid": "59cd8f4f-9949-4100-b9af-61953ea6e86e",
+      "name": "hand_l",
+      "texture_sha256": "c98b34f0b9597bf97746b4fd54a84521f1e3382ffb965e99cf3a33c9208db191",
+      "sampled_opaque_points": 1460
+    },
+    {
+      "guid": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+      "name": "EP01_flat_hand_l_lap",
+      "texture_sha256": "6336c4a3c70c738effc5da3edb9755faa67ff207f05a917b20f97932c69fb453",
+      "sampled_opaque_points": 1169
+    },
+    {
+      "guid": "646b1983-a4eb-43db-bb0d-6daa5f4c9de6",
+      "name": "hand_r",
+      "texture_sha256": "6cd089ee71447e7311d3ea4db63b5341f30f2b199d3375c538784c137a2cab97",
+      "sampled_opaque_points": 1552
+    }
+  ],
+  "minimum_movement_1080p": 373.66435092242153
+}
