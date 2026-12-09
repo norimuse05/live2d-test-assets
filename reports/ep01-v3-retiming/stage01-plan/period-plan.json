@@ -1,0 +1,614 @@
+[
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  },
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  },
+  {
+    "segment": "01_breath",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 1,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 2,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 3,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "02_neck",
+    "group": 2,
+    "repetition": 4,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 1,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 2,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 3,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "03_shoulders",
+    "group": 2,
+    "repetition": 4,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 1,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 2,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 3,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 2,
+    "repetition": 4,
+    "period_frames": 120,
+    "period_seconds": 4,
+    "target_seconds": 4,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 1,
+    "period_frames": 60,
+    "period_seconds": 2,
+    "target_seconds": 2,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 2,
+    "period_frames": 60,
+    "period_seconds": 2,
+    "target_seconds": 2,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 3,
+    "period_frames": 60,
+    "period_seconds": 2,
+    "target_seconds": 2,
+    "relative_error": 0
+  },
+  {
+    "segment": "04_wrists_grip",
+    "group": 3,
+    "repetition": 4,
+    "period_frames": 60,
+    "period_seconds": 2,
+    "target_seconds": 2,
+    "relative_error": 0
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "05_forward_raise",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "06_elbows",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 1,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 2,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 3,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "07_ankle_pumps",
+    "group": 2,
+    "repetition": 4,
+    "period_frames": 150,
+    "period_seconds": 5,
+    "target_seconds": 5,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_right",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "08_knee_left",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 1,
+    "repetition": 4,
+    "period_frames": 180,
+    "period_seconds": 6,
+    "target_seconds": 6,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 1,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 2,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 3,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 4,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 5,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 6,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 7,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "09_heel_march",
+    "group": 2,
+    "repetition": 8,
+    "period_frames": 30,
+    "period_seconds": 1,
+    "target_seconds": 1,
+    "relative_error": 0
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 1,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 2,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  },
+  {
+    "segment": "10_cooldown",
+    "group": 1,
+    "repetition": 3,
+    "period_frames": 240,
+    "period_seconds": 8,
+    "target_seconds": 8,
+    "relative_error": 0
+  }
+]
