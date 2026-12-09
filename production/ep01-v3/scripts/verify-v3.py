@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """完成 MP4 の検証: 形式・長さ・全フレームデコード、ラウドネス、声と動きの同期（音声の立ち上がり実測）、代表フレーム。
-結果を build/verify-v3.json と verify-v3/*.png に書く。"""
+結果を build/verify-<版>.json と verify-<版>/*.png に書く（版はファイル名の ep01-assembled- の後ろ）。"""
 import json, os, subprocess, sys, numpy as np
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(HERE))
-MP4 = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "ep01-assembled-v3.mp4")
-VD = os.path.join(HERE, "verify-v3"); os.makedirs(VD, exist_ok=True)
+MP4 = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "ep01-assembled-v3-1.mp4")
+TAG = os.path.basename(MP4)[len("ep01-assembled-"):-4]
+VD = os.path.join(HERE, "verify-" + TAG); os.makedirs(VD, exist_ok=True)
 res = {}
 def sh(cmd): return subprocess.run(cmd, capture_output=True, text=True)
 p = sh(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height,r_frame_rate,nb_frames,duration,sample_rate:format=duration",
@@ -47,7 +48,7 @@ for cu in cues:
 res["sync"] = sync
 for t in [12, 60, 100, 106, 110, 140, 146, 168, 198, 204, 222, 244, 250, 268, 290, 309, 380, 404, 440, 464, 498, 528, 546, 600]:
     sh(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", MP4, "-frames:v", "1", "-vf", "scale=960:-1", os.path.join(VD, f"v3-{t:03d}.png")])
-json.dump(res, open(os.path.join(HERE, "build", "verify-v3.json"), "w"), ensure_ascii=False, indent=1)
+json.dump(res, open(os.path.join(HERE, "build", "verify-" + TAG + ".json"), "w"), ensure_ascii=False, indent=1)
 print(json.dumps({k: v for k, v in res.items() if k != "sync"}, ensure_ascii=False, indent=1)[:3000])
 bad = [s for s in sync if s["diff"] is None or abs(s["diff"]) > 0.3]
 print(f"sync points {len(sync)}, |diff|>0.3 or not found: {len(bad)}")

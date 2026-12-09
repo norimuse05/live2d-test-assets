@@ -19,10 +19,17 @@ ZW = os.path.join(REPO, "reports/ep01-v3-zoom-windows")
 MAT = os.path.join(HERE, "materials")
 FPS = 30
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
-CLIPS = {"ankle-front": ("muscle-ankle-pump-front-v3.mp4", 5.0, 1.5, 2.5),   # (file, dur, peak, lower)
-         "heel": ("muscle-heel-raise-v3.5.mp4", 6.0, 2.0, 3.0),
-         "knee": ("muscle-knee-extension-v3.5.mp4", 6.0, 2.0, 3.0)}
-LABEL_BOX = (22, 22, 510, 152)  # 膝素材（800px）の焼き込みラベル枠（緑 #3B5948 の範囲 26–505×26–147 を実測）+4px
+# v3-1（2026-12-09 ノリ reassembly-note-v36.md）: 色を「上げ始めから赤」に直し、膝は骨盤を非表示にした版へ差し替え。
+# タイミング（上げ・保持・下げ）は v3.5 と同じ。v3 版を作り直すときは PANELS=v3 を指定する。
+if os.environ.get("PANELS") == "v3":
+    CLIPS = {"ankle-front": ("muscle-ankle-pump-front-v3.mp4", 5.0, 1.5, 2.5),   # (file, dur, peak, lower)
+             "heel": ("muscle-heel-raise-v3.5.mp4", 6.0, 2.0, 3.0),
+             "knee": ("muscle-knee-extension-v3.5.mp4", 6.0, 2.0, 3.0)}
+else:
+    CLIPS = {"ankle-front": ("muscle-ankle-pump-front-v3.1.mp4", 5.0, 1.5, 2.5),
+             "heel": ("muscle-heel-raise-v3.6.mp4", 6.0, 2.0, 3.0),
+             "knee": ("muscle-knee-extension-v3.6.mp4", 6.0, 2.0, 3.0)}
+LABEL_BOX = (22, 22, 510, 152)  # 膝素材（800px、v3.5・v3.6 とも同じ位置）の焼き込みラベル枠（緑 #3B5948 の範囲 26–505×26–147 を実測）+4px
 
 def band(text, path):
     im = Image.new("RGBA", (460, 56), (0x2F, 0x42, 0x30, 255)); d = ImageDraw.Draw(im)
@@ -37,7 +44,7 @@ def run(cmd):
 
 def flipped_knee():
     """膝 v3.5 の左脚用: 左右反転＋ラベルを元の向きで貼り直す"""
-    out = os.path.join(OUT, "muscle-knee-extension-v3.5-flipped-label-fixed.mp4")
+    out = os.path.join(OUT, CLIPS["knee"][0].replace(".mp4", "-flipped-label-fixed.mp4"))
     x0, y0, x1, y1 = LABEL_BOX
     run(["-i", os.path.join(MAT, CLIPS["knee"][0]), "-filter_complex",
          f"[0:v]split[a][b];[a]hflip[f];[b]crop={x1-x0}:{y1-y0}:{x0}:{y0}[lab];[f][lab]overlay={800-x1}:{y0}[v]",

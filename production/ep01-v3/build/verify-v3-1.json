@@ -1,0 +1,822 @@
+{
+ "probe": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "duration": "604.000000",
+    "nb_frames": "18120"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "r_frame_rate": "0/0",
+    "duration": "604.000000",
+    "nb_frames": "28314"
+   }
+  ],
+  "format": {
+   "duration": "604.000000"
+  }
+ },
+ "decode_errors": "",
+ "decoded_frames": 18120,
+ "ebur128": "Summary:\n\n  Integrated loudness:\n    I:         -15.5 LUFS\n    Threshold: -26.5 LUFS\n\n  Loudness range:\n    LRA:        12.4 LU\n    Threshold: -38.5 LUFS\n    LRA low:   -27.1 LUFS\n    LRA high:  -14.8 LUFS\n\n  True peak:\n    Peak:       -1.7 dBFS",
+ "sync": [
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 1,
+   "what": "吸気",
+   "motion": 105.7,
+   "voice_onset": 105.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 1,
+   "what": "呼気",
+   "motion": 109.7,
+   "voice_onset": 109.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 2,
+   "what": "吸気",
+   "motion": 113.7,
+   "voice_onset": 113.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 2,
+   "what": "呼気",
+   "motion": 117.7,
+   "voice_onset": 117.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 3,
+   "what": "吸気",
+   "motion": 121.7,
+   "voice_onset": 121.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "01_breath",
+   "group": 1,
+   "rep": 3,
+   "what": "呼気",
+   "motion": 125.7,
+   "voice_onset": 125.72,
+   "diff": 0.02
+  },
+  {
+   "segment": "02_neck",
+   "group": 1,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 144,
+   "voice_onset": 144.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 1,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 149,
+   "voice_onset": 149.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 1,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 154,
+   "voice_onset": 154.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 1,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 159,
+   "voice_onset": 159.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 2,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 167,
+   "voice_onset": 167.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 2,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 172,
+   "voice_onset": 172.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 2,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 177,
+   "voice_onset": 177.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "02_neck",
+   "group": 2,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 182,
+   "voice_onset": 182.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 1,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 202,
+   "voice_onset": 202.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 1,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 206,
+   "voice_onset": 206.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 1,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 210,
+   "voice_onset": 210.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 1,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 214,
+   "voice_onset": 214.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 2,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 221,
+   "voice_onset": 221.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 2,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 225,
+   "voice_onset": 225.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 2,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 229,
+   "voice_onset": 229.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "03_shoulders",
+   "group": 2,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 233,
+   "voice_onset": 233.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 1,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 248,
+   "voice_onset": 248.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 1,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 252,
+   "voice_onset": 252.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 1,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 256,
+   "voice_onset": 256.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 1,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 260,
+   "voice_onset": 260.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 2,
+   "rep": 1,
+   "what": "カウント",
+   "motion": 266.5,
+   "voice_onset": 266.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 2,
+   "rep": 2,
+   "what": "カウント",
+   "motion": 270.5,
+   "voice_onset": 270.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 2,
+   "rep": 3,
+   "what": "カウント",
+   "motion": 274.5,
+   "voice_onset": 274.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "04_wrists_grip",
+   "group": 2,
+   "rep": 4,
+   "what": "カウント",
+   "motion": 278.5,
+   "voice_onset": 278.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 306,
+   "voice_onset": 306.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 309,
+   "voice_onset": 309.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 312,
+   "voice_onset": 312.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 315,
+   "voice_onset": 315.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 318,
+   "voice_onset": 318.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 321,
+   "voice_onset": 321.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 4,
+   "what": "上げ",
+   "motion": 324,
+   "voice_onset": 324.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "05_forward_raise",
+   "group": 1,
+   "rep": 4,
+   "what": "下げ",
+   "motion": 327,
+   "voice_onset": 327.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 344,
+   "voice_onset": 344.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 347,
+   "voice_onset": 347.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 350,
+   "voice_onset": 350.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 353,
+   "voice_onset": 353.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 356,
+   "voice_onset": 356.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 359,
+   "voice_onset": 359.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 4,
+   "what": "上げ",
+   "motion": 362,
+   "voice_onset": 362.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "06_elbows",
+   "group": 1,
+   "rep": 4,
+   "what": "下げ",
+   "motion": 365,
+   "voice_onset": 365.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 379,
+   "voice_onset": 379.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 381.5,
+   "voice_onset": 381.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 384,
+   "voice_onset": 384.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 386.5,
+   "voice_onset": 386.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 389,
+   "voice_onset": 389.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 391.5,
+   "voice_onset": 391.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 4,
+   "what": "上げ",
+   "motion": 394,
+   "voice_onset": 394.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 1,
+   "rep": 4,
+   "what": "下げ",
+   "motion": 396.5,
+   "voice_onset": 396.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 405,
+   "voice_onset": 405.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 407.5,
+   "voice_onset": 407.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 410,
+   "voice_onset": 410.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 412.5,
+   "voice_onset": 412.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 415,
+   "voice_onset": 415.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 417.5,
+   "voice_onset": 417.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 4,
+   "what": "上げ",
+   "motion": 420,
+   "voice_onset": 420.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "07_ankle_pumps",
+   "group": 2,
+   "rep": 4,
+   "what": "下げ",
+   "motion": 422.5,
+   "voice_onset": 422.52,
+   "diff": 0.02
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 438,
+   "voice_onset": 438.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 441,
+   "voice_onset": 441.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 444,
+   "voice_onset": 444.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 447,
+   "voice_onset": 447.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 450,
+   "voice_onset": 450.01,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_right",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 453,
+   "voice_onset": 453.0,
+   "diff": 0.0
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 462.5,
+   "voice_onset": 462.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 465.5,
+   "voice_onset": 465.5,
+   "diff": 0.0
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 468.5,
+   "voice_onset": 468.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 471.5,
+   "voice_onset": 471.5,
+   "diff": 0.0
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 474.5,
+   "voice_onset": 474.51,
+   "diff": 0.01
+  },
+  {
+   "segment": "08_knee_left",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 477.5,
+   "voice_onset": 477.5,
+   "diff": 0.0
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 1,
+   "what": "上げ",
+   "motion": 497,
+   "voice_onset": 497.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 1,
+   "what": "下げ",
+   "motion": 500,
+   "voice_onset": 500.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 2,
+   "what": "上げ",
+   "motion": 503,
+   "voice_onset": 503.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 2,
+   "what": "下げ",
+   "motion": 506,
+   "voice_onset": 506.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 3,
+   "what": "上げ",
+   "motion": 509,
+   "voice_onset": 509.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 3,
+   "what": "下げ",
+   "motion": 512,
+   "voice_onset": 512.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 4,
+   "what": "上げ",
+   "motion": 515,
+   "voice_onset": 515.04,
+   "diff": 0.04
+  },
+  {
+   "segment": "09_heel_march",
+   "group": 1,
+   "rep": 4,
+   "what": "下げ",
+   "motion": 518,
+   "voice_onset": 518.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 1,
+   "what": "吸気",
+   "motion": 545,
+   "voice_onset": 545.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 1,
+   "what": "呼気",
+   "motion": 549,
+   "voice_onset": 549.03,
+   "diff": 0.03
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 2,
+   "what": "吸気",
+   "motion": 553,
+   "voice_onset": 553.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 2,
+   "what": "呼気",
+   "motion": 557,
+   "voice_onset": 557.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 3,
+   "what": "吸気",
+   "motion": 561,
+   "voice_onset": 561.02,
+   "diff": 0.02
+  },
+  {
+   "segment": "10_cooldown",
+   "group": 1,
+   "rep": 3,
+   "what": "呼気",
+   "motion": 565,
+   "voice_onset": 565.02,
+   "diff": 0.02
+  }
+ ]
+}
