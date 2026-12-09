@@ -1,0 +1,174 @@
+[
+  {
+    "scene": "03_shoulders",
+    "frame": 135,
+    "local_seconds": 4.5,
+    "main_parameter_changes": {
+      "ExArmArtL": [
+        1.0,
+        2.0
+      ],
+      "ExArmArtR": [
+        1.0,
+        2.0
+      ],
+      "ExShoulderPose": [
+        0.451,
+        0.5
+      ],
+      "ParamBreath": [
+        0.872,
+        0.854
+      ]
+    },
+    "circle_controls_before_after": {
+      "ExShoulderCircleX": [
+        0.0,
+        0.0
+      ],
+      "ExShoulderCircleY": [
+        0.0,
+        0.0
+      ],
+      "ExWristRollR": [
+        0,
+        0
+      ],
+      "ExWristPitchR": [
+        0,
+        0
+      ]
+    },
+    "outside_rotation_intervals": true
+  },
+  {
+    "scene": "03_shoulders",
+    "frame": 1329,
+    "local_seconds": 44.3,
+    "main_parameter_changes": {
+      "ExShoulderPose": [
+        0.431,
+        0.298
+      ],
+      "ParamBreath": [
+        0.957,
+        0.946
+      ]
+    },
+    "circle_controls_before_after": {
+      "ExShoulderCircleX": [
+        0.0,
+        0.0
+      ],
+      "ExShoulderCircleY": [
+        0.0,
+        0.0
+      ],
+      "ExWristRollR": [
+        0,
+        0
+      ],
+      "ExWristPitchR": [
+        0,
+        0
+      ]
+    },
+    "outside_rotation_intervals": true
+  },
+  {
+    "scene": "04_wrists_grip",
+    "frame": 1608,
+    "local_seconds": 53.6,
+    "main_parameter_changes": {
+      "ExArmArtL": [
+        2.0,
+        1.0
+      ],
+      "ExArmArtR": [
+        2.0,
+        1.0
+      ],
+      "ExArmFrontL": [
+        22.613,
+        19.44
+      ],
+      "ExArmFrontR": [
+        22.613,
+        19.44
+      ],
+      "ParamBreath": [
+        0.111,
+        0.095
+      ],
+      "ParamEyeLOpen": [
+        0.667,
+        1.0
+      ],
+      "ParamEyeROpen": [
+        0.667,
+        1.0
+      ]
+    },
+    "circle_controls_before_after": {
+      "ExShoulderCircleX": [
+        0,
+        0
+      ],
+      "ExShoulderCircleY": [
+        0,
+        0
+      ],
+      "ExWristRollR": [
+        0.0,
+        0.0
+      ],
+      "ExWristPitchR": [
+        0.0,
+        0.0
+      ]
+    },
+    "outside_rotation_intervals": true
+  },
+  {
+    "scene": "04_wrists_grip",
+    "frame": 1648,
+    "local_seconds": 54.93333333333333,
+    "main_parameter_changes": {
+      "ExArmArtL": [
+        0.0,
+        4.0
+      ],
+      "ExArmArtR": [
+        0.0,
+        4.0
+      ],
+      "ExHandsLap": [
+        0.401,
+        0.516
+      ],
+      "ParamBreath": [
+        0.42200000000000004,
+        0.448
+      ]
+    },
+    "circle_controls_before_after": {
+      "ExShoulderCircleX": [
+        0,
+        0
+      ],
+      "ExShoulderCircleY": [
+        0,
+        0
+      ],
+      "ExWristRollR": [
+        0.0,
+        0.0
+      ],
+      "ExWristPitchR": [
+        0.0,
+        0.0
+      ]
+    },
+    "outside_rotation_intervals": true
+  }
+]

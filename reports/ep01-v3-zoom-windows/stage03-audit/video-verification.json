@@ -1,0 +1,723 @@
+[
+  {
+    "file": "02_neck-clean-2048.mp4",
+    "decoded_frames": 1740,
+    "seconds": 58.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 8369154,
+    "sha256": "3188b06957c68bfd0502be38a92a55dfe6883381b65e46407199370e504b310b",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.22536902141279
+      },
+      {
+        "frame": 86,
+        "psnr_db": 45.16650661831979
+      },
+      {
+        "frame": 173,
+        "psnr_db": 45.10511378739041
+      },
+      {
+        "frame": 260,
+        "psnr_db": 45.356546909503884
+      },
+      {
+        "frame": 347,
+        "psnr_db": 45.09344976041941
+      },
+      {
+        "frame": 434,
+        "psnr_db": 45.0203711572287
+      },
+      {
+        "frame": 521,
+        "psnr_db": 45.116522662111706
+      },
+      {
+        "frame": 608,
+        "psnr_db": 45.15599731302827
+      },
+      {
+        "frame": 695,
+        "psnr_db": 45.01807607107966
+      },
+      {
+        "frame": 782,
+        "psnr_db": 45.12812858216493
+      },
+      {
+        "frame": 869,
+        "psnr_db": 45.20651724615697
+      },
+      {
+        "frame": 956,
+        "psnr_db": 45.101124366807746
+      },
+      {
+        "frame": 1043,
+        "psnr_db": 45.11488606246854
+      },
+      {
+        "frame": 1130,
+        "psnr_db": 45.107614328399066
+      },
+      {
+        "frame": 1217,
+        "psnr_db": 45.00493251244899
+      },
+      {
+        "frame": 1304,
+        "psnr_db": 45.10702247646168
+      },
+      {
+        "frame": 1391,
+        "psnr_db": 45.029960642015716
+      },
+      {
+        "frame": 1478,
+        "psnr_db": 45.01455782214108
+      },
+      {
+        "frame": 1565,
+        "psnr_db": 45.28713328658495
+      },
+      {
+        "frame": 1652,
+        "psnr_db": 45.14872543238123
+      },
+      {
+        "frame": 1739,
+        "psnr_db": 45.08865945256563
+      }
+    ],
+    "minimum_psnr_db": 45.00493251244899,
+    "maximum_crop_luma_jump": {
+      "frame": 1305,
+      "mean_absolute_luma_delta": 0.8026465028355387
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "02_neck-ghost-2048.mp4",
+    "decoded_frames": 1740,
+    "seconds": 58.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 8382311,
+    "sha256": "693def00af56aef4aa78b3b7d1c3814f1360cdcafbe6304f24dc3b5378a5d540",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.22536902141279
+      },
+      {
+        "frame": 86,
+        "psnr_db": 45.16650661831979
+      },
+      {
+        "frame": 173,
+        "psnr_db": 45.10511378739041
+      },
+      {
+        "frame": 260,
+        "psnr_db": 45.35239664130231
+      },
+      {
+        "frame": 347,
+        "psnr_db": 45.08575787649919
+      },
+      {
+        "frame": 434,
+        "psnr_db": 45.01462064107272
+      },
+      {
+        "frame": 521,
+        "psnr_db": 45.11190784102391
+      },
+      {
+        "frame": 608,
+        "psnr_db": 45.14163079515241
+      },
+      {
+        "frame": 695,
+        "psnr_db": 45.00700209806357
+      },
+      {
+        "frame": 782,
+        "psnr_db": 45.126401890470135
+      },
+      {
+        "frame": 869,
+        "psnr_db": 45.20768392096093
+      },
+      {
+        "frame": 956,
+        "psnr_db": 45.096536339372776
+      },
+      {
+        "frame": 1043,
+        "psnr_db": 45.11003384570705
+      },
+      {
+        "frame": 1130,
+        "psnr_db": 45.10003594815896
+      },
+      {
+        "frame": 1217,
+        "psnr_db": 45.00182099827215
+      },
+      {
+        "frame": 1304,
+        "psnr_db": 45.098936468799906
+      },
+      {
+        "frame": 1391,
+        "psnr_db": 45.02411539239836
+      },
+      {
+        "frame": 1478,
+        "psnr_db": 45.01248581198669
+      },
+      {
+        "frame": 1565,
+        "psnr_db": 45.28713328658495
+      },
+      {
+        "frame": 1652,
+        "psnr_db": 45.14872543238123
+      },
+      {
+        "frame": 1739,
+        "psnr_db": 45.08865945256563
+      }
+    ],
+    "minimum_psnr_db": 45.00182099827215,
+    "maximum_crop_luma_jump": {
+      "frame": 1305,
+      "mean_absolute_luma_delta": 0.8013610586011343
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "04_wrists_grip-clean-2048.mp4",
+    "decoded_frames": 1680,
+    "seconds": 56.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 7372984,
+    "sha256": "8d6e57988dbb0f1475f0c6e017a7d193d4aff26ec121032a3d8e9a8f56f1c756",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.214991433975186
+      },
+      {
+        "frame": 83,
+        "psnr_db": 45.17244343313979
+      },
+      {
+        "frame": 167,
+        "psnr_db": 45.09009802950145
+      },
+      {
+        "frame": 251,
+        "psnr_db": 45.0437497616698
+      },
+      {
+        "frame": 335,
+        "psnr_db": 45.19254154004021
+      },
+      {
+        "frame": 419,
+        "psnr_db": 45.06108672699182
+      },
+      {
+        "frame": 503,
+        "psnr_db": 45.09259559575768
+      },
+      {
+        "frame": 587,
+        "psnr_db": 45.104907952956914
+      },
+      {
+        "frame": 671,
+        "psnr_db": 45.286889234769674
+      },
+      {
+        "frame": 755,
+        "psnr_db": 45.089257887920766
+      },
+      {
+        "frame": 839,
+        "psnr_db": 45.05111260396297
+      },
+      {
+        "frame": 923,
+        "psnr_db": 45.13755018430723
+      },
+      {
+        "frame": 1007,
+        "psnr_db": 45.06422976561939
+      },
+      {
+        "frame": 1091,
+        "psnr_db": 45.12107870375205
+      },
+      {
+        "frame": 1175,
+        "psnr_db": 45.11148641002957
+      },
+      {
+        "frame": 1259,
+        "psnr_db": 45.179502908194486
+      },
+      {
+        "frame": 1343,
+        "psnr_db": 45.26337139797327
+      },
+      {
+        "frame": 1427,
+        "psnr_db": 45.30514287079193
+      },
+      {
+        "frame": 1511,
+        "psnr_db": 45.38463499727661
+      },
+      {
+        "frame": 1595,
+        "psnr_db": 45.28257280684154
+      },
+      {
+        "frame": 1679,
+        "psnr_db": 45.0827797110131
+      }
+    ],
+    "minimum_psnr_db": 45.0437497616698,
+    "maximum_crop_luma_jump": {
+      "frame": 1608,
+      "mean_absolute_luma_delta": 4.096635160680529
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "04_wrists_grip-ghost-2048.mp4",
+    "decoded_frames": 1680,
+    "seconds": 56.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 7422968,
+    "sha256": "ece4c1a7ab4fb3c788ae4c2853c4304c0bfa7f1972cac1f988e96f33e957210e",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.214991433975186
+      },
+      {
+        "frame": 83,
+        "psnr_db": 45.17244343313979
+      },
+      {
+        "frame": 167,
+        "psnr_db": 45.09009802950145
+      },
+      {
+        "frame": 251,
+        "psnr_db": 45.022124015025895
+      },
+      {
+        "frame": 335,
+        "psnr_db": 45.17562601271501
+      },
+      {
+        "frame": 419,
+        "psnr_db": 45.02863815148019
+      },
+      {
+        "frame": 503,
+        "psnr_db": 45.06678340267381
+      },
+      {
+        "frame": 587,
+        "psnr_db": 45.081552210122894
+      },
+      {
+        "frame": 671,
+        "psnr_db": 45.28481113603479
+      },
+      {
+        "frame": 755,
+        "psnr_db": 45.07256692544576
+      },
+      {
+        "frame": 839,
+        "psnr_db": 45.02383082989522
+      },
+      {
+        "frame": 923,
+        "psnr_db": 45.12193192946026
+      },
+      {
+        "frame": 1007,
+        "psnr_db": 45.04527971113188
+      },
+      {
+        "frame": 1091,
+        "psnr_db": 45.0913533184132
+      },
+      {
+        "frame": 1175,
+        "psnr_db": 45.098122772275026
+      },
+      {
+        "frame": 1259,
+        "psnr_db": 45.18020409842058
+      },
+      {
+        "frame": 1343,
+        "psnr_db": 45.26337139797327
+      },
+      {
+        "frame": 1427,
+        "psnr_db": 45.30514287079193
+      },
+      {
+        "frame": 1511,
+        "psnr_db": 45.38463499727661
+      },
+      {
+        "frame": 1595,
+        "psnr_db": 45.28257280684154
+      },
+      {
+        "frame": 1679,
+        "psnr_db": 45.0827797110131
+      }
+    ],
+    "minimum_psnr_db": 45.022124015025895,
+    "maximum_crop_luma_jump": {
+      "frame": 1608,
+      "mean_absolute_luma_delta": 4.096635160680529
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "03_shoulders-clean-2048.mp4",
+    "decoded_frames": 1440,
+    "seconds": 48.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 7501117,
+    "sha256": "8e0c38242a3589e2ba46d0e6428e81c10e582395d390864030cc7ff329d34c2e",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.214991433975186
+      },
+      {
+        "frame": 71,
+        "psnr_db": 44.913961454933975
+      },
+      {
+        "frame": 143,
+        "psnr_db": 44.72995303640842
+      },
+      {
+        "frame": 215,
+        "psnr_db": 45.09953305895347
+      },
+      {
+        "frame": 287,
+        "psnr_db": 45.04419807498053
+      },
+      {
+        "frame": 359,
+        "psnr_db": 45.04958059864887
+      },
+      {
+        "frame": 431,
+        "psnr_db": 45.08064258484548
+      },
+      {
+        "frame": 503,
+        "psnr_db": 45.06501771242914
+      },
+      {
+        "frame": 575,
+        "psnr_db": 45.08719583497491
+      },
+      {
+        "frame": 647,
+        "psnr_db": 45.02704818113676
+      },
+      {
+        "frame": 719,
+        "psnr_db": 45.01733350046016
+      },
+      {
+        "frame": 791,
+        "psnr_db": 45.405788719121134
+      },
+      {
+        "frame": 863,
+        "psnr_db": 45.077769598298225
+      },
+      {
+        "frame": 935,
+        "psnr_db": 45.06367138954927
+      },
+      {
+        "frame": 1007,
+        "psnr_db": 45.00085556010764
+      },
+      {
+        "frame": 1079,
+        "psnr_db": 44.99840749960171
+      },
+      {
+        "frame": 1151,
+        "psnr_db": 45.09533102409678
+      },
+      {
+        "frame": 1223,
+        "psnr_db": 45.08733780740098
+      },
+      {
+        "frame": 1295,
+        "psnr_db": 45.23656067490773
+      },
+      {
+        "frame": 1367,
+        "psnr_db": 45.066467567307924
+      },
+      {
+        "frame": 1439,
+        "psnr_db": 45.05886309490978
+      }
+    ],
+    "minimum_psnr_db": 44.72995303640842,
+    "maximum_crop_luma_jump": {
+      "frame": 1329,
+      "mean_absolute_luma_delta": 4.515538752362949
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "03_shoulders-ghost-2048.mp4",
+    "decoded_frames": 1440,
+    "seconds": 48.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 7710963,
+    "sha256": "d2882490e3710ceae93744458e4cb555734f96fc21ea817362af097a326ded1c",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.214991433975186
+      },
+      {
+        "frame": 71,
+        "psnr_db": 44.913961454933975
+      },
+      {
+        "frame": 143,
+        "psnr_db": 44.72995303640842
+      },
+      {
+        "frame": 215,
+        "psnr_db": 45.09953305895347
+      },
+      {
+        "frame": 287,
+        "psnr_db": 44.978210455076066
+      },
+      {
+        "frame": 359,
+        "psnr_db": 44.97922850352833
+      },
+      {
+        "frame": 431,
+        "psnr_db": 45.0194025986118
+      },
+      {
+        "frame": 503,
+        "psnr_db": 44.98529614232445
+      },
+      {
+        "frame": 575,
+        "psnr_db": 45.023802644707224
+      },
+      {
+        "frame": 647,
+        "psnr_db": 44.95946412588851
+      },
+      {
+        "frame": 719,
+        "psnr_db": 44.962416298544035
+      },
+      {
+        "frame": 791,
+        "psnr_db": 45.405788719121134
+      },
+      {
+        "frame": 863,
+        "psnr_db": 45.020019388991514
+      },
+      {
+        "frame": 935,
+        "psnr_db": 45.01477962923846
+      },
+      {
+        "frame": 1007,
+        "psnr_db": 44.96774900021571
+      },
+      {
+        "frame": 1079,
+        "psnr_db": 44.9333856440153
+      },
+      {
+        "frame": 1151,
+        "psnr_db": 45.02051534659429
+      },
+      {
+        "frame": 1223,
+        "psnr_db": 45.01055074091962
+      },
+      {
+        "frame": 1295,
+        "psnr_db": 45.2347185832133
+      },
+      {
+        "frame": 1367,
+        "psnr_db": 45.06978336436184
+      },
+      {
+        "frame": 1439,
+        "psnr_db": 45.061319435152605
+      }
+    ],
+    "minimum_psnr_db": 44.72995303640842,
+    "maximum_crop_luma_jump": {
+      "frame": 1329,
+      "mean_absolute_luma_delta": 4.517202268431002
+    },
+    "monotonic_timestamps": true
+  },
+  {
+    "file": "03_shoulders-front-arrow-2048.mp4",
+    "decoded_frames": 480,
+    "seconds": 16.0,
+    "width": 2048,
+    "height": 2048,
+    "fps": 30,
+    "audio_streams": 0,
+    "bytes": 2614727,
+    "sha256": "a4865b4f48503b3c22110114a0a68b4f0b8a71cc40cb77fe2fbbad919a9f3753",
+    "sampled_source_comparisons": [
+      {
+        "frame": 0,
+        "psnr_db": 45.10189566692542
+      },
+      {
+        "frame": 23,
+        "psnr_db": 44.97527623657496
+      },
+      {
+        "frame": 47,
+        "psnr_db": 44.9039877028578
+      },
+      {
+        "frame": 71,
+        "psnr_db": 44.977419398276474
+      },
+      {
+        "frame": 95,
+        "psnr_db": 44.94740432161913
+      },
+      {
+        "frame": 119,
+        "psnr_db": 44.92115282967295
+      },
+      {
+        "frame": 143,
+        "psnr_db": 44.93744587954171
+      },
+      {
+        "frame": 167,
+        "psnr_db": 44.89914724091744
+      },
+      {
+        "frame": 191,
+        "psnr_db": 44.967544242943084
+      },
+      {
+        "frame": 215,
+        "psnr_db": 44.93288945489929
+      },
+      {
+        "frame": 239,
+        "psnr_db": 44.90039527802891
+      },
+      {
+        "frame": 263,
+        "psnr_db": 45.089016482230576
+      },
+      {
+        "frame": 287,
+        "psnr_db": 44.95603622244922
+      },
+      {
+        "frame": 311,
+        "psnr_db": 45.028913059813306
+      },
+      {
+        "frame": 335,
+        "psnr_db": 44.987962284234364
+      },
+      {
+        "frame": 359,
+        "psnr_db": 44.95125627137276
+      },
+      {
+        "frame": 383,
+        "psnr_db": 44.97519595951155
+      },
+      {
+        "frame": 407,
+        "psnr_db": 44.92240770215496
+      },
+      {
+        "frame": 431,
+        "psnr_db": 45.00791845636869
+      },
+      {
+        "frame": 455,
+        "psnr_db": 44.962361551889984
+      },
+      {
+        "frame": 479,
+        "psnr_db": 44.99212884487443
+      }
+    ],
+    "minimum_psnr_db": 44.89914724091744,
+    "maximum_crop_luma_jump": {
+      "frame": 164,
+      "mean_absolute_luma_delta": 0.25474480151228734
+    },
+    "monotonic_timestamps": true
+  }
+]

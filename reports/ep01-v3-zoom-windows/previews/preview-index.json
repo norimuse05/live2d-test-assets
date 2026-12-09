@@ -1,0 +1,50 @@
+[
+  {
+    "scene": "02_neck",
+    "group": 1,
+    "preview_start_seconds": 0.0,
+    "source_local_start_seconds": 8.0,
+    "source_main_start_seconds": 144.0,
+    "seconds": 5.0
+  },
+  {
+    "scene": "02_neck",
+    "group": 2,
+    "preview_start_seconds": 5.0,
+    "source_local_start_seconds": 31.0,
+    "source_main_start_seconds": 167.0,
+    "seconds": 5.0
+  },
+  {
+    "scene": "03_shoulders",
+    "group": 1,
+    "preview_start_seconds": 10.0,
+    "source_local_start_seconds": 8.0,
+    "source_main_start_seconds": 202.0,
+    "seconds": 4.0
+  },
+  {
+    "scene": "03_shoulders",
+    "group": 2,
+    "preview_start_seconds": 14.0,
+    "source_local_start_seconds": 27.0,
+    "source_main_start_seconds": 221.0,
+    "seconds": 4.0
+  },
+  {
+    "scene": "04_wrists_grip",
+    "group": 1,
+    "preview_start_seconds": 18.0,
+    "source_local_start_seconds": 6.0,
+    "source_main_start_seconds": 248.0,
+    "seconds": 4.0
+  },
+  {
+    "scene": "04_wrists_grip",
+    "group": 2,
+    "preview_start_seconds": 22.0,
+    "source_local_start_seconds": 24.5,
+    "source_main_start_seconds": 266.5,
+    "seconds": 4.0
+  }
+]

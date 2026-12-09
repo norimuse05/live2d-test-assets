@@ -1,0 +1,26 @@
+[
+  {
+    "scene": "02_neck",
+    "frames": [
+      1305,
+      466
+    ],
+    "method": "Two separated peaks of adjacent-frame mean luma difference, inspect each with its previous encoded frame; blinking can rank highest"
+  },
+  {
+    "scene": "03_shoulders",
+    "frames": [
+      1329,
+      135
+    ],
+    "method": "Two separated peaks of adjacent-frame mean luma difference, inspect each with its previous encoded frame; blinking can rank highest"
+  },
+  {
+    "scene": "04_wrists_grip",
+    "frames": [
+      1608,
+      1648
+    ],
+    "method": "Two separated peaks of adjacent-frame mean luma difference, inspect each with its previous encoded frame; blinking can rank highest"
+  }
+]

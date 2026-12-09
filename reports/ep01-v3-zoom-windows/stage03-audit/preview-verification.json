@@ -1,0 +1,74 @@
+[
+  {
+    "file": "02_neck-460-comparison.mp4",
+    "frames": 300,
+    "seconds": 10.0,
+    "width": 1380,
+    "height": 460,
+    "audio_streams": 0,
+    "sha256": "978d1425ff75fcb426ccd3fb6316ab21618b06a5cb00a1c467fbfb71aefdce4a"
+  },
+  {
+    "file": "02_neck-window-in-main-1080p.mp4",
+    "frames": 300,
+    "seconds": 10.0,
+    "width": 1920,
+    "height": 1080,
+    "audio_streams": 0,
+    "sha256": "b3617d469ad54a793ceaac2bbff6994852adf31c2aea5b2b355c0b95fdeb02a8"
+  },
+  {
+    "file": "03_shoulders-460-comparison.mp4",
+    "frames": 240,
+    "seconds": 8.0,
+    "width": 1380,
+    "height": 460,
+    "audio_streams": 0,
+    "sha256": "075f06eb6c35ad332225f2797a7a713dc495b2a676dff37dadc942de0c4f3158"
+  },
+  {
+    "file": "03_shoulders-window-in-main-1080p.mp4",
+    "frames": 240,
+    "seconds": 8.0,
+    "width": 1920,
+    "height": 1080,
+    "audio_streams": 0,
+    "sha256": "b7f6fd1336fd7127a16ddbd963e5ceb335ff369964d13dada8d69d48981182a3"
+  },
+  {
+    "file": "04_wrists_grip-460-comparison.mp4",
+    "frames": 240,
+    "seconds": 8.0,
+    "width": 1380,
+    "height": 460,
+    "audio_streams": 0,
+    "sha256": "be97583e553639ccc4dce44fca5c34d9ecdb6dc1bf1dc9d32ee466544a558410"
+  },
+  {
+    "file": "04_wrists_grip-window-in-main-1080p.mp4",
+    "frames": 240,
+    "seconds": 8.0,
+    "width": 1920,
+    "height": 1080,
+    "audio_streams": 0,
+    "sha256": "cf964ac8d6cfd18b04ff6ea8a8cbb1d33b20880752edc59c9a1ca15c5db4f958"
+  },
+  {
+    "file": "460-window-comparison.mp4",
+    "frames": 780,
+    "seconds": 26.0,
+    "width": 1380,
+    "height": 460,
+    "audio_streams": 0,
+    "sha256": "d8b1dcb67e642693b25bcd9bcf858e89fd39c45c59c37d43eade73c59a7f8748"
+  },
+  {
+    "file": "window-in-main-1080p.mp4",
+    "frames": 780,
+    "seconds": 26.0,
+    "width": 1920,
+    "height": 1080,
+    "audio_streams": 0,
+    "sha256": "773713f8345d5ccacb102e19163510748475d11aaeba91a8af70fb1e5c778528"
+  }
+]
