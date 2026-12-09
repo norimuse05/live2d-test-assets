@@ -1,0 +1,20 @@
+[
+  {
+    "file": "01_breath.mp4",
+    "frames": 1530,
+    "seconds": 51.0,
+    "sha256": "dd2a68d224ac23cdcc99ba819c0fcfb8226ca58430738e8616c8407da2a0c81a"
+  },
+  {
+    "file": "10_cooldown.mp4",
+    "frames": 1110,
+    "seconds": 37.0,
+    "sha256": "e05b6691fe369d74809dce278b837afe4a32f8b9f81441c1b776d98926486845"
+  },
+  {
+    "file": "01_breath-one-cycle-1080p.mp4",
+    "frames": 240,
+    "seconds": 8.0,
+    "sha256": "129acabea19bd929eb447e1d0624cc51b35daff9d74cf9f26fe2e54aced2d81c"
+  }
+]

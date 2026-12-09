@@ -1,0 +1,51 @@
+{
+  "frames": 18120,
+  "seconds": 604,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio_streams": 0,
+  "sha256": "09a101d243aa7a99ab7a9dc5d96568340918f8078cbddc7519601ad8e2db996d",
+  "bytes": 26451586,
+  "sampled_native_comparisons": [
+    {
+      "global_frame": 2550,
+      "scene": "01_breath",
+      "local_frame": 0,
+      "psnr_db": 43.718267756201556
+    },
+    {
+      "global_frame": 3315,
+      "scene": "01_breath",
+      "local_frame": 765,
+      "psnr_db": 43.44692592874469
+    },
+    {
+      "global_frame": 4077,
+      "scene": "01_breath",
+      "local_frame": 1527,
+      "psnr_db": 43.709153697003785
+    },
+    {
+      "global_frame": 16170,
+      "scene": "10_cooldown",
+      "local_frame": 0,
+      "psnr_db": 43.718267756201556
+    },
+    {
+      "global_frame": 16725,
+      "scene": "10_cooldown",
+      "local_frame": 555,
+      "psnr_db": 43.569864406772545
+    },
+    {
+      "global_frame": 17277,
+      "scene": "10_cooldown",
+      "local_frame": 1107,
+      "psnr_db": 43.770039533034115
+    }
+  ],
+  "minimum_psnr_db": 43.44692592874469,
+  "no_inspection_labels_baked": true,
+  "background": "v2.1-b"
+}

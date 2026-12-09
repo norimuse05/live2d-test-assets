@@ -1,0 +1,1 @@
+Windows制作時のスクリプト記録。既存tmp/mr2-common.py、C:\live2d-testのMCP/Python環境とep01-v3-retimingのキャッシュを参照する。移設してそのまま動くパッケージではない。Editor PID21832とdocument UIDは再実行時に確認し直す。入力正本はreports/ep01-v3-retiming/stage03-render/motions。最終モーションはローカルmotions-r2、最終PNGはrenders-r2／cycle-probe-r2。旧motionsとrendersは採用しない。元R7のキー・素材は編集していない。

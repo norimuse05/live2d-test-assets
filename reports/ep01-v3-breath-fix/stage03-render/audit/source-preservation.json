@@ -1,0 +1,63 @@
+{
+  "original_main_sha256": "f9d20ce3dd4b0bcaa655b838678ec4bc6aeb819ca0db80aeb1558c5472568d1c",
+  "original_R7_sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+  "background_sha256": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276",
+  "unchanged_source_segments": {
+    "intro": {
+      "segment_sha256": "9404679612cc3f41f0ff73e6ee4351acfdfa40fdbf04475b9e6c8f99487eb84e",
+      "frames": 2550,
+      "start_seconds": 0
+    },
+    "02_neck": {
+      "segment_sha256": "d5b30468fc0ac70092a5ec58cf0410d1d8d6b4bb0d348d90d09436b0f638a0a9",
+      "frames": 1740,
+      "start_seconds": 136
+    },
+    "03_shoulders": {
+      "segment_sha256": "34654a71775be17fb64bf5f080c1fef1e807f83a4daafd646b25bd94e81b6dc9",
+      "frames": 1440,
+      "start_seconds": 194
+    },
+    "04_wrists_grip": {
+      "segment_sha256": "8c1c879bf7b8ec9d4bd5adcd9b6c8188dbe5c18a6820f511b79719da3be81c1b",
+      "frames": 1680,
+      "start_seconds": 242
+    },
+    "05_forward_raise": {
+      "segment_sha256": "5d6687ce8d58495bf24ea719ea19e6538228e13b47dd5c0d5a5f946241f0ce52",
+      "frames": 1200,
+      "start_seconds": 298
+    },
+    "06_elbows": {
+      "segment_sha256": "0fbcf99ce7d742233d3c318b05c74ae7d0eb1126c5605eab5f321d25a0bc2fce",
+      "frames": 1050,
+      "start_seconds": 338
+    },
+    "07_ankle_pumps": {
+      "segment_sha256": "821642c13bb1a75b97003653c7eb292a62f1026c05d69622c233a8d3954b8243",
+      "frames": 1740,
+      "start_seconds": 373
+    },
+    "08_knee_right": {
+      "segment_sha256": "d3c90712b18c9186ee41f83ef21010ea9532c1671d294e102eea389e85572b5b",
+      "frames": 870,
+      "start_seconds": 431
+    },
+    "08_knee_left": {
+      "segment_sha256": "ead2797eabae2b285ce8f679cd01b81da84816707b8c410d0db2f59e0eb8302a",
+      "frames": 930,
+      "start_seconds": 460
+    },
+    "09_heel_march": {
+      "segment_sha256": "2a744894d171aa1f3d0022728739c614d8175bbacfff16aaf70798e266a4c20d",
+      "frames": 1440,
+      "start_seconds": 491
+    },
+    "closing": {
+      "segment_sha256": "13752106c04883d532370fc3d2c01a5d9aa9fad845fc5d94c9cee42b42917676",
+      "frames": 840,
+      "start_seconds": 576
+    }
+  },
+  "all_original_files_unchanged": true
+}

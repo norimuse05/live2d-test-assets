@@ -1,0 +1,95 @@
+{
+  "method": "Every decoded YUV420 visible pixel byte, including all chroma planes; ordered SHA256 per unchanged segment in old and new full604-second videos",
+  "compared_frames": 15480,
+  "all_11_segments_identical": true,
+  "segments": [
+    {
+      "scene": "intro",
+      "frames": 2550,
+      "old_decoded_yuv_sha256": "c4878a5679a8f9fb70ce2b35ddb1b5cb7ca42d1ed5a9cf237a881c15a4a7637c",
+      "new_decoded_yuv_sha256": "c4878a5679a8f9fb70ce2b35ddb1b5cb7ca42d1ed5a9cf237a881c15a4a7637c",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "02_neck",
+      "frames": 1740,
+      "old_decoded_yuv_sha256": "c16e6735a801721edda00856c696f0437c88b9de00f0a95e9292bd24ca83ed0b",
+      "new_decoded_yuv_sha256": "c16e6735a801721edda00856c696f0437c88b9de00f0a95e9292bd24ca83ed0b",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "03_shoulders",
+      "frames": 1440,
+      "old_decoded_yuv_sha256": "f5b7e53e2795f183b2e888076232cc99738dd4db5a9ac3bb4ae48d7aff856d36",
+      "new_decoded_yuv_sha256": "f5b7e53e2795f183b2e888076232cc99738dd4db5a9ac3bb4ae48d7aff856d36",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "04_wrists_grip",
+      "frames": 1680,
+      "old_decoded_yuv_sha256": "65cc6c51b0c415b38e763790b1eaad4050b5513e903926452b220498f098f5d8",
+      "new_decoded_yuv_sha256": "65cc6c51b0c415b38e763790b1eaad4050b5513e903926452b220498f098f5d8",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "05_forward_raise",
+      "frames": 1200,
+      "old_decoded_yuv_sha256": "96f186d53466c05f95fa5eb52f491c9a1cc99ba0a8e829fcd513945f53164906",
+      "new_decoded_yuv_sha256": "96f186d53466c05f95fa5eb52f491c9a1cc99ba0a8e829fcd513945f53164906",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "06_elbows",
+      "frames": 1050,
+      "old_decoded_yuv_sha256": "1963a8cd8e02eb32e75c6ec7c08c985e04595d88e87c053977c7948ba86e2bae",
+      "new_decoded_yuv_sha256": "1963a8cd8e02eb32e75c6ec7c08c985e04595d88e87c053977c7948ba86e2bae",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "07_ankle_pumps",
+      "frames": 1740,
+      "old_decoded_yuv_sha256": "36900e32d2bf6566b5882fb57e4dc39db59ee0f292007a9d358deb62976c8f97",
+      "new_decoded_yuv_sha256": "36900e32d2bf6566b5882fb57e4dc39db59ee0f292007a9d358deb62976c8f97",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "08_knee_right",
+      "frames": 870,
+      "old_decoded_yuv_sha256": "adde03a5b7b5170d05383989995ef7e55b514c297e212a1dc33a33d1a6dee921",
+      "new_decoded_yuv_sha256": "adde03a5b7b5170d05383989995ef7e55b514c297e212a1dc33a33d1a6dee921",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "08_knee_left",
+      "frames": 930,
+      "old_decoded_yuv_sha256": "5639ab380579f7ea1222b8722869ee9248d8222fc12438209a2fe42615d94e72",
+      "new_decoded_yuv_sha256": "5639ab380579f7ea1222b8722869ee9248d8222fc12438209a2fe42615d94e72",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "09_heel_march",
+      "frames": 1440,
+      "old_decoded_yuv_sha256": "8c53715a30814006f5ea619fe4adc89d04e60b7acd40f1066d4a419faa8e4d18",
+      "new_decoded_yuv_sha256": "8c53715a30814006f5ea619fe4adc89d04e60b7acd40f1066d4a419faa8e4d18",
+      "identical": true,
+      "mismatch_global_frames": []
+    },
+    {
+      "scene": "closing",
+      "frames": 840,
+      "old_decoded_yuv_sha256": "c733e63d30b7600a0994a63dd61b5862a6df6b52d37e34100c65770330c72aac",
+      "new_decoded_yuv_sha256": "c733e63d30b7600a0994a63dd61b5862a6df6b52d37e34100c65770330c72aac",
+      "identical": true,
+      "mismatch_global_frames": []
+    }
+  ]
+}
