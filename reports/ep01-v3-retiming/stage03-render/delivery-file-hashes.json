@@ -1,6 +1,6 @@
 {
   "ep01-v3-retimed-1080p-bg-v2.1-b.mp4": "f9d20ce3dd4b0bcaa655b838678ec4bc6aeb819ca0db80aeb1558c5472568d1c",
-  "report.md": "3ca3890af4b60ff454ba9f55a52af2536b6ed7606d65b91540b099464560b940",
+  "report.md": "bd4e03d247ee43aa2f678c727095a4371939ec2b41dde15e68dea2e278bfe66d",
   "stage01-plan\\period-plan.json": "a0a822e16fb4f083cc0720551c93ea33b9d6996edfc38d7b08a783e7d145ee99",
   "stage01-plan\\plan.py": "194e8377b4ef0be715d33ef9578c95a8108fdf84e11ff070af5bcc49bc81bd63",
   "stage01-plan\\report.md": "b26592c99d60b6c27db15d0c7b63d42323cbbd7dbd8be0fb5887cbaed655ebd2",
@@ -15,6 +15,7 @@
   "stage02-motions\\timing-audit.json": "2bb38f3b0b461b55628e1c3ff765703b833a60fc290c71eff33dff55ae7fb3ca",
   "stage02-motions\\timing-audit.py": "cf6f8e88b47b363f64cc2200c6b13e984274096ebd2a272d06abb9dd4beaf412",
   "stage03-render\\assembly-cues.json": "fe574ae0455a40747c9a39cc1c9db4f6580f20242ae0fe92ccf183204db00f5d",
+  "stage03-render\\assembly-handoff.md": "10d32bc9d982a371f5d9023b945ccbcc1a3f4dc2f76f357cad5028e9550fc9c5",
   "stage03-render\\idle-breathing-encoded-comparison.png": "b4e20bd8b7a8c2c2be4b1802e7920fed00451b570939832b084a34f1ac1a05a0",
   "stage03-render\\representative-contact.png": "62e10370c2ff8c07370de4ea202cfa893846be143a7a0a68126b3cd5890121ae",
   "stage03-render\\segment-starts.csv": "08fdf1a0247e0f60efd7c0f0328bf7a0453f7139c16a6f33d9e136e7b6ec83c6",
