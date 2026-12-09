@@ -228,10 +228,11 @@ def build():
     heels03_words = (3.36 + 5.16) / 2
     st = (ma[0]["onset_global"] + ma[3]["onset_global"] + 1.0) / 2 - heels03_words
     place("s10-heels-03", st)
-    # 「右、左、右、左。」（語 0.26〜2.60秒）の中心を 5〜8歩目（531〜535秒）の中心へ
-    h4 = MEAS["s10-heels-04"]["segments"]
-    mid4 = (h4[0][0] + h4[-1][1]) / 2
-    place("s10-heels-04", (ma[4]["onset_global"] + ma[7]["onset_global"] + 1.0) / 2 - mid4)
+    # 「右、左、右、左。」の4語の立ち上がり（0.26/0.98/1.66/2.26秒）と 5〜8歩目（531〜534秒）のずれの平均が0になるよう置く
+    h4 = [a for a, b in MEAS["s10-heels-04"]["segments"]]
+    steps = [c["onset_global"] for c in ma[4:8]]
+    assert len(h4) == 4
+    place("s10-heels-04", sum(st_ - w for st_, w in zip(steps, h4)) / 4)
     place("s10-heels-05", ma[-1]["onset_global"] + 1.0 + PAUSE)
     notes.append(f"足踏み: 「右、左、右、左」は語の間隔（約0.67秒）が歩幅（1秒）より短いので、4語のまとまりの中心を4歩の中心に合わせた。")
 

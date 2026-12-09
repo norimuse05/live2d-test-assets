@@ -3,7 +3,8 @@
 1) count-master-v1.wav を v2 と同じ境界（scripts-v2/cut-counts.py）で切り、count-01〜04.wav を作る
 2) numpy で加算（行ファイルの src_in〜src_out 区間だけを使う。前半/後半に切った行は切り口に5msフェード）
    カウント拍は v2 と同じく ×4.0（+12dB）でナレーションと大きさを揃える
-3) ffmpeg loudnorm（v2 と同じ I=-15:TP=-1.5:LRA=11）→ build/ep01-audio-norm-v3.wav"""
+3) ffmpeg loudnorm（I=-14.6:TP=-1.0）＋リミッター（-1.9dB）。AAC 192k に変換した後の実測で -15.5 LUFS／ピーク -1.7dBFS になる値。
+   v2 と同じ I=-15:TP=-1.5 だけでは AAC 後のピークが -0.2dBFS まで上がったため→ build/ep01-audio-norm-v3.wav"""
 import json, os, subprocess, wave, numpy as np
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -49,7 +50,7 @@ def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(buf, -1, 1) * 32767).astype(np.int16).tobytes())
     norm = os.path.join(BUILD, "ep01-audio-norm-v3.wav")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-af", "loudnorm=I=-15:TP=-1.5:LRA=11",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mix, "-af", "loudnorm=I=-14.6:TP=-1.0:LRA=11,aresample=48000,alimiter=limit=0.80:level=disabled:attack=2:release=50",
                     "-ar", "48000", "-ac", "1", "-t", str(TOTAL), norm], check=True)
     print(f"events {len(PLAN['audio'])}, pre-norm peak {peak:.3f}; wrote {norm}")
 

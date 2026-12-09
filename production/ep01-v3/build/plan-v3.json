@@ -899,7 +899,7 @@
   },
   {
    "file": "/home/user/live2d-test-assets/production/ep01-v2/materials/voice-lines/s10-heels-04.wav",
-   "start": 531.57,
+   "start": 531.21,
    "src_in": 0.0,
    "src_out": 2.88,
    "label": "s10-heels-04"
@@ -1897,8 +1897,8 @@
    "units": [
     [
      "右、左、右、左。",
-     531.57,
-     534.45
+     531.21,
+     534.09
     ]
    ]
   },
