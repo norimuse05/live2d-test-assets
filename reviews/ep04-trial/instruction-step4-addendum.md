@@ -1,3 +1,8 @@
+---
+send: sent
+send_approved: 2026-12-11 05:11 JST（ユーザー「追補も送付OKで進めて」）
+---
+
 # ステップ4 addendum（AI会議ラウンド1の合意点、2026-12-10夜）
 
 instruction-step4.md は書き換えず、会議（ノリ・Codex・Claude・Gemini、reviews/ep04-backstretch-critique/）の合意点をここに足す。ステップ4の作業に反映してほしい。
