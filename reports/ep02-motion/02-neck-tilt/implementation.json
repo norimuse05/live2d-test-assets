@@ -1,0 +1,18 @@
+{
+  "existing_Z_head_displacement_native": 0.0,
+  "parameter_created": false,
+  "modified_existing_deformer": "6dff4896-34cd-42dc-8f06-6cb249433c39",
+  "added_keys": [
+    -10,
+    0,
+    10
+  ],
+  "forms_modified": 30,
+  "affine_residual_native": 9.974268232326722e-05,
+  "pivot_native": [
+    894,
+    498
+  ],
+  "lower_grid_fixed": true,
+  "original_yaw_pitch_preserved_at_Z0": true
+}
