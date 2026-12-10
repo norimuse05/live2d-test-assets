@@ -1,0 +1,94 @@
+[
+  {
+    "pose": "peak_s25",
+    "max_vertex_deltas_1080p": {
+      "upperarm_r": 5.88092,
+      "upperarm_l": 5.72701,
+      "Ep01_polish_upperarm_r": 5.88092,
+      "Ep01_polish_upperarm_l": 5.72701,
+      "EP04_existing_sleeve_cap_front_r": 5.88092,
+      "EP04_existing_sleeve_cap_front_l": 5.72698,
+      "cardigan_front_r": 6.07774,
+      "cardigan_front_l": 6.42831,
+      "cardigan_shoulder_patch_r": 6.23887,
+      "cardigan_shoulder_patch_l": 6.56746,
+      "neck": 3.13416,
+      "face": 0.7242,
+      "glasses": 0.02846,
+      "pelvis": 0.0,
+      "thigh_r": 0.0,
+      "thigh_l": 0.0,
+      "foot_r": 0.0,
+      "foot_l": 0.0
+    }
+  },
+  {
+    "pose": "peak_s40",
+    "max_vertex_deltas_1080p": {
+      "upperarm_r": 9.40941,
+      "upperarm_l": 9.1631,
+      "Ep01_polish_upperarm_r": 9.40941,
+      "Ep01_polish_upperarm_l": 9.1631,
+      "EP04_existing_sleeve_cap_front_r": 9.40937,
+      "EP04_existing_sleeve_cap_front_l": 9.16306,
+      "cardigan_front_r": 9.72442,
+      "cardigan_front_l": 10.2853,
+      "cardigan_shoulder_patch_r": 9.9822,
+      "cardigan_shoulder_patch_l": 10.5079,
+      "neck": 5.01473,
+      "face": 1.15873,
+      "glasses": 0.0455,
+      "pelvis": 0.0,
+      "thigh_r": 0.0,
+      "thigh_l": 0.0,
+      "foot_r": 0.0,
+      "foot_l": 0.0
+    }
+  },
+  {
+    "pose": "peak_s60",
+    "max_vertex_deltas_1080p": {
+      "upperarm_r": 14.11406,
+      "upperarm_l": 13.74459,
+      "Ep01_polish_upperarm_r": 14.11406,
+      "Ep01_polish_upperarm_l": 13.74459,
+      "EP04_existing_sleeve_cap_front_r": 14.11404,
+      "EP04_existing_sleeve_cap_front_l": 13.74456,
+      "cardigan_front_r": 14.58667,
+      "cardigan_front_l": 15.42793,
+      "cardigan_shoulder_patch_r": 14.9733,
+      "cardigan_shoulder_patch_l": 15.76186,
+      "neck": 7.52212,
+      "face": 1.73812,
+      "glasses": 0.06825,
+      "pelvis": 0.0,
+      "thigh_r": 0.0,
+      "thigh_l": 0.0,
+      "foot_r": 0.0,
+      "foot_l": 0.0
+    }
+  },
+  {
+    "pose": "peak_s40_breath30",
+    "max_vertex_deltas_1080p": {
+      "upperarm_r": 9.77945,
+      "upperarm_l": 9.53325,
+      "Ep01_polish_upperarm_r": 9.77945,
+      "Ep01_polish_upperarm_l": 9.53325,
+      "EP04_existing_sleeve_cap_front_r": 9.73395,
+      "EP04_existing_sleeve_cap_front_l": 9.48949,
+      "cardigan_front_r": 10.02355,
+      "cardigan_front_l": 10.58497,
+      "cardigan_shoulder_patch_r": 10.26645,
+      "cardigan_shoulder_patch_l": 10.7925,
+      "neck": 5.29188,
+      "face": 1.48085,
+      "glasses": 0.45369,
+      "pelvis": 0.0,
+      "thigh_r": 0.0,
+      "thigh_l": 0.0,
+      "foot_r": 0.0,
+      "foot_l": 0.0
+    }
+  }
+]
