@@ -1,0 +1,71 @@
+[
+  {
+    "name": "q0",
+    "parameters": {
+      "ExArmArtL": 4.0,
+      "ExArmArtR": 4.0,
+      "ExElbowCoverL": 0.0,
+      "ExElbowCoverR": 0.0,
+      "ExExerciseActive": 1.0,
+      "ExHandsLap": 1.0,
+      "ExShoulderShrug": 0,
+      "ExTorsoSideBend": 0.0,
+      "ExTorsoTwist": 0.0,
+      "ExTwistFaceDetail": 0.0,
+      "ExWristCoverL": 0.0,
+      "ExWristCoverR": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamAngleY": 0.0,
+      "ParamBreath": 0.0,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamAngleZ": 0
+    }
+  },
+  {
+    "name": "q0_5",
+    "parameters": {
+      "ExArmArtL": 4.0,
+      "ExArmArtR": 4.0,
+      "ExElbowCoverL": 0.0,
+      "ExElbowCoverR": 0.0,
+      "ExExerciseActive": 1.0,
+      "ExHandsLap": 1.0,
+      "ExShoulderShrug": 0.5,
+      "ExTorsoSideBend": 0.0,
+      "ExTorsoTwist": 0.0,
+      "ExTwistFaceDetail": 0.0,
+      "ExWristCoverL": 0.0,
+      "ExWristCoverR": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamAngleY": 0.0,
+      "ParamBreath": 0.0,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamAngleZ": 0
+    }
+  },
+  {
+    "name": "q1",
+    "parameters": {
+      "ExArmArtL": 4.0,
+      "ExArmArtR": 4.0,
+      "ExElbowCoverL": 0.0,
+      "ExElbowCoverR": 0.0,
+      "ExExerciseActive": 1.0,
+      "ExHandsLap": 1.0,
+      "ExShoulderShrug": 1,
+      "ExTorsoSideBend": 0.0,
+      "ExTorsoTwist": 0.0,
+      "ExTwistFaceDetail": 0.0,
+      "ExWristCoverL": 0.0,
+      "ExWristCoverR": 0.0,
+      "ParamAngleX": 0.0,
+      "ParamAngleY": 0.0,
+      "ParamBreath": 0.0,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamAngleZ": 0
+    }
+  }
+]

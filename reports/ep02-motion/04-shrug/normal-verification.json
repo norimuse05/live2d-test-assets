@@ -1,0 +1,19 @@
+{
+  "repetitions": 8,
+  "period": 6,
+  "seconds": 48.0,
+  "native_readback_max_error": 0,
+  "source": "C:\\live2d-test\\model-round2\\stage3i\\demo-timeline.json",
+  "phase_seconds": [
+    2,
+    0,
+    2,
+    2
+  ],
+  "phase_labels": [
+    "up",
+    "hold",
+    "down",
+    "rest"
+  ]
+}
