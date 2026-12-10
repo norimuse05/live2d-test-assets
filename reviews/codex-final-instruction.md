@@ -1,5 +1,7 @@
 ---
-send: pending
+send: sent
+send_approved: 2026-12-11 05:26 JST（ユーザー「よい」）
+note: Codexはセッション上限のため一時停止中。再開時にこの文書を正本として渡す
 ---
 
 # Codex 最終指示（役割の絞り込み、2026-12-11）
