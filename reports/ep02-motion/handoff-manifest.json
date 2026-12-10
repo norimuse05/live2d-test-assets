@@ -1,0 +1,123 @@
+{
+  "source_R7": {
+    "path": "C:\\live2d-test\\assets\\reports\\model-round2\\final-A-R7\\secchan_round2_R7.cmo3",
+    "sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+    "unchanged": true
+  },
+  "ep02_model": {
+    "path": "02-neck-tilt/secchan_ep02_step02_neck_tilt.cmo3",
+    "sha256": "4597fa67b12c6c138faf17382a9341d34c048d3a80ce4b575cf473d5d4d94147"
+  },
+  "videos": [
+    {
+      "path": "01-neck-turn/neck-turn-40s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 1200,
+      "duration_seconds": 40.0,
+      "audio_streams": 0,
+      "sha256": "3f2105dfded64af77eb63b024b59a645d0d604c2a7f9cb0ada1934cce83eb615"
+    },
+    {
+      "path": "02-neck-tilt/neck-tilt-40s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 1200,
+      "duration_seconds": 40.0,
+      "audio_streams": 0,
+      "sha256": "14df581960abec181ebabb0a4e01a347840616bad0ce0256e8bf711c3d13ec7e"
+    },
+    {
+      "path": "04-shrug/hold-6s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 180,
+      "duration_seconds": 6.0,
+      "audio_streams": 0,
+      "sha256": "9d0ad64f087239f2da44eb3c97cb4bbbf48ed0622a64085a393f7533e583cdbf"
+    },
+    {
+      "path": "04-shrug/normal-6s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 180,
+      "duration_seconds": 6.0,
+      "audio_streams": 0,
+      "sha256": "e513cda8624ef7254b2ad820e8be70a8360ea004cb5775d4338b05455c174c4a"
+    },
+    {
+      "path": "05-circle-slow/back-8s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 240,
+      "duration_seconds": 8.0,
+      "audio_streams": 0,
+      "sha256": "6884936ab7f619612ca08f503b18dee0d7704b2511dc5f8524e75a410baf8e18"
+    },
+    {
+      "path": "05-circle-slow/front-8s-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "container_frames": 240,
+      "duration_seconds": 8.0,
+      "audio_streams": 0,
+      "sha256": "ff9f3b0c9f910100a7246b58f997c6b437676ccdfa202d284fa736df32d1867f"
+    }
+  ],
+  "geometry": {
+    "01-neck-turn": {
+      "poses": 181,
+      "inverted": 0,
+      "degenerate": 0
+    },
+    "02-neck-tilt": {
+      "poses": 181,
+      "inverted": 0,
+      "degenerate": 0
+    },
+    "04-shrug": {
+      "poses": 93,
+      "inverted": 0,
+      "degenerate": 0
+    },
+    "05-circle-slow": {
+      "poses": 266,
+      "inverted": 0,
+      "degenerate": 0
+    }
+  },
+  "native_motion3_files": [
+    {
+      "path": "01-neck-turn/neck-turn-40s.motion3.json",
+      "duration": 40,
+      "loop": true
+    },
+    {
+      "path": "02-neck-tilt/neck-tilt-40s.motion3.json",
+      "duration": 40,
+      "loop": true
+    },
+    {
+      "path": "04-shrug/shrug-hold.motion3.json",
+      "duration": 36,
+      "loop": true
+    },
+    {
+      "path": "04-shrug/shrug-normal.motion3.json",
+      "duration": 48,
+      "loop": true
+    },
+    {
+      "path": "05-circle-slow/circle-slow-45s.motion3.json",
+      "duration": 45,
+      "loop": true
+    }
+  ],
+  "validation_method": "Existing mr2-demo-audit.py geometry function, unchanged; current visible mesh topologies and unique evaluated exercise poses. Not a new inspection tool."
+}
