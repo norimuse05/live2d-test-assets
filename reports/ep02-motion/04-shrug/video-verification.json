@@ -1,0 +1,24 @@
+[
+  {
+    "variant": "normal",
+    "frames": 180,
+    "seconds": 6,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "e513cda8624ef7254b2ad820e8be70a8360ea004cb5775d4338b05455c174c4a",
+    "labels_baked": false,
+    "background_fixed": true,
+    "person_flips": 1
+  },
+  {
+    "variant": "hold",
+    "frames": 180,
+    "seconds": 6,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9d0ad64f087239f2da44eb3c97cb4bbbf48ed0622a64085a393f7533e583cdbf",
+    "labels_baked": false,
+    "background_fixed": true,
+    "person_flips": 1
+  }
+]
