@@ -1,0 +1,85 @@
+{
+  "frames": 1200,
+  "seconds": 40,
+  "native_readback_max_error": 0,
+  "Meta": {
+    "Duration": 40,
+    "Fps": 30.0,
+    "FadeInTime": 0.0,
+    "FadeOutTime": 0.0,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "CurveCount": 18,
+    "TotalSegmentCount": 21600,
+    "TotalPointCount": 21618,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "events": [
+    {
+      "side": "right",
+      "turn": [
+        0,
+        3
+      ],
+      "hold": [
+        3,
+        7
+      ],
+      "return_": [
+        7,
+        10
+      ]
+    },
+    {
+      "side": "left",
+      "turn": [
+        10,
+        13
+      ],
+      "hold": [
+        13,
+        17
+      ],
+      "return_": [
+        17,
+        20
+      ]
+    },
+    {
+      "side": "right",
+      "turn": [
+        20,
+        23
+      ],
+      "hold": [
+        23,
+        27
+      ],
+      "return_": [
+        27,
+        30
+      ]
+    },
+    {
+      "side": "left",
+      "turn": [
+        30,
+        33
+      ],
+      "hold": [
+        33,
+        37
+      ],
+      "return_": [
+        37,
+        40
+      ]
+    }
+  ],
+  "amplitude": 24,
+  "source_ep01_amplitude": 24,
+  "shoulder_controls": 0,
+  "ParamAngleY": 0,
+  "ParamAngleZ": 0
+}
