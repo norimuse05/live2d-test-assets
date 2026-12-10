@@ -1,0 +1,33 @@
+{
+  "source_step2_sha256": "c6739c3e30504639277c4eead762e775d9b5c0ef14b065decd37ed678fbf0cc8",
+  "delivered_step2_sha256": "c6739c3e30504639277c4eead762e775d9b5c0ef14b065decd37ed678fbf0cc8",
+  "R7_sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+  "R7_unchanged": true,
+  "original_objects_exactly_unchanged": [
+    "axilla_wedge_l",
+    "axilla_wedge_r",
+    "cardigan_front_l",
+    "cardigan_front_r",
+    "cardigan_shoulder_patch_l",
+    "cardigan_shoulder_patch_r",
+    "Ep01_polish_axilla_wedge_l",
+    "Ep01_polish_axilla_wedge_r",
+    "Ep01_polish_cardigan_front_l",
+    "Ep01_polish_cardigan_front_r",
+    "Ep01_polish_cardigan_shoulder_patch_l",
+    "Ep01_polish_cardigan_shoulder_patch_r",
+    "Ep01_polish_upperarm_l",
+    "Ep01_polish_upperarm_r",
+    "upperarm_l",
+    "upperarm_l_inner_base",
+    "upperarm_r"
+  ],
+  "poses_identical_to_step2": true,
+  "frames": 270,
+  "endpoint_samples": 271,
+  "unique_poses": 114,
+  "added_meshes": 2,
+  "added_parameters": 0,
+  "new_material_flip_candidates": 0,
+  "max_cap_to_original_error_1080p": 0.0
+}

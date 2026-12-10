@@ -1,0 +1,90 @@
+[
+  {
+    "name": "upperarm_r",
+    "form": "8d20c2bf-a85c-431e-9a39-7f74ddb69c80",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 420,
+    "new": 550
+  },
+  {
+    "name": "upperarm_r",
+    "form": "6c582acb-151e-41bb-9fc3-b288cbc97a3d",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 420,
+    "new": 550
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "form": "b5698d91-6de6-46cc-9a3f-7ea97329fadb",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 421,
+    "new": 551
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "form": "f8ea6f29-5347-4691-bbb6-4456d8013c1c",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 421,
+    "new": 551
+  },
+  {
+    "name": "upperarm_l",
+    "form": "3741adb9-2c8e-41c5-9c35-965fe8406d77",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 420,
+    "new": 550
+  },
+  {
+    "name": "upperarm_l",
+    "form": "4493516d-54fc-4cf4-a22f-20cac9ccbafa",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 420,
+    "new": 550
+  },
+  {
+    "name": "Ep01_polish_upperarm_l",
+    "form": "85dbf19a-0c3b-45db-88e4-7dc785811395",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 421,
+    "new": 551
+  },
+  {
+    "name": "Ep01_polish_upperarm_l",
+    "form": "90438bba-dd10-481b-bbba-1dfda0eb15b3",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "old": 421,
+    "new": 551
+  }
+]
