@@ -1,0 +1,13 @@
+{
+  "frames": 1200,
+  "seconds": 40,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sha256": "14df581960abec181ebabb0a4e01a347840616bad0ce0256e8bf711c3d13ec7e",
+  "audio_streams": 0,
+  "labels_baked": false,
+  "person_flip_count": 1,
+  "background_fixed": true,
+  "R7_unchanged": true
+}
