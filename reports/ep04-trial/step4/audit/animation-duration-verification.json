@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "Duration": 9,
+    "Fps": 30.0,
+    "FadeInTime": 0.0,
+    "FadeOutTime": 0.0,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "CurveCount": 28,
+    "TotalSegmentCount": 7560,
+    "TotalPointCount": 7588,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "video_frames": 270,
+  "frame_index_range": [
+    0,
+    269
+  ],
+  "logical_endpoint_270_equals_frame269": true,
+  "native_readback_max_error": 0
+}

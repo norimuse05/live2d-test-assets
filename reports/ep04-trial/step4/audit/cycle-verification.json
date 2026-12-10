@@ -1,0 +1,13 @@
+{
+  "frames": 270,
+  "endpoint_samples": 271,
+  "unique_poses": 114,
+  "native_timeline_readback_max_error": 0,
+  "only_shoulder_parameter_changed": true,
+  "shoulder_max": 0.4,
+  "new_material_flip_candidates": 0,
+  "max_cap_match_error_1080p": 0.0,
+  "R7_unchanged": true,
+  "source3_sha256": "95be4faf3111959011a07d9106604898f4a1ec93097b29f1ce86e91ef2386378",
+  "source3_unchanged": true
+}

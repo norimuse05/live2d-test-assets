@@ -1,0 +1,74 @@
+[
+  {
+    "name": "cardigan_front_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "cardigan_front_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "cardigan_shoulder_patch_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "cardigan_shoulder_patch_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "Ep01_polish_upperarm_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "EP04_existing_sleeve_cap_front_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "EP04_existing_sleeve_cap_front_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "face",
+    "definition_unchanged": true
+  },
+  {
+    "name": "foot_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "foot_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "glasses",
+    "definition_unchanged": true
+  },
+  {
+    "name": "neck",
+    "definition_unchanged": true
+  },
+  {
+    "name": "pelvis",
+    "definition_unchanged": true
+  },
+  {
+    "name": "thigh_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "thigh_r",
+    "definition_unchanged": true
+  },
+  {
+    "name": "upperarm_l",
+    "definition_unchanged": true
+  },
+  {
+    "name": "upperarm_r",
+    "definition_unchanged": true
+  }
+]

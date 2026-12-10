@@ -1,0 +1,487 @@
+[
+  {
+    "guid": "ae228b9f-712c-4970-b0d3-a5bf95a248c0",
+    "name": "hair_front",
+    "triangles": 60
+  },
+  {
+    "guid": "3ec39bc1-3aa1-4e6a-b37b-533681be227f",
+    "name": "glasses",
+    "triangles": 36
+  },
+  {
+    "guid": "40aee9b9-60bc-4274-b028-0a3d29e7e096",
+    "name": "brow_l",
+    "triangles": 14
+  },
+  {
+    "guid": "0141135d-a17e-41c3-a96d-c26430e233bd",
+    "name": "brow_r",
+    "triangles": 14
+  },
+  {
+    "guid": "288bd003-5b66-4ff8-ad1f-9ad56192338c",
+    "name": "eyelid_closed_l",
+    "triangles": 14
+  },
+  {
+    "guid": "d794c3f8-1267-4c8f-9518-6faa4dbb8ae8",
+    "name": "eyelid_closed_r",
+    "triangles": 14
+  },
+  {
+    "guid": "e0c9b3ef-b8d2-4b6a-936a-04ef8f7343d1",
+    "name": "eyelid_lower_l",
+    "triangles": 24
+  },
+  {
+    "guid": "56f3435e-21d5-452c-bcbc-42f234572bab",
+    "name": "eyelid_lower_r",
+    "triangles": 16
+  },
+  {
+    "guid": "4708c8c3-67e3-4c83-9b0c-f23164fd1d68",
+    "name": "eyelid_upper_l",
+    "triangles": 14
+  },
+  {
+    "guid": "e4028ff2-94d7-472b-bfcd-9e2eeb3cc50f",
+    "name": "eyelid_upper_r",
+    "triangles": 15
+  },
+  {
+    "guid": "082e23fe-558d-4d2f-8b00-fd7c1b6f20be",
+    "name": "mouth_inside",
+    "triangles": 14
+  },
+  {
+    "guid": "ced69caa-70d8-4395-ac94-8917e705afc7",
+    "name": "mouth_lower",
+    "triangles": 14
+  },
+  {
+    "guid": "0b735545-fe46-480c-be11-b26409fc8108",
+    "name": "mouth_upper",
+    "triangles": 14
+  },
+  {
+    "guid": "54d31152-272a-4f6b-be7d-89035c5d70d5",
+    "name": "nose",
+    "triangles": 8
+  },
+  {
+    "guid": "09c38269-5f31-45c4-b797-c0154578df01",
+    "name": "iris_l",
+    "triangles": 4
+  },
+  {
+    "guid": "5bfbb30b-2aec-4df3-9fdb-003a26f267c3",
+    "name": "iris_r",
+    "triangles": 4
+  },
+  {
+    "guid": "d60d5481-f70c-416c-89a2-e0925fd05fa0",
+    "name": "eye_white_l",
+    "triangles": 14
+  },
+  {
+    "guid": "20691c56-60e7-4499-9a2e-33430f19ce3e",
+    "name": "eye_white_r",
+    "triangles": 14
+  },
+  {
+    "guid": "14d96a5f-7156-4071-819d-c673b3d7b907",
+    "name": "face",
+    "triangles": 45
+  },
+  {
+    "guid": "316964c4-86b4-4609-a174-94bacaab9f8b",
+    "name": "ear_l",
+    "triangles": 12
+  },
+  {
+    "guid": "d90bc149-15b0-4daf-88a2-c6881977759a",
+    "name": "ear_r",
+    "triangles": 11
+  },
+  {
+    "guid": "ff5a5d70-a096-4290-bbf5-93c1b4684211",
+    "name": "hair_back",
+    "triangles": 52
+  },
+  {
+    "guid": "21bc12b4-8eb8-4875-8ced-bb2553cd20e9",
+    "name": "neck",
+    "triangles": 35
+  },
+  {
+    "guid": "422a3352-75bf-4b5f-8dbb-d36ae22bda0b",
+    "name": "cardigan_front_l",
+    "triangles": 166
+  },
+  {
+    "guid": "722f7313-a4be-41b6-bd95-5b5010ed7205",
+    "name": "cardigan_front_r",
+    "triangles": 166
+  },
+  {
+    "guid": "c0375713-577e-43ca-8475-5610e86e1d73",
+    "name": "shirt",
+    "triangles": 89
+  },
+  {
+    "guid": "f6d282d5-1088-440b-9ff9-b746012ad355",
+    "name": "upperarm_l",
+    "triangles": 4104
+  },
+  {
+    "guid": "eb952abe-8eab-4103-9f59-a6668e66816e",
+    "name": "upperarm_r",
+    "triangles": 3761
+  },
+  {
+    "guid": "6d2633d8-f525-4203-8c5b-492dbff98fba",
+    "name": "forearm_l",
+    "triangles": 56
+  },
+  {
+    "guid": "0952baf1-d942-49d0-bb78-4a4ca83fdc80",
+    "name": "forearm_r",
+    "triangles": 52
+  },
+  {
+    "guid": "8657385b-cab7-49ec-87d9-edcf9fef89a8",
+    "name": "pelvis",
+    "triangles": 75
+  },
+  {
+    "guid": "59cd8f4f-9949-4100-b9af-61953ea6e86e",
+    "name": "hand_l",
+    "triangles": 32
+  },
+  {
+    "guid": "646b1983-a4eb-43db-bb0d-6daa5f4c9de6",
+    "name": "hand_r",
+    "triangles": 35
+  },
+  {
+    "guid": "1014ff4e-cc34-4b79-9fa2-9ecae73fac88",
+    "name": "axilla_wedge_l",
+    "triangles": 2369
+  },
+  {
+    "guid": "450e8200-c1d2-4a6a-babb-9c15205e5687",
+    "name": "axilla_wedge_r",
+    "triangles": 2371
+  },
+  {
+    "guid": "33633bfe-3f71-4eb1-aa2f-dcec90a744fb",
+    "name": "thigh_l",
+    "triangles": 59
+  },
+  {
+    "guid": "4c964735-df00-4106-b503-eafb9f397765",
+    "name": "thigh_r",
+    "triangles": 55
+  },
+  {
+    "guid": "f05094a8-0282-49df-bded-e826775fa995",
+    "name": "shin_l",
+    "triangles": 83
+  },
+  {
+    "guid": "3d42f84c-c6de-4103-b76d-261524f120bc",
+    "name": "shin_r",
+    "triangles": 87
+  },
+  {
+    "guid": "c4c9dbb6-98af-4734-a38a-77ec7d142247",
+    "name": "foot_l",
+    "triangles": 47
+  },
+  {
+    "guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+    "name": "foot_r",
+    "triangles": 46
+  },
+  {
+    "guid": "8a1cba7b-a2be-450b-b765-9dbddcf3071f",
+    "name": "cardigan_back",
+    "triangles": 192
+  },
+  {
+    "guid": "01d0ec20-9bc7-4e85-9489-ddc05ac57d36",
+    "name": "cardigan_shoulder_patch_r",
+    "triangles": 2371
+  },
+  {
+    "guid": "cc76e90c-8168-42d5-ba27-c1ef4eeb51ce",
+    "name": "cardigan_shoulder_patch_l",
+    "triangles": 2225
+  },
+  {
+    "guid": "4a869137-41e5-48e1-9465-5022b10bd7c7",
+    "name": "Ep01_polish_upperarm_r",
+    "triangles": 3761
+  },
+  {
+    "guid": "ef8350a3-06ab-4908-b845-fb9266f1a65a",
+    "name": "Ep01_polish_cardigan_front_r",
+    "triangles": 166
+  },
+  {
+    "guid": "905a0fa4-2171-445c-b572-ad0dd7b01780",
+    "name": "Ep01_polish_cardigan_shoulder_patch_r",
+    "triangles": 2371
+  },
+  {
+    "guid": "a595f776-7ce1-4a7f-ac70-49ab600a10e6",
+    "name": "Ep01_polish_axilla_wedge_r",
+    "triangles": 2371
+  },
+  {
+    "guid": "167ebf5b-b851-415b-a04f-7449ecdaaf1b",
+    "name": "Ep01_polish_upperarm_l",
+    "triangles": 4104
+  },
+  {
+    "guid": "82dac51e-67ff-48c4-809c-4fd086135fe4",
+    "name": "Ep01_polish_cardigan_front_l",
+    "triangles": 166
+  },
+  {
+    "guid": "7a11c441-d6cb-4a3f-aa52-fdd78e1a072a",
+    "name": "Ep01_polish_cardigan_shoulder_patch_l",
+    "triangles": 2225
+  },
+  {
+    "guid": "6e632303-1795-4470-94d2-afdffb1c85a3",
+    "name": "Ep01_polish_axilla_wedge_l",
+    "triangles": 2369
+  },
+  {
+    "guid": "de3fd9ea-0fa5-4e59-a0e1-b5e511c2703d",
+    "name": "upperarm_l_inner_base",
+    "triangles": 14
+  },
+  {
+    "guid": "011c23cd-5866-4d65-9894-6d353c90df37",
+    "name": "torso_side_l_clean_ext",
+    "triangles": 2
+  },
+  {
+    "guid": "7fd541b2-0290-4b1d-a6e0-b8a6ede94c05",
+    "name": "fist_r_ext",
+    "triangles": 2
+  },
+  {
+    "guid": "2a87a80d-e351-462d-9d3b-bb96e88c1353",
+    "name": "fist_l_ext",
+    "triangles": 2
+  },
+  {
+    "guid": "24da076a-a507-4d35-9c99-7df60e479daf",
+    "name": "Ep01_joint_r_elbow",
+    "triangles": 2
+  },
+  {
+    "guid": "d1dde44a-edbb-4dd6-b465-42c5d0565bbe",
+    "name": "Ep01_joint_r_wrist",
+    "triangles": 2
+  },
+  {
+    "guid": "f86a5e51-812f-482c-9493-a63b7cafbce4",
+    "name": "Ep01_joint_l_elbow",
+    "triangles": 2
+  },
+  {
+    "guid": "090c3c4e-a586-4abb-8d52-011abc60a818",
+    "name": "Ep01_joint_l_wrist",
+    "triangles": 2
+  },
+  {
+    "guid": "bd22e250-fee9-4a98-9b3c-02e239ad8843",
+    "name": "Ep01_front_fist_r",
+    "triangles": 2
+  },
+  {
+    "guid": "31397cfd-8c50-40a1-abc4-fe624809e0b7",
+    "name": "Ep01_front_fist_l",
+    "triangles": 2
+  },
+  {
+    "guid": "336a38fa-8b07-4d26-a545-e0ee7b7d526c",
+    "name": "EP01_selected_r_neutral_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "37c848f6-b3ea-490c-b469-f6c5da633265",
+    "name": "EP01_selected_r_mid_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "afdb8e3b-b1cf-43f4-af94-d21a1f55b762",
+    "name": "EP01_selected_r_front_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "7a4c2a3d-9575-480c-834c-67186c4b9ba6",
+    "name": "EP01_selected_r_shoulder_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "54bea1b4-318e-4e23-a045-22aebb752b8e",
+    "name": "EP01_selected_r_lap_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "6d7c8e81-8b37-40cd-a14e-ea6d0b9af2d5",
+    "name": "EP01_selected_r_neutral_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "fbe0bee4-45e0-4c63-8c99-c18e11a170cb",
+    "name": "EP01_selected_r_mid_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "19fbc12d-1bd5-4e87-8923-70ec6f84df10",
+    "name": "EP01_selected_r_front_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "7d32d88c-1765-42f0-826d-c01a4a8d05d2",
+    "name": "EP01_selected_r_shoulder_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "e070921b-32db-4c10-976d-791f2e0c6486",
+    "name": "EP01_selected_r_lap_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "7e00d3c2-ce23-40b6-a51b-2be1d2de673c",
+    "name": "EP01_selected_l_neutral_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "bbb267d8-aa1d-4428-aad4-91e40f0d7d78",
+    "name": "EP01_selected_l_mid_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "00bc1c9d-6060-4782-8f21-2b3459932259",
+    "name": "EP01_selected_l_front_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "b1992f7f-4b2e-4169-bf8f-ef4a0b4e3024",
+    "name": "EP01_selected_l_shoulder_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "5b08181e-477b-436a-992b-da57e9549b5e",
+    "name": "EP01_selected_l_lap_upper",
+    "triangles": 240
+  },
+  {
+    "guid": "910a4099-2930-4d25-bd1b-855bac783e57",
+    "name": "EP01_selected_l_neutral_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "48e46433-cdc7-4162-9fd6-5fa03a198355",
+    "name": "EP01_selected_l_mid_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "4f9a9336-37e4-4375-b6ef-126b07092b29",
+    "name": "EP01_selected_l_front_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "0534c5d5-2c8f-4d04-83f8-4ea478357b4f",
+    "name": "EP01_selected_l_shoulder_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "14523c1d-a7a2-48c6-abf8-de3b6d5e3791",
+    "name": "EP01_selected_l_lap_fore",
+    "triangles": 240
+  },
+  {
+    "guid": "756c632a-6a99-459e-9f90-21d19943774f",
+    "name": "EP01_flat_hand_r_front",
+    "triangles": 2
+  },
+  {
+    "guid": "31d26232-d69d-4658-9d05-ddc4a479b14d",
+    "name": "EP01_flat_hand_r_neutral",
+    "triangles": 2
+  },
+  {
+    "guid": "7dfd6c5a-6c24-4425-91a8-dee724362d04",
+    "name": "EP01_flat_hand_r_mid",
+    "triangles": 2
+  },
+  {
+    "guid": "326fcb38-b11e-4a76-88de-2b3577764fc3",
+    "name": "EP01_flat_hand_r_shoulder",
+    "triangles": 2
+  },
+  {
+    "guid": "3f8516d5-300e-4cc6-bc48-53ce43209e97",
+    "name": "EP01_flat_hand_r_lap",
+    "triangles": 2
+  },
+  {
+    "guid": "1d25f221-33af-4f96-b710-8dcc0ac19182",
+    "name": "EP01_flat_hand_l_neutral",
+    "triangles": 2
+  },
+  {
+    "guid": "7a9f4039-4b94-4727-917c-58c8a1c7b306",
+    "name": "EP01_flat_hand_l_mid",
+    "triangles": 2
+  },
+  {
+    "guid": "61eb706a-1363-4b32-8077-c7943a37cca7",
+    "name": "EP01_flat_hand_l_front",
+    "triangles": 2
+  },
+  {
+    "guid": "bacbda56-cf82-42f5-916c-a17d2ee62c94",
+    "name": "EP01_flat_hand_l_shoulder",
+    "triangles": 2
+  },
+  {
+    "guid": "a3f3e8c6-e44e-4398-b80f-feb8b2dbd53a",
+    "name": "EP01_flat_hand_l_lap",
+    "triangles": 2
+  },
+  {
+    "guid": "f16a170f-3fbc-4910-8ac5-21834840bf44",
+    "name": "yeswood_front_legs_shadow_v3",
+    "triangles": 2
+  },
+  {
+    "guid": "84c4e1e2-2761-4e10-b2a6-723f320f49ba",
+    "name": "yeswood_front_back_shadow_v3",
+    "triangles": 2
+  },
+  {
+    "guid": "5f464b1b-f1a0-4978-910e-f5b213fb7fff",
+    "name": "yeswood_front_seat_shadow_v3",
+    "triangles": 2
+  },
+  {
+    "guid": "a667db11-e825-415e-9abe-d5449ca24c34",
+    "name": "EP04_existing_sleeve_cap_front_r",
+    "triangles": 468
+  },
+  {
+    "guid": "5a5f3eaf-1ba3-4cd1-8551-19bc4207f605",
+    "name": "EP04_existing_sleeve_cap_front_l",
+    "triangles": 404
+  }
+]
