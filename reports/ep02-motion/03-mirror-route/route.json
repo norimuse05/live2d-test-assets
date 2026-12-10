@@ -1,0 +1,62 @@
+[
+  {
+    "section": "neck-turn",
+    "voice_side": "right",
+    "parameter": "ParamAngleX",
+    "value": -24,
+    "source": "C:\\live2d-test\\ep02-motion\\neck-turn\\mirror-right.png",
+    "body_flip_count": 1,
+    "window_additional_flip_count": 0,
+    "crop": [
+      740,
+      90,
+      1190,
+      540
+    ]
+  },
+  {
+    "section": "neck-turn",
+    "voice_side": "left",
+    "parameter": "ParamAngleX",
+    "value": 24,
+    "source": "C:\\live2d-test\\ep02-motion\\neck-turn\\mirror-left.png",
+    "body_flip_count": 1,
+    "window_additional_flip_count": 0,
+    "crop": [
+      740,
+      90,
+      1190,
+      540
+    ]
+  },
+  {
+    "section": "neck-tilt",
+    "voice_side": "right",
+    "parameter": "ParamAngleZ",
+    "value": -10,
+    "source": "C:\\live2d-test\\ep02-motion\\neck-tilt\\mirror-right.png",
+    "body_flip_count": 1,
+    "window_additional_flip_count": 0,
+    "crop": [
+      740,
+      90,
+      1190,
+      540
+    ]
+  },
+  {
+    "section": "neck-tilt",
+    "voice_side": "left",
+    "parameter": "ParamAngleZ",
+    "value": 10,
+    "source": "C:\\live2d-test\\ep02-motion\\neck-tilt\\mirror-left.png",
+    "body_flip_count": 1,
+    "window_additional_flip_count": 0,
+    "crop": [
+      740,
+      90,
+      1190,
+      540
+    ]
+  }
+]
