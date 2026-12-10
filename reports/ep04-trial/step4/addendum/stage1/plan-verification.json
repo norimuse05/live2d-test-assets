@@ -1,0 +1,70 @@
+{
+  "variants": {
+    "none-idle": [
+      0,
+      "global",
+      true
+    ],
+    "a25-idle": [
+      0.25,
+      "global",
+      true
+    ],
+    "a40-idle": [
+      0.4,
+      "global",
+      true
+    ],
+    "b25-idle": [
+      0.25,
+      "late",
+      true
+    ],
+    "b40-idle": [
+      0.4,
+      "late",
+      true
+    ],
+    "a40-noidle": [
+      0.4,
+      "global",
+      false
+    ]
+  },
+  "frames": 270,
+  "endpoint_samples": 271,
+  "source_parameters_preserved_except": [
+    "ExShoulderShrug",
+    "ParamBreath",
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+  ],
+  "late_threshold_ExArmRaise": 18,
+  "late_threshold_nominal_degrees": 90,
+  "hold_shoulder_fraction": [
+    0.975,
+    1
+  ],
+  "return_shoulder_release_seconds": 0.5,
+  "idle_breath_range": [
+    0.06,
+    0.18
+  ],
+  "blink_frame_ranges": [
+    [
+      49,
+      57
+    ],
+    [
+      195,
+      203
+    ]
+  ],
+  "source_hashes": {
+    "C:\\live2d-test\\assets\\reports\\model-round2\\final-A-R7\\secchan_round2_R7.cmo3": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step3\\models\\secchan_ep04_step3_trial_only.cmo3": "95be4faf3111959011a07d9106604898f4a1ec93097b29f1ce86e91ef2386378",
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step4\\models\\secchan_ep04_step4_original_trial_only.cmo3": "439bbb214983fee9e8291b40a447e51b7d1a8fa0f759e5caca0c2017bfb81a3e",
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step2\\models\\secchan_ep04_step2_trial_only.cmo3": "c6739c3e30504639277c4eead762e775d9b5c0ef14b065decd37ed678fbf0cc8",
+    "C:\\live2d-test\\assets\\refs\\background\\bg-livingroom-v2.1-b.png": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276"
+  }
+}
