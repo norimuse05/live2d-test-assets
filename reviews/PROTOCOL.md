@@ -11,7 +11,7 @@
 | ノリ（MUSE） | 進行役。briefを立てる、ラウンドを進める、決定記録をまとめる。Codex を起動する | `brief.md`、`review-nori.md`、`roundN-nori.md`、`decision-final.md`、`codex-*.md` |
 | Codex | 制作の実装役＋制作目線のレビュー。実測・証拠の提出 | `review-codex.md`、`roundN-codex.md`、`reports/` 配下 |
 | Claude | レビュー役。論点の整理、決定や指示との照合、割れた意見への結論案 | `review-claude.md`、`roundN-claude.md` |
-| Gemini | レビュー役。動画・画像を見ての批評、別モデル系統の視点。リポジトリは読めない（2026-12-10確認: URL取得・GitHub連携ともチャットでは不可）。議題本文と素材はノリが渡し、回答はノリが中継して転記する | `review-gemini.md`、`roundN-gemini.md`（ノリ転記） |
+| Gemini | レビュー役。動画・画像を見ての批評、別モデル系統の視点。リポジトリ本文は読めない（2026-12-10確認: URL取得不可、GitHub連携のコードインポートは本体が100MB上限超、reviews/のみのミラー live2d-test-reviews はインポートできてもファイル一覧のみで本文参照不可）。議題本文と素材はノリが渡し、回答はノリが中継して転記する | `review-gemini.md`、`roundN-gemini.md`（ノリ転記） |
 
 **他者のファイルは編集しない。** 反対・賛成は自分のファイルの末尾「他者レビューへの所見」に書く（これまでどおり）。
 
