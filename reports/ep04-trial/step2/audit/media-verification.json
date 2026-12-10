@@ -1,0 +1,20 @@
+[
+  {
+    "path": "C:\\live2d-test\\ep04-trial-step2\\final\\video\\stretch-retrial-9s-1080p.mp4",
+    "sha256": "41696532d4b49b4ca229f6e1190cd434c747f41956bf8e7b4fca1deae445ca62",
+    "frames": 270,
+    "width": 1920,
+    "height": 1080,
+    "seconds": 9,
+    "all_frames_decoded": true
+  },
+  {
+    "path": "C:\\live2d-test\\ep04-trial-step2\\final\\video\\stretch-retrial-9s-shorts.mp4",
+    "sha256": "b5250839e45dae63652a7a997a11001250424366c7ed618ab9bbc106f6d86b0a",
+    "frames": 270,
+    "width": 1080,
+    "height": 1920,
+    "seconds": 9,
+    "all_frames_decoded": true
+  }
+]

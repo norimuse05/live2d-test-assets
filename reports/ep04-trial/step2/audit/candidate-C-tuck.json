@@ -1,0 +1,236 @@
+[
+  {
+    "name": "cardigan_front_r",
+    "form": "f021cd62-2b36-4971-921f-82f05cd6f66a",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExTorsoTwist": 0.0
+    },
+    "max_canvas_shift_native": 11.800843446373406,
+    "affine_fit_error": 0.00010912884147273871
+  },
+  {
+    "name": "cardigan_front_r",
+    "form": "d037e997-e585-45fc-bcf2-84e6a36ce10a",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExTorsoTwist": 0.0
+    },
+    "max_canvas_shift_native": 23.601686892746812,
+    "affine_fit_error": 0.00010912884147273871
+  },
+  {
+    "name": "Ep01_polish_cardigan_front_r",
+    "form": "68f9f09e-bcbd-4f27-b0b7-55ed50ce8b4f",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExArmFrontR": 0.0
+    },
+    "max_canvas_shift_native": 11.800843446373406,
+    "affine_fit_error": 0.00010912884147273871
+  },
+  {
+    "name": "Ep01_polish_cardigan_front_r",
+    "form": "8491e8b9-ed09-4af9-b736-48bddd0f9ced",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExArmFrontR": 0.0
+    },
+    "max_canvas_shift_native": 23.601686892746812,
+    "affine_fit_error": 0.00010912884147273871
+  },
+  {
+    "name": "upperarm_r",
+    "form": "8d20c2bf-a85c-431e-9a39-7f74ddb69c80",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 11.964166889095573,
+    "affine_fit_error": 0.00010950001535547926
+  },
+  {
+    "name": "upperarm_r",
+    "form": "6c582acb-151e-41bb-9fc3-b288cbc97a3d",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 23.804997267072217,
+    "affine_fit_error": 0.00010084947655286669
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "form": "b5698d91-6de6-46cc-9a3f-7ea97329fadb",
+    "keys": {
+      "ExArmRaiseR": 26.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 11.964166889095573,
+    "affine_fit_error": 0.00010950001535547926
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "form": "f8ea6f29-5347-4691-bbb6-4456d8013c1c",
+    "keys": {
+      "ExArmRaiseR": 30.0,
+      "ExArmFrontR": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 23.804997267072217,
+    "affine_fit_error": 0.00010084947655286669
+  },
+  {
+    "name": "cardigan_front_l",
+    "form": "846559cf-2017-4fe8-8d23-37282e973589",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExTorsoTwist": 0.0
+    },
+    "max_canvas_shift_native": 14.980879543699633,
+    "affine_fit_error": 0.0001298944654308798
+  },
+  {
+    "name": "cardigan_front_l",
+    "form": "7886b7fa-1326-4774-bbdf-8621399a89c8",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExTorsoTwist": 0.0
+    },
+    "max_canvas_shift_native": 29.961759087399265,
+    "affine_fit_error": 0.0001298944654308798
+  },
+  {
+    "name": "Ep01_polish_cardigan_front_l",
+    "form": "3f218032-2fdb-40a9-89c0-e2ab8c62c313",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0
+    },
+    "max_canvas_shift_native": 14.980879543699633,
+    "affine_fit_error": 0.0001298944654308798
+  },
+  {
+    "name": "Ep01_polish_cardigan_front_l",
+    "form": "cceea75b-0cb9-49c0-b6e2-930ceba7b822",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0
+    },
+    "max_canvas_shift_native": 29.961759087399265,
+    "affine_fit_error": 0.0001298944654308798
+  },
+  {
+    "name": "cardigan_shoulder_patch_l",
+    "form": "4248bdc7-d0da-4edd-9798-10433bdf4084",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 14.92995000000002,
+    "affine_fit_error": 0.00017567892564329668
+  },
+  {
+    "name": "cardigan_shoulder_patch_l",
+    "form": "51ed4a59-f92e-4310-9be5-b21bc489bfb7",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 29.85990000000004,
+    "affine_fit_error": 0.00018544397539699276
+  },
+  {
+    "name": "Ep01_polish_cardigan_shoulder_patch_l",
+    "form": "06ba1d75-718d-4a1b-8410-1ce0d41ed7b9",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 14.92995000000002,
+    "affine_fit_error": 0.00017567892564329668
+  },
+  {
+    "name": "Ep01_polish_cardigan_shoulder_patch_l",
+    "form": "f5106e3e-cb30-48f5-a580-2998a7e9bab8",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 29.85990000000004,
+    "affine_fit_error": 0.00018544397539699276
+  },
+  {
+    "name": "upperarm_l",
+    "form": "3741adb9-2c8e-41c5-9c35-965fe8406d77",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 14.711645541677097,
+    "affine_fit_error": 0.0001818892669689376
+  },
+  {
+    "name": "upperarm_l",
+    "form": "4493516d-54fc-4cf4-a22f-20cac9ccbafa",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 28.956263582072758,
+    "affine_fit_error": 0.00018035412335848378
+  },
+  {
+    "name": "Ep01_polish_upperarm_l",
+    "form": "85dbf19a-0c3b-45db-88e4-7dc785811395",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 14.711645541677097,
+    "affine_fit_error": 0.0001818892669689376
+  },
+  {
+    "name": "Ep01_polish_upperarm_l",
+    "form": "90438bba-dd10-481b-bbba-1dfda0eb15b3",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 28.956263582072758,
+    "affine_fit_error": 0.00018035412335848378
+  },
+  {
+    "name": "upperarm_l_inner_base",
+    "form": "02c9229f-23de-4da0-9e12-b72517e9e2e2",
+    "keys": {
+      "ExArmRaiseL": 26.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 0.9307233695620546,
+    "affine_fit_error": 0.00010719136321313272
+  },
+  {
+    "name": "upperarm_l_inner_base",
+    "form": "4607fa4d-40b7-4d74-b714-d56b2d9b4559",
+    "keys": {
+      "ExArmRaiseL": 30.0,
+      "ExArmFrontL": 0.0,
+      "ExExerciseActive": 0.0
+    },
+    "max_canvas_shift_native": 20.2334227249753,
+    "affine_fit_error": 0.00011865151600432
+  }
+]

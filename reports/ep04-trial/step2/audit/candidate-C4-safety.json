@@ -1,0 +1,20 @@
+[
+  {
+    "name": "cardigan_front_l",
+    "applied_displacement_factor": 0.8999999463558197,
+    "local_keyform_min_area_ratio_target": 0.2,
+    "changed_forms": 2
+  },
+  {
+    "name": "Ep01_polish_cardigan_front_l",
+    "applied_displacement_factor": 0.8999999463558197,
+    "local_keyform_min_area_ratio_target": 0.2,
+    "changed_forms": 2
+  },
+  {
+    "name": "upperarm_l_inner_base",
+    "applied_displacement_factor": 0.7104331076145173,
+    "local_keyform_min_area_ratio_target": 0.2,
+    "changed_forms": 2
+  }
+]

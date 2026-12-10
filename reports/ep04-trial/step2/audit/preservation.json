@@ -1,0 +1,23 @@
+{
+  "source": "C:\\live2d-test\\assets\\reports\\model-round2\\final-A-R7\\secchan_round2_R7.cmo3",
+  "source_sha256": "fc8cf7a7aa0013223e75d28d54d205deb2a395fcf6c15bbeb2232311178fd3ce",
+  "source_unchanged": true,
+  "background_sha256": "4e843f8bf1e1363c0eb1ddabf2d356df036adf5603a455a63e1020ff18d67276",
+  "poses_identical_except_removed_unused_foot_parameter": true,
+  "actual_changed_meshes": [
+    "Ep01_polish_cardigan_front_l",
+    "Ep01_polish_cardigan_front_r",
+    "Ep01_polish_cardigan_shoulder_patch_l",
+    "Ep01_polish_upperarm_l",
+    "cardigan_front_l",
+    "cardigan_front_r",
+    "cardigan_shoulder_patch_l",
+    "upperarm_l",
+    "upperarm_l_inner_base"
+  ],
+  "modified_forms": 18,
+  "unique_poses": 114,
+  "frames": 270,
+  "endpoint_samples": 271,
+  "new_material_flip_candidates": 0
+}
