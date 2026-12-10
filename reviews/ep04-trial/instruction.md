@@ -1,5 +1,5 @@
 ---
-send: pending
+send: sent
 ---
 # 第4本目 最小試用指示（背伸び・足首回し）
 
