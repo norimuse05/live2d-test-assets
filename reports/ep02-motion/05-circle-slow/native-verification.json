@@ -1,0 +1,35 @@
+{
+  "native_readback_max_error": 0,
+  "source": "C:\\live2d-test\\ep01-v3-retiming\\motions\\03_shoulders-poses.json",
+  "full_duration": 45,
+  "prepare_seconds": 8,
+  "forward_cycles": [
+    [
+      8,
+      16
+    ],
+    [
+      16,
+      24
+    ]
+  ],
+  "backward_cycles": [
+    [
+      24,
+      32
+    ],
+    [
+      32,
+      40
+    ]
+  ],
+  "return_seconds": [
+    40,
+    45
+  ],
+  "period_frames": 240,
+  "period_seconds": 8,
+  "source_period_seconds": 4,
+  "circle_amplitude_unchanged": true,
+  "idle_deferred_to_assembly": true
+}
