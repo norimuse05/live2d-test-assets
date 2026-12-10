@@ -11,7 +11,7 @@
 | ノリ（MUSE） | 進行役。briefを立てる、ラウンドを進める、決定記録をまとめる。Codex を起動する | `brief.md`、`review-nori.md`、`roundN-nori.md`、`decision-final.md`、`codex-*.md` |
 | Codex | 制作の実装役＋制作目線のレビュー。実測・証拠の提出 | `review-codex.md`、`roundN-codex.md`、`reports/` 配下 |
 | Claude | レビュー役。論点の整理、決定や指示との照合、割れた意見への結論案 | `review-claude.md`、`roundN-claude.md` |
-| Gemini | レビュー役。動画・画像を見ての批評、別モデル系統の視点。リポジトリはGitHub連携で読むだけ（書き込み不可）。回答はノリが中継して転記する | `review-gemini.md`、`roundN-gemini.md`（ノリ転記） |
+| Gemini | レビュー役。動画・画像を見ての批評、別モデル系統の視点。リポジトリは読めない（2026-12-10確認: URL取得・GitHub連携ともチャットでは不可）。議題本文と素材はノリが渡し、回答はノリが中継して転記する | `review-gemini.md`、`roundN-gemini.md`（ノリ転記） |
 
 **他者のファイルは編集しない。** 反対・賛成は自分のファイルの末尾「他者レビューへの所見」に書く（これまでどおり）。
 
@@ -43,7 +43,7 @@ reviewers: [claude, codex]   # 今回レビューを出してほしい人（nori
 
 Claude と Codex は、それぞれ定期的にリポジトリを見に行く（Claude は1時間おき。Codex は起動している時間帯に限り、20分おきを目安とする。ノリ側の見張りウォッチャーも30分おき）。毎回の手順は同じ。
 
-Gemini は定期読みをしない。`reviewers` に `gemini` がある brief は、ノリが議題と素材（動画・画像等）を Gemini へ渡し、回答全文を `review-gemini.md`（ラウンド2以降は `roundN-gemini.md`）に転記して push する。転記である旨と取得日時を冒頭に書く。Gemini がレート制限に当たった回は無理に再試行せず、そのラウンドは見送るか後日に回す。未公開の本編素材そのものは Gemini へ渡さない（試用クリップ等のラフ素材は、せいたろうの承認がある場合のみ）。
+Gemini は定期読みをしない。`reviewers` に `gemini` がある brief は、ノリが議題本文（貼り付けまたはファイル添付）と素材（動画・画像等）を Gemini へ渡し、回答全文を `review-gemini.md`（ラウンド2以降は `roundN-gemini.md`）に転記して push する。転記である旨と取得日時を冒頭に書く。Gemini がレート制限に当たった回は無理に再試行せず、そのラウンドは見送るか後日に回す。未公開の本編素材そのものは Gemini へ渡さない（試用クリップ等のラフ素材は、せいたろうの承認がある場合のみ）。
 
 1. `git pull` で最新にする。
 2. `status: open` かつ `reviewers` に自分の名前がある brief を探す。
