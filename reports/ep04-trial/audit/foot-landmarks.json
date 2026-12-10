@@ -1,0 +1,1106 @@
+{
+  "method": "opaque alpha>200 source samples embedded barycentrically into Native evaluated mesh; 1019/1792 scale + (450,30)",
+  "sampled_opaque_points": 2549,
+  "toe_total_x_span_px": 34.241404835531284,
+  "toe_total_y_span_px": 25.681073164502322,
+  "minimum_rise_from_neutral_lowest_px": 10.823526170640177,
+  "maximum_rise_from_neutral_lowest_px": 38.118242951175766,
+  "fixed_other_parts_max_vertex_displacement_px": {
+    "foot_l": 0.0,
+    "shin_l": 0.0,
+    "thigh_l": 0.0,
+    "face": 0.0,
+    "glasses": 0.0
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "toe_centroid_1080p": [
+        860.8288729876665,
+        941.8938001257359
+      ],
+      "opaque_lowest_1080p": 956.8612217404243,
+      "rise_from_neutral_lowest_px": 10.823526170640177
+    },
+    {
+      "frame": 1,
+      "toe_centroid_1080p": [
+        861.3767341630912,
+        941.4828799184972
+      ],
+      "opaque_lowest_1080p": 956.4244501388915,
+      "rise_from_neutral_lowest_px": 11.260297772172839
+    },
+    {
+      "frame": 2,
+      "toe_centroid_1080p": [
+        861.9930886740674,
+        941.0206242734037
+      ],
+      "opaque_lowest_1080p": 955.9331382636759,
+      "rise_from_neutral_lowest_px": 11.751609647388548
+    },
+    {
+      "frame": 3,
+      "toe_centroid_1080p": [
+        862.5409355125207,
+        940.6097427194046
+      ],
+      "opaque_lowest_1080p": 955.4964515079312,
+      "rise_from_neutral_lowest_px": 12.188296403133274
+    },
+    {
+      "frame": 4,
+      "toe_centroid_1080p": [
+        863.0888059179347,
+        940.1988558776877
+      ],
+      "opaque_lowest_1080p": 955.0597473390073,
+      "rise_from_neutral_lowest_px": 12.62500057205705
+    },
+    {
+      "frame": 5,
+      "toe_centroid_1080p": [
+        863.7051511763268,
+        939.7366089886119
+      ],
+      "opaque_lowest_1080p": 954.5684397879464,
+      "rise_from_neutral_lowest_px": 13.116308123118047
+    },
+    {
+      "frame": 6,
+      "toe_centroid_1080p": [
+        864.2530131481578,
+        939.3256869684309
+      ],
+      "opaque_lowest_1080p": 954.1317255022323,
+      "rise_from_neutral_lowest_px": 13.55302240883222
+    },
+    {
+      "frame": 7,
+      "toe_centroid_1080p": [
+        864.8008697808086,
+        938.9148021193049
+      ],
+      "opaque_lowest_1080p": 953.695011216518,
+      "rise_from_neutral_lowest_px": 13.989736694546522
+    },
+    {
+      "frame": 8,
+      "toe_centroid_1080p": [
+        865.4172275750434,
+        938.4525320543281
+      ],
+      "opaque_lowest_1080p": 953.2036507812501,
+      "rise_from_neutral_lowest_px": 14.481097129814385
+    },
+    {
+      "frame": 9,
+      "toe_centroid_1080p": [
+        865.9650733618632,
+        938.0416117892701
+      ],
+      "opaque_lowest_1080p": 952.7669679960345,
+      "rise_from_neutral_lowest_px": 14.917779915029993
+    },
+    {
+      "frame": 10,
+      "toe_centroid_1080p": [
+        866.5129428914652,
+        937.6307623392794
+      ],
+      "opaque_lowest_1080p": 952.3302729365029,
+      "rise_from_neutral_lowest_px": 15.354474974561706
+    },
+    {
+      "frame": 11,
+      "toe_centroid_1080p": [
+        867.1292908614719,
+        937.1684695290296
+      ],
+      "opaque_lowest_1080p": 951.838961741799,
+      "rise_from_neutral_lowest_px": 15.845786169265386
+    },
+    {
+      "frame": 12,
+      "toe_centroid_1080p": [
+        867.6771519021946,
+        936.7575764100277
+      ],
+      "opaque_lowest_1080p": 951.4022358531773,
+      "rise_from_neutral_lowest_px": 16.282512057887185
+    },
+    {
+      "frame": 13,
+      "toe_centroid_1080p": [
+        868.2250109336883,
+        936.3466791971149
+      ],
+      "opaque_lowest_1080p": 950.9655154303048,
+      "rise_from_neutral_lowest_px": 16.719232480759608
+    },
+    {
+      "frame": 14,
+      "toe_centroid_1080p": [
+        868.841363372094,
+        935.8844417868401
+      ],
+      "opaque_lowest_1080p": 950.4742118588764,
+      "rise_from_neutral_lowest_px": 17.21053605218807
+    },
+    {
+      "frame": 15,
+      "toe_centroid_1080p": [
+        869.3892241588605,
+        935.4735623170578
+      ],
+      "opaque_lowest_1080p": 950.0375544370015,
+      "rise_from_neutral_lowest_px": 17.647193474062966
+    },
+    {
+      "frame": 16,
+      "toe_centroid_1080p": [
+        869.9370833279798,
+        935.062604887391
+      ],
+      "opaque_lowest_1080p": 949.6007894246059,
+      "rise_from_neutral_lowest_px": 18.083958486458553
+    },
+    {
+      "frame": 17,
+      "toe_centroid_1080p": [
+        870.5534413999341,
+        934.6003795936148
+      ],
+      "opaque_lowest_1080p": 949.1094974560848,
+      "rise_from_neutral_lowest_px": 18.57525045497965
+    },
+    {
+      "frame": 18,
+      "toe_centroid_1080p": [
+        871.1012958049945,
+        934.1894880336733
+      ],
+      "opaque_lowest_1080p": 948.6728371870685,
+      "rise_from_neutral_lowest_px": 19.011910723995964
+    },
+    {
+      "frame": 19,
+      "toe_centroid_1080p": [
+        871.6491572713617,
+        933.7785882095606
+      ],
+      "opaque_lowest_1080p": 948.2360866247218,
+      "rise_from_neutral_lowest_px": 19.448661286342634
+    },
+    {
+      "frame": 20,
+      "toe_centroid_1080p": [
+        872.2654905362268,
+        933.3163282137415
+      ],
+      "opaque_lowest_1080p": 947.7447714503858,
+      "rise_from_neutral_lowest_px": 19.939976460678725
+    },
+    {
+      "frame": 21,
+      "toe_centroid_1080p": [
+        872.8133537038018,
+        932.9054336492143
+      ],
+      "opaque_lowest_1080p": 947.3080647879466,
+      "rise_from_neutral_lowest_px": 20.376683123117935
+    },
+    {
+      "frame": 22,
+      "toe_centroid_1080p": [
+        873.361230814734,
+        932.4945441738316
+      ],
+      "opaque_lowest_1080p": 946.8713505022322,
+      "rise_from_neutral_lowest_px": 20.813397408832365
+    },
+    {
+      "frame": 23,
+      "toe_centroid_1080p": [
+        873.9775793361027,
+        932.0322656946689
+      ],
+      "opaque_lowest_1080p": 946.3799900669644,
+      "rise_from_neutral_lowest_px": 21.3047578441001
+    },
+    {
+      "frame": 24,
+      "toe_centroid_1080p": [
+        874.5254434938175,
+        931.6213809665186
+      ],
+      "opaque_lowest_1080p": 945.9433243413023,
+      "rise_from_neutral_lowest_px": 21.741423569762247
+    },
+    {
+      "frame": 25,
+      "toe_centroid_1080p": [
+        875.0732827803749,
+        931.2104559711707
+      ],
+      "opaque_lowest_1080p": 945.506624496533,
+      "rise_from_neutral_lowest_px": 22.178123414531445
+    },
+    {
+      "frame": 26,
+      "toe_centroid_1080p": [
+        875.689643411067,
+        930.7482161103205
+      ],
+      "opaque_lowest_1080p": 945.0152894246058,
+      "rise_from_neutral_lowest_px": 22.6694584864586
+    },
+    {
+      "frame": 27,
+      "toe_centroid_1080p": [
+        876.2375103234781,
+        930.3373162789158
+      ],
+      "opaque_lowest_1080p": 944.5786005022321,
+      "rise_from_neutral_lowest_px": 23.106147408832324
+    },
+    {
+      "frame": 28,
+      "toe_centroid_1080p": [
+        876.7853794960001,
+        929.9264133376379
+      ],
+      "opaque_lowest_1080p": 944.141886216518,
+      "rise_from_neutral_lowest_px": 23.542861694546623
+    },
+    {
+      "frame": 29,
+      "toe_centroid_1080p": [
+        877.4017210642595,
+        929.4641657306294
+      ],
+      "opaque_lowest_1080p": 943.6505511445906,
+      "rise_from_neutral_lowest_px": 24.03419676647378
+    },
+    {
+      "frame": 30,
+      "toe_centroid_1080p": [
+        877.9495796267602,
+        929.0532571155445
+      ],
+      "opaque_lowest_1080p": 943.2138607361001,
+      "rise_from_neutral_lowest_px": 24.470887174964478
+    },
+    {
+      "frame": 31,
+      "toe_centroid_1080p": [
+        877.4017280280736,
+        928.6423649101191
+      ],
+      "opaque_lowest_1080p": 942.7771540736609,
+      "rise_from_neutral_lowest_px": 24.907593837403688
+    },
+    {
+      "frame": 32,
+      "toe_centroid_1080p": [
+        876.7853775629125,
+        928.1801137135687
+      ],
+      "opaque_lowest_1080p": 942.2858251388916,
+      "rise_from_neutral_lowest_px": 25.398922772172856
+    },
+    {
+      "frame": 33,
+      "toe_centroid_1080p": [
+        876.2375063445425,
+        927.7692154565547
+      ],
+      "opaque_lowest_1080p": 941.8490793526787,
+      "rise_from_neutral_lowest_px": 25.835668558385855
+    },
+    {
+      "frame": 34,
+      "toe_centroid_1080p": [
+        875.6896452031142,
+        927.3583062642764
+      ],
+      "opaque_lowest_1080p": 941.412436823728,
+      "rise_from_neutral_lowest_px": 26.27231108733656
+    },
+    {
+      "frame": 35,
+      "toe_centroid_1080p": [
+        875.0733028510599,
+        926.8960721972741
+      ],
+      "opaque_lowest_1080p": 940.9211415560866,
+      "rise_from_neutral_lowest_px": 26.7636063549779
+    },
+    {
+      "frame": 36,
+      "toe_centroid_1080p": [
+        874.5254470938189,
+        926.485171915565
+      ],
+      "opaque_lowest_1080p": 940.4844040736608,
+      "rise_from_neutral_lowest_px": 27.200343837403647
+    },
+    {
+      "frame": 37,
+      "toe_centroid_1080p": [
+        873.9775935929963,
+        926.0742940077938
+      ],
+      "opaque_lowest_1080p": 940.0477151512872,
+      "rise_from_neutral_lowest_px": 27.637032759777245
+    },
+    {
+      "frame": 38,
+      "toe_centroid_1080p": [
+        873.3612292112194,
+        925.6119901537456
+      ],
+      "opaque_lowest_1080p": 939.5563293526785,
+      "rise_from_neutral_lowest_px": 28.128418558385942
+    },
+    {
+      "frame": 39,
+      "toe_centroid_1080p": [
+        872.8133569635584,
+        925.2011086101285
+      ],
+      "opaque_lowest_1080p": 939.1196719308036,
+      "rise_from_neutral_lowest_px": 28.565075980260843
+    },
+    {
+      "frame": 40,
+      "toe_centroid_1080p": [
+        872.2654952302464,
+        924.7901847061622
+      ],
+      "opaque_lowest_1080p": 938.68290078125,
+      "rise_from_neutral_lowest_px": 29.00184712981442
+    },
+    {
+      "frame": 41,
+      "toe_centroid_1080p": [
+        871.649156330519,
+        924.3279265673731
+      ],
+      "opaque_lowest_1080p": 938.1915972098215,
+      "rise_from_neutral_lowest_px": 29.493150701243007
+    },
+    {
+      "frame": 42,
+      "toe_centroid_1080p": [
+        871.1012900042087,
+        923.9170572416024
+      ],
+      "opaque_lowest_1080p": 937.7549397879465,
+      "rise_from_neutral_lowest_px": 29.92980812311804
+    },
+    {
+      "frame": 43,
+      "toe_centroid_1080p": [
+        870.5534243013531,
+        923.5061298760277
+      ],
+      "opaque_lowest_1080p": 937.3181686383929,
+      "rise_from_neutral_lowest_px": 30.36657927267161
+    },
+    {
+      "frame": 44,
+      "toe_centroid_1080p": [
+        869.937093693829,
+        923.0438753107557
+      ],
+      "opaque_lowest_1080p": 936.8268650669644,
+      "rise_from_neutral_lowest_px": 30.85788284410007
+    },
+    {
+      "frame": 45,
+      "toe_centroid_1080p": [
+        869.3892263498498,
+        922.6329839903203
+      ],
+      "opaque_lowest_1080p": 936.3901822817488,
+      "rise_from_neutral_lowest_px": 31.29456562931568
+    },
+    {
+      "frame": 46,
+      "toe_centroid_1080p": [
+        868.8413653733012,
+        922.2220892363824
+      ],
+      "opaque_lowest_1080p": 935.9534542356014,
+      "rise_from_neutral_lowest_px": 31.731293675463064
+    },
+    {
+      "frame": 47,
+      "toe_centroid_1080p": [
+        868.2250143499294,
+        921.7598164003277
+      ],
+      "opaque_lowest_1080p": 935.4621644246059,
+      "rise_from_neutral_lowest_px": 32.22258348645857
+    },
+    {
+      "frame": 48,
+      "toe_centroid_1080p": [
+        867.6771503649818,
+        921.3489457152255
+      ],
+      "opaque_lowest_1080p": 935.0254541185241,
+      "rise_from_neutral_lowest_px": 32.659293792540474
+    },
+    {
+      "frame": 49,
+      "toe_centroid_1080p": [
+        867.129298286593,
+        920.9380450009206
+      ],
+      "opaque_lowest_1080p": 934.5887275493902,
+      "rise_from_neutral_lowest_px": 33.0960203616743
+    },
+    {
+      "frame": 50,
+      "toe_centroid_1080p": [
+        866.512947447759,
+        920.4757708197815
+      ],
+      "opaque_lowest_1080p": 934.0974047608826,
+      "rise_from_neutral_lowest_px": 33.58734315018192
+    },
+    {
+      "frame": 51,
+      "toe_centroid_1080p": [
+        865.9650841701841,
+        920.0649034331338
+      ],
+      "opaque_lowest_1080p": 933.660743359375,
+      "rise_from_neutral_lowest_px": 34.024004551689494
+    },
+    {
+      "frame": 52,
+      "toe_centroid_1080p": [
+        865.4172270196834,
+        919.6539978722974
+      ],
+      "opaque_lowest_1080p": 933.2240290736609,
+      "rise_from_neutral_lowest_px": 34.46071883740367
+    },
+    {
+      "frame": 53,
+      "toe_centroid_1080p": [
+        864.8008752348657,
+        919.1917123198363
+      ],
+      "opaque_lowest_1080p": 932.732668638393,
+      "rise_from_neutral_lowest_px": 34.952079272671526
+    },
+    {
+      "frame": 54,
+      "toe_centroid_1080p": [
+        864.2530249547365,
+        918.7808451273103
+      ],
+      "opaque_lowest_1080p": 932.2959797160192,
+      "rise_from_neutral_lowest_px": 35.38876819504525
+    },
+    {
+      "frame": 55,
+      "toe_centroid_1080p": [
+        863.7051439265634,
+        918.3699273128717
+      ],
+      "opaque_lowest_1080p": 931.8592400669643,
+      "rise_from_neutral_lowest_px": 35.82550784410013
+    },
+    {
+      "frame": 56,
+      "toe_centroid_1080p": [
+        863.0888099939857,
+        917.9076640984196
+      ],
+      "opaque_lowest_1080p": 931.3679364955358,
+      "rise_from_neutral_lowest_px": 36.316811415528726
+    },
+    {
+      "frame": 57,
+      "toe_centroid_1080p": [
+        862.5409393924856,
+        917.4968192665663
+      ],
+      "opaque_lowest_1080p": 930.9312790736607,
+      "rise_from_neutral_lowest_px": 36.75346883740375
+    },
+    {
+      "frame": 58,
+      "toe_centroid_1080p": [
+        861.9930750454109,
+        917.0858708769338
+      ],
+      "opaque_lowest_1080p": 930.4945256641726,
+      "rise_from_neutral_lowest_px": 37.19022224689184
+    },
+    {
+      "frame": 59,
+      "toe_centroid_1080p": [
+        861.3767365400272,
+        916.6236409461122
+      ],
+      "opaque_lowest_1080p": 930.0032297160193,
+      "rise_from_neutral_lowest_px": 37.68151819504521
+    },
+    {
+      "frame": 60,
+      "toe_centroid_1080p": [
+        860.8288806981893,
+        916.2127269612336
+      ],
+      "opaque_lowest_1080p": 929.5665049598887,
+      "rise_from_neutral_lowest_px": 38.118242951175766
+    },
+    {
+      "frame": 61,
+      "toe_centroid_1080p": [
+        860.2810098954558,
+        916.6236343145528
+      ],
+      "opaque_lowest_1080p": 930.0032297160193,
+      "rise_from_neutral_lowest_px": 37.68151819504521
+    },
+    {
+      "frame": 62,
+      "toe_centroid_1080p": [
+        859.6646838430821,
+        917.085868715553
+      ],
+      "opaque_lowest_1080p": 930.4945079241071,
+      "rise_from_neutral_lowest_px": 37.19023998695733
+    },
+    {
+      "frame": 63,
+      "toe_centroid_1080p": [
+        859.116796061367,
+        917.4967974516866
+      ],
+      "opaque_lowest_1080p": 930.9312790736607,
+      "rise_from_neutral_lowest_px": 36.75346883740375
+    },
+    {
+      "frame": 64,
+      "toe_centroid_1080p": [
+        858.568944676516,
+        917.9076707299797
+      ],
+      "opaque_lowest_1080p": 931.3679364955358,
+      "rise_from_neutral_lowest_px": 36.316811415528726
+    },
+    {
+      "frame": 65,
+      "toe_centroid_1080p": [
+        857.9525929029007,
+        918.3699215051639
+      ],
+      "opaque_lowest_1080p": 931.8592400669643,
+      "rise_from_neutral_lowest_px": 35.82550784410013
+    },
+    {
+      "frame": 66,
+      "toe_centroid_1080p": [
+        857.4047239156675,
+        918.7808425880372
+      ],
+      "opaque_lowest_1080p": 932.2959797160192,
+      "rise_from_neutral_lowest_px": 35.38876819504525
+    },
+    {
+      "frame": 67,
+      "toe_centroid_1080p": [
+        856.856867492231,
+        919.1917451667852
+      ],
+      "opaque_lowest_1080p": 932.732668638393,
+      "rise_from_neutral_lowest_px": 34.952079272671526
+    },
+    {
+      "frame": 68,
+      "toe_centroid_1080p": [
+        856.2405293058064,
+        919.6539926935142
+      ],
+      "opaque_lowest_1080p": 933.2240290736609,
+      "rise_from_neutral_lowest_px": 34.46071883740367
+    },
+    {
+      "frame": 69,
+      "toe_centroid_1080p": [
+        855.692672504681,
+        920.0648964367527
+      ],
+      "opaque_lowest_1080p": 933.6607118588763,
+      "rise_from_neutral_lowest_px": 34.02403605218819
+    },
+    {
+      "frame": 70,
+      "toe_centroid_1080p": [
+        855.1447976761258,
+        920.4757734668793
+      ],
+      "opaque_lowest_1080p": 934.0974156741743,
+      "rise_from_neutral_lowest_px": 33.587332236890134
+    },
+    {
+      "frame": 71,
+      "toe_centroid_1080p": [
+        854.5284631098334,
+        920.9380402198776
+      ],
+      "opaque_lowest_1080p": 934.5887220927442,
+      "rise_from_neutral_lowest_px": 33.09602581832026
+    },
+    {
+      "frame": 72,
+      "toe_centroid_1080p": [
+        853.9805966119186,
+        921.3489422338847
+      ],
+      "opaque_lowest_1080p": 935.0254541185241,
+      "rise_from_neutral_lowest_px": 32.659293792540474
+    },
+    {
+      "frame": 73,
+      "toe_centroid_1080p": [
+        853.4327344640968,
+        921.7598423956948
+      ],
+      "opaque_lowest_1080p": 935.4621760275134,
+      "rise_from_neutral_lowest_px": 32.222571883551076
+    },
+    {
+      "frame": 74,
+      "toe_centroid_1080p": [
+        852.8163808390482,
+        922.2221096471538
+      ],
+      "opaque_lowest_1080p": 935.9535110994408,
+      "rise_from_neutral_lowest_px": 31.73123681162379
+    },
+    {
+      "frame": 75,
+      "toe_centroid_1080p": [
+        852.2685270498695,
+        922.6329826830213
+      ],
+      "opaque_lowest_1080p": 936.3901822817488,
+      "rise_from_neutral_lowest_px": 31.29456562931568
+    },
+    {
+      "frame": 76,
+      "toe_centroid_1080p": [
+        851.7206635178184,
+        923.0438849856694
+      ],
+      "opaque_lowest_1080p": 936.826890430305,
+      "rise_from_neutral_lowest_px": 30.857857480759495
+    },
+    {
+      "frame": 77,
+      "toe_centroid_1080p": [
+        851.1043108506951,
+        923.5061516915769
+      ],
+      "opaque_lowest_1080p": 937.3181686383929,
+      "rise_from_neutral_lowest_px": 30.36657927267161
+    },
+    {
+      "frame": 78,
+      "toe_centroid_1080p": [
+        850.5564480890469,
+        923.9170529423317
+      ],
+      "opaque_lowest_1080p": 937.7549397879465,
+      "rise_from_neutral_lowest_px": 29.92980812311804
+    },
+    {
+      "frame": 79,
+      "toe_centroid_1080p": [
+        850.0086001855161,
+        924.3279095943061
+      ],
+      "opaque_lowest_1080p": 938.1915718464809,
+      "rise_from_neutral_lowest_px": 29.493176064583587
+    },
+    {
+      "frame": 80,
+      "toe_centroid_1080p": [
+        849.3922342590923,
+        924.7901867469661
+      ],
+      "opaque_lowest_1080p": 938.68290078125,
+      "rise_from_neutral_lowest_px": 29.00184712981442
+    },
+    {
+      "frame": 81,
+      "toe_centroid_1080p": [
+        848.8443748515572,
+        925.2010875361715
+      ],
+      "opaque_lowest_1080p": 939.1196465674631,
+      "rise_from_neutral_lowest_px": 28.56510134360142
+    },
+    {
+      "frame": 82,
+      "toe_centroid_1080p": [
+        848.2965164199577,
+        925.6119772273875
+      ],
+      "opaque_lowest_1080p": 939.556303989338,
+      "rise_from_neutral_lowest_px": 28.128443921726518
+    },
+    {
+      "frame": 83,
+      "toe_centroid_1080p": [
+        847.6801785808929,
+        926.0742871053619
+      ],
+      "opaque_lowest_1080p": 940.0477151512872,
+      "rise_from_neutral_lowest_px": 27.637032759777245
+    },
+    {
+      "frame": 84,
+      "toe_centroid_1080p": [
+        847.1323077186094,
+        926.4851601808822
+      ],
+      "opaque_lowest_1080p": 940.4844040736608,
+      "rise_from_neutral_lowest_px": 27.200343837403647
+    },
+    {
+      "frame": 85,
+      "toe_centroid_1080p": [
+        846.5844547178963,
+        926.8960556156273
+      ],
+      "opaque_lowest_1080p": 940.921118359375,
+      "rise_from_neutral_lowest_px": 26.763629551689473
+    },
+    {
+      "frame": 86,
+      "toe_centroid_1080p": [
+        845.9681080829059,
+        927.3583241953539
+      ],
+      "opaque_lowest_1080p": 941.4124534313023,
+      "rise_from_neutral_lowest_px": 26.27229447976219
+    },
+    {
+      "frame": 87,
+      "toe_centroid_1080p": [
+        845.4202435556492,
+        927.7691997408147
+      ],
+      "opaque_lowest_1080p": 941.8490793526787,
+      "rise_from_neutral_lowest_px": 25.835668558385855
+    },
+    {
+      "frame": 88,
+      "toe_centroid_1080p": [
+        844.8723911886676,
+        928.1801016834943
+      ],
+      "opaque_lowest_1080p": 942.2858251388916,
+      "rise_from_neutral_lowest_px": 25.398922772172856
+    },
+    {
+      "frame": 89,
+      "toe_centroid_1080p": [
+        844.2560303377006,
+        928.6423652575133
+      ],
+      "opaque_lowest_1080p": 942.7770972098215,
+      "rise_from_neutral_lowest_px": 24.907650701242964
+    },
+    {
+      "frame": 90,
+      "toe_centroid_1080p": [
+        843.7081747912289,
+        929.0532549541648
+      ],
+      "opaque_lowest_1080p": 943.2138429960344,
+      "rise_from_neutral_lowest_px": 24.470904915030097
+    },
+    {
+      "frame": 91,
+      "toe_centroid_1080p": [
+        844.2560303377006,
+        929.4641824990025
+      ],
+      "opaque_lowest_1080p": 943.6505688846562,
+      "rise_from_neutral_lowest_px": 24.034179026408292
+    },
+    {
+      "frame": 92,
+      "toe_centroid_1080p": [
+        844.8723766620504,
+        929.9264166108818
+      ],
+      "opaque_lowest_1080p": 944.1418547160192,
+      "rise_from_neutral_lowest_px": 23.542893195045192
+    },
+    {
+      "frame": 93,
+      "toe_centroid_1080p": [
+        845.420244503977,
+        930.337322025926
+      ],
+      "opaque_lowest_1080p": 944.5786005022321,
+      "rise_from_neutral_lowest_px": 23.106147408832324
+    },
+    {
+      "frame": 94,
+      "toe_centroid_1080p": [
+        845.9681044526419,
+        930.7482034498004
+      ],
+      "opaque_lowest_1080p": 945.0152756641728,
+      "rise_from_neutral_lowest_px": 22.669472246891676
+    },
+    {
+      "frame": 95,
+      "toe_centroid_1080p": [
+        846.584458274484,
+        931.2104559711707
+      ],
+      "opaque_lowest_1080p": 945.506624496533,
+      "rise_from_neutral_lowest_px": 22.178123414531445
+    },
+    {
+      "frame": 96,
+      "toe_centroid_1080p": [
+        847.1323047033056,
+        931.6213769183948
+      ],
+      "opaque_lowest_1080p": 945.9433011445908,
+      "rise_from_neutral_lowest_px": 21.741446766473693
+    },
+    {
+      "frame": 97,
+      "toe_centroid_1080p": [
+        847.680177079103,
+        932.0322477131285
+      ],
+      "opaque_lowest_1080p": 946.3800110970467,
+      "rise_from_neutral_lowest_px": 21.304736814017783
+    },
+    {
+      "frame": 98,
+      "toe_centroid_1080p": [
+        848.2965228753379,
+        932.4945215544284
+      ],
+      "opaque_lowest_1080p": 946.8713505022322,
+      "rise_from_neutral_lowest_px": 20.813397408832365
+    },
+    {
+      "frame": 99,
+      "toe_centroid_1080p": [
+        848.844375775396,
+        932.905429034905
+      ],
+      "opaque_lowest_1080p": 947.3080647879466,
+      "rise_from_neutral_lowest_px": 20.376683123117935
+    },
+    {
+      "frame": 100,
+      "toe_centroid_1080p": [
+        849.392237269767,
+        933.3163406375907
+      ],
+      "opaque_lowest_1080p": 947.7447790736607,
+      "rise_from_neutral_lowest_px": 19.93996883740376
+    },
+    {
+      "frame": 101,
+      "toe_centroid_1080p": [
+        850.0085887428145,
+        933.7785948145964
+      ],
+      "opaque_lowest_1080p": 948.2360826450894,
+      "rise_from_neutral_lowest_px": 19.44866526597517
+    },
+    {
+      "frame": 102,
+      "toe_centroid_1080p": [
+        850.5564479868912,
+        934.1894512937603
+      ],
+      "opaque_lowest_1080p": 948.6727400669644,
+      "rise_from_neutral_lowest_px": 19.01200784410014
+    },
+    {
+      "frame": 103,
+      "toe_centroid_1080p": [
+        851.1043273707519,
+        934.6003629378038
+      ],
+      "opaque_lowest_1080p": 949.1094543526787,
+      "rise_from_neutral_lowest_px": 18.57529355838584
+    },
+    {
+      "frame": 104,
+      "toe_centroid_1080p": [
+        851.7206579525491,
+        935.0626209498945
+      ],
+      "opaque_lowest_1080p": 949.6008147879465,
+      "rise_from_neutral_lowest_px": 18.083933123117976
+    },
+    {
+      "frame": 105,
+      "toe_centroid_1080p": [
+        852.2685203323467,
+        935.473527181178
+      ],
+      "opaque_lowest_1080p": 950.0375037103202,
+      "rise_from_neutral_lowest_px": 17.64724420074438
+    },
+    {
+      "frame": 106,
+      "toe_centroid_1080p": [
+        852.8163891951108,
+        935.8844423536246
+      ],
+      "opaque_lowest_1080p": 950.4742350555879,
+      "rise_from_neutral_lowest_px": 17.21051285547662
+    },
+    {
+      "frame": 107,
+      "toe_centroid_1080p": [
+        853.4327459903175,
+        936.3466815244807
+      ],
+      "opaque_lowest_1080p": 950.9654900669642,
+      "rise_from_neutral_lowest_px": 16.71925784410018
+    },
+    {
+      "frame": 108,
+      "toe_centroid_1080p": [
+        853.9805911599468,
+        936.7575833867855
+      ],
+      "opaque_lowest_1080p": 951.4022358531773,
+      "rise_from_neutral_lowest_px": 16.282512057887185
+    },
+    {
+      "frame": 109,
+      "toe_centroid_1080p": [
+        854.5284580214479,
+        937.16846938164
+      ],
+      "opaque_lowest_1080p": 951.8389440017335,
+      "rise_from_neutral_lowest_px": 15.845803909331002
+    },
+    {
+      "frame": 110,
+      "toe_centroid_1080p": [
+        855.1447899323783,
+        937.6307319778732
+      ],
+      "opaque_lowest_1080p": 952.3302686032446,
+      "rise_from_neutral_lowest_px": 15.354479307819968
+    },
+    {
+      "frame": 111,
+      "toe_centroid_1080p": [
+        855.6926792772281,
+        938.041611841304
+      ],
+      "opaque_lowest_1080p": 952.7669679960345,
+      "rise_from_neutral_lowest_px": 14.917779915029993
+    },
+    {
+      "frame": 112,
+      "toe_centroid_1080p": [
+        856.2405231972853,
+        938.4525215286627
+      ],
+      "opaque_lowest_1080p": 953.2036507812501,
+      "rise_from_neutral_lowest_px": 14.481097129814385
+    },
+    {
+      "frame": 113,
+      "toe_centroid_1080p": [
+        856.856861348328,
+        938.9148002060354
+      ],
+      "opaque_lowest_1080p": 953.695011216518,
+      "rise_from_neutral_lowest_px": 13.989736694546522
+    },
+    {
+      "frame": 114,
+      "toe_centroid_1080p": [
+        857.4047239650356,
+        939.3256711056589
+      ],
+      "opaque_lowest_1080p": 954.1317001388917,
+      "rise_from_neutral_lowest_px": 13.553047772172798
+    },
+    {
+      "frame": 115,
+      "toe_centroid_1080p": [
+        857.9526045508264,
+        939.7365898321348
+      ],
+      "opaque_lowest_1080p": 954.5684397879464,
+      "rise_from_neutral_lowest_px": 13.116308123118047
+    },
+    {
+      "frame": 116,
+      "toe_centroid_1080p": [
+        858.5689408516664,
+        940.1988478492739
+      ],
+      "opaque_lowest_1080p": 955.0597118588763,
+      "rise_from_neutral_lowest_px": 12.625036052188152
+    },
+    {
+      "frame": 117,
+      "toe_centroid_1080p": [
+        859.1168125040884,
+        940.6097364606176
+      ],
+      "opaque_lowest_1080p": 955.4964515079312,
+      "rise_from_neutral_lowest_px": 12.188296403133274
+    },
+    {
+      "frame": 118,
+      "toe_centroid_1080p": [
+        859.6646779497115,
+        941.0206585597887
+      ],
+      "opaque_lowest_1080p": 955.9331972941443,
+      "rise_from_neutral_lowest_px": 11.751550616920275
+    },
+    {
+      "frame": 119,
+      "toe_centroid_1080p": [
+        860.2810298085177,
+        941.4828990505237
+      ],
+      "opaque_lowest_1080p": 956.4244755022322,
+      "rise_from_neutral_lowest_px": 11.260272408832263
+    },
+    {
+      "frame": 120,
+      "toe_centroid_1080p": [
+        860.8288729876665,
+        941.8938001257359
+      ],
+      "opaque_lowest_1080p": 956.8612217404243,
+      "rise_from_neutral_lowest_px": 10.823526170640177
+    }
+  ]
+}

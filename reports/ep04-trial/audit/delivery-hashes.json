@@ -1,0 +1,372 @@
+[
+  {
+    "path": "report.md",
+    "bytes": 9798,
+    "sha256": "03815c2ea9d1369d397f6cd7e0e468ac92a7e6e35795a7ab6791ca37b3d7e1ce"
+  },
+  {
+    "path": "stage01-plan.md",
+    "bytes": 1091,
+    "sha256": "9621a1228f48c0ebd8c9c27afbd1609f50a5f19513d2392c9d5aad4ab362f0e0"
+  },
+  {
+    "path": "stage01-probe-contact.png",
+    "bytes": 191663,
+    "sha256": "31f7ab854d23ac68ef9b2db2668d66defdb51ac4c3878bc61225d2afcd5db022"
+  },
+  {
+    "path": "audit\\ankle-selected-geometry.json.gz",
+    "bytes": 12646417,
+    "sha256": "3b02d029b9fa7d4cbc66b8886f3007d0a42e751685f414569756db05946522ac"
+  },
+  {
+    "path": "audit\\candidate-rig.json",
+    "bytes": 647,
+    "sha256": "028de5d9ca5f5f23820c2c0b9f85d99b889babea8b80308b81d0724049ca2bde"
+  },
+  {
+    "path": "audit\\cycle-audit.json",
+    "bytes": 28313,
+    "sha256": "dd89085780bcf5451ff2601ccd0d58d0bb6a7cfc02735ecb3cb132c795ccabf5"
+  },
+  {
+    "path": "audit\\editor.json",
+    "bytes": 614,
+    "sha256": "7d7b9e6a212ae0beb7e575f601007142c7115e898e719502a4e61185eafadd28"
+  },
+  {
+    "path": "audit\\foot-landmarks.json",
+    "bytes": 28051,
+    "sha256": "d76d42ad41b272523828fb6dbf1b7c18d40bbb2e481e9c004d362bd5de304c9b"
+  },
+  {
+    "path": "audit\\frame-map.json",
+    "bytes": 13367,
+    "sha256": "bdb8b232114bb0eb16500fa4cb679ddcca8639a989c558be81bd2062d52fbaf0"
+  },
+  {
+    "path": "audit\\full-geometry-local-manifest.json",
+    "bytes": 641,
+    "sha256": "253ac684a01abb6364165dc49fd61d35976e8578183f6954f825ee7410c0e148"
+  },
+  {
+    "path": "audit\\media-verification.json",
+    "bytes": 579,
+    "sha256": "fc231ce4ec11dc60c9f4665309de2da76cfc7fd7989032d700293a54103c6071"
+  },
+  {
+    "path": "audit\\source-preservation.json",
+    "bytes": 376,
+    "sha256": "74a5827c159e1e9d0e25fb1a9290d56495a13b8aa722ad50b651ec0a02ea5242"
+  },
+  {
+    "path": "audit\\stretch-inversion-detail.json",
+    "bytes": 38139,
+    "sha256": "2925ea4ab169ceb543ef339d345cafb765d7a4b1cd67a064dd8ba6b15a083315"
+  },
+  {
+    "path": "audit\\stretch-selected-geometry.json.gz",
+    "bytes": 28724299,
+    "sha256": "56e5b452f866bf89cdb7fc48811ca91003adce5bd78243763d0df10653524dca"
+  },
+  {
+    "path": "evidence\\ankle-every10frames.jpg",
+    "bytes": 340976,
+    "sha256": "5b66dd0f0fd01f57705d5c5f81ac0cf56658cb2b4d71880bffddbe46cdb80bf4"
+  },
+  {
+    "path": "evidence\\ankle-f0000.png",
+    "bytes": 297052,
+    "sha256": "c33c0740ee70bcf0fce794564ccc4894c37f19a4995c2b6fce4104a7c700df2a"
+  },
+  {
+    "path": "evidence\\ankle-f0015.png",
+    "bytes": 296909,
+    "sha256": "295eaa48b31e9e381d8dd90fc0ae3f81e0ce86f2d292e39f71fe098d429c5e10"
+  },
+  {
+    "path": "evidence\\ankle-f0030.png",
+    "bytes": 296727,
+    "sha256": "8cde3f2d415cbdf7f33f526b4f0babb5ae7bd49061ec617e9a8e8e43a7c206e8"
+  },
+  {
+    "path": "evidence\\ankle-f0045.png",
+    "bytes": 296077,
+    "sha256": "e3cd8d09ee5aa86865a3e7aa173b97d48e401944fa1b7f72757b2c3d847b6736"
+  },
+  {
+    "path": "evidence\\ankle-f0060.png",
+    "bytes": 295551,
+    "sha256": "cb9096078ba240484d499ae00283c6e413c39961880ebf742a6c09a07cca544b"
+  },
+  {
+    "path": "evidence\\ankle-f0075.png",
+    "bytes": 296037,
+    "sha256": "3feaf94afcc4462248292e95ab67b70b41cddf5f0a789bb8e2ea354688db749d"
+  },
+  {
+    "path": "evidence\\ankle-f0090.png",
+    "bytes": 296378,
+    "sha256": "cf7bd9bb7856da6437527528628375ac5c29059770b451ac8ad365d7f2f07d43"
+  },
+  {
+    "path": "evidence\\ankle-f0105.png",
+    "bytes": 296738,
+    "sha256": "353bd87f2fadd5aa2442f1e3018ded358de6fde8ee3302abd1cb17b43a8b1829"
+  },
+  {
+    "path": "evidence\\ankle-f0120.png",
+    "bytes": 297052,
+    "sha256": "c33c0740ee70bcf0fce794564ccc4894c37f19a4995c2b6fce4104a7c700df2a"
+  },
+  {
+    "path": "evidence\\ankle-quarter-cycle-details.png",
+    "bytes": 350375,
+    "sha256": "1f565bc1dc7f26df8ca1e5625c6d94d47026203be5a88248e9b62c41a7ecd120"
+  },
+  {
+    "path": "evidence\\ankle-video-f0000.png",
+    "bytes": 267837,
+    "sha256": "e70d0f637769c142adab1054684479f6b760b30657690358fe148b65a9ae4190"
+  },
+  {
+    "path": "evidence\\ankle-video-f0015.png",
+    "bytes": 269179,
+    "sha256": "bcf69831c2674e595ec29a5fd54f045c0242b208f740962cf539117317ac1e0c"
+  },
+  {
+    "path": "evidence\\ankle-video-f0030.png",
+    "bytes": 269306,
+    "sha256": "6a42d6654c469f8016de2c50d74d67aa91f194066a0729c26f6569fc062ea98c"
+  },
+  {
+    "path": "evidence\\ankle-video-f0045.png",
+    "bytes": 268858,
+    "sha256": "8370aa3e56d4b63358c33d06369351c06f0ab18f9b7c981c5ac17aab83a0a8db"
+  },
+  {
+    "path": "evidence\\ankle-video-f0060.png",
+    "bytes": 268784,
+    "sha256": "bc3c8401eeed3001df2d0a0652b668a0f092001df0a9afb8f3e75497b7601b33"
+  },
+  {
+    "path": "evidence\\ankle-video-f0075.png",
+    "bytes": 269014,
+    "sha256": "c2e3c08a05956fe2b1e37dcd9871ca9e17a80f5d17ac3367bfba33c634dc36c4"
+  },
+  {
+    "path": "evidence\\ankle-video-f0090.png",
+    "bytes": 269495,
+    "sha256": "1557b66c3fd5733dbf35159042a34a44b5f9c4041b54414e1c59f8933e042540"
+  },
+  {
+    "path": "evidence\\ankle-video-f0105.png",
+    "bytes": 269751,
+    "sha256": "f252935f8012f90398982cf0d3b96b95b5619c03d81869df84f441ffa0a6e587"
+  },
+  {
+    "path": "evidence\\ankle-video-f0119.png",
+    "bytes": 270004,
+    "sha256": "553f8d0706893c57aa880434b32b41f379a345b9722195da46ad2d0fe5aee49f"
+  },
+  {
+    "path": "evidence\\foot_r-source-material.png",
+    "bytes": 31619,
+    "sha256": "f00685e2a336d924dc2b9e085c5ab1b97c80cd488fbfc71a38ad140b64709681"
+  },
+  {
+    "path": "evidence\\stretch-every10frames.jpg",
+    "bytes": 740033,
+    "sha256": "9b8ffff6ab4f64045c87ea883b93333b79bd074ad4c8ed2bb2df8955d663dcd0"
+  },
+  {
+    "path": "evidence\\stretch-f0000.png",
+    "bytes": 297498,
+    "sha256": "3c14a38bc7d409cf495794aa7bf7a3f0447c07f1951b0b80b378880c7a8e59af"
+  },
+  {
+    "path": "evidence\\stretch-f0045.png",
+    "bytes": 312301,
+    "sha256": "823c376caacc27c6e73dee6d0f532444ee3c8c87bf3c23adc9dd79388bdc0274"
+  },
+  {
+    "path": "evidence\\stretch-f0090.png",
+    "bytes": 306242,
+    "sha256": "54de258e3f653f9307a2d457ce385fd58907610cdca9739e27c206b8b44fdaee"
+  },
+  {
+    "path": "evidence\\stretch-f0120.png",
+    "bytes": 300361,
+    "sha256": "b94b7449330f18885d2810c73fced6d41cd4386a265b695910405a183d790587"
+  },
+  {
+    "path": "evidence\\stretch-f0150.png",
+    "bytes": 300361,
+    "sha256": "b94b7449330f18885d2810c73fced6d41cd4386a265b695910405a183d790587"
+  },
+  {
+    "path": "evidence\\stretch-f0180.png",
+    "bytes": 306242,
+    "sha256": "54de258e3f653f9307a2d457ce385fd58907610cdca9739e27c206b8b44fdaee"
+  },
+  {
+    "path": "evidence\\stretch-f0225.png",
+    "bytes": 312301,
+    "sha256": "823c376caacc27c6e73dee6d0f532444ee3c8c87bf3c23adc9dd79388bdc0274"
+  },
+  {
+    "path": "evidence\\stretch-f0270.png",
+    "bytes": 297498,
+    "sha256": "3c14a38bc7d409cf495794aa7bf7a3f0447c07f1951b0b80b378880c7a8e59af"
+  },
+  {
+    "path": "evidence\\stretch-high-angle-details.png",
+    "bytes": 757352,
+    "sha256": "1a26d5891f10310f79aa34f55ba38dfa459f95fde999a2d7b567aeb4f5e49fff"
+  },
+  {
+    "path": "evidence\\stretch-video-f0000.png",
+    "bytes": 267982,
+    "sha256": "cc73b0f20cba4082596557b53a8d49bec2cb7c2314ba6285f7c7c0bd713404d1"
+  },
+  {
+    "path": "evidence\\stretch-video-f0030.png",
+    "bytes": 282212,
+    "sha256": "5281c5ff5e4f1edd0ad9fd7586e6f636b0aacc496f3615e435d51f38d81f2571"
+  },
+  {
+    "path": "evidence\\stretch-video-f0060.png",
+    "bytes": 301856,
+    "sha256": "390c246c46c8534f43610e7fea587556bb836b12a814078228a1c1c9c371a035"
+  },
+  {
+    "path": "evidence\\stretch-video-f0090.png",
+    "bytes": 293803,
+    "sha256": "92881c02ac561e0425eea427eaa8f0cb3108cff76123f2ba2abca4a7b127c413"
+  },
+  {
+    "path": "evidence\\stretch-video-f0120.png",
+    "bytes": 288844,
+    "sha256": "f18b9f41a2bc0ab2ac5caf1cf7ab1374afcba82b1e47b2bc9707ddcf686c45f0"
+  },
+  {
+    "path": "evidence\\stretch-video-f0150.png",
+    "bytes": 288854,
+    "sha256": "bc7ed5e657d4eb3aaba93e0abff01b258514600721a9a0cb4210a5e6ed4894ef"
+  },
+  {
+    "path": "evidence\\stretch-video-f0180.png",
+    "bytes": 295406,
+    "sha256": "4b9cb56c666d44c5144b60ad59471a0acce8388ebb89c28d1c37ac39f80f089d"
+  },
+  {
+    "path": "evidence\\stretch-video-f0210.png",
+    "bytes": 302048,
+    "sha256": "d963b20e441b38b440b58062b5f03306d3e27031de1cbd3357bc5600251c1c5d"
+  },
+  {
+    "path": "evidence\\stretch-video-f0240.png",
+    "bytes": 287418,
+    "sha256": "0eaae4b0d9ebb4c06cd92186504a0957f125fa7f4a8658800a23c592442ca474"
+  },
+  {
+    "path": "evidence\\stretch-video-f0269.png",
+    "bytes": 275070,
+    "sha256": "ce8c56c832d3e3e90e8eb4d934766c54a95e125ea9b8a8ec3dfa41bacb22186d"
+  },
+  {
+    "path": "models\\secchan_ep04_trial_only_not_for_production.cmo3",
+    "bytes": 40127170,
+    "sha256": "f727005159427e59e5fceb59c14c3d13734aa125a1c39c0711e9b1f1454bfc18"
+  },
+  {
+    "path": "motions\\ankle-poses.json",
+    "bytes": 108266,
+    "sha256": "e16efd82030a1380c70dcee2551d7276bf0a7d1a6721b0c567e81408e6e3f39a"
+  },
+  {
+    "path": "motions\\ankle.can3",
+    "bytes": 93796,
+    "sha256": "b1f092736a08625fa7001b4cb1acf869364ddd24d7ca9c372c78cdd5bc847a5d"
+  },
+  {
+    "path": "motions\\ankle.motion3.json",
+    "bytes": 94940,
+    "sha256": "f3f9b32192a22bd12ec07054eb0fde14a337fbedcb9e11526101d0b68860c911"
+  },
+  {
+    "path": "motions\\stretch-poses.json",
+    "bytes": 230534,
+    "sha256": "60d94880b886ca01b7b20adcb5a1b99013bb3a151ffde6b0105a41d110b65721"
+  },
+  {
+    "path": "motions\\stretch.can3",
+    "bytes": 162136,
+    "sha256": "2b201c466ee9e017401cf87aad76dc6e32bb9d225fc66389a6b475819f74e951"
+  },
+  {
+    "path": "motions\\stretch.motion3.json",
+    "bytes": 195502,
+    "sha256": "a9ab8e8abe39c2cb5a7ad388724f8d8498810a6fb0f2fbf85885b6713ad80b66"
+  },
+  {
+    "path": "scripts\\ep01-breath-common.py",
+    "bytes": 672,
+    "sha256": "1d726524882914460ef1126bb4c30406261c57af6707b676fc30cdb433120ae0"
+  },
+  {
+    "path": "scripts\\ep04-common.py",
+    "bytes": 953,
+    "sha256": "6323136872c3570c24c33af246e33f6c4e709c79f6512de25886b644ef93c2d0"
+  },
+  {
+    "path": "scripts\\ep04-cycles.py",
+    "bytes": 5667,
+    "sha256": "dd451dcf13c7a454d6dcffb363f9469350eb011c890ae77bd01642c4243e2fb8"
+  },
+  {
+    "path": "scripts\\ep04-measure.py",
+    "bytes": 2424,
+    "sha256": "51d751745d725606f8380f26772e9c5e469a4d105e1335f027890aaf6a4d5cb6"
+  },
+  {
+    "path": "scripts\\ep04-media.py",
+    "bytes": 3078,
+    "sha256": "a86f67a54e8a3ac9889dfe1dbc9b406e4a114993cc36dd6bff19faa429a3a7df"
+  },
+  {
+    "path": "scripts\\ep04-probe.py",
+    "bytes": 1703,
+    "sha256": "71c0a4abdb3e7c0f6e1c15b056298479043fd4541005cf29f1a1132af524d457"
+  },
+  {
+    "path": "scripts\\ep04-publish.py",
+    "bytes": 2357,
+    "sha256": "04ba58ef39d595a3f787112f3099971141b6b7923f6fe59ed3fe483148e52d38"
+  },
+  {
+    "path": "scripts\\ep04-refine-audit.py",
+    "bytes": 1501,
+    "sha256": "22801dc6221bd02215303c713304b66c899c68200e9c50ecbbbe957927152a68"
+  },
+  {
+    "path": "scripts\\ep04-trial-build.py",
+    "bytes": 2195,
+    "sha256": "95628e128ef5000819fd147e5037854063d7254356512793224cd1dccf07e8d6"
+  },
+  {
+    "path": "scripts\\mr2-common.py",
+    "bytes": 2729,
+    "sha256": "2d8c2a5a62028ac40fb07a80f19723974347017611970a9c58c1cb230e35460b"
+  },
+  {
+    "path": "video\\ankle-one-cycle-1080p.mp4",
+    "bytes": 78097,
+    "sha256": "37f6816cc893c3b7c386218756600bf681a66f2076dc02b7390cfd64cb160db2"
+  },
+  {
+    "path": "video\\stretch-one-cycle-1080p.mp4",
+    "bytes": 515833,
+    "sha256": "8030f7c792dae5cf63674d5936b3f89158534c849a9f568fc5e87f95961ca60e"
+  }
+]

@@ -1,0 +1,1108 @@
+[
+  {
+    "name": "upperarm_r",
+    "rows": [
+      {
+        "frame": 40,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.2497699948377239e-05,
+        "current_area_1080p_px2": -4.041126552067018e-06
+      },
+      {
+        "frame": 41,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.780999985935173e-06,
+        "current_area_1080p_px2": -8.99235293764584e-07
+      },
+      {
+        "frame": 44,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.994099994618973e-05,
+        "current_area_1080p_px2": -1.9381899664781695e-05
+      },
+      {
+        "frame": 45,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.589149999128847e-05,
+        "current_area_1080p_px2": -5.138510512512921e-06
+      },
+      {
+        "frame": 46,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.855000124235012e-07,
+        "current_area_1080p_px2": -2.539911319655062e-07
+      },
+      {
+        "frame": 48,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.851770001432996e-05,
+        "current_area_1080p_px2": -9.2211875151279e-06
+      },
+      {
+        "frame": 49,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.669999967179319e-06,
+        "current_area_1080p_px2": -2.156741967001245e-06
+      },
+      {
+        "frame": 50,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.272279998837389e-05,
+        "current_area_1080p_px2": -4.1139125648741125e-06
+      },
+      {
+        "frame": 54,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2280849963585148e-05,
+        "current_area_1080p_px2": -7.2045044098019475e-06
+      },
+      {
+        "frame": 57,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1449099960962892e-05,
+        "current_area_1080p_px2": -6.935558360995979e-06
+      },
+      {
+        "frame": 59,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -4.8720200003959935e-05,
+        "current_area_1080p_px2": -1.575365824681865e-05
+      },
+      {
+        "frame": 60,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.0493999955628617e-05,
+        "current_area_1080p_px2": -6.6267271354602085e-06
+      },
+      {
+        "frame": 61,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5630799993879285e-05,
+        "current_area_1080p_px2": -5.054213266939278e-06
+      },
+      {
+        "frame": 62,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -4.6406000051138485e-05,
+        "current_area_1080p_px2": -1.500536256723216e-05
+      },
+      {
+        "frame": 63,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7955299941127545e-05,
+        "current_area_1080p_px2": -5.805839445828541e-06
+      },
+      {
+        "frame": 67,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8279499674721256e-06,
+        "current_area_1080p_px2": -5.910669307083828e-07
+      },
+      {
+        "frame": 70,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.282650000359377e-05,
+        "current_area_1080p_px2": -1.0614436362202435e-05
+      },
+      {
+        "frame": 75,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.0204000033542382e-05,
+        "current_area_1080p_px2": -3.299459552011016e-06
+      },
+      {
+        "frame": 76,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -8.969000020231377e-06,
+        "current_area_1080p_px2": -2.9001227647454317e-06
+      },
+      {
+        "frame": 78,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7446799967735238e-05,
+        "current_area_1080p_px2": -5.641416171730986e-06
+      },
+      {
+        "frame": 83,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.685799964409547e-06,
+        "current_area_1080p_px2": -3.131899755624036e-06
+      },
+      {
+        "frame": 84,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8961000023826058e-05,
+        "current_area_1080p_px2": -6.131032187244666e-06
+      },
+      {
+        "frame": 85,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2398750029295478e-05,
+        "current_area_1080p_px2": -7.242627351463251e-06
+      },
+      {
+        "frame": 86,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.511955003221434e-05,
+        "current_area_1080p_px2": -1.1355893221796814e-05
+      },
+      {
+        "frame": 87,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.190764995337884e-05,
+        "current_area_1080p_px2": -2.3251311419192075e-05
+      },
+      {
+        "frame": 88,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.544750006155949e-05,
+        "current_area_1080p_px2": -8.228439521453539e-06
+      },
+      {
+        "frame": 89,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.646499999923838e-05,
+        "current_area_1080p_px2": -2.149143261476141e-05
+      },
+      {
+        "frame": 90,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.212099999017284e-05,
+        "current_area_1080p_px2": -2.0086801854595533e-05
+      },
+      {
+        "frame": 91,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.580399999358885e-05,
+        "current_area_1080p_px2": -1.1577209857969611e-05
+      },
+      {
+        "frame": 92,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.518100004980875e-05,
+        "current_area_1080p_px2": -1.7842755498370572e-05
+      },
+      {
+        "frame": 93,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.8173499691946935e-06,
+        "current_area_1080p_px2": -9.109890471051186e-07
+      },
+      {
+        "frame": 94,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2495999970680025e-05,
+        "current_area_1080p_px2": -7.274073083233047e-06
+      },
+      {
+        "frame": 95,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.355679998801267e-05,
+        "current_area_1080p_px2": -2.0551067240922215e-05
+      },
+      {
+        "frame": 96,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.324349971977006e-06,
+        "current_area_1080p_px2": -2.0449761717666368e-06
+      },
+      {
+        "frame": 98,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.498899949403339e-06,
+        "current_area_1080p_px2": -3.0714657064515415e-06
+      },
+      {
+        "frame": 100,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8501000011370006e-05,
+        "current_area_1080p_px2": -5.9822913571746745e-06
+      },
+      {
+        "frame": 101,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.3865000050933274e-05,
+        "current_area_1080p_px2": -4.48324252315821e-06
+      },
+      {
+        "frame": 102,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1245000065572145e-05,
+        "current_area_1080p_px2": -6.869562737005603e-06
+      },
+      {
+        "frame": 103,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.970000013560104e-06,
+        "current_area_1080p_px2": -3.223795734041264e-06
+      },
+      {
+        "frame": 105,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.850000003632453e-05,
+        "current_area_1080p_px2": -5.981968015621879e-06
+      },
+      {
+        "frame": 106,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.579215003325729e-05,
+        "current_area_1080p_px2": -1.1573378177777684e-05
+      },
+      {
+        "frame": 107,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.345849998335307e-05,
+        "current_area_1080p_px2": -2.0519281971589535e-05
+      },
+      {
+        "frame": 111,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5349999994427547e-05,
+        "current_area_1080p_px2": -4.963416693306369e-06
+      },
+      {
+        "frame": 113,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.233500004344868e-05,
+        "current_area_1080p_px2": -3.988517599336403e-06
+      },
+      {
+        "frame": 114,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.191874996937068e-05,
+        "current_area_1080p_px2": -7.087419513607636e-06
+      },
+      {
+        "frame": 115,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.0737500350867483e-06,
+        "current_area_1080p_px2": -9.938959114487977e-07
+      },
+      {
+        "frame": 116,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.416000033460186e-06,
+        "current_area_1080p_px2": -3.0446600499814885e-06
+      },
+      {
+        "frame": 154,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.416000033460186e-06,
+        "current_area_1080p_px2": -3.0446600499814885e-06
+      },
+      {
+        "frame": 155,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.0737500350867483e-06,
+        "current_area_1080p_px2": -9.938959114487977e-07
+      },
+      {
+        "frame": 156,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.191874996937068e-05,
+        "current_area_1080p_px2": -7.087419513607636e-06
+      },
+      {
+        "frame": 157,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.233500004344868e-05,
+        "current_area_1080p_px2": -3.988517599336403e-06
+      },
+      {
+        "frame": 159,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5349999994427547e-05,
+        "current_area_1080p_px2": -4.963416693306369e-06
+      },
+      {
+        "frame": 163,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.345849998335307e-05,
+        "current_area_1080p_px2": -2.0519281971589535e-05
+      },
+      {
+        "frame": 164,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.579215003325729e-05,
+        "current_area_1080p_px2": -1.1573378177777684e-05
+      },
+      {
+        "frame": 165,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.850000003632453e-05,
+        "current_area_1080p_px2": -5.981968015621879e-06
+      },
+      {
+        "frame": 167,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.970000013560104e-06,
+        "current_area_1080p_px2": -3.223795734041264e-06
+      },
+      {
+        "frame": 168,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1245000065572145e-05,
+        "current_area_1080p_px2": -6.869562737005603e-06
+      },
+      {
+        "frame": 169,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.3865000050933274e-05,
+        "current_area_1080p_px2": -4.48324252315821e-06
+      },
+      {
+        "frame": 170,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8501000011370006e-05,
+        "current_area_1080p_px2": -5.9822913571746745e-06
+      },
+      {
+        "frame": 172,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.498899949403339e-06,
+        "current_area_1080p_px2": -3.0714657064515415e-06
+      },
+      {
+        "frame": 174,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.324349971977006e-06,
+        "current_area_1080p_px2": -2.0449761717666368e-06
+      },
+      {
+        "frame": 175,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.355679998801267e-05,
+        "current_area_1080p_px2": -2.0551067240922215e-05
+      },
+      {
+        "frame": 176,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2495999970680025e-05,
+        "current_area_1080p_px2": -7.274073083233047e-06
+      },
+      {
+        "frame": 177,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.8173499691946935e-06,
+        "current_area_1080p_px2": -9.109890471051186e-07
+      },
+      {
+        "frame": 178,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.518100004980875e-05,
+        "current_area_1080p_px2": -1.7842755498370572e-05
+      },
+      {
+        "frame": 179,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.580399999358885e-05,
+        "current_area_1080p_px2": -1.1577209857969611e-05
+      },
+      {
+        "frame": 180,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.212099999017284e-05,
+        "current_area_1080p_px2": -2.0086801854595533e-05
+      },
+      {
+        "frame": 181,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.646499999923838e-05,
+        "current_area_1080p_px2": -2.149143261476141e-05
+      },
+      {
+        "frame": 182,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.544750006155949e-05,
+        "current_area_1080p_px2": -8.228439521453539e-06
+      },
+      {
+        "frame": 183,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.190764995337884e-05,
+        "current_area_1080p_px2": -2.3251311419192075e-05
+      },
+      {
+        "frame": 184,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.511955003221434e-05,
+        "current_area_1080p_px2": -1.1355893221796814e-05
+      },
+      {
+        "frame": 185,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2398750029295478e-05,
+        "current_area_1080p_px2": -7.242627351463251e-06
+      },
+      {
+        "frame": 186,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8961000023826058e-05,
+        "current_area_1080p_px2": -6.131032187244666e-06
+      },
+      {
+        "frame": 187,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.685799964409547e-06,
+        "current_area_1080p_px2": -3.131899755624036e-06
+      },
+      {
+        "frame": 192,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7446799967735238e-05,
+        "current_area_1080p_px2": -5.641416171730986e-06
+      },
+      {
+        "frame": 194,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -8.969000020231377e-06,
+        "current_area_1080p_px2": -2.9001227647454317e-06
+      },
+      {
+        "frame": 195,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.0204000033542382e-05,
+        "current_area_1080p_px2": -3.299459552011016e-06
+      },
+      {
+        "frame": 200,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.282650000359377e-05,
+        "current_area_1080p_px2": -1.0614436362202435e-05
+      },
+      {
+        "frame": 203,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8279499674721256e-06,
+        "current_area_1080p_px2": -5.910669307083828e-07
+      },
+      {
+        "frame": 207,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7955299941127545e-05,
+        "current_area_1080p_px2": -5.805839445828541e-06
+      },
+      {
+        "frame": 208,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -4.6406000051138485e-05,
+        "current_area_1080p_px2": -1.500536256723216e-05
+      },
+      {
+        "frame": 209,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5630799993879285e-05,
+        "current_area_1080p_px2": -5.054213266939278e-06
+      },
+      {
+        "frame": 210,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.0493999955628617e-05,
+        "current_area_1080p_px2": -6.6267271354602085e-06
+      },
+      {
+        "frame": 211,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -4.8720200003959935e-05,
+        "current_area_1080p_px2": -1.575365824681865e-05
+      },
+      {
+        "frame": 213,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1449099960962892e-05,
+        "current_area_1080p_px2": -6.935558360995979e-06
+      },
+      {
+        "frame": 216,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2280849963585148e-05,
+        "current_area_1080p_px2": -7.2045044098019475e-06
+      },
+      {
+        "frame": 220,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.272279998837389e-05,
+        "current_area_1080p_px2": -4.1139125648741125e-06
+      },
+      {
+        "frame": 221,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.669999967179319e-06,
+        "current_area_1080p_px2": -2.156741967001245e-06
+      },
+      {
+        "frame": 222,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.851770001432996e-05,
+        "current_area_1080p_px2": -9.2211875151279e-06
+      },
+      {
+        "frame": 224,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.855000124235012e-07,
+        "current_area_1080p_px2": -2.539911319655062e-07
+      },
+      {
+        "frame": 225,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.589149999128847e-05,
+        "current_area_1080p_px2": -5.138510512512921e-06
+      },
+      {
+        "frame": 226,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.994099994618973e-05,
+        "current_area_1080p_px2": -1.9381899664781695e-05
+      },
+      {
+        "frame": 229,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.780999985935173e-06,
+        "current_area_1080p_px2": -8.99235293764584e-07
+      },
+      {
+        "frame": 230,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.2497699948377239e-05,
+        "current_area_1080p_px2": -4.041126552067018e-06
+      }
+    ],
+    "largest_absolute_current_area_1080p_px2": 2.3251311419192075e-05,
+    "reference_opacity": 0.0
+  },
+  {
+    "name": "Ep01_polish_upperarm_r",
+    "rows": [
+      {
+        "frame": 70,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.282650000359377e-05,
+        "current_area_1080p_px2": -1.0614436362202435e-05
+      },
+      {
+        "frame": 75,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.0204000033542382e-05,
+        "current_area_1080p_px2": -3.299459552011016e-06
+      },
+      {
+        "frame": 76,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -8.969000020231377e-06,
+        "current_area_1080p_px2": -2.9001227647454317e-06
+      },
+      {
+        "frame": 78,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7446799967735238e-05,
+        "current_area_1080p_px2": -5.641416171730986e-06
+      },
+      {
+        "frame": 83,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.685799964409547e-06,
+        "current_area_1080p_px2": -3.131899755624036e-06
+      },
+      {
+        "frame": 84,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8961000023826058e-05,
+        "current_area_1080p_px2": -6.131032187244666e-06
+      },
+      {
+        "frame": 85,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2398750029295478e-05,
+        "current_area_1080p_px2": -7.242627351463251e-06
+      },
+      {
+        "frame": 86,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.511955003221434e-05,
+        "current_area_1080p_px2": -1.1355893221796814e-05
+      },
+      {
+        "frame": 87,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.190764995337884e-05,
+        "current_area_1080p_px2": -2.3251311419192075e-05
+      },
+      {
+        "frame": 88,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.544750006155949e-05,
+        "current_area_1080p_px2": -8.228439521453539e-06
+      },
+      {
+        "frame": 89,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.646499999923838e-05,
+        "current_area_1080p_px2": -2.149143261476141e-05
+      },
+      {
+        "frame": 90,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.212099999017284e-05,
+        "current_area_1080p_px2": -2.0086801854595533e-05
+      },
+      {
+        "frame": 91,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.580399999358885e-05,
+        "current_area_1080p_px2": -1.1577209857969611e-05
+      },
+      {
+        "frame": 92,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.518100004980875e-05,
+        "current_area_1080p_px2": -1.7842755498370572e-05
+      },
+      {
+        "frame": 93,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.8173499691946935e-06,
+        "current_area_1080p_px2": -9.109890471051186e-07
+      },
+      {
+        "frame": 94,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2495999970680025e-05,
+        "current_area_1080p_px2": -7.274073083233047e-06
+      },
+      {
+        "frame": 95,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.355679998801267e-05,
+        "current_area_1080p_px2": -2.0551067240922215e-05
+      },
+      {
+        "frame": 96,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.324349971977006e-06,
+        "current_area_1080p_px2": -2.0449761717666368e-06
+      },
+      {
+        "frame": 98,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.498899949403339e-06,
+        "current_area_1080p_px2": -3.0714657064515415e-06
+      },
+      {
+        "frame": 100,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8501000011370006e-05,
+        "current_area_1080p_px2": -5.9822913571746745e-06
+      },
+      {
+        "frame": 101,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.3865000050933274e-05,
+        "current_area_1080p_px2": -4.48324252315821e-06
+      },
+      {
+        "frame": 102,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1245000065572145e-05,
+        "current_area_1080p_px2": -6.869562737005603e-06
+      },
+      {
+        "frame": 103,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.970000013560104e-06,
+        "current_area_1080p_px2": -3.223795734041264e-06
+      },
+      {
+        "frame": 105,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.850000003632453e-05,
+        "current_area_1080p_px2": -5.981968015621879e-06
+      },
+      {
+        "frame": 106,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.579215003325729e-05,
+        "current_area_1080p_px2": -1.1573378177777684e-05
+      },
+      {
+        "frame": 107,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.345849998335307e-05,
+        "current_area_1080p_px2": -2.0519281971589535e-05
+      },
+      {
+        "frame": 111,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5349999994427547e-05,
+        "current_area_1080p_px2": -4.963416693306369e-06
+      },
+      {
+        "frame": 113,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.233500004344868e-05,
+        "current_area_1080p_px2": -3.988517599336403e-06
+      },
+      {
+        "frame": 114,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.191874996937068e-05,
+        "current_area_1080p_px2": -7.087419513607636e-06
+      },
+      {
+        "frame": 115,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.0737500350867483e-06,
+        "current_area_1080p_px2": -9.938959114487977e-07
+      },
+      {
+        "frame": 116,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.416000033460186e-06,
+        "current_area_1080p_px2": -3.0446600499814885e-06
+      },
+      {
+        "frame": 154,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.416000033460186e-06,
+        "current_area_1080p_px2": -3.0446600499814885e-06
+      },
+      {
+        "frame": 155,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.0737500350867483e-06,
+        "current_area_1080p_px2": -9.938959114487977e-07
+      },
+      {
+        "frame": 156,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.191874996937068e-05,
+        "current_area_1080p_px2": -7.087419513607636e-06
+      },
+      {
+        "frame": 157,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.233500004344868e-05,
+        "current_area_1080p_px2": -3.988517599336403e-06
+      },
+      {
+        "frame": 159,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.5349999994427547e-05,
+        "current_area_1080p_px2": -4.963416693306369e-06
+      },
+      {
+        "frame": 163,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.345849998335307e-05,
+        "current_area_1080p_px2": -2.0519281971589535e-05
+      },
+      {
+        "frame": 164,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.579215003325729e-05,
+        "current_area_1080p_px2": -1.1573378177777684e-05
+      },
+      {
+        "frame": 165,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.850000003632453e-05,
+        "current_area_1080p_px2": -5.981968015621879e-06
+      },
+      {
+        "frame": 167,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.970000013560104e-06,
+        "current_area_1080p_px2": -3.223795734041264e-06
+      },
+      {
+        "frame": 168,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.1245000065572145e-05,
+        "current_area_1080p_px2": -6.869562737005603e-06
+      },
+      {
+        "frame": 169,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.3865000050933274e-05,
+        "current_area_1080p_px2": -4.48324252315821e-06
+      },
+      {
+        "frame": 170,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8501000011370006e-05,
+        "current_area_1080p_px2": -5.9822913571746745e-06
+      },
+      {
+        "frame": 172,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.498899949403339e-06,
+        "current_area_1080p_px2": -3.0714657064515415e-06
+      },
+      {
+        "frame": 174,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.324349971977006e-06,
+        "current_area_1080p_px2": -2.0449761717666368e-06
+      },
+      {
+        "frame": 175,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.355679998801267e-05,
+        "current_area_1080p_px2": -2.0551067240922215e-05
+      },
+      {
+        "frame": 176,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2495999970680025e-05,
+        "current_area_1080p_px2": -7.274073083233047e-06
+      },
+      {
+        "frame": 177,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.8173499691946935e-06,
+        "current_area_1080p_px2": -9.109890471051186e-07
+      },
+      {
+        "frame": 178,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -5.518100004980875e-05,
+        "current_area_1080p_px2": -1.7842755498370572e-05
+      },
+      {
+        "frame": 179,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.580399999358885e-05,
+        "current_area_1080p_px2": -1.1577209857969611e-05
+      },
+      {
+        "frame": 180,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.212099999017284e-05,
+        "current_area_1080p_px2": -2.0086801854595533e-05
+      },
+      {
+        "frame": 181,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -6.646499999923838e-05,
+        "current_area_1080p_px2": -2.149143261476141e-05
+      },
+      {
+        "frame": 182,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.544750006155949e-05,
+        "current_area_1080p_px2": -8.228439521453539e-06
+      },
+      {
+        "frame": 183,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -7.190764995337884e-05,
+        "current_area_1080p_px2": -2.3251311419192075e-05
+      },
+      {
+        "frame": 184,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.511955003221434e-05,
+        "current_area_1080p_px2": -1.1355893221796814e-05
+      },
+      {
+        "frame": 185,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -2.2398750029295478e-05,
+        "current_area_1080p_px2": -7.242627351463251e-06
+      },
+      {
+        "frame": 186,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.8961000023826058e-05,
+        "current_area_1080p_px2": -6.131032187244666e-06
+      },
+      {
+        "frame": 187,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -9.685799964409547e-06,
+        "current_area_1080p_px2": -3.131899755624036e-06
+      },
+      {
+        "frame": 192,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.7446799967735238e-05,
+        "current_area_1080p_px2": -5.641416171730986e-06
+      },
+      {
+        "frame": 194,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -8.969000020231377e-06,
+        "current_area_1080p_px2": -2.9001227647454317e-06
+      },
+      {
+        "frame": 195,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -1.0204000033542382e-05,
+        "current_area_1080p_px2": -3.299459552011016e-06
+      },
+      {
+        "frame": 200,
+        "triangle": 3687,
+        "reference_area_native_px2": 2.7946500263942298e-06,
+        "current_area_native_px2": -3.282650000359377e-05,
+        "current_area_1080p_px2": -1.0614436362202435e-05
+      }
+    ],
+    "largest_absolute_current_area_1080p_px2": 2.3251311419192075e-05,
+    "reference_opacity": 0.0
+  }
+]

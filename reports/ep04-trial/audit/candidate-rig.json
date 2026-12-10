@@ -1,0 +1,28 @@
+{
+  "object_guid": "01b2269a-3c20-4a31-a323-dea3bfc410ff",
+  "parameter": "ExTrialAnkleCircleR",
+  "keys": [
+    {
+      "phase": 0.0,
+      "max_source_displacement": 0.0
+    },
+    {
+      "phase": 0.25,
+      "max_source_displacement": 40.0
+    },
+    {
+      "phase": 0.5,
+      "max_source_displacement": 48.0
+    },
+    {
+      "phase": 0.75,
+      "max_source_displacement": 40.0
+    },
+    {
+      "phase": 1.0,
+      "max_source_displacement": 0.0
+    }
+  ],
+  "method": "ankle-proximal vertices anchored; smooth toe-side x/y morph over one phase; material and topology unchanged",
+  "local_affine_fit_max_error": 5.690133528871155e-07
+}

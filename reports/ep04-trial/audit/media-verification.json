@@ -1,0 +1,20 @@
+{
+  "stretch": {
+    "path": "C:\\live2d-test\\ep04-trial\\video\\stretch-one-cycle-1080p.mp4",
+    "frames": 270,
+    "seconds": 9.0,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "8030f7c792dae5cf63674d5936b3f89158534c849a9f568fc5e87f95961ca60e",
+    "all_frames_decoded": true
+  },
+  "ankle": {
+    "path": "C:\\live2d-test\\ep04-trial\\video\\ankle-one-cycle-1080p.mp4",
+    "frames": 120,
+    "seconds": 4.0,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "37f6816cc893c3b7c386218756600bf681a66f2076dc02b7390cfd64cb160db2",
+    "all_frames_decoded": true
+  }
+}

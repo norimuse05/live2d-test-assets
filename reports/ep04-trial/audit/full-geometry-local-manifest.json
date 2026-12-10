@@ -1,0 +1,18 @@
+[
+  {
+    "scene": "stretch",
+    "local_full_geometry": "C:\\live2d-test\\ep04-trial\\stretch-geometry.json.gz",
+    "sha256": "b8708d74502697448d6c1e860b41500c2cbeee4a08ec93044c6b7c9bcfe49492",
+    "bytes": 77878680,
+    "endpoint_samples": 271,
+    "selected_all_frame_geometry": "stretch-selected-geometry.json.gz"
+  },
+  {
+    "scene": "ankle",
+    "local_full_geometry": "C:\\live2d-test\\ep04-trial\\ankle-geometry.json.gz",
+    "sha256": "2981b24cee7b0150837c73a639ad55d32a70903ebe02ca1fb40efe46e6b9653a",
+    "bytes": 34275563,
+    "endpoint_samples": 121,
+    "selected_all_frame_geometry": "ankle-selected-geometry.json.gz"
+  }
+]
