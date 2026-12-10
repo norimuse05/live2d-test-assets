@@ -1,0 +1,158 @@
+{
+  "status": "paused",
+  "reason": "d03918e: user instruction, 2026-12-11 05:16 JST; resume only on user instruction",
+  "stage1_commit": "12517be",
+  "local_working_directory": "C:\\live2d-test\\ep04-trial-step4-addendum",
+  "document_uid": "d62db02d05154479813687e3c879ac26",
+  "saved_trial_copy": "C:\\live2d-test\\ep04-trial-step4-addendum\\secchan_step01_step4_copy.cmo3",
+  "saved_native_motions": [
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\a25-idle-q3.can3",
+      "sha256": "8b7ac8b9da7586bc539488372e79cf86db51a736dfebfa14051644457611544a"
+    },
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\a40-idle-q3.can3",
+      "sha256": "c6094416f43cb21f920021996419b20815d4a7ff93a4bbfda999e93e77f542e6"
+    },
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\a40-noidle-q3.can3",
+      "sha256": "c60d114f3913214d52ddd9b563eb5436cc3f622d74a7bb79b9fa59753ccd8737"
+    },
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\b25-idle-q3.can3",
+      "sha256": "db35b4a7256dc7354aa84492213c6e1c0f139fd1364ea9014ec1f6b024838ad5"
+    },
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\b40-idle-q3.can3",
+      "sha256": "3e9c78947b5ca193248182e1a8e8f8fc569db5fc76786d4348ae00ae7fad9cc7"
+    },
+    {
+      "path": "C:\\live2d-test\\ep04-trial-step4-addendum\\motions\\none-idle-q3.can3",
+      "sha256": "5dba09462bba42ccefc9364702dafafb39f71a448ec0fe882d6a3ea74129f717"
+    }
+  ],
+  "motion_readbacks": [
+    {
+      "variant": "a25-idle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    },
+    {
+      "variant": "a40-idle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    },
+    {
+      "variant": "a40-noidle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    },
+    {
+      "variant": "b25-idle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    },
+    {
+      "variant": "b40-idle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    },
+    {
+      "variant": "none-idle",
+      "native_readback_max_error": 0,
+      "meta": {
+        "Duration": 9,
+        "Fps": 30.0,
+        "FadeInTime": 0.0,
+        "FadeOutTime": 0.0,
+        "Loop": true,
+        "AreBeziersRestricted": true,
+        "CurveCount": 28,
+        "TotalSegmentCount": 7560,
+        "TotalPointCount": 7588,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+      },
+      "frames": 270
+    }
+  ],
+  "completed_audit_chunks": [
+    "C:\\live2d-test\\ep04-trial-step4-addendum\\audit\\chunks\\f0000.json",
+    "C:\\live2d-test\\ep04-trial-step4-addendum\\audit\\chunks\\f0006.json"
+  ],
+  "full_frame_audit_complete": false,
+  "video_export_complete": false,
+  "worker_stopped": true,
+  "source_hashes_unchanged": {
+    "C:\\live2d-test\\assets\\reports\\model-round2\\final-A-R7\\secchan_round2_R7.cmo3": true,
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step3\\models\\secchan_ep04_step3_trial_only.cmo3": true,
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step4\\models\\secchan_ep04_step4_original_trial_only.cmo3": true,
+    "C:\\live2d-test\\assets\\reports\\ep04-trial\\step2\\models\\secchan_ep04_step2_trial_only.cmo3": true,
+    "C:\\live2d-test\\assets\\refs\\background\\bg-livingroom-v2.1-b.png": true
+  }
+}
