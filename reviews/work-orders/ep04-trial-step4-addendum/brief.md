@@ -1,8 +1,10 @@
 ---
-status: open
+status: paused
 round: 1
 reviewers: [codex]
 ---
+
+> **一時停止（2026-12-11 05:16 JST、ユーザー指示）**: Codexのセッション上限が近いため一旦止める。再開はユーザーの指示が出てから。
 
 # 発注: ep04-trial ステップ4 addendum（AI会議合意点の反映）
 
