@@ -61,3 +61,8 @@ production/shorts/daily/20261217-desk-stretch-neck.mp4（57.5秒、1080x1920、-
 ## 第3本目・第4本目 組み立て v0（2026-12-12 Claude）
 
 小話は音声待ちのため仮の無音で通した v0 を作った。第3本目 595.8秒、第4本目 595.1秒、どちらも -15.5 LUFS。詳細と確認点は production/ep03/build-report-v0.md。小話の TTS が production/<ep>/voice/s-talk<N>-<MM>.wav で届けば、`python3 production/ep03/scripts/build-ep.py ep03|ep04` で本番版（VER=v1）になる。
+
+## 第3本目・第4本目 v1（小話入り）と第2本目の確認ポイント集（2026-12-12 Claude）
+
+- 第3本目 v1 595.9秒、第4本目 v1 595.7秒（小話の音声入り、詳細は production/ep03/build-report-v0.md の v1 節）。
+- 第2本目 v2-3 の確認ポイント集: production/ep02/review-pack-v2-3/ep02-v2-3-points.mp4（つなぎ目18か所×6秒＝108秒、README に本編の時刻）。

@@ -1,0 +1,32 @@
+[
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-01-ankle.mp4",
+  "start": 105.96,
+  "end": 157.46
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-02-knee-r.mp4",
+  "start": 207.66,
+  "end": 239.16
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-03-knee-l.mp4",
+  "start": 261.72,
+  "end": 293.22
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-04-ankle.mp4",
+  "start": 337.98,
+  "end": 379.48
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-05-heel.mp4",
+  "start": 386.4,
+  "end": 435.9
+ },
+ {
+  "file": "/home/user/live2d-test-assets/production/ep03/build/overlays/panel-06-ankle.mp4",
+  "start": 472.2,
+  "end": 503.7
+ }
+]

@@ -86,7 +86,7 @@ else:
          + R("grip", 2, "s04-hands-02", digits=False)
          + S("s04-hands-03", "s04-hands-04") + R("wrist-r", 4, window=True, counts=True)
          + S("s04-hands-05") + R("wrist-l", 4, window=True, counts=True) + [("pose", "idle"), ("clipsay", "wrist-out", "s04-hands-06", 0.3)]),
-        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(3.5)),
+        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(6.0)),
         ("背伸び", "背伸び", S("s06-stretch-01", "s06-stretch-02") + R("stretch", 4, "s06-stretch-cue")
          + S("s06-stretch-rest") + G(3.0) + S("s06-stretch-03") + R("stretch", 3, "s06-stretch-cue")),
         ("小話2", None, T(2)),
