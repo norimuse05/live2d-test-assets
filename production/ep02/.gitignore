@@ -1,0 +1,6 @@
+build/segments/
+build/windows/*.mp4
+build/ep02-main-silent.mp4
+build/*.wav
+build/count-beats*/
+build/segments.txt
