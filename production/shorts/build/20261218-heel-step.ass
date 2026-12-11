@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:02.94,Sub,,0,0,0,,両足のかかとを、\Nゆっくり上げます。
+Dialogue: 0,0:00:02.94,0:00:05.50,Sub,,0,0,0,,イスの座面を持っても大丈夫で\Nす。
+Dialogue: 0,0:00:05.73,0:00:08.65,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:08.73,0:00:11.55,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:11.73,0:00:14.65,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:14.73,0:00:17.55,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:17.73,0:00:20.65,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:20.73,0:00:23.55,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:23.73,0:00:26.65,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:26.73,0:00:29.55,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:33.44,0:00:38.88,Sub,,0,0,0,,最後に、座ったまま足踏みをし\Nます。右、左、右、左。
+Dialogue: 0,0:00:39.91,0:00:42.79,Sub,,0,0,0,,右、左、右、左。
+Dialogue: 0,0:00:44.20,0:00:45.80,Sub,,0,0,0,,はい、よく動きました。
+Dialogue: 0,0:00:00.00,0:00:46.30,Title,,0,0,0,,かかと上げ と 足踏み
+Dialogue: 0,0:00:00.00,0:00:46.30,Title2,,0,0,0,,座ったまま、足をしっかり
+Dialogue: 0,0:00:00.00,0:00:46.30,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:46.30,Foot2,,0,0,0,,本編は 座ったまま全身10分
+Dialogue: 0,0:00:00.00,0:00:46.30,Note,,0,0,0,,イスの座面を持っても大丈夫

@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:03.44,Sub,,0,0,0,,ここからは足です。\Nかかとを床につけたまま、
+Dialogue: 0,0:00:03.44,0:00:05.30,Sub,,0,0,0,,つま先を上げ下げします。
+Dialogue: 0,0:00:05.53,0:00:07.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:08.03,0:00:10.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:10.53,0:00:12.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:13.03,0:00:15.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:15.53,0:00:17.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:18.03,0:00:20.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:20.53,0:00:22.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:23.03,0:00:25.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:26.08,0:00:31.20,Sub,,0,0,0,,次は反対に、つま先を床につけ\Nて、かかとを上げ下げします。
+Dialogue: 0,0:00:31.53,0:00:33.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:34.03,0:00:36.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:36.53,0:00:38.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:39.03,0:00:41.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:41.53,0:00:43.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:44.03,0:00:46.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:46.53,0:00:48.95,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:49.03,0:00:51.35,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:00.00,0:00:51.80,Title,,0,0,0,,冬の足首パンプ
+Dialogue: 0,0:00:00.00,0:00:51.80,Title2,,0,0,0,,つま先 → かかと 各4回
+Dialogue: 0,0:00:00.00,0:00:51.80,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:51.80,Foot2,,0,0,0,,本編は 座ったまま全身10分
+Dialogue: 0,0:00:00.00,0:00:51.80,Note,,0,0,0,,痛くないところまで、ゆっくり

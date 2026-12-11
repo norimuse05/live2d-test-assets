@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:04.13,Sub,,0,0,0,,まず、深呼吸を三回します。\N鼻からゆっくり吸って、
+Dialogue: 0,0:00:04.13,0:00:06.10,Sub,,0,0,0,,口からゆっくり吐きます。
+Dialogue: 0,0:00:06.63,0:00:10.50,Sub,,0,0,0,,吸ってー、
+Dialogue: 0,0:00:10.63,0:00:14.50,Sub,,0,0,0,,吐いてー。
+Dialogue: 0,0:00:14.63,0:00:18.50,Sub,,0,0,0,,吸ってー、
+Dialogue: 0,0:00:18.63,0:00:22.50,Sub,,0,0,0,,吐いてー。
+Dialogue: 0,0:00:22.63,0:00:26.50,Sub,,0,0,0,,吸ってー、
+Dialogue: 0,0:00:26.63,0:00:30.50,Sub,,0,0,0,,吐いてー。
+Dialogue: 0,0:00:30.80,0:00:31.60,Sub,,0,0,0,,はい。
+Dialogue: 0,0:00:32.10,0:00:34.34,Sub,,0,0,0,,ひと息つくのは、得意なんです。
+Dialogue: 0,0:00:00.00,0:00:34.90,Title,,0,0,0,,寝る前に 深呼吸3回
+Dialogue: 0,0:00:00.00,0:00:34.90,Title2,,0,0,0,,鼻から吸って、口から吐く
+Dialogue: 0,0:00:00.00,0:00:34.90,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:34.90,Foot2,,0,0,0,,本編は 座ったまま全身10分
