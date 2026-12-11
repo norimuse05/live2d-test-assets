@@ -1,0 +1,9 @@
+{
+ "model": "R7copy-breath-arms",
+ "clips": "breath",
+ "poses": 780,
+ "meshes": 95,
+ "inverted": 0,
+ "degenerate": 0,
+ "min_area_ratio": 0.11926254154752676
+}
