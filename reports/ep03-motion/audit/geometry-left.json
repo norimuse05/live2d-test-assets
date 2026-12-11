@@ -1,0 +1,9 @@
+{
+ "model": "left",
+ "clips": "knee-left-in-3s,knee-left-6s,knee-left-out-3s",
+ "poses": 360,
+ "meshes": 5,
+ "inverted": 0,
+ "degenerate": 0,
+ "min_area_ratio": 0.2898650470528377
+}

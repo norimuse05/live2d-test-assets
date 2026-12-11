@@ -1,0 +1,9 @@
+{
+ "model": "front",
+ "clips": "idle-loop-8s,ankle-toe-5s,heel-raise-6s,march-4s,grip-4s,wrist-right-4s,wrist-left-4s,wrist-in-6s,wrist-out-3s",
+ "poses": 1320,
+ "meshes": 95,
+ "inverted": 0,
+ "degenerate": 0,
+ "min_area_ratio": 0.08858828050103232
+}

@@ -1,0 +1,9 @@
+{
+ "model": "step4",
+ "clips": "backstretch-9s",
+ "poses": 270,
+ "meshes": 97,
+ "inverted": 0,
+ "degenerate": 0,
+ "min_area_ratio": 0.08492670294480549
+}
