@@ -1,0 +1,83 @@
+[
+ {
+  "start": 86.1,
+  "dur": 8.9,
+  "prev": "breath",
+  "next": "neck-turn",
+  "prev_pc": false,
+  "next_pc": true,
+  "phi0": 0.0
+ },
+ {
+  "start": 135.0,
+  "dur": 5.42,
+  "prev": "neck-turn",
+  "next": "sh-setup",
+  "prev_pc": true,
+  "next_pc": true,
+  "phi0": 0.0
+ },
+ {
+  "start": 193.42,
+  "dur": 8.74,
+  "prev": "sh-return",
+  "next": "shrug",
+  "prev_pc": true,
+  "next_pc": true,
+  "phi0": 0.5999999999999996
+ },
+ {
+  "start": 250.16,
+  "dur": 11.3,
+  "prev": "shrug",
+  "next": "arms-side",
+  "prev_pc": true,
+  "next_pc": false,
+  "phi0": 0.0
+ },
+ {
+  "start": 315.46,
+  "dur": 11.94,
+  "prev": "arms-side",
+  "next": "neck-tilt",
+  "prev_pc": false,
+  "next_pc": true,
+  "phi0": 0.0
+ },
+ {
+  "start": 367.4,
+  "dur": 3.0,
+  "prev": "neck-tilt",
+  "next": "sh-setup",
+  "prev_pc": true,
+  "next_pc": true,
+  "phi0": 0.0
+ },
+ {
+  "start": 423.4,
+  "dur": 17.74,
+  "prev": "sh-return",
+  "next": "shrug-hold",
+  "prev_pc": true,
+  "next_pc": true,
+  "phi0": 0.5999999999999996
+ },
+ {
+  "start": 477.14,
+  "dur": 2.0,
+  "prev": "shrug-hold",
+  "next": "sl-setup",
+  "prev_pc": true,
+  "next_pc": true,
+  "phi0": 0.0
+ },
+ {
+  "start": 526.3,
+  "dur": 6.88,
+  "prev": "sl-return",
+  "next": "breath-cool",
+  "prev_pc": true,
+  "next_pc": false,
+  "phi0": 0.25
+ }
+]

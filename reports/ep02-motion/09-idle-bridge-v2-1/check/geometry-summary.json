@@ -1,0 +1,9 @@
+{
+ "model": "R7copy-idle-runs",
+ "clips": "idle-runs",
+ "poses": 1140,
+ "meshes": 95,
+ "inverted": 0,
+ "degenerate": 0,
+ "min_area_ratio": 0.33357085079698806
+}
