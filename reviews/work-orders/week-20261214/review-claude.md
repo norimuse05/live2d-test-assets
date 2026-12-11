@@ -47,3 +47,13 @@ script-decision.md（880cce7）は「こたつ」案と記録しているが、�
 - 小話台本: small-talk-ep03-ep04.md（ノリ判定 → OKならTTS追加生成）
 - 時刻表: timetable-ep03-v2.md / timetable-ep04-v2.md
 - 小話の秒数は見積もり。TTS実測が来たら、反復か小話後の間で±5秒に合わせ直して組み立てる。
+
+## 12/17 12:00 デスク向けShorts（2026-12-12 Claude）
+
+production/shorts/daily/20261217-desk-stretch-neck.mp4（57.5秒、1080x1920、-15.9 LUFS / ピーク -3.8 dB）。再現は production/shorts/scripts/make-shorts-20261217-desk.py、代表コマは 20261217-desk-stretch-neck-frames.png。
+
+- 映像は全部PC描画・鏡映し済みの素材だけ: 待機＝ep03-motion idle-loop-8s、背伸び＝ep04-motion backstretch-9s ×2、首の横倒し＝ep02 08 neck-tilt-40s の頭20秒（右→左）。
+- 声はノリのTTS desk-01〜09。背伸びの掛け声（1ファイル2.4秒）は無音で「伸ばしてー／そのまま／下ろしてー」に割って、上げ始め・保持・下ろし始めに置いた。
+- 首の横倒しは動きが小さいので、首の説明に入るところで寄り（520角）に切り替えた。背伸びは腕が入る640角。
+- カウントは背伸び「1」「2」、首は「右」「左」。補足テロップ「手で引っ張らず、痛くないところまで」を首の区間で常時。最後の行は「本編は 月・水・金の朝7時」（文字のみ）。
+- 合格断定はしない。採否はノリ→せいの目で。
