@@ -1,0 +1,12 @@
+VoxCPM2 ep03/ep04 narration production ledger
+date: 2026-12-11T22:06:00.676689
+episode_dir: ep04-lines (41 line files; shared/repeated lines are one take copied)
+script: script-ep03-v1.md / script-ep04-v1.md (finalized 2026-12-12; count excluded - count-master-v1.wav fixed asset)
+ref_source: reference-voice-v2.wav = secchan_greeting_i_official_raw.wav (user-approved take)
+ref_text: おはようございます。セッちゃんのイス体操です。今日も一緒にやりましょう。無理せんでええよ、できた分だけ。
+ref_F0: 187.9 Hz, ref_dur: 7.85s
+params: cfg=2.0, timesteps=10, denoise=False, seeds=[42, 101, 202, 303, 404]
+mode: Hi-Fi cloning (reference_wav_path + prompt_wav_path + prompt_text), seed via torch.manual_seed
+gates: F0 169.0-207.0 Hz; rate 5.6-6.9 mora/s (target 6.24); ECAPA >= 0.6
+unique lines: 58/63 generated; fallback lines (no full-gate pass): ['s00-opening-04', 's01-cautions-03', 's02-breath-cue', 's03-ankle-cue', 's08-heel-cue', 's11-closing-01', 's11-closing-07', 's04-hands-02', 's04-hands-04', 's04-hands-05', 's06-stretch-rest', 's07-march-cue', 's07-march-02', 's10-closing-01', 's10-closing-07']
+correction: unique lines generated = 63/63 (ledger line above undercounts shared file_ids)
