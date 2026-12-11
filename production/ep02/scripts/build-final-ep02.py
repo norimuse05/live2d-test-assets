@@ -18,7 +18,10 @@ def render(out, t0=0.0, t1=None):
     fl, prev = [], "[0:v]"
     for i, w in enumerate(wins):
         s, e = w["start"], w["end"]; d = e - s
-        fl.append(f"[{i + 2}:v]format=yuva420p,fade=t=in:st=0:d={FADE}:alpha=1,fade=t=out:st={d - FADE:.3f}:d={FADE}:alpha=1,"
+        # 窓が続けて出る所（前回し→後ろ回し）はフェードせずに切り替える（透けて見えるのを防ぐ）
+        fin = "" if any(abs(o["end"] - s) < 0.05 for o in WINS) else f"fade=t=in:st=0:d={FADE}:alpha=1,"
+        fout = "" if any(abs(o["start"] - e) < 0.05 for o in WINS) else f"fade=t=out:st={d - FADE:.3f}:d={FADE}:alpha=1,"
+        fl.append(f"[{i + 2}:v]format=yuva420p,{fin}{fout}"
                   f"setpts=PTS-STARTPTS+{s}/TB[o{i}]")
         fl.append(f"{prev}[o{i}]overlay=1420:40:eof_action=pass:enable='between(t,{s},{e})'[v{i}]")
         prev = f"[v{i}]"

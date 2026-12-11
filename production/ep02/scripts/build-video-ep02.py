@@ -15,6 +15,7 @@ BUILD = os.path.join(HERE, "build")
 PLAN = json.load(open(os.path.join(BUILD, "plan-ep02.json")))
 SEG = os.path.join(BUILD, "segments"); WIN = os.path.join(BUILD, "windows")
 FPS = 30
+XF = 0.5
 BAND_X, BAND_W = 520, 880
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 
@@ -37,8 +38,16 @@ def segment(i, v):
         ss = ["-ss", f"{v['in']:.4f}"]
     if v["mirror"]:
         chain += f",split[a][b];[b]crop={BAND_W}:1080:{BAND_X}:0,hflip[f];[a][f]overlay={BAND_X}:0"
+    extra = []
+    if v.get("xfade_from"):  # 前の区間の最後の絵を XF 秒で溶かす（E と新モデルの構えの違いをなじませる仮対処）
+        fs, ft, fm = v["xfade_from"]
+        chain = "[0:v]" + chain + "[m];[1:v]trim=start_frame=0:end_frame=1,setpts=PTS-STARTPTS,"
+        chain += (f"split[c][d];[d]crop={BAND_W}:1080:{BAND_X}:0,hflip[g];[c][g]overlay={BAND_X}:0," if fm else "")
+        chain += (f"format=rgba,tpad=stop_mode=clone:stop_duration={XF + 0.1},trim=0:{XF},"
+                  f"fade=t=out:st=0:d={XF}:alpha=1[o];[m][o]overlay=0:0:eof_action=pass")
+        extra = ["-ss", f"{ft:.4f}", "-i", os.path.join(REPO, fs)]
     chain += ",format=yuv420p"
-    run(ss + ["-i", src, "-filter_complex", chain, "-frames:v", str(n), "-r", str(FPS),
+    run(ss + ["-i", src] + extra + ["-filter_complex", chain, "-frames:v", str(n), "-r", str(FPS),
               "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-an", out])
     return out
 

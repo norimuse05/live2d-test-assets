@@ -19,14 +19,20 @@ M = "reports/ep02-motion/"
 GAP, TR = 0.5, 2.0
 
 # ---- 肩回しの素材（差し替え点）。E の時刻は第1本目の本編秒。----
+M7 = M + "07-shoulder-x3-v2/"  # v2: 振幅×3作り直し版（PC側Claude、まばたき・呼吸入り、鏡映し済み）
 SHOULDER = {
     "setup": (E, 194.0, 202.0),          # 太もも→両手を肩へ（等速）
-    "normal_front": (E, 202.0, 218.0),   # 前4周（4秒/周）→ ×1.25 で 5秒/周
-    "normal_turn": (E, 218.0, 221.0),    # 前→後の切り替え（等速）
-    "normal_back": (E, 221.0, 237.0),    # 後4周 → ×1.25
     "return": (E, 237.0, 242.0),         # 肩→太もも（等速）
-    "slow_front": (M + "05-circle-slow/front-8s-1080p.mp4", 0.0, 8.0),  # 1周8秒（鏡映し済み）
-    "slow_back": (M + "05-circle-slow/back-8s-1080p.mp4", 0.0, 8.0),
+    "normal_in": (M7 + "normal-in-5s-1080p.mp4", 0.0, 5.0),        # 前1周目（中立から入る、5秒/周）
+    "normal_front": (M7 + "normal-front-10s-1080p.mp4", 0.0, 10.0),  # 前 定常2周
+    "normal_front_half": (M7 + "normal-front-10s-1080p.mp4", 0.0, 5.0),
+    "normal_back": (M7 + "normal-back-10s-1080p.mp4", 0.0, 10.0),
+    "normal_back_half": (M7 + "normal-back-10s-1080p.mp4", 0.0, 5.0),
+    "normal_out": (M7 + "normal-out-5s-1080p.mp4", 0.0, 5.0),      # 後ろ最終周→中立
+    "slow_in": (M7 + "slow-in-8s-1080p.mp4", 0.0, 8.0),
+    "slow_front": (M7 + "slow-front-8s-1080p.mp4", 0.0, 8.0),
+    "slow_back": (M7 + "slow-back-8s-1080p.mp4", 0.0, 8.0),
+    "slow_out": (M7 + "slow-out-8s-1080p.mp4", 0.0, 8.0),
 }
 # 窓（動かし方の見本）: 第1本目の肩回し窓素材（肘を大きく描いた 2048 レンダー＋矢印）。ローカル秒 = 本編秒 − 194
 SHOULDER_WIN = {"clean": "reports/ep01-v3-zoom-windows/video/03_shoulders-clean-2048.mp4",
@@ -109,6 +115,12 @@ class Plan:
         self.video.append({"src": src, "in": round(a, 3), "out": round(b, 3), "start": round(self.t, 3), "dur": round(d, 3),
                            "mirror": (src == E) if mirror is None else mirror, "tag": tag})
         self.t += d
+
+    def xfade(self):
+        """直前の区間の最後のコマから、いま追加した区間へ溶かす（構えの違いのなじませ）"""
+        a, b = self.video[-2], self.video[-1]
+        last = a["in"] if a.get("freeze") else a["out"] - 2.0 / 30 * (a["out"] - a["in"]) / a["dur"]
+        b["xfade_from"] = [a["src"], round(last, 4), a["mirror"]]
 
     def idle(self, d, tag="idle"):
         """第1本目の冒頭（0〜85秒、太もも上の待機。呼吸・まばたきのアイドル入り）を順に使う"""
@@ -259,47 +271,52 @@ def build():
     return p
 
 def shoulders(p, intro, outro, n):
-    """肩回し 通常版: 準備8秒（等速）→ 前4周（5秒/周）→ 切替3秒 → 後4周 → 戻り5秒"""
+    """肩回し 通常版 v2: 準備8秒（E）→ 前4周（5秒/周）→ 止まらずに後ろ4周 → 戻り5秒（E）"""
     p.mark("肩回し%d" % n); s = p.t
     p.say(intro, s + 0.1)
     p.say("s04-shoulders1-02", s + 8.0 - dur("s04-shoulders1-02") - 0.1)
     p.clip(*SHOULDER["setup"], tag="sh-setup")
-    for g, key in enumerate(["normal_front", "normal_back"]):
+    for g, keys in enumerate([["normal_in", "normal_front", "normal_front_half"], ["normal_back", "normal_back_half", "normal_out"]]):
         g0 = p.t
         for k in range(4):
             p.count(k + 1, g0 + 5 * k, g0 + 5 * (k + 1))
-        p.clip(*SHOULDER[key], out_dur=20.0, tag="sh-" + key)
+        for key in keys:
+            p.clip(*SHOULDER[key], tag="sh-" + key)
+            if key == "normal_in":
+                p.xfade()
         win = SHOULDER_WIN["front" if g == 0 else "back"]
         p.windows.append({"kind": "shoulder", "src": SHOULDER_WIN["clean"], "src_in": win[0], "src_out": win[1],
                           "overlay": win[2], "arrow": "front" if g == 0 else "back", "start": g0, "end": g0 + 20.0,
                           "crop": list(SHOULDER_WIN["crop"])})
-        if g == 0:
-            p.say("s04-shoulders1-03", p.t + 0.2)
-            p.clip(*SHOULDER["normal_turn"], tag="sh-turn")
+        if g == 0:  # 4周目の「よん」のあと、切り替えの直前に「後ろに四回」
+            p.say("s04-shoulders1-03", p.t - dur("s04-shoulders1-03") - 0.3)
     r0 = p.t
     p.say(outro, r0 + 0.2)
-    p.clip(*SHOULDER["return"], tag="sh-return")
+    p.clip(*SHOULDER["return"], tag="sh-return"); p.xfade()
     p.telop("肩回し", s, p.t)
 
 def slow_circles(p):
+    """ゆっくり版 v2: 準備 →（構えで「前に、二回」）→ 前2周 → 止まらずに後ろ2周（切替前に「後ろに、二回」）→ 戻り"""
     p.mark("肩回し（ゆっくり）"); s = p.t
     p.say("s10-shoulders-slow-01", s + 0.1)
     p.say("s10-shoulders-slow-02", s + 0.1 + dur("s10-shoulders-slow-01") + GAP)
     p.clip(*SHOULDER["setup"], tag="sl-setup")
-    for g, (cue, key, wk) in enumerate([("s10-shoulders-slow-03", "slow_front", "front"), ("s10-shoulders-slow-04", "slow_back", "back")]):
-        h0 = p.t
-        end = p.say(cue, h0 + 0.1)
-        src = SHOULDER[key][0]
-        p.hold(src, 0.0, round(end - h0 + 0.3, 3), tag="sl-hold")
+    h0 = p.t
+    end = p.say("s10-shoulders-slow-03", h0 + 0.1)
+    p.hold(SHOULDER["slow_in"][0], 0.0, round(end - h0 + 0.3, 3), tag="sl-hold"); p.xfade()
+    for g, (keys, wk) in enumerate([(["slow_in", "slow_front"], "front"), (["slow_back", "slow_out"], "back")]):
         g0 = p.t
         p.count(1, g0, g0 + 8, word="count-ichi"); p.count(2, g0 + 8, g0 + 16, word="count-ni")
-        p.clip(*SHOULDER[key], tag="sl-" + key); p.clip(*SHOULDER[key], tag="sl-" + key)
+        for key in keys:
+            p.clip(*SHOULDER[key], tag="sl-" + key)
         win = SHOULDER_WIN[wk]
         p.windows.append({"kind": "shoulder", "src": SHOULDER_WIN["clean"], "src_in": win[0], "src_out": win[0] + 8.0,
                           "overlay": win[2], "arrow": wk, "start": g0, "end": g0 + 16.0, "crop": list(SHOULDER_WIN["crop"])})
+        if g == 0:
+            p.say("s10-shoulders-slow-04", p.t - dur("s10-shoulders-slow-04") - 0.6)
     r0 = p.t
     p.say("s10-shoulders-slow-05", r0 + 0.2)
-    p.clip(*SHOULDER["return"], tag="sl-return")
+    p.clip(*SHOULDER["return"], tag="sl-return"); p.xfade()
     p.idle(1.5)
     p.telop("肩回し（ゆっくり）", s, p.t)
 

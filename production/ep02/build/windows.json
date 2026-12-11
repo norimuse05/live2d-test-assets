@@ -13,38 +13,38 @@
  },
  {
   "file": "production/ep02/build/windows/window-03-shoulder.mp4",
-  "start": 171.42,
-  "end": 191.42,
+  "start": 168.42,
+  "end": 188.42,
   "kind": "shoulder"
  },
  {
   "file": "production/ep02/build/windows/window-04-neck.mp4",
-  "start": 330.4,
-  "end": 370.4,
+  "start": 327.4,
+  "end": 367.4,
   "kind": "neck"
  },
  {
   "file": "production/ep02/build/windows/window-05-shoulder.mp4",
-  "start": 381.4,
-  "end": 401.4,
+  "start": 378.4,
+  "end": 398.4,
   "kind": "shoulder"
  },
  {
   "file": "production/ep02/build/windows/window-06-shoulder.mp4",
-  "start": 404.4,
-  "end": 424.4,
+  "start": 398.4,
+  "end": 418.4,
   "kind": "shoulder"
  },
  {
   "file": "production/ep02/build/windows/window-07-shoulder.mp4",
-  "start": 495.3,
-  "end": 511.3,
+  "start": 489.3,
+  "end": 505.3,
   "kind": "shoulder"
  },
  {
   "file": "production/ep02/build/windows/window-08-shoulder.mp4",
-  "start": 513.46,
-  "end": 529.46,
+  "start": 505.3,
+  "end": 521.3,
   "kind": "shoulder"
  }
 ]

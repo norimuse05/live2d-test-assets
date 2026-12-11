@@ -4,3 +4,4 @@ build/ep02-main-silent.mp4
 build/*.wav
 build/count-beats*/
 build/segments.txt
+scripts/__pycache__/
