@@ -1,0 +1,2885 @@
+{
+ "ep": "ep04",
+ "total": 595.1,
+ "video": [
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 0.0,
+   "dur": 57.64
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "start": 57.64,
+   "dur": 10
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "start": 67.64,
+   "dur": 10
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "start": 77.64,
+   "dur": 10
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 87.64,
+   "dur": 8.1
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 95.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 100.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 105.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 110.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 115.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 120.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 125.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 130.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 135.74,
+   "dur": 5
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep03-motion/video/ankle-toe-5s-1080p.mp4",
+   "start": 140.74,
+   "dur": 5
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 145.74,
+   "dur": 31.105
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-in-6s-1080p.mp4",
+   "start": 176.845,
+   "dur": 6.0
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
+   "start": 182.845,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
+   "start": 186.845,
+   "dur": 4
+  },
+  {
+   "kind": "hold",
+   "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
+   "start": 190.845,
+   "dur": 6.76
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-right-4s-1080p.mp4",
+   "start": 197.605,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-right-4s-1080p.mp4",
+   "start": 201.605,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-right-4s-1080p.mp4",
+   "start": 205.605,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-right-4s-1080p.mp4",
+   "start": 209.605,
+   "dur": 4
+  },
+  {
+   "kind": "hold",
+   "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
+   "start": 213.605,
+   "dur": 2.58
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-left-4s-1080p.mp4",
+   "start": 216.185,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-left-4s-1080p.mp4",
+   "start": 220.185,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-left-4s-1080p.mp4",
+   "start": 224.185,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-left-4s-1080p.mp4",
+   "start": 228.185,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/wrist-out-3s-1080p.mp4",
+   "start": 232.185,
+   "dur": 3.0
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 235.185,
+   "dur": 27.9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 263.085,
+   "dur": 9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 272.085,
+   "dur": 9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 281.085,
+   "dur": 9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 290.085,
+   "dur": 9
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 299.085,
+   "dur": 7.52
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 306.605,
+   "dur": 9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 315.605,
+   "dur": 9
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/backstretch-9s-1080p.mp4",
+   "start": 324.605,
+   "dur": 9
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 333.605,
+   "dur": 37.065
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 370.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 374.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 378.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 382.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 386.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 390.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 394.67,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 398.67,
+   "dur": 4
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 402.67,
+   "dur": 2.26
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 404.93,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 408.93,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 412.93,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 416.93,
+   "dur": 4
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep04-motion/video/march-4s-1080p.mp4",
+   "start": 420.93,
+   "dur": 4
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 424.93,
+   "dur": 39.95
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 464.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 470.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 476.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 482.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 488.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 494.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 500.88,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
+   "start": 506.88,
+   "dur": 6
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 512.88,
+   "dur": 5.38
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "start": 518.26,
+   "dur": 10
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "start": 528.26,
+   "dur": 10
+  },
+  {
+   "kind": "clip",
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "start": 538.26,
+   "dur": 10
+  },
+  {
+   "kind": "idle",
+   "src": "reports/ep03-motion/video/idle-loop-8s-1080p.mp4",
+   "start": 548.26,
+   "dur": 46.84
+  }
+ ],
+ "audio": [
+  {
+   "file": "production/ep04/voice/s00-opening-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 0.0,
+   "label": "s00-opening-01"
+  },
+  {
+   "file": "production/ep04/voice/s00-opening-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 4.02,
+   "label": "s00-opening-02"
+  },
+  {
+   "file": "production/ep04/voice/s00-opening-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 9.96,
+   "label": "s00-opening-03"
+  },
+  {
+   "file": "production/ep04/voice/s00-opening-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 16.38,
+   "label": "s00-opening-04"
+  },
+  {
+   "file": "production/ep04/voice/s01-cautions-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 22.72,
+   "label": "s01-cautions-01"
+  },
+  {
+   "file": "production/ep04/voice/s01-cautions-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 26.26,
+   "label": "s01-cautions-02"
+  },
+  {
+   "file": "production/ep04/voice/s01-cautions-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 32.52,
+   "label": "s01-cautions-03"
+  },
+  {
+   "file": "production/ep04/voice/s01-cautions-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 37.18,
+   "label": "s01-cautions-04"
+  },
+  {
+   "file": "production/ep04/voice/s01-cautions-05.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 43.12,
+   "label": "s01-cautions-05"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 51.54,
+   "label": "s02-breath-01"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 57.24,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 62.475,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 67.24,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 72.475,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 77.24,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 82.475,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 89.64,
+   "label": "s03-ankle-01"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 95.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 98.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 100.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 103.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 105.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 108.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 110.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 113.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 115.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 118.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 120.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 123.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 125.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 128.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 130.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 133.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 135.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 138.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 0.0,
+   "b": 1.085,
+   "start": 140.4,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s03-ankle-cue.wav",
+   "a": 1.085,
+   "b": 1.6,
+   "start": 143.245,
+   "label": "s03-ankle-cue"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 177.645,
+   "label": "s04-hands-01"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-02.wav",
+   "a": 0.0,
+   "b": 1.045,
+   "start": 182.565,
+   "label": "s04-hands-02"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-02.wav",
+   "a": 1.045,
+   "b": 2.07,
+   "start": 184.74,
+   "label": "s04-hands-02"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-02.wav",
+   "a": 2.07,
+   "b": 3.04,
+   "start": 186.595,
+   "label": "s04-hands-02"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-02.wav",
+   "a": 3.04,
+   "b": 4.16,
+   "start": 188.655,
+   "label": "s04-hands-02"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 190.845,
+   "label": "s04-hands-03"
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 194.865,
+   "label": "s04-hands-04"
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 197.605,
+   "label": "count-1",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 201.605,
+   "label": "count-2",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 205.605,
+   "label": "count-3",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 209.605,
+   "label": "count-4",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-05.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 213.605,
+   "label": "s04-hands-05"
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 216.185,
+   "label": "count-1",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 220.185,
+   "label": "count-2",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 224.185,
+   "label": "count-3",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/build/count-beats/count-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 228.185,
+   "label": "count-4",
+   "gain": 4.0
+  },
+  {
+   "file": "production/ep04/voice/s04-hands-06.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 232.485,
+   "label": "s04-hands-06"
+  },
+  {
+   "file": "production/ep04/voice/s05-rest-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 237.185,
+   "label": "s05-rest-01"
+  },
+  {
+   "file": "production/ep04/voice/s05-rest-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 239.125,
+   "label": "s05-rest-02"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 252.325,
+   "label": "s06-stretch-01"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 256.985,
+   "label": "s06-stretch-02"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 263.045,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 266.975,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 268.04,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 272.045,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 275.975,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 277.04,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 281.045,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 284.975,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 286.04,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 290.045,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 293.975,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 295.04,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-rest.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 299.085,
+   "label": "s06-stretch-rest"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 303.705,
+   "label": "s06-stretch-03"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 306.565,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 310.495,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 311.56,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 315.565,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 319.495,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 320.56,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.0,
+   "b": 0.79,
+   "start": 324.565,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 0.79,
+   "b": 1.505,
+   "start": 328.495,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s06-stretch-cue.wav",
+   "a": 1.505,
+   "b": 2.4,
+   "start": 329.56,
+   "label": "s06-stretch-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 365.37,
+   "label": "s07-march-01"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 370.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 371.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 372.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 373.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 374.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 375.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 376.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 377.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 378.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 379.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 380.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 381.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 382.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 383.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 384.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 385.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 386.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 387.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 388.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 389.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 390.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 391.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 392.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 393.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 394.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 395.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 396.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 397.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 398.42,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 399.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 400.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 401.675,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 402.67,
+   "label": "s07-march-02"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 404.68,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 405.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 406.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 407.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 408.68,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 409.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 410.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 411.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 412.68,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 413.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 414.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 415.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 416.68,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 417.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 418.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 419.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.0,
+   "b": 0.425,
+   "start": 420.68,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.425,
+   "b": 0.665,
+   "start": 421.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 0.665,
+   "b": 1.345,
+   "start": 422.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-cue.wav",
+   "a": 1.345,
+   "b": 1.92,
+   "start": 423.935,
+   "label": "s07-march-cue"
+  },
+  {
+   "file": "production/ep04/voice/s07-march-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 424.93,
+   "label": "s07-march-03"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 458.14,
+   "label": "s08-shrug-01"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 464.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 467.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 470.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 473.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 476.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 479.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 482.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 485.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 488.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 491.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 494.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 497.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 500.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 503.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.0,
+   "b": 0.98,
+   "start": 506.54,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s08-shrug-cue.wav",
+   "a": 0.98,
+   "b": 1.76,
+   "start": 509.41,
+   "label": "s08-shrug-cue"
+  },
+  {
+   "file": "production/ep04/voice/s09-cooldown-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 514.88,
+   "label": "s09-cooldown-01"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 517.86,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 523.095,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 527.86,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 533.095,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 0.0,
+   "b": 1.345,
+   "start": 537.86,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s02-breath-cue.wav",
+   "a": 1.345,
+   "b": 2.4,
+   "start": 543.095,
+   "label": "s02-breath-cue"
+  },
+  {
+   "file": "production/ep04/voice/s09-cooldown-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 548.26,
+   "label": "s09-cooldown-02"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-01.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 553.64,
+   "label": "s10-closing-01"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-02.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 559.58,
+   "label": "s10-closing-02"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-03.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 563.76,
+   "label": "s10-closing-03"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-04.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 566.82,
+   "label": "s10-closing-04"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-05.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 571.0,
+   "label": "s10-closing-05"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-06.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 580.3,
+   "label": "s10-closing-06"
+  },
+  {
+   "file": "production/ep04/voice/s10-closing-07.wav",
+   "a": 0.0,
+   "b": null,
+   "start": 588.8,
+   "label": "s10-closing-07"
+  }
+ ],
+ "subtitles": [
+  {
+   "label": "s00-opening-01",
+   "text": "おはようございます。セッちゃんのイス体操です。",
+   "start": 0.0,
+   "end": 3.52
+  },
+  {
+   "label": "s00-opening-02",
+   "text": "今日は、朝起きてすぐの10分です。体を、ゆっくり起こしていきましょう。",
+   "start": 4.02,
+   "end": 9.46
+  },
+  {
+   "label": "s00-opening-03",
+   "text": "起きてすぐは、ゆっくり動きましょう。めまいやふらつきがある日は、お休みしましょう。",
+   "start": 9.96,
+   "end": 15.88
+  },
+  {
+   "label": "s00-opening-04",
+   "text": "無理せんでええよ、できた分だけ。今日もご一緒しましょう。",
+   "start": 16.38,
+   "end": 20.22
+  },
+  {
+   "label": "s01-cautions-01",
+   "text": "始める前に、いつものお約束です。",
+   "start": 22.72,
+   "end": 25.76
+  },
+  {
+   "label": "s01-cautions-02",
+   "text": "痛いところは、今日はお休み。気分が悪くなったら、すぐ休みましょう。",
+   "start": 26.26,
+   "end": 32.02
+  },
+  {
+   "label": "s01-cautions-03",
+   "text": "治療中の方は、お医者さんと相談してからにしてくださいね。",
+   "start": 32.52,
+   "end": 36.68
+  },
+  {
+   "label": "s01-cautions-04",
+   "text": "イスは、ぐらぐらしない、しっかりしたものを。お水も近くに置いてくださいね。",
+   "start": 37.18,
+   "end": 42.62
+  },
+  {
+   "label": "s01-cautions-05",
+   "text": "イスに浅く座って、足の裏を床にぺったり。両手は太ももの上に置きます。",
+   "start": 43.12,
+   "end": 49.04
+  },
+  {
+   "label": "s02-breath-01",
+   "text": "まず、深呼吸を三回。鼻からゆっくり吸って、口からゆっくり吐きます。",
+   "start": 51.54,
+   "end": 57.14
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 57.64,
+   "end": 62.54
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 62.64,
+   "end": 67.54
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 67.64,
+   "end": 72.54
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 72.64,
+   "end": 77.54
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 77.64,
+   "end": 82.54
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 82.64,
+   "end": 87.54
+  },
+  {
+   "label": "s03-ankle-01",
+   "text": "足から起こしていきます。かかとを床につけたまま、つま先を上げ下げします。",
+   "start": 89.64,
+   "end": 95.24
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 95.74,
+   "end": 98.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 98.24,
+   "end": 100.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 100.74,
+   "end": 103.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 103.24,
+   "end": 105.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 105.74,
+   "end": 108.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 108.24,
+   "end": 110.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 110.74,
+   "end": 113.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 113.24,
+   "end": 115.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 115.74,
+   "end": 118.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 118.24,
+   "end": 120.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 120.74,
+   "end": 123.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 123.24,
+   "end": 125.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 125.74,
+   "end": 128.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 128.24,
+   "end": 130.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 130.74,
+   "end": 133.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 133.24,
+   "end": 135.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 135.74,
+   "end": 138.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 138.24,
+   "end": 140.64
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "上げてー、",
+   "start": 140.74,
+   "end": 143.14
+  },
+  {
+   "label": "s03-ankle-cue",
+   "text": "下げてー。",
+   "start": 143.24,
+   "end": 145.64
+  },
+  {
+   "label": "s04-hands-01",
+   "text": "次は手です。指を、大きく開いて、ぎゅっと握ります。",
+   "start": 177.645,
+   "end": 181.805
+  },
+  {
+   "label": "s04-hands-02",
+   "text": "開いて、",
+   "start": 182.845,
+   "end": 184.745
+  },
+  {
+   "label": "s04-hands-02",
+   "text": "握って、",
+   "start": 184.845,
+   "end": 186.745
+  },
+  {
+   "label": "s04-hands-02",
+   "text": "開いて、",
+   "start": 186.845,
+   "end": 188.745
+  },
+  {
+   "label": "s04-hands-02",
+   "text": "握って。",
+   "start": 188.845,
+   "end": 190.745
+  },
+  {
+   "label": "s04-hands-03",
+   "text": "手を前に出して、手首をぐるぐる回します。",
+   "start": 190.845,
+   "end": 194.365
+  },
+  {
+   "label": "s04-hands-04",
+   "text": "右回りに四回。",
+   "start": 194.865,
+   "end": 197.105
+  },
+  {
+   "label": "s04-hands-05",
+   "text": "左回りに四回。",
+   "start": 213.605,
+   "end": 215.685
+  },
+  {
+   "label": "s04-hands-06",
+   "text": "手を太ももに戻します。",
+   "start": 232.485,
+   "end": 234.405
+  },
+  {
+   "label": "s05-rest-01",
+   "text": "ひと休みしましょう。",
+   "start": 237.185,
+   "end": 238.625
+  },
+  {
+   "label": "s05-rest-02",
+   "text": "私も、朝いちばんは、ボタンが留めにくいことがあります。一つずつで、大丈夫ですよ。",
+   "start": 239.125,
+   "end": 246.325
+  },
+  {
+   "label": "s06-stretch-01",
+   "text": "次は、背伸びです。両手を上に、ゆっくり伸ばします。",
+   "start": 252.325,
+   "end": 256.485
+  },
+  {
+   "label": "s06-stretch-02",
+   "text": "肩が痛い方は、上がるところまでで大丈夫です。手は組まなくていいですよ。",
+   "start": 256.985,
+   "end": 262.585
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 263.085,
+   "end": 266.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 267.085,
+   "end": 267.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 268.085,
+   "end": 271.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 272.085,
+   "end": 275.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 276.085,
+   "end": 276.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 277.085,
+   "end": 280.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 281.085,
+   "end": 284.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 285.085,
+   "end": 285.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 286.085,
+   "end": 289.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 290.085,
+   "end": 293.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 294.085,
+   "end": 294.985
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 295.085,
+   "end": 298.985
+  },
+  {
+   "label": "s06-stretch-rest",
+   "text": "ひと休み。",
+   "start": 299.085,
+   "end": 300.205
+  },
+  {
+   "label": "s06-stretch-03",
+   "text": "もう一度、三回いきましょう。",
+   "start": 303.705,
+   "end": 306.105
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 306.605,
+   "end": 310.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 310.605,
+   "end": 311.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 311.605,
+   "end": 315.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 315.605,
+   "end": 319.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 319.605,
+   "end": 320.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 320.605,
+   "end": 324.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "伸ばしてー、",
+   "start": 324.605,
+   "end": 328.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "そのまま、",
+   "start": 328.605,
+   "end": 329.505
+  },
+  {
+   "label": "s06-stretch-cue",
+   "text": "下ろしてー。",
+   "start": 329.605,
+   "end": 333.505
+  },
+  {
+   "label": "s07-march-01",
+   "text": "座ったまま、足踏みをします。足を少し上げて、右、左。",
+   "start": 365.37,
+   "end": 370.17
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 370.67,
+   "end": 371.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 371.67,
+   "end": 372.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 372.67,
+   "end": 373.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 373.67,
+   "end": 374.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 374.67,
+   "end": 375.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 375.67,
+   "end": 376.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 376.67,
+   "end": 377.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 377.67,
+   "end": 378.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 378.67,
+   "end": 379.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 379.67,
+   "end": 380.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 380.67,
+   "end": 381.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 381.67,
+   "end": 382.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 382.67,
+   "end": 383.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 383.67,
+   "end": 384.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 384.67,
+   "end": 385.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 385.67,
+   "end": 386.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 386.67,
+   "end": 387.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 387.67,
+   "end": 388.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 388.67,
+   "end": 389.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 389.67,
+   "end": 390.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 390.67,
+   "end": 391.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 391.67,
+   "end": 392.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 392.67,
+   "end": 393.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 393.67,
+   "end": 394.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 394.67,
+   "end": 395.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 395.67,
+   "end": 396.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 396.67,
+   "end": 397.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 397.67,
+   "end": 398.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 398.67,
+   "end": 399.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 399.67,
+   "end": 400.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 400.67,
+   "end": 401.57
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 401.67,
+   "end": 402.57
+  },
+  {
+   "label": "s07-march-02",
+   "text": "もう一度、足踏み。",
+   "start": 402.67,
+   "end": 404.43
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 404.93,
+   "end": 405.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 405.93,
+   "end": 406.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 406.93,
+   "end": 407.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 407.93,
+   "end": 408.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 408.93,
+   "end": 409.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 409.93,
+   "end": 410.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 410.93,
+   "end": 411.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 411.93,
+   "end": 412.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 412.93,
+   "end": 413.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 413.93,
+   "end": 414.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 414.93,
+   "end": 415.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 415.93,
+   "end": 416.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 416.93,
+   "end": 417.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 417.93,
+   "end": 418.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 418.93,
+   "end": 419.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 419.93,
+   "end": 420.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 420.93,
+   "end": 421.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左、",
+   "start": 421.93,
+   "end": 422.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "右、",
+   "start": 422.93,
+   "end": 423.83
+  },
+  {
+   "label": "s07-march-cue",
+   "text": "左。",
+   "start": 423.93,
+   "end": 424.83
+  },
+  {
+   "label": "s07-march-03",
+   "text": "はい、足を止めます。",
+   "start": 424.93,
+   "end": 426.37
+  },
+  {
+   "label": "s08-shrug-01",
+   "text": "肩を、耳に近づけるように上げます。下ろすときは、ストンと力を抜きましょう。",
+   "start": 458.14,
+   "end": 464.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 464.88,
+   "end": 467.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 467.48,
+   "end": 470.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 470.88,
+   "end": 473.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 473.48,
+   "end": 476.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 476.88,
+   "end": 479.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 479.48,
+   "end": 482.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 482.88,
+   "end": 485.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 485.48,
+   "end": 488.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 488.88,
+   "end": 491.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 491.48,
+   "end": 494.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 494.88,
+   "end": 497.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 497.48,
+   "end": 500.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 500.88,
+   "end": 503.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 503.48,
+   "end": 506.78
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "上げてー、",
+   "start": 506.88,
+   "end": 509.38
+  },
+  {
+   "label": "s08-shrug-cue",
+   "text": "下ろしてー。",
+   "start": 509.48,
+   "end": 512.78
+  },
+  {
+   "label": "s09-cooldown-01",
+   "text": "仕上げに、深呼吸を三回します。",
+   "start": 514.88,
+   "end": 517.76
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 518.26,
+   "end": 523.16
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 523.26,
+   "end": 528.16
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 528.26,
+   "end": 533.16
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 533.26,
+   "end": 538.16
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吸ってー、",
+   "start": 538.26,
+   "end": 543.16
+  },
+  {
+   "label": "s02-breath-cue",
+   "text": "吐いてー。",
+   "start": 543.26,
+   "end": 548.16
+  },
+  {
+   "label": "s09-cooldown-02",
+   "text": "はい、これで体が起きてきましたね。",
+   "start": 548.26,
+   "end": 551.14
+  },
+  {
+   "label": "s10-closing-01",
+   "text": "今日は、足、手、背中、肩の順に、体を起こしました。",
+   "start": 553.64,
+   "end": 559.08
+  },
+  {
+   "label": "s10-closing-02",
+   "text": "朝の体操は、ゆっくり始めるのがいちばんです。",
+   "start": 559.58,
+   "end": 563.26
+  },
+  {
+   "label": "s10-closing-03",
+   "text": "今日の体操は、これでおしまいです。",
+   "start": 563.76,
+   "end": 566.32
+  },
+  {
+   "label": "s10-closing-04",
+   "text": "今日も、できたね。ご一緒できて、うれしかったです。",
+   "start": 566.82,
+   "end": 570.5
+  },
+  {
+   "label": "s10-closing-05",
+   "text": "体操仲間の、ふし友のみなさん。よかったら、コメントに『やったよ』と教えてください。一言だけでも、うれしいです。",
+   "start": 571.0,
+   "end": 579.8
+  },
+  {
+   "label": "s10-closing-06",
+   "text": "次回は、腰まわりをゆっくり動かす10分です。月・水・金の朝7時、いつもの時間に会いましょう。",
+   "start": 580.3,
+   "end": 588.3
+  },
+  {
+   "label": "s10-closing-07",
+   "text": "それでは、セッちゃんでした。今日も一日、元気でね。",
+   "start": 588.8,
+   "end": 593.6
+  }
+ ],
+ "digits": [
+  {
+   "text": "1",
+   "start": 95.74,
+   "end": 100.64
+  },
+  {
+   "text": "2",
+   "start": 100.74,
+   "end": 105.64
+  },
+  {
+   "text": "3",
+   "start": 105.74,
+   "end": 110.64
+  },
+  {
+   "text": "4",
+   "start": 110.74,
+   "end": 115.64
+  },
+  {
+   "text": "5",
+   "start": 115.74,
+   "end": 120.64
+  },
+  {
+   "text": "6",
+   "start": 120.74,
+   "end": 125.64
+  },
+  {
+   "text": "7",
+   "start": 125.74,
+   "end": 130.64
+  },
+  {
+   "text": "8",
+   "start": 130.74,
+   "end": 135.64
+  },
+  {
+   "text": "9",
+   "start": 135.74,
+   "end": 140.64
+  },
+  {
+   "text": "10",
+   "start": 140.74,
+   "end": 145.64
+  },
+  {
+   "text": "1",
+   "start": 197.605,
+   "end": 201.505
+  },
+  {
+   "text": "2",
+   "start": 201.605,
+   "end": 205.505
+  },
+  {
+   "text": "3",
+   "start": 205.605,
+   "end": 209.505
+  },
+  {
+   "text": "4",
+   "start": 209.605,
+   "end": 213.505
+  },
+  {
+   "text": "1",
+   "start": 216.185,
+   "end": 220.085
+  },
+  {
+   "text": "2",
+   "start": 220.185,
+   "end": 224.085
+  },
+  {
+   "text": "3",
+   "start": 224.185,
+   "end": 228.085
+  },
+  {
+   "text": "4",
+   "start": 228.185,
+   "end": 232.085
+  },
+  {
+   "text": "1",
+   "start": 263.085,
+   "end": 271.985
+  },
+  {
+   "text": "2",
+   "start": 272.085,
+   "end": 280.985
+  },
+  {
+   "text": "3",
+   "start": 281.085,
+   "end": 289.985
+  },
+  {
+   "text": "4",
+   "start": 290.085,
+   "end": 298.985
+  },
+  {
+   "text": "1",
+   "start": 306.605,
+   "end": 315.505
+  },
+  {
+   "text": "2",
+   "start": 315.605,
+   "end": 324.505
+  },
+  {
+   "text": "3",
+   "start": 324.605,
+   "end": 333.505
+  },
+  {
+   "text": "1",
+   "start": 464.88,
+   "end": 470.78
+  },
+  {
+   "text": "2",
+   "start": 470.88,
+   "end": 476.78
+  },
+  {
+   "text": "3",
+   "start": 476.88,
+   "end": 482.78
+  },
+  {
+   "text": "4",
+   "start": 482.88,
+   "end": 488.78
+  },
+  {
+   "text": "5",
+   "start": 488.88,
+   "end": 494.78
+  },
+  {
+   "text": "6",
+   "start": 494.88,
+   "end": 500.78
+  },
+  {
+   "text": "7",
+   "start": 500.88,
+   "end": 506.78
+  },
+  {
+   "text": "8",
+   "start": 506.88,
+   "end": 512.78
+  }
+ ],
+ "telops": [
+  {
+   "text": "深呼吸",
+   "start": 51.54,
+   "end": 87.64
+  },
+  {
+   "text": "足首の曲げ伸ばし",
+   "start": 89.64,
+   "end": 145.74
+  },
+  {
+   "text": "グーパー・手首回し",
+   "start": 176.845,
+   "end": 235.185
+  },
+  {
+   "text": "背伸び",
+   "start": 252.325,
+   "end": 333.605
+  },
+  {
+   "text": "足踏み",
+   "start": 365.37,
+   "end": 426.87
+  },
+  {
+   "text": "肩の上げ下げ",
+   "start": 458.14,
+   "end": 512.88
+  },
+  {
+   "text": "深呼吸",
+   "start": 514.88,
+   "end": 551.64
+  }
+ ],
+ "panels": [
+  {
+   "m": "ankle",
+   "onsets": [
+    95.74,
+    100.74,
+    105.74,
+    110.74,
+    115.74,
+    120.74,
+    125.74,
+    130.74,
+    135.74,
+    140.74
+   ],
+   "period": 5
+  }
+ ],
+ "windows": [
+  {
+   "m": "wrist-r",
+   "start": 197.605,
+   "end": 201.605
+  },
+  {
+   "m": "wrist-l",
+   "start": 216.185,
+   "end": 220.185
+  }
+ ],
+ "notes": [
+  {
+   "text": "小話1（音声待ち・仮の無音 26秒）",
+   "start": 147.74,
+   "end": 173.345
+  },
+  {
+   "text": "小話2（音声待ち・仮の無音 26秒）",
+   "start": 335.605,
+   "end": 361.87
+  },
+  {
+   "text": "小話3（音声待ち・仮の無音 26秒）",
+   "start": 428.87,
+   "end": 454.64
+  }
+ ],
+ "blocks": [
+  {
+   "name": "挨拶",
+   "start": 0.0,
+   "dur": 20.72
+  },
+  {
+   "name": "お約束",
+   "start": 22.72,
+   "dur": 26.82
+  },
+  {
+   "name": "深呼吸",
+   "start": 51.54,
+   "dur": 36.1
+  },
+  {
+   "name": "足首の曲げ伸ばし",
+   "start": 89.64,
+   "dur": 56.1
+  },
+  {
+   "name": "小話1",
+   "start": 147.74,
+   "dur": 27.1
+  },
+  {
+   "name": "グーパー・手首回し",
+   "start": 176.84,
+   "dur": 58.34
+  },
+  {
+   "name": "ひと休み",
+   "start": 237.19,
+   "dur": 13.14
+  },
+  {
+   "name": "背伸び",
+   "start": 252.33,
+   "dur": 81.28
+  },
+  {
+   "name": "小話2",
+   "start": 335.61,
+   "dur": 27.76
+  },
+  {
+   "name": "足踏み",
+   "start": 365.37,
+   "dur": 61.5
+  },
+  {
+   "name": "小話3",
+   "start": 428.87,
+   "dur": 27.27
+  },
+  {
+   "name": "肩の上げ下げ",
+   "start": 458.14,
+   "dur": 54.74
+  },
+  {
+   "name": "クールダウン",
+   "start": 514.88,
+   "dur": 36.76
+  },
+  {
+   "name": "締め",
+   "start": 553.64,
+   "dur": 41.46
+  }
+ ]
+}
