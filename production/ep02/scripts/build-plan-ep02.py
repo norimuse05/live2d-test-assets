@@ -321,8 +321,37 @@ def slow_circles(p):
     p.idle(1.5)
     p.telop("肩回し（ゆっくり）", s, p.t)
 
+M9 = M + "09-idle-bridge-v2-1/"  # v2-2: PCクリップに接する太もも待機（×3モデル、鏡映し済み）
+XF_E = 1.0  # E（第1本目の深呼吸・腕上げ）との境目の溶かし
+
+def bridge_idles(p):
+    """E の待機が続く区間のうち 09 の runs.json と開始秒が一致するものを PC 書き出しの1本に置き換え、
+    E との境目（深呼吸・腕上げの前後）は XF_E 秒の溶かしでなじませる"""
+    runs = json.load(open(os.path.join(REPO, M9, "runs.json")))
+    out, i, V = [], 0, p.video
+    while i < len(V):
+        v = V[i]
+        if v["tag"] == "idle":
+            j = i
+            while j + 1 < len(V) and V[j + 1]["tag"] == "idle":
+                j += 1
+            r = next((r for r in runs if abs(r["start"] - v["start"]) < 0.01), None)
+            if r:
+                d = round(V[j]["start"] + V[j]["dur"] - v["start"], 3)
+                assert abs(d - r["dur"]) < 0.01, (v["start"], d, r["dur"])
+                out.append({"src": M9 + "idle-%07.2f-%05.2fs-1080p.mp4" % (r["start"], r["dur"]), "in": 0.0, "out": d,
+                            "start": v["start"], "dur": d, "mirror": False, "tag": "idle-pc"})
+                i = j + 1; continue
+        out.append(v); i += 1
+    for a, b in zip(out, out[1:]):  # E と PC 待機の境目
+        if (a["src"] == E) != (b["src"] == E) and "idle-pc" in (a["tag"], b["tag"]):
+            last = a["in"] if a.get("freeze") else a["out"] - 2.0 / 30 * (a["out"] - a["in"]) / a["dur"]
+            b["xfade_from"] = [a["src"], round(last, 4), a["mirror"]]; b["xf"] = XF_E
+    p.video = out
+
 if __name__ == "__main__":
     p = build()
+    bridge_idles(p)
     # 字幕の重なり・音声の範囲を確認
     plan = {"total": round(p.t, 3), "video": p.video, "audio": p.audio, "subtitles": p.subs, "telops": p.telops,
             "notes": p.notes, "digits": p.digits, "windows": p.windows, "blocks": p.marks}

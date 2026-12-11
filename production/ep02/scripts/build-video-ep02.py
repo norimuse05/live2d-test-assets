@@ -40,11 +40,11 @@ def segment(i, v):
         chain += f",split[a][b];[b]crop={BAND_W}:1080:{BAND_X}:0,hflip[f];[a][f]overlay={BAND_X}:0"
     extra = []
     if v.get("xfade_from"):  # 前の区間の最後の絵を XF 秒で溶かす（E と新モデルの構えの違いをなじませる仮対処）
-        fs, ft, fm = v["xfade_from"]
+        fs, ft, fm = v["xfade_from"]; xf = v.get("xf", XF)
         chain = "[0:v]" + chain + "[m];[1:v]trim=start_frame=0:end_frame=1,setpts=PTS-STARTPTS,"
         chain += (f"split[c][d];[d]crop={BAND_W}:1080:{BAND_X}:0,hflip[g];[c][g]overlay={BAND_X}:0," if fm else "")
-        chain += (f"format=rgba,tpad=stop_mode=clone:stop_duration={XF + 0.1},trim=0:{XF},"
-                  f"fade=t=out:st=0:d={XF}:alpha=1[o];[m][o]overlay=0:0:eof_action=pass")
+        chain += (f"format=rgba,tpad=stop_mode=clone:stop_duration={xf + 0.1},trim=0:{xf},"
+                  f"fade=t=out:st=0:d={xf}:alpha=1[o];[m][o]overlay=0:0:eof_action=pass")
         extra = ["-ss", f"{ft:.4f}", "-i", os.path.join(REPO, fs)]
     chain += ",format=yuv420p"
     run(ss + ["-i", src] + extra + ["-filter_complex", chain, "-frames:v", str(n), "-r", str(FPS),

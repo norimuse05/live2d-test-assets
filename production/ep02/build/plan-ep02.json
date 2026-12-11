@@ -74,22 +74,19 @@
    "tag": "breath"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 56.4,
-   "out": 58.4,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0086.10-08.90s-1080p.mp4",
+   "in": 0.0,
+   "out": 8.9,
    "start": 86.1,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 58.4,
-   "out": 65.3,
-   "start": 88.1,
-   "dur": 6.9,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 8.9,
+   "mirror": false,
+   "tag": "idle-pc",
+   "xfade_from": [
+    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
+    113.6467,
+    true
+   ],
+   "xf": 1.0
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/neck-turn-40s-1080p.mp4",
@@ -101,22 +98,13 @@
    "tag": "neck-turn"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 65.3,
-   "out": 68.72,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0135.00-05.42s-1080p.mp4",
+   "in": 0.0,
+   "out": 5.42,
    "start": 135.0,
-   "dur": 3.42,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 68.72,
-   "out": 70.72,
-   "start": 138.42,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 5.42,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-normal-8s-1080p.mp4",
@@ -191,22 +179,13 @@
    "tag": "sh-return"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 70.72,
-   "out": 72.72,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0193.42-08.74s-1080p.mp4",
+   "in": 0.0,
+   "out": 8.74,
    "start": 193.42,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 72.72,
-   "out": 79.46,
-   "start": 195.42,
-   "dur": 6.74,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 8.74,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
@@ -281,31 +260,13 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 79.46,
-   "out": 81.46,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0250.16-11.30s-1080p.mp4",
+   "in": 0.0,
+   "out": 11.3,
    "start": 250.16,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 81.46,
-   "out": 84.5,
-   "start": 252.16,
-   "dur": 3.04,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 0.3,
-   "out": 6.56,
-   "start": 255.2,
-   "dur": 6.26,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 11.3,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
@@ -314,7 +275,13 @@
    "start": 261.46,
    "dur": 6.0,
    "mirror": true,
-   "tag": "arms-side"
+   "tag": "arms-side",
+   "xfade_from": [
+    "reports/ep02-motion/09-idle-bridge-v2-1/idle-0250.16-11.30s-1080p.mp4",
+    11.2333,
+    false
+   ],
+   "xf": 1.0
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
@@ -389,22 +356,19 @@
    "tag": "arms-side"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 6.56,
-   "out": 8.56,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0315.46-11.94s-1080p.mp4",
+   "in": 0.0,
+   "out": 11.94,
    "start": 315.46,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 8.56,
-   "out": 18.5,
-   "start": 317.46,
-   "dur": 9.94,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 11.94,
+   "mirror": false,
+   "tag": "idle-pc",
+   "xfade_from": [
+    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
+    113.6111,
+    true
+   ],
+   "xf": 1.0
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/neck-tilt-40s-1080p.mp4",
@@ -416,22 +380,13 @@
    "tag": "neck-tilt"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 18.5,
-   "out": 19.5,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0367.40-03.00s-1080p.mp4",
+   "in": 0.0,
+   "out": 3.0,
    "start": 367.4,
-   "dur": 1.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 19.5,
-   "out": 21.5,
-   "start": 368.4,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 3.0,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-normal-8s-1080p.mp4",
@@ -506,31 +461,13 @@
    "tag": "sh-return"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 21.5,
-   "out": 27.44,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0423.40-17.74s-1080p.mp4",
+   "in": 0.0,
+   "out": 17.74,
    "start": 423.4,
-   "dur": 5.94,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 27.44,
-   "out": 29.44,
-   "start": 429.34,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 29.44,
-   "out": 39.24,
-   "start": 431.34,
-   "dur": 9.8,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 17.74,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
@@ -587,13 +524,13 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 39.24,
-   "out": 41.24,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0477.14-02.00s-1080p.mp4",
+   "in": 0.0,
+   "out": 2.0,
    "start": 477.14,
    "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-slow-8s-1080p.mp4",
@@ -660,31 +597,13 @@
    "tag": "sl-return"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 41.24,
-   "out": 42.74,
+   "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0526.30-06.88s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.88,
    "start": 526.3,
-   "dur": 1.5,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 42.74,
-   "out": 44.74,
-   "start": 527.8,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 44.74,
-   "out": 48.12,
-   "start": 529.8,
-   "dur": 3.38,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 6.88,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
@@ -693,7 +612,13 @@
    "start": 533.18,
    "dur": 10.0,
    "mirror": true,
-   "tag": "breath-cool"
+   "tag": "breath-cool",
+   "xfade_from": [
+    "reports/ep02-motion/09-idle-bridge-v2-1/idle-0526.30-06.88s-1080p.mp4",
+    6.8133,
+    false
+   ],
+   "xf": 1.0
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
