@@ -92,7 +92,7 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep02-motion/01-neck-turn/neck-turn-40s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/neck-turn-40s-1080p.mp4",
    "in": 0,
    "out": 40,
    "start": 95.0,
@@ -219,7 +219,7 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 202.16,
@@ -228,7 +228,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 208.16,
@@ -237,7 +237,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 214.16,
@@ -246,7 +246,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 220.16,
@@ -255,7 +255,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 226.16,
@@ -264,7 +264,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 232.16,
@@ -273,7 +273,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 238.16,
@@ -282,7 +282,7 @@
    "tag": "shrug"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/normal-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 244.16,
@@ -417,7 +417,7 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep02-motion/02-neck-tilt/neck-tilt-40s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/neck-tilt-40s-1080p.mp4",
    "in": 0,
    "out": 40,
    "start": 327.4,
@@ -553,7 +553,7 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 441.14,
@@ -562,7 +562,7 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 447.14,
@@ -571,7 +571,7 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 453.14,
@@ -580,7 +580,7 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 459.14,
@@ -589,7 +589,7 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 465.14,
@@ -598,7 +598,7 @@
    "tag": "shrug-hold"
   },
   {
-   "src": "reports/ep02-motion/04-shrug/hold-6s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-6s-1080p.mp4",
    "in": 0,
    "out": 6,
    "start": 471.14,
@@ -2754,7 +2754,7 @@
  "windows": [
   {
    "kind": "neck",
-   "src": "reports/ep02-motion/01-neck-turn/neck-turn-40s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/neck-turn-40s-1080p.mp4",
    "src_in": 0,
    "src_out": 40,
    "start": 95.0,
@@ -2800,7 +2800,7 @@
   },
   {
    "kind": "neck",
-   "src": "reports/ep02-motion/02-neck-tilt/neck-tilt-40s-1080p.mp4",
+   "src": "reports/ep02-motion/08-idle-neck-shrug/neck-tilt-40s-1080p.mp4",
    "src_in": 0,
    "src_out": 40,
    "start": 327.4,

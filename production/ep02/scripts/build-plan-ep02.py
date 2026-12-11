@@ -20,6 +20,7 @@ GAP, TR = 0.5, 2.0
 
 # ---- 肩回しの素材（差し替え点）。E の時刻は第1本目の本編秒。----
 M7 = M + "07-shoulder-x3-v2/"  # v2: 振幅×3作り直し版（PC側Claude、まばたき・呼吸入り、鏡映し済み）
+M8 = M + "08-idle-neck-shrug/"  # v2: 首・肩すくめ まばたき・呼吸入り（PC側Claude、鏡映し済み）
 SHOULDER = {
     "setup": (E, 194.0, 202.0),          # 太もも→両手を肩へ（等速）
     "return": (E, 237.0, 242.0),         # 肩→太もも（等速）
@@ -202,8 +203,8 @@ def build():
         p.say(nm, r - lead(nm))
         p.say("s03-neck-turn-hold", r + 3 - lead("s03-neck-turn-hold"))
         p.say("s03-neck-turn-return", r + 7 - lead("s03-neck-turn-return"))
-    p.clip(M + "01-neck-turn/neck-turn-40s-1080p.mp4", 0, 40, tag="neck-turn")
-    p.windows.append({"kind": "neck", "src": M + "01-neck-turn/neck-turn-40s-1080p.mp4", "src_in": 0, "src_out": 40,
+    p.clip(M8 + "neck-turn-40s-1080p.mp4", 0, 40, tag="neck-turn")
+    p.windows.append({"kind": "neck", "src": M8 + "neck-turn-40s-1080p.mp4", "src_in": 0, "src_out": 40,
                       "start": c0, "end": c0 + 40, "crop": [740, 90, 450, 450]})
     s2 = p.t
     end = p.lines(["s03-neck-turn-06"], s2 + 0.2); p.idle(end - s2)
@@ -216,7 +217,7 @@ def build():
     for k in range(8):
         t0 = p.t
         p.cue("s05-shrug1-cue", [t0 + 0.05, t0 + 2.67])
-        p.clip(M + "04-shrug/normal-6s-1080p.mp4", 0, 6, tag="shrug")
+        p.clip(M8 + "shrug-normal-6s-1080p.mp4", 0, 6, tag="shrug")
     p.telop("肩すくめ", s, p.t)
     # 6 腕上げ（横）9回（第1本目の深呼吸1周期＝横に開いて肩の高さ、8秒 → 6秒に詰める）
     p.idle(TR); p.mark("腕上げ（横）"); s = p.t
@@ -235,8 +236,8 @@ def build():
         p.say(nm, r - lead(nm))
         p.say("s03-neck-turn-hold", r + 3 - lead("s03-neck-turn-hold"))
         p.say("s07-neck-tilt-return", r + 7 - lead("s07-neck-tilt-return"))
-    p.clip(M + "02-neck-tilt/neck-tilt-40s-1080p.mp4", 0, 40, tag="neck-tilt")
-    p.windows.append({"kind": "neck", "src": M + "02-neck-tilt/neck-tilt-40s-1080p.mp4", "src_in": 0, "src_out": 40,
+    p.clip(M8 + "neck-tilt-40s-1080p.mp4", 0, 40, tag="neck-tilt")
+    p.windows.append({"kind": "neck", "src": M8 + "neck-tilt-40s-1080p.mp4", "src_in": 0, "src_out": 40,
                       "start": c0, "end": c0 + 40, "crop": [740, 90, 450, 450]})
     p.idle(1.0)
     p.telop("首を横に倒す", s, p.t); p.notes.append({"text": "手で引っ張らず、痛くないところまで", "start": s, "end": p.t})
@@ -250,7 +251,7 @@ def build():
     for k in range(6):
         t0 = p.t
         p.cue("s09-shrug2-cue", [t0 + 0.05, t0 + 1.75, t0 + 4.0])
-        p.clip(M + "04-shrug/hold-6s-1080p.mp4", 0, 6, tag="shrug-hold")
+        p.clip(M8 + "shrug-hold-6s-1080p.mp4", 0, 6, tag="shrug-hold")
     p.telop("肩すくめ（止める）", s, p.t)
     # 10 肩回し ゆっくり版（8秒/周、前後各2周）
     p.idle(TR); slow_circles(p)

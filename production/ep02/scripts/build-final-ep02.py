@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """最終合成: build/ep02-main-silent.mp4 ＋ 正規化音声 ＋ 右上の窓（0.3秒フェード）＋ 字幕ASS
--> production/ep02/<OUTNAME>.mp4（既定 ep02-assembled-v1）
+-> production/ep02/<OUTNAME>.mp4（既定 ep02-assembled-v2）
 区間だけ書き出す: --from 秒 --to 秒（確認パック用。区間の外は切り捨て）"""
 import json, os, subprocess, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,4 +43,4 @@ if __name__ == "__main__":
         t0, t1 = float(a[a.index("--from") + 1]), float(a[a.index("--to") + 1])
         render(a[a.index("--out") + 1], t0, t1)
     else:
-        render(os.path.join(HERE, os.environ.get("OUTNAME", "ep02-assembled-v1") + ".mp4"))
+        render(os.path.join(HERE, os.environ.get("OUTNAME", "ep02-assembled-v2") + ".mp4"))
