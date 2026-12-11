@@ -321,6 +321,7 @@ def slow_circles(p):
     p.idle(1.5)
     p.telop("肩回し（ゆっくり）", s, p.t)
 
+M10 = M + "10-breath-arms-v2-2/"  # v2-3: 深呼吸・腕上げ・仕上げ・冒頭/終わりの待機（PC書き出し）
 M9 = M + "09-idle-bridge-v2-1/"  # v2-2: PCクリップに接する太もも待機（×3モデル、鏡映し済み）
 XF_E = 1.0  # E（第1本目の深呼吸・腕上げ）との境目の溶かし
 
@@ -343,7 +344,27 @@ def bridge_idles(p):
                             "start": v["start"], "dur": d, "mirror": False, "tag": "idle-pc"})
                 i = j + 1; continue
         out.append(v); i += 1
-    for a, b in zip(out, out[1:]):  # E と PC 待機の境目
+    # v2-3: 深呼吸・腕上げ（横）・仕上げ・冒頭/終わりの待機も PC 書き出し（10）に。これで E は使わない
+    rep = {"breath": "breath-10s-1080p.mp4", "arms-side": "arms-side-6s-1080p.mp4", "breath-cool": "breath-cool-10s-1080p.mp4"}
+    out2, i = [], 0
+    while i < len(out):
+        v = out[i]
+        if v["src"] == E and v["tag"] in rep:
+            d = v["dur"]
+            out2.append({"src": M10 + rep[v["tag"]], "in": 0.0, "out": d, "start": v["start"], "dur": d, "mirror": False,
+                         "tag": v["tag"] + "-pc"}); i += 1; continue
+        if v["src"] == E and v["tag"] == "idle":
+            j = i
+            while j + 1 < len(out) and out[j + 1]["src"] == E and out[j + 1]["tag"] == "idle":
+                j += 1
+            d = round(out[j]["start"] + out[j]["dur"] - v["start"], 3)
+            f = "idle-%07.2f-%05.2fs-1080p.mp4" % (v["start"], d)
+            assert os.path.exists(os.path.join(REPO, M10, f)), f
+            out2.append({"src": M10 + f, "in": 0.0, "out": d, "start": v["start"], "dur": d, "mirror": False, "tag": "idle-pc"})
+            i = j + 1; continue
+        out2.append(v); i += 1
+    out = out2
+    for a, b in zip(out, out[1:]):  # E と PC 待機の境目（v2-3 では該当なし）
         if (a["src"] == E) != (b["src"] == E) and "idle-pc" in (a["tag"], b["tag"]):
             last = a["in"] if a.get("freeze") else a["out"] - 2.0 / 30 * (a["out"] - a["in"]) / a["dur"]
             b["xfade_from"] = [a["src"], round(last, 4), a["mirror"]]; b["xf"] = XF_E

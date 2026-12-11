@@ -2,76 +2,40 @@
  "total": 601.82,
  "video": [
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 0.3,
-   "out": 16.3,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/idle-0000.00-56.10s-1080p.mp4",
+   "in": 0.0,
+   "out": 56.1,
    "start": 0.0,
-   "dur": 16.0,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 56.1,
+   "mirror": false,
+   "tag": "idle-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 16.3,
-   "out": 17.8,
-   "start": 16.0,
-   "dur": 1.5,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 17.8,
-   "out": 48.8,
-   "start": 17.5,
-   "dur": 31.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 48.8,
-   "out": 50.3,
-   "start": 48.5,
-   "dur": 1.5,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 50.3,
-   "out": 56.4,
-   "start": 50.0,
-   "dur": 6.1,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 56.1,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath"
+   "mirror": false,
+   "tag": "breath-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 66.1,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath"
+   "mirror": false,
+   "tag": "breath-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 76.1,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath"
+   "mirror": false,
+   "tag": "breath-pc"
   },
   {
    "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0086.10-08.90s-1080p.mp4",
@@ -80,13 +44,7 @@
    "start": 86.1,
    "dur": 8.9,
    "mirror": false,
-   "tag": "idle-pc",
-   "xfade_from": [
-    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-    113.6467,
-    true
-   ],
-   "xf": 1.0
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/neck-turn-40s-1080p.mp4",
@@ -269,91 +227,85 @@
    "tag": "idle-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 261.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side",
-   "xfade_from": [
-    "reports/ep02-motion/09-idle-bridge-v2-1/idle-0250.16-11.30s-1080p.mp4",
-    11.2333,
-    false
-   ],
-   "xf": 1.0
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 267.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 273.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 279.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 285.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 291.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 297.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 303.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 105.7,
-   "out": 113.7,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
+   "in": 0.0,
+   "out": 6.0,
    "start": 309.46,
    "dur": 6.0,
-   "mirror": true,
-   "tag": "arms-side"
+   "mirror": false,
+   "tag": "arms-side-pc"
   },
   {
    "src": "reports/ep02-motion/09-idle-bridge-v2-1/idle-0315.46-11.94s-1080p.mp4",
@@ -362,13 +314,7 @@
    "start": 315.46,
    "dur": 11.94,
    "mirror": false,
-   "tag": "idle-pc",
-   "xfade_from": [
-    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-    113.6111,
-    true
-   ],
-   "xf": 1.0
+   "tag": "idle-pc"
   },
   {
    "src": "reports/ep02-motion/08-idle-neck-shrug/neck-tilt-40s-1080p.mp4",
@@ -606,73 +552,40 @@
    "tag": "idle-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 545.0,
-   "out": 553.0,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 533.18,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath-cool",
-   "xfade_from": [
-    "reports/ep02-motion/09-idle-bridge-v2-1/idle-0526.30-06.88s-1080p.mp4",
-    6.8133,
-    false
-   ],
-   "xf": 1.0
+   "mirror": false,
+   "tag": "breath-cool-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 545.0,
-   "out": 553.0,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 543.18,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath-cool"
+   "mirror": false,
+   "tag": "breath-cool-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 545.0,
-   "out": 553.0,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/breath-cool-10s-1080p.mp4",
+   "in": 0.0,
+   "out": 10.0,
    "start": 553.18,
    "dur": 10.0,
-   "mirror": true,
-   "tag": "breath-cool"
+   "mirror": false,
+   "tag": "breath-cool-pc"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 48.12,
-   "out": 52.6,
+   "src": "reports/ep02-motion/10-breath-arms-v2-2/idle-0563.18-38.64s-1080p.mp4",
+   "in": 0.0,
+   "out": 38.64,
    "start": 563.18,
-   "dur": 4.48,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 52.6,
-   "out": 54.6,
-   "start": 567.66,
-   "dur": 2.0,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 54.6,
-   "out": 84.5,
-   "start": 569.66,
-   "dur": 29.9,
-   "mirror": true,
-   "tag": "idle"
-  },
-  {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 0.3,
-   "out": 2.56,
-   "start": 599.56,
-   "dur": 2.26,
-   "mirror": true,
-   "tag": "idle"
+   "dur": 38.64,
+   "mirror": false,
+   "tag": "idle-pc"
   }
  ],
  "audio": [
