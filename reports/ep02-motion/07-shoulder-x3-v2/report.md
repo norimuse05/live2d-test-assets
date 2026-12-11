@@ -60,5 +60,5 @@
 - `scripts/motion_lib.py`：モーションとアイドル
 - `scripts/audit3.py`：符号反転チェック
 - `scripts/clips3.py`：フレームのレンダ
-- 合成：ffmpeg で人物をhflipし、overlay=454:36、libopenh264 6M
+- 合成：ffmpeg で人物をhflipし、overlay=454:36、h264_mf（MediaFoundation）CBR 8M。最初に上げた版は libopenh264 で、背景に薄い粒が出ていたため差し替えた
 - `scripts/track.ps1`：回る向きの計測

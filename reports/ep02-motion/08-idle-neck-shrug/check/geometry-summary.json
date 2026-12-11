@@ -1,0 +1,18 @@
+{
+ "R7copy-neckturn-shrug": {
+  "clips": "neck-turn-40s,shrug-normal-6s,shrug-hold-6s",
+  "poses": 1560,
+  "meshes": 95,
+  "inverted": 0,
+  "degenerate": 0,
+  "min_area_ratio": 0.06817542642698468
+ },
+ "step02copy-necktilt": {
+  "clips": "neck-tilt-40s",
+  "poses": 1200,
+  "meshes": 95,
+  "inverted": 0,
+  "degenerate": 0,
+  "min_area_ratio": 0.11894186363688744
+ }
+}
