@@ -1,0 +1,19 @@
+{
+ "model": "secchan_R7_shoulder_smooth_k5b4_v2 (R7 copy; rotation x3 + warp displacement smoothed then x5)",
+ "new_motion_audit": {
+  "poses": 2282,
+  "meshes": 95,
+  "inverted": 0,
+  "degenerate": 0,
+  "min_area_ratio": 0.1193119291689435
+ },
+ "new_motion_scope": "slow 7-41s and normal 7-49s, every frame (incl. ramps, blink, breath)",
+ "old_path_audit": {
+  "poses": 480,
+  "meshes": 95,
+  "inverted": 0,
+  "degenerate": 0,
+  "min_area_ratio": 0.5541885046830324
+ },
+ "thresholds": "inverted: area ratio < -0.0001 vs reference pose; degenerate: |area| < 1e-4; skip |ref|<=0.05 and opacity<0.01"
+}
