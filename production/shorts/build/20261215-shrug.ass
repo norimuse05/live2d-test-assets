@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:04.10,Sub,,0,0,0,,肩を、耳に近づけるように上げ\Nます。下ろすときは、
+Dialogue: 0,0:00:04.10,0:00:06.26,Sub,,0,0,0,,ストンと力を抜きましょう。
+Dialogue: 0,0:00:06.57,0:00:07.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:09.45,0:00:10.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:12.57,0:00:13.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:15.45,0:00:16.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:18.57,0:00:19.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:21.45,0:00:22.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:24.57,0:00:25.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:27.45,0:00:28.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:30.57,0:00:31.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:33.45,0:00:34.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:36.57,0:00:37.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:39.45,0:00:40.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:42.57,0:00:43.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:45.45,0:00:46.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:48.57,0:00:49.45,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:51.45,0:00:52.13,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:00.00,0:00:54.70,Title,,0,0,0,,座ったまま 肩すくめ
+Dialogue: 0,0:00:00.00,0:00:54.70,Title2,,0,0,0,,上げて、ストンと下ろす
+Dialogue: 0,0:00:00.00,0:00:54.70,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:54.70,Foot2,,0,0,0,,本編は 肩と首をゆっくり動かす10分
