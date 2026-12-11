@@ -22,8 +22,10 @@ GAP, TR = 0.5, 2.0
 M7 = M + "07-shoulder-x3-v2/"  # v2: 振幅×3作り直し版（PC側Claude、まばたき・呼吸入り、鏡映し済み）
 M8 = M + "08-idle-neck-shrug/"  # v2: 首・肩すくめ まばたき・呼吸入り（PC側Claude、鏡映し済み）
 SHOULDER = {
-    "setup": (E, 194.0, 202.0),          # 太もも→両手を肩へ（等速）
-    "return": (E, 237.0, 242.0),         # 肩→太もも（等速）
+    "setup": (M7 + "setup-normal-8s-1080p.mp4", 0.0, 8.0),         # 太もも→両手を肩へ（×3モデル、中立で終わる）
+    "return": (M7 + "return-normal-5s-1080p.mp4", 0.0, 5.0),       # 肩→太もも
+    "slow_setup": (M7 + "setup-slow-8s-1080p.mp4", 0.0, 8.0),
+    "slow_return": (M7 + "return-slow-5s-1080p.mp4", 0.0, 5.0),
     "normal_in": (M7 + "normal-in-5s-1080p.mp4", 0.0, 5.0),        # 前1周目（中立から入る、5秒/周）
     "normal_front": (M7 + "normal-front-10s-1080p.mp4", 0.0, 10.0),  # 前 定常2周
     "normal_front_half": (M7 + "normal-front-10s-1080p.mp4", 0.0, 5.0),
@@ -283,8 +285,6 @@ def shoulders(p, intro, outro, n):
             p.count(k + 1, g0 + 5 * k, g0 + 5 * (k + 1))
         for key in keys:
             p.clip(*SHOULDER[key], tag="sh-" + key)
-            if key == "normal_in":
-                p.xfade()
         win = SHOULDER_WIN["front" if g == 0 else "back"]
         p.windows.append({"kind": "shoulder", "src": SHOULDER_WIN["clean"], "src_in": win[0], "src_out": win[1],
                           "overlay": win[2], "arrow": "front" if g == 0 else "back", "start": g0, "end": g0 + 20.0,
@@ -293,7 +293,7 @@ def shoulders(p, intro, outro, n):
             p.say("s04-shoulders1-03", p.t - dur("s04-shoulders1-03") - 0.3)
     r0 = p.t
     p.say(outro, r0 + 0.2)
-    p.clip(*SHOULDER["return"], tag="sh-return"); p.xfade()
+    p.clip(*SHOULDER["return"], tag="sh-return")
     p.telop("肩回し", s, p.t)
 
 def slow_circles(p):
@@ -301,10 +301,10 @@ def slow_circles(p):
     p.mark("肩回し（ゆっくり）"); s = p.t
     p.say("s10-shoulders-slow-01", s + 0.1)
     p.say("s10-shoulders-slow-02", s + 0.1 + dur("s10-shoulders-slow-01") + GAP)
-    p.clip(*SHOULDER["setup"], tag="sl-setup")
+    p.clip(*SHOULDER["slow_setup"], tag="sl-setup")
     h0 = p.t
     end = p.say("s10-shoulders-slow-03", h0 + 0.1)
-    p.hold(SHOULDER["slow_in"][0], 0.0, round(end - h0 + 0.3, 3), tag="sl-hold"); p.xfade()
+    p.hold(SHOULDER["slow_in"][0], 0.0, round(end - h0 + 0.3, 3), tag="sl-hold")
     for g, (keys, wk) in enumerate([(["slow_in", "slow_front"], "front"), (["slow_back", "slow_out"], "back")]):
         g0 = p.t
         p.count(1, g0, g0 + 8, word="count-ichi"); p.count(2, g0 + 8, g0 + 16, word="count-ni")
@@ -317,7 +317,7 @@ def slow_circles(p):
             p.say("s10-shoulders-slow-04", p.t - dur("s10-shoulders-slow-04") - 0.6)
     r0 = p.t
     p.say("s10-shoulders-slow-05", r0 + 0.2)
-    p.clip(*SHOULDER["return"], tag="sl-return"); p.xfade()
+    p.clip(*SHOULDER["slow_return"], tag="sl-return")
     p.idle(1.5)
     p.telop("肩回し（ゆっくり）", s, p.t)
 

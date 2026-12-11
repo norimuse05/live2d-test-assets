@@ -119,12 +119,12 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 194.0,
-   "out": 202.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-normal-8s-1080p.mp4",
+   "in": 0.0,
+   "out": 8.0,
    "start": 140.42,
    "dur": 8.0,
-   "mirror": true,
+   "mirror": false,
    "tag": "sh-setup"
   },
   {
@@ -134,12 +134,7 @@
    "start": 148.42,
    "dur": 5.0,
    "mirror": false,
-   "tag": "sh-normal_in",
-   "xfade_from": [
-    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-    201.9333,
-    true
-   ]
+   "tag": "sh-normal_in"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/normal-front-10s-1080p.mp4",
@@ -187,18 +182,13 @@
    "tag": "sh-normal_out"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 237.0,
-   "out": 242.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/return-normal-5s-1080p.mp4",
+   "in": 0.0,
+   "out": 5.0,
    "start": 188.42,
    "dur": 5.0,
-   "mirror": true,
-   "tag": "sh-return",
-   "xfade_from": [
-    "reports/ep02-motion/07-shoulder-x3-v2/normal-out-5s-1080p.mp4",
-    4.9333,
-    false
-   ]
+   "mirror": false,
+   "tag": "sh-return"
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
@@ -444,12 +434,12 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 194.0,
-   "out": 202.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-normal-8s-1080p.mp4",
+   "in": 0.0,
+   "out": 8.0,
    "start": 370.4,
    "dur": 8.0,
-   "mirror": true,
+   "mirror": false,
    "tag": "sh-setup"
   },
   {
@@ -459,12 +449,7 @@
    "start": 378.4,
    "dur": 5.0,
    "mirror": false,
-   "tag": "sh-normal_in",
-   "xfade_from": [
-    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-    201.9333,
-    true
-   ]
+   "tag": "sh-normal_in"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/normal-front-10s-1080p.mp4",
@@ -512,18 +497,13 @@
    "tag": "sh-normal_out"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 237.0,
-   "out": 242.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/return-normal-5s-1080p.mp4",
+   "in": 0.0,
+   "out": 5.0,
    "start": 418.4,
    "dur": 5.0,
-   "mirror": true,
-   "tag": "sh-return",
-   "xfade_from": [
-    "reports/ep02-motion/07-shoulder-x3-v2/normal-out-5s-1080p.mp4",
-    4.9333,
-    false
-   ]
+   "mirror": false,
+   "tag": "sh-return"
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
@@ -616,12 +596,12 @@
    "tag": "idle"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 194.0,
-   "out": 202.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/setup-slow-8s-1080p.mp4",
+   "in": 0.0,
+   "out": 8.0,
    "start": 479.14,
    "dur": 8.0,
-   "mirror": true,
+   "mirror": false,
    "tag": "sl-setup"
   },
   {
@@ -632,12 +612,7 @@
    "dur": 2.16,
    "mirror": false,
    "freeze": true,
-   "tag": "sl-hold",
-   "xfade_from": [
-    "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-    201.9333,
-    true
-   ]
+   "tag": "sl-hold"
   },
   {
    "src": "reports/ep02-motion/07-shoulder-x3-v2/slow-in-8s-1080p.mp4",
@@ -676,18 +651,13 @@
    "tag": "sl-slow_out"
   },
   {
-   "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
-   "in": 237.0,
-   "out": 242.0,
+   "src": "reports/ep02-motion/07-shoulder-x3-v2/return-slow-5s-1080p.mp4",
+   "in": 0.0,
+   "out": 5.0,
    "start": 521.3,
    "dur": 5.0,
-   "mirror": true,
-   "tag": "sl-return",
-   "xfade_from": [
-    "reports/ep02-motion/07-shoulder-x3-v2/slow-out-8s-1080p.mp4",
-    7.9333,
-    false
-   ]
+   "mirror": false,
+   "tag": "sl-return"
   },
   {
    "src": "reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4",
