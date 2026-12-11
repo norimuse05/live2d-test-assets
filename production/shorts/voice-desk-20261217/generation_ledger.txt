@@ -1,0 +1,11 @@
+VoxCPM2 additional generation ledger 2026-12-12
+date: 2026-12-11T22:20:32.305126
+episode_dir: shorts-desk-20261217 (9 line files; shared/repeated lines are one take copied)
+script: ep03 s05-rest-02 final line (user 2026-12-12) + script-shorts-20261217-desk.md
+ref_source: reference-voice-v2.wav = secchan_greeting_i_official_raw.wav (user-approved take)
+ref_text: おはようございます。セッちゃんのイス体操です。今日も一緒にやりましょう。無理せんでええよ、できた分だけ。
+ref_F0: 187.9 Hz, ref_dur: 7.85s
+params: cfg=2.0, timesteps=10, denoise=False, seeds=[42, 101, 202, 303, 404]
+mode: Hi-Fi cloning (reference_wav_path + prompt_wav_path + prompt_text), seed via torch.manual_seed
+gates: F0 169.0-207.0 Hz; rate 5.6-6.9 mora/s (target 6.24); ECAPA >= 0.6
+unique lines: 10/10 generated; fallback lines (no full-gate pass): ['desk-05-neck-r', 'desk-06-neck-hold', 'desk-07-neck-return']
