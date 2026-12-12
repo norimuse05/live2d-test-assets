@@ -72,3 +72,10 @@ production/shorts/daily/20261217-desk-stretch-neck.mp4（57.5秒、1080x1920、-
 - 文: 「続きは、10分の本編で、ご一緒しましょう。」（読み: つづきは、じゅっぷんのほんぺんで、ごいっしょしましょう。）
 - 置き場所: production/shorts/voice-endcard/endcard-01.wav（1行1ファイル、48kHz mono、いつものQC）
 - 届いたら Claude が Shorts 9本（production/shorts/daily/*-v2.mp4）の最後に文字と合わせて入れ、-v3 で置き直す。最後の声と重ならないよう、各本の締めの声のあとに足す（尺は60秒以内を守る）。
+
+## ノリへの依頼: 第5本目 TTS（2026-12-12 せいたろう確定「よい」）
+
+- 台本: script-ep05-final.md（腰まわり、12/21 07:00）。笑いの一言・左右の言い方・体側伸ばしの「反対の手はイスの横に下ろす」まで確定。
+- 置き場所: production/ep05/voice/（第4本目と同じく1行1ファイル、カウントは count-master-v1.wav を流用するので録らない、48kHz mono、いつものQCと generation_ledger）。動作語（「前にー、後ろにー」「右へひねって。」「そのまま。」「正面に戻します。」「傾けてー。」「戻します。」）は1つずつ別ファイルにしてくれると、動きの周期に合わせやすい。
+- 届いたら Claude が production/ep03/scripts/build-ep.py を第5本目用に広げて組み立てる（骨盤の前後は大きい矢印つき、600秒±5）。
+- ついでに同じ回で録れると助かるもの: Shorts用の1行3本と自己紹介案（render-queue-20261212/claude-batch-20261221.md。自己紹介はノリ判定後）。
