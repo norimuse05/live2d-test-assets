@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""第3本目・第4本目サムネイル（1280x720）。型・色・書体は第2本目（production/ep02/thumbnail/make-thumb-ep02.py）と同じ:
+左に文字（上「座ったまま」・大きいテーマ語・若草色バッジ「10分」）、右に全身（PC描画・鏡映し済みの1コマを背景との差で切り抜き）。
+使い方: python3 make-thumb-ep03-04.py ep03|ep04 -> production/<ep>/thumbnail/thumb-<ep>-A.png（＋320px版）"""
+import os, subprocess, sys
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+BG = os.path.join(REPO, "refs/background/bg-livingroom-v2.1-b.png")
+FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
+if not os.path.exists(FONT): FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+CREAM, DARK, LEAF = (0xF7, 0xF3, 0xE9), (0x2F, 0x42, 0x30), (0xBC, 0xDD, 0x88)
+EP = sys.argv[1]
+P = {  # 素材, 秒, 切り抜く横の範囲, テーマ語の行（文字, 大きさ）
+    "ep03": ("reports/ep03-motion/video/knee-right-6s-1080p.mp4", 2.5, (560, 1500), [("膝を", 196), ("いたわる", 136)]),
+    "ep04": ("reports/ep04-motion/video/backstretch-9s-1080p.mp4", 4.5, (640, 1300), [("朝起きて", 150), ("すぐ", 180)]),
+}[EP]
+OUTD = os.path.join(REPO, "production", EP, "thumbnail")
+
+def main():
+    src, t, (x0, x1), lines = P
+    fp = os.path.join(OUTD, "frame.png")
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", str(t), "-i", os.path.join(REPO, src), "-frames:v", "1", fp], check=True)
+    f = np.asarray(Image.open(fp).convert("RGB"), float); bg = np.asarray(Image.open(BG).convert("RGB"), float)
+    a = np.clip((np.abs(f - bg).max(2) - 8) / 22, 0, 1); a[:, :x0] = 0; a[:, x1:] = 0
+    p = Image.fromarray(np.dstack([f, a * 255]).astype(np.uint8), "RGBA"); p = p.crop(p.getbbox())
+    os.remove(fp)
+    W, H = 1280, 720
+    can = Image.new("RGB", (W, H), CREAM)
+    s = min((H - 20) / p.height, 640 / p.width); p = p.resize((int(p.width * s), int(p.height * s)), Image.LANCZOS)
+    can.paste(p, (W - p.width - 30, H - p.height), p)
+    d = ImageDraw.Draw(can)
+    d.text((60, 40), "座ったまま", font=ImageFont.truetype(FONT, 92, index=0), fill=DARK)
+    def lay(k, draw=False):  # テーマ語を倍率 k で並べ、下端を返す
+        y = 182
+        for tx, sz in lines:
+            fnt = ImageFont.truetype(FONT, int(sz * k), index=0); bb = d.textbbox((48, y), tx, font=fnt)
+            if draw: d.text((48, y - (bb[1] - y)), tx, font=fnt, fill=DARK)
+            y = y + (bb[3] - bb[1]) + 22
+        return y
+    k = 1.0
+    while lay(k) > 524: k -= 0.02
+    y = lay(k, True)
+    bx, by, bw, bh = 56, 540, 320, 150
+    assert y <= by - 6, y
+    d.rounded_rectangle((bx, by, bx + bw, by + bh), radius=32, fill=LEAF)
+    fnt = ImageFont.truetype(FONT, 120, index=0); bb = d.textbbox((0, 0), "10分", font=fnt)
+    d.text((bx + (bw - (bb[2] - bb[0])) / 2 - bb[0], by + (bh - (bb[3] - bb[1])) / 2 - bb[1]), "10分", font=fnt, fill=DARK)
+    out = os.path.join(OUTD, f"thumb-{EP}-A.png"); can.save(out)
+    can.resize((320, 180), Image.LANCZOS).save(os.path.join(OUTD, f"thumb-{EP}-A-320.png"))
+    print("wrote", out, "text bottom", y, "badge", by + bh)
+
+if __name__ == "__main__":
+    main()
