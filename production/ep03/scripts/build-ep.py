@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """第3本目・第4本目の組み立て（全編PC描画、鏡映し済み素材のみ）。
-使い方（リポジトリ直下）: python3 production/ep03/scripts/build-ep.py ep03|ep04 [--plan-only]
+使い方（リポジトリ直下）: python3 production/ep03/scripts/build-ep.py ep03|ep04|ep05 [--plan-only]
+- 第5本目（腰まわり）: 声が voice/ に無い行は、文字数からの見積もり秒の無音（build/placeholder/）で仮に通す（v0）。
+  骨盤の前後は大きい矢印（前へ／後ろへ）を周期に合わせて重ねる（せいたろう判定）。
 出力: production/<ep>/build/（plan.json・字幕・音声・映像）→ production/<ep>/<ep>-assembled-<VER>.mp4（VER 既定 v0）
 
 - 声はノリの TTS（production/<ep>/voice/）。字幕の文言は TTS の読み文を表記に戻したもの（DISPLAY の置換）。
@@ -32,10 +34,19 @@ CLIP = {"breath": M2 + "10-breath-arms-v2-2/breath-10s-1080p.mp4", "breath-cool"
         "wrist-in": M4 + "wrist-in-6s-1080p.mp4", "wrist-out": M4 + "wrist-out-3s-1080p.mp4",
         "stretch": M4 + "backstretch-9s-1080p.mp4", "march": M4 + "march-4s-1080p.mp4",
         "shrug": M2 + "08-idle-neck-shrug/shrug-normal-6s-1080p.mp4"}
+M5 = "reports/ep05-motion/clips/"
+CLIP.update({"pelvis": M5 + "pelvic-tilt-6s.mp4", "twist-r": M5 + "twist-right-10s.mp4", "twist-l": M5 + "twist-left-10s.mp4",
+             "side-r": M5 + "sidebend-right-arm-10s.mp4", "side-l": M5 + "sidebend-left-arm-10s.mp4",
+             "side-r-in": M5 + "sidebend-right-arm-in-3s.mp4", "side-r-out": M5 + "sidebend-right-arm-out-3s.mp4",
+             "side-l-in": M5 + "sidebend-left-arm-in-3s.mp4", "side-l-out": M5 + "sidebend-left-arm-out-3s.mp4"})
+# 手を上げたまま話す所: 動きクリップの頭 H 秒（ほぼ静止）を行き来する
+HOLD = {"front": ("grip", 0.8), "armup-r": ("side-r", 0.3), "armup-l": ("side-l", 0.3)}
 # 周期と、掛け声の各区切りの立ち上がりを置く位相（秒）
 PHASE = {"breath": (10, [0.0, 5.0]), "breath-cool": (10, [0.0, 5.0]), "ankle": (5, [0.0, 2.5]), "heel": (6, [0.0, 3.0]),
          "knee-r": (6, [0.0, 3.0]), "knee-l": (6, [0.0, 3.0]), "stretch": (9, [0.0, 4.0, 5.0]), "shrug": (6, [0.0, 2.6]),
-         "march": (4, [0.0, 1.0, 2.0, 3.0]), "grip": (4, [0.0, 2.0]), "wrist-r": (4, []), "wrist-l": (4, [])}
+         "march": (4, [0.0, 1.0, 2.0, 3.0]), "grip": (4, [0.0, 2.0]), "wrist-r": (4, []), "wrist-l": (4, []),
+         "pelvis": (6, [0.0, 3.0]), "twist-r": (10, [0.0, 3.0, 7.0]), "twist-l": (10, [0.0, 3.0, 7.0]),
+         "side-r": (10, [0.0, 4.0, 6.0]), "side-l": (10, [0.0, 4.0, 6.0])}
 PANEL = {"ankle": ("muscle-ankle-pump-front-v3.1.mp4", False), "heel": ("muscle-heel-raise-v3.6.mp4", False),
          "knee-r": ("muscle-knee-extension-v3.6.mp4", True), "knee-l": ("muscle-knee-extension-v3.6.mp4", False)}
 LABEL_BOX = (22, 22, 510, 152)
@@ -47,6 +58,8 @@ CAUTION = {"s01-cautions-02": "痛いところはお休み。気分が悪けれ�
            "s01-cautions-05": "ぐらぐらしないイスで。お水を近くに"}
 if EP == "ep03":
     CAUTION["s01-cautions-04"] = "膝が痛む日・腫れている日は、見るだけで"
+elif EP == "ep05":
+    CAUTION["s01-cautions-04"] = "腰が痛む日は、動かす幅を小さく"; CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
 else:
     CAUTION.pop("s01-cautions-05"); CAUTION["s00-opening-03"] = "めまい・ふらつきがある日はお休み"
 
@@ -73,6 +86,28 @@ if EP == "ep03":
         ("足首 3", "足首の上げ下げ", S("s09-ankle3-01") + R("ankle", 6, "s03-ankle-cue", panel=True) + S("s09-ankle3-02")),
         ("クールダウン", "深呼吸", S("s10-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s10-cooldown-02")),
         ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
+    ]
+elif EP == "ep05":
+    TW = ["s06-twist-right", "s06-hold", "s06-twist-back"]; TWL = ["s06-twist-left", "s06-hold", "s06-twist-back"]
+    SD = ["s07-side-tilt", "s06-hold", "s07-side-back"]
+    BLOCKS = [
+        ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
+        ("お約束", None, S(*[f"s01-cautions-0{i}" for i in range(1, 8)])),
+        ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
+        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01") + R("shrug", 6, "s03-shrug-cue")),
+        ("小話1", None, T(1)),
+        ("骨盤の前後", "骨盤の前後ゆらし", S("s04-pelvis-01", "s04-pelvis-02", "s04-pelvis-03") + R("pelvis", 10, "s04-pelvis-cue")),
+        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
+        ("体のひねり", "体のひねり", S("s06-twist-01", "s06-twist-02") + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)
+         + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False) + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)),
+        ("小話2", None, T(2)),
+        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-side-01", 0.3)] + S("s07-side-02") + R("side-r", 2, SD)
+         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-side-03", 0.3)] + R("side-l", 2, SD)
+         + [("pose", "idle"), ("clipsay", "side-l-out", "s07-side-04", 0.3)]),
+        ("背伸び", "背伸び", S("s08-stretch-01") + R("stretch", 3, "s08-stretch-cue")),
+        ("小話3", None, T(3)),
+        ("クールダウン", "深呼吸", S("s09-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s09-cooldown-02")),
+        ("締め", None, S(*[f"s10-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
 else:
     BLOCKS = [
@@ -102,6 +137,19 @@ LINE_GAP, BLOCK_GAP = 0.5, 2.0
 OVERRIDE = {"s05-rest-02": "私も、買い物袋を持って歩くと、膝が笑います。"} if EP == "ep03" else {}
 
 # ---------- 声 ----------
+PH_DIR = os.path.join(BUILD, "placeholder"); PH = set()
+def vpath(fid, text=None):
+    """声ファイル。無ければ（第5本目の v0）文字数から見積もった長さの無音を置く"""
+    f = os.path.join(VOICE, fid + ".wav")
+    if os.path.exists(f) or EP != "ep05": return f
+    os.makedirs(PH_DIR, exist_ok=True); g = os.path.join(PH_DIR, fid + ".wav"); PH.add(fid)
+    if not os.path.exists(g):
+        tx = text or TEXTS[fid]; d = len(tx.replace("ー", "")) * 0.165 + 0.3 + 0.35 * tx.count("ー")
+        with wave.open(g, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"\0\0" * int(d * SR))
+    return g
+TEXTS = {}
+
 def wav(path):
     with wave.open(path) as w:
         sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
@@ -112,6 +160,8 @@ def dur(path):
     with wave.open(path) as w: return w.getnframes() / w.getframerate()
 
 def split_points(path, n):
+    if os.path.dirname(path) == PH_DIR:  # 仮の無音: 等分、立ち上がりは各区切りの頭
+        d = dur(path); return [(round(d * i / n, 3), round(d * (i + 1) / n, 3), 0.0) for i in range(n)]
     """n 個に区切る。-35dB 以下が 0.06 秒以上続く無音のうち長い順に n-1 個の中点で切る -> [(a, b, onset_in_part)]"""
     x, sr = wav(path); thr = 10 ** (-35 / 20); hop = int(0.01 * sr)
     env = np.array([np.abs(x[i:i + hop]).max() for i in range(0, len(x), hop)]); loud = env > thr
@@ -152,22 +202,27 @@ def texts():
     import re
     md = open(P(f"reviews/work-orders/week-20261214/script-{EP}-final.md")).read().split("\n---\n")[1]
     quotes = []
-    for q in re.findall(r"「(.+?)」(?=\s*(?:（|※|$))", md, flags=re.M):
+    pat = r"「(.+?)」(?=\s*(?:（|※|$|「))" if EP == "ep05" else r"「(.+?)」(?=\s*(?:（|※|$))"
+    for q in re.findall(pat, md, flags=re.M):
         if q not in quotes and q != "いち、に、さん、し。": quotes.append(q)  # カウントは count-master
     ids = []
     for _, _, items in BLOCKS:
         for it in items:
             fid = it[1] if it[0] == "say" else (it[3] if it[0] == "reps" else (it[2] if it[0] == "clipsay" else None))
-            if fid and fid not in ids: ids.append(fid)
+            for f in (fid if isinstance(fid, list) else [fid]):
+                if f and f not in ids: ids.append(f)
     assert len(ids) == len(quotes), (len(ids), len(quotes), list(zip(ids, quotes))[-5:])
     out = dict(zip(ids, quotes))
-    out.update(OVERRIDE)
+    out.update(OVERRIDE); TEXTS.update(out)
     return out
 
 def talks():
     """small-talk-ep03-ep04.md の表 -> {N: [(file_id, text)]}"""
-    md = open(P("reviews/work-orders/week-20261214/small-talk-ep03-ep04.md")).read()
-    sec = md.split("## 第3本目" if EP == "ep03" else "## 第4本目")[1].split("\n## ")[0]
+    if EP == "ep05":
+        md = open(P("reviews/work-orders/week-20261214/small-talk-ep05.md")).read(); sec = md.split("## 第5本目")[1]
+    else:
+        md = open(P("reviews/work-orders/week-20261214/small-talk-ep03-ep04.md")).read()
+        sec = md.split("## 第3本目" if EP == "ep03" else "## 第4本目")[1].split("\n## ")[0]
     out = {}
     for line in sec.splitlines():
         if line.startswith("| s-talk"):
@@ -182,15 +237,16 @@ def plan():
     pose = ["idle"]
     def vid(kind, d, src=None):
         nonlocal t
-        if kind == "idle" and pose[0] == "front":
-            kind, src = "hold", CLIP["grip"]
-        if video and video[-1]["kind"] == kind and kind in ("idle", "hold"):
+        H = None
+        if kind == "idle" and pose[0] in HOLD:
+            m_, H = HOLD[pose[0]]; kind, src = "hold", CLIP[m_]
+        if video and video[-1]["kind"] == kind and kind in ("idle", "hold") and video[-1]["src"] == (src or IDLE):
             video[-1]["dur"] = round(video[-1]["dur"] + d, 4)
         else:
-            video.append({"kind": kind, "src": src or IDLE, "start": round(t, 4), "dur": round(d, 4)})
+            video.append({"kind": kind, "src": src or IDLE, "start": round(t, 4), "dur": round(d, 4), **({"hold": H} if H else {})})
         t += d
     def say(fid, text=None, at=None):
-        f = os.path.join(VOICE, fid + ".wav"); d = dur(f); s = t if at is None else at
+        f = vpath(fid); d = dur(f); s = t if at is None else at
         audio.append({"file": os.path.relpath(f, REPO), "a": 0.0, "b": None, "start": round(s, 4), "label": fid})
         subs.append({"label": fid, "text": text or TX[fid], "start": round(s, 4), "end": round(s + d, 4)})
         return d
@@ -223,21 +279,27 @@ def plan():
             elif it[0] == "reps":
                 _, m, n, cue, dg, pn, wn, cn = it
                 per, ph = PHASE[m]; r0 = t
-                parts = split_points(os.path.join(VOICE, cue + ".wav"), len(ph)) if cue else []
+                if isinstance(cue, list):  # 段ごとに別ファイル（第5本目のひねり・体側伸ばし）
+                    parts = [(0.0, None, onset(vpath(f)), f) for f in cue]
+                else:
+                    parts = [p + (cue,) for p in split_points(vpath(cue), len(ph))] if cue else []
                 if m == "grip":   # 「開いて、握って。開いて、握って。」= 2回分を4つに割る
-                    parts = split_points(os.path.join(VOICE, cue + ".wav"), 4)
+                    parts = [p + (cue,) for p in split_points(vpath(cue), 4)]
                 for r in range(n):
                     c0 = t
                     vid("clip", per, CLIP[m])
                     if m == "grip":
-                        for (a, b, on), off in zip(parts[2 * r:2 * r + 2], ph):
-                            audio.append({"file": os.path.relpath(os.path.join(VOICE, cue + ".wav"), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cue})
+                        for (a, b, on, cf), off in zip(parts[2 * r:2 * r + 2], ph):
+                            audio.append({"file": os.path.relpath(vpath(cf), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cf})
                             subs.append({"label": cue, "text": None, "start": round(c0 + off, 4), "end": round(c0 + off + per / 2 - 0.1, 4), "part": [a, b]})
                     else:
-                        for (a, b, on), off in zip(parts, ph):
-                            audio.append({"file": os.path.relpath(os.path.join(VOICE, cue + ".wav"), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cue})
+                        for (a, b, on, cf), off in zip(parts, ph):
+                            audio.append({"file": os.path.relpath(vpath(cf), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cf})
                             nxt = ph[ph.index(off) + 1] if ph.index(off) + 1 < len(ph) else per
-                            subs.append({"label": cue, "text": None, "start": round(c0 + off, 4), "end": round(c0 + nxt - 0.1, 4), "part": [a, b]})
+                            if isinstance(cue, list):
+                                subs.append({"label": cf, "text": TX[cf], "start": round(c0 + off, 4), "end": round(c0 + nxt - 0.1, 4)})
+                            else:
+                                subs.append({"label": cf, "text": None, "start": round(c0 + off, 4), "end": round(c0 + nxt - 0.1, 4), "part": [a, b]})
                     if cn:
                         k = r % 4 + 1; f = os.path.join(BUILD, "count-beats", f"count-{k:02d}.wav")
                         audio.append({"file": os.path.relpath(f, REPO), "a": 0.0, "b": None, "start": round(c0, 4), "label": f"count-{k}", "gain": 4.0})
@@ -255,10 +317,15 @@ def plan():
     for s in subs:
         if s["text"] is None:
             full = TX[s["label"]]; pcs = [p for p in full.replace("。", "、").split("、") if p]
-            a, b = s.pop("part"); ps = split_points(os.path.join(VOICE, s["label"] + ".wav"), len(pcs))
+            a, b = s.pop("part"); ps = split_points(vpath(s["label"]), len(pcs))
             k = min(range(len(ps)), key=lambda i: abs(ps[i][0] - a))
             s["text"] = pcs[k] + ("。" if k == len(pcs) - 1 else "、")
-    return {"ep": EP, "total": round(t, 3), "video": video, "audio": audio, "subtitles": subs, "digits": digits,
+    arrows = []
+    if EP == "ep05":
+        for v in video:
+            if v["src"] == CLIP["pelvis"]: arrows.append(v["start"])
+        if PH: notes.append({"text": f"v0: 声は仮の無音（{len(PH)}行が音声待ち）", "start": 0.0, "end": round(t, 3)})
+    return {"ep": EP, "total": round(t, 3), "arrows": arrows, "video": video, "audio": audio, "subtitles": subs, "digits": digits,
             "telops": telops, "panels": panels, "windows": windows, "notes": notes, "blocks": blocks}
 
 # ---------- 字幕 ----------
@@ -323,7 +390,7 @@ def build_video(pl):
     for i, v in enumerate(pl["video"]):
         out = os.path.join(seg, f"seg-{i:03d}.mp4"); n = nfr(v["start"], v["dur"])
         if v["kind"] == "hold":  # 前で待機: 頭0.8秒（静止部分）を行き来
-            H = 0.8; k = int(v["dur"] // (2 * H)) + 1
+            H = v.get("hold", 0.8); k = int(v["dur"] // (2 * H)) + 1
             fl = (f"[0:v]fps={FPS},trim=0:{H},setpts=PTS-STARTPTS,split[a][b];[b]reverse[r];[a][r]concat=n=2:v=1:a=0,"
                   f"loop=loop={k}:size={int(2 * H * FPS)},setpts=N/{FPS}/TB,tpad=stop_mode=clone:stop_duration=1,format=yuv420p")
             ff(["-i", P(v["src"]), "-filter_complex", fl, "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-an", out])
@@ -374,7 +441,20 @@ def build_overlays(pl):
             f"[0:v]crop=1048:1048:500:330,scale=460:460:flags=lanczos,fps={FPS},trim=0:{d},setpts=PTS-STARTPTS,pad=460:516:0:56[p];"
             f"[p][1:v]overlay=0:0,format=yuv420p[out]", "-map", "[out]", "-c:v", "libx264", "-crf", "16", "-r", str(FPS), out])
         meta.append({"file": out, "start": w["start"], "end": w["end"]})
+    if pl.get("arrows"):
+        for name, txt, d in (("fwd", "前へ", 1), ("back", "後ろへ", -1)):
+            arrow(txt, d, os.path.join(od, f"arrow-{name}.png"))
     return meta
+
+def arrow(text, d, path):
+    """骨盤の前後の大きい矢印（横向き小窓のすぐ下、右＝顔の向き＝前）。幅 420"""
+    W, H = 420, 170; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
+    body = [(40, 55), (290, 55), (290, 20), (400, 85), (290, 150), (290, 115), (40, 115)]
+    if d < 0: body = [(W - x, y) for x, y in body]
+    g.polygon(body, fill=(0xE5, 0x39, 0x1F, 255), outline=(255, 255, 255, 255), width=6)
+    f = ImageFont.truetype(FONT, 46, index=0); bb = g.textbbox((0, 0), text, font=f)
+    cx = (40 + 290) / 2 if d > 0 else W - (40 + 290) / 2
+    g.text((cx - (bb[2] - bb[0]) / 2 - bb[0], 85 - (bb[3] - bb[1]) / 2 - bb[1]), text, font=f, fill="white"); im.save(path)
 
 def build_final(pl, ov, ass, norm, main):
     fl, prev = [], "[0:v]"
@@ -382,10 +462,18 @@ def build_final(pl, ov, ass, norm, main):
         s, e = w["start"], w["end"]; d = e - s
         fl.append(f"[{i + 2}:v]format=yuva420p,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st={d - 0.3:.3f}:d=0.3:alpha=1,setpts=PTS-STARTPTS+{s}/TB[o{i}]")
         fl.append(f"{prev}[o{i}]overlay=1420:40:eof_action=pass:enable='between(t,{s},{e})'[v{i}]"); prev = f"[v{i}]"
+    extra = []
+    if pl.get("arrows"):  # 6秒周期: 0〜3 前へ、3〜6 後ろへ（各段の0.2秒後から2.6秒）
+        od = os.path.join(BUILD, "overlays"); n0 = len(ov) + 2
+        for j, (name, ph0) in enumerate((("fwd", 0.0), ("back", 3.0))):
+            en = "+".join(f"between(t,{a + ph0 + 0.2:.3f},{a + ph0 + 2.8:.3f})" for a in pl["arrows"])
+            extra.append(os.path.join(od, f"arrow-{name}.png"))
+            fl.append(f"{prev}[{n0 + j}:v]overlay=1470:495:enable='{en}'[ar{j}]"); prev = f"[ar{j}]"
     fl.append(f"{prev}subtitles='{ass}'[vout]")
     out = P("production", EP, f"{EP}-assembled-{VER}.mp4")
     cmd = ["-i", main, "-i", norm]
     for w in ov: cmd += ["-i", w["file"]]
+    for e in extra: cmd += ["-loop", "1", "-i", e]
     ff(cmd + ["-filter_complex", ";".join(fl), "-map", "[vout]", "-map", "1:a", "-t", str(pl["total"]), "-c:v", "libx264", "-preset", "medium",
               "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out])
     return out
