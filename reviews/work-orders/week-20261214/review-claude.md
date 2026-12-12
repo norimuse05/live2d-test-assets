@@ -66,3 +66,9 @@ production/shorts/daily/20261217-desk-stretch-neck.mp4（57.5秒、1080x1920、-
 
 - 第3本目 v1 595.9秒、第4本目 v1 595.7秒（小話の音声入り、詳細は production/ep03/build-report-v0.md の v1 節）。
 - 第2本目 v2-3 の確認ポイント集: production/ep02/review-pack-v2-3/ep02-v2-3-points.mp4（つなぎ目18か所×6秒＝108秒、README に本編の時刻）。
+
+## ノリへの依頼: Shorts締めの一言 TTS（2026-12-12 せいたろう決定「文字と声でいわせる」）
+
+- 文: 「続きは、10分の本編で、ご一緒しましょう。」（読み: つづきは、じゅっぷんのほんぺんで、ごいっしょしましょう。）
+- 置き場所: production/shorts/voice-endcard/endcard-01.wav（1行1ファイル、48kHz mono、いつものQC）
+- 届いたら Claude が Shorts 9本（production/shorts/daily/*-v2.mp4）の最後に文字と合わせて入れ、-v3 で置き直す。最後の声と重ならないよう、各本の締めの声のあとに足す（尺は60秒以内を守る）。
