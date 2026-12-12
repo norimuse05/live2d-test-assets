@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1
+Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.16,0:00:03.68,Sub,,0,0,0,,冬になると、靴下を二枚はく日\Nがあります。
+Dialogue: 0,0:00:04.18,0:00:08.50,Sub,,0,0,0,,この前、二枚目をはこうとした\Nら、一枚目が片方だけ、
+Dialogue: 0,0:00:08.50,0:00:10.58,Sub,,0,0,0,,どこかへ行ってしまって。
+Dialogue: 0,0:00:11.08,0:00:14.24,Sub,,0,0,0,,家じゅう探して、\N最後はこたつの中まで、
+Dialogue: 0,0:00:14.24,0:00:15.40,Sub,,0,0,0,,のぞきました。
+Dialogue: 0,0:00:15.90,0:00:19.90,Sub,,0,0,0,,洗濯物の山から出てきたのは、\N三日後でした。
+Dialogue: 0,0:00:20.40,0:00:24.72,Sub,,0,0,0,,それからは、二枚まとめて、\N洗濯ばさみで留めておくことに
+Dialogue: 0,0:00:24.72,0:00:25.68,Sub,,0,0,0,,しています。
+Dialogue: 0,0:00:26.18,0:00:29.70,Sub,,0,0,0,,みなさんの靴下は、\Nちゃんと二枚そろっていますか。
+Dialogue: 0,0:00:30.14,0:00:33.40,Sub,,0,0,0,,ここからは足です。\Nかかとを床につけたまま、
+Dialogue: 0,0:00:33.40,0:00:35.26,Sub,,0,0,0,,つま先を上げ下げします。
+Dialogue: 0,0:00:35.76,0:00:38.16,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:38.26,0:00:40.66,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:00.00,0:00:44.20,Title,,0,0,0,,セッちゃんの靴下
+Dialogue: 0,0:00:00.00,0:00:44.20,Title2,,0,0,0,,最後に 足首を1回
+Dialogue: 0,0:00:00.00,0:00:44.20,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:44.20,Foot2,,0,0,0,,本編は 膝をいたわる10分
+Dialogue: 0,0:00:40.40,0:00:44.30,End1,,0,0,0,,{\fad(250,0)}続きは10分の本編で
+Dialogue: 0,0:00:40.40,0:00:44.30,End2,,0,0,0,,{\fad(250,0)}▼ 画面の下の文字を押してね

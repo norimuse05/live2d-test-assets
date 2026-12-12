@@ -3,7 +3,7 @@
 型は v5（make-shorts-morning-ep04.py と同じ見た目）。本編の区間は第3本目 v1・第4本目 v1-1 の字幕なし中間物から（鏡映し済み）。
   既定 /tmp/build-cache/ep03・ep04b（別の場所なら EP03_BUILD / EP04_BUILD）。時刻は production/<ep>/build/plan.json と同じ。
 新しい声（ノリのTTS 04f549d）は本編の冒頭の待機の映像に重ねる。区間どうしは0.3秒のクロスフェード。
-使い方: ENDCARD=3.5 python3 make-shorts-20261221-week.py stretch1222|tv1224|shrug1227|selfintro"""
+使い方: ENDCARD=3.5 python3 make-shorts-20261221-week.py stretch1222|tv1224|shrug1227|grip1225|socks1226|selfintro"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +27,10 @@ PRESETS = {
                   None, "本編は 朝起きてすぐ10分",
                   [("say", "ep04", 2.0, [(f"{V1}/intro-1227.wav", "寒い朝は、肩に力が入りがちです。肩を上げて、ストンと下ろしましょう。")]),
                    ("ep", "ep04", 460.7, 484.9), ("ep", "ep04", 57.2, 67.6)]),
+    "grip1225": ("20261225-grip-wrist", (480, 110, 960, 960), "座ったまま グーパー", "開いて握る → 手首を右・左", None, "本編は 朝起きてすぐ10分",
+                 [("ep", "ep04", 176.6, 231.6)]),
+    "socks1226": ("20261226-socks-ankle", (480, 110, 960, 960), "セッちゃんの靴下", "最後に 足首を1回", None, "本編は 膝をいたわる10分",
+                  [("ep", "ep03", 159.3, 189.5), ("ep", "ep03", 101.6, 112.4)]),
     "selfintro": ("20261227-self-intro", (480, 110, 960, 960), "はじめまして", "セッちゃんです", None, "月・水・金の朝7時に 10分のイス体操",
                   [("say", "ep04", 2.0, [(f"{VS}/self-01.wav", "はじめまして。セッちゃんです。"),
                                          (f"{VS}/self-02.wav", "このチャンネルでは、イスに座ったままできる体操を、月・水・金の朝7時にお届けしています。"),

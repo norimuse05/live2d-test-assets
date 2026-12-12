@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1
+Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.36,0:00:03.02,Sub,,0,0,0,,次は手です。指を、\N大きく開いて、
+Dialogue: 0,0:00:03.02,0:00:04.52,Sub,,0,0,0,,ぎゅっと握ります。
+Dialogue: 0,0:00:05.56,0:00:07.46,Sub,,0,0,0,,開いて、
+Dialogue: 0,0:00:07.56,0:00:09.46,Sub,,0,0,0,,握って、
+Dialogue: 0,0:00:09.56,0:00:11.46,Sub,,0,0,0,,開いて、
+Dialogue: 0,0:00:11.56,0:00:13.46,Sub,,0,0,0,,握って。
+Dialogue: 0,0:00:13.56,0:00:17.08,Sub,,0,0,0,,手を前に出して、\N手首をぐるぐる回します。
+Dialogue: 0,0:00:17.58,0:00:19.82,Sub,,0,0,0,,右回りに四回。
+Dialogue: 0,0:00:36.32,0:00:38.40,Sub,,0,0,0,,左回りに四回。
+Dialogue: 0,0:00:00.00,0:00:58.50,Title,,0,0,0,,座ったまま グーパー
+Dialogue: 0,0:00:00.00,0:00:58.50,Title2,,0,0,0,,開いて握る → 手首を右・左
+Dialogue: 0,0:00:00.00,0:00:58.50,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:58.50,Foot2,,0,0,0,,本編は 朝起きてすぐ10分
+Dialogue: 0,0:00:54.70,0:00:58.60,End1,,0,0,0,,{\fad(250,0)}続きは10分の本編で
+Dialogue: 0,0:00:54.70,0:00:58.60,End2,,0,0,0,,{\fad(250,0)}▼ 画面の下の文字を押してね

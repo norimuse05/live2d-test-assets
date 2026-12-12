@@ -2,7 +2,7 @@
 """毎日Shorts（第2本目からの切り出し型）-> production/shorts/daily/<name>.mp4（1080x1920・30fps）
 型は v5（主役の正方形を最初から最後まで1つ・上にタイトル・下に字幕・右下に大きいカウント）。
 素材は第2本目の本編（全編PC描画 v2-3）の映像（build/ep02-main-silent.mp4、鏡映し済み）と正規化音声をそのまま使う。
-使い方: python3 make-shorts-daily-ep02.py neck|shrug|arms"""
+使い方: python3 make-shorts-daily-ep02.py neck|shrug|arms|roll|tilt"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +13,8 @@ PRESETS = {
     # name: (出力名, T0, T1, crop x,y,w,h（1920x1080上）, タイトル, 2行目, 補足テロップ)
     "neck": ("20261214-neck-turn", 88.1, 138.4, (680, 30, 560, 560), "座ったまま 首を横に向ける", "向けて・止めて・戻す", "肩は正面のまま、痛くないところまで"),
     "shrug": ("20261215-shrug", 195.4, 250.1, (640, 30, 640, 640), "座ったまま 肩すくめ", "上げて、ストンと下ろす", None),
+    "roll": ("20261222-shoulder-roll", 140.42, 191.9, (500, 20, 920, 920), "座ったまま 肩回し", "前に4回 → 後ろに4回", "痛い方は、小さく回して大丈夫"),
+    "tilt": ("20261223-neck-tilt", 317.46, 366.0, (680, 30, 560, 560), "座ったまま 首を横に倒す", "倒して・止めて・戻す", "手で引っ張らず、痛くないところまで"),
     "arms": ("20261219-arms-side", 252.2, 307.0, (500, 20, 920, 920), "座ったまま 腕を横に上げる", "肩の高さまでで大丈夫", "痛い方は、上がるところまで"),
 }
 HERO_Y = 330
