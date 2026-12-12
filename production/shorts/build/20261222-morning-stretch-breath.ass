@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1
+Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:05.04,Sub,,0,0,0,,起きたら、まずイスに座って、\N背伸びと深呼吸をしましょう。
+Dialogue: 0,0:00:05.79,0:00:09.31,Sub,,0,0,0,,肩が痛い方は、\N上がるところまでで大丈夫です。
+Dialogue: 0,0:00:09.31,0:00:11.39,Sub,,0,0,0,,手は組まなくていいですよ。
+Dialogue: 0,0:00:11.89,0:00:15.79,Sub,,0,0,0,,伸ばしてー、
+Dialogue: 0,0:00:15.89,0:00:16.79,Sub,,0,0,0,,そのまま、
+Dialogue: 0,0:00:16.89,0:00:20.79,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:20.89,0:00:24.79,Sub,,0,0,0,,伸ばしてー、
+Dialogue: 0,0:00:24.89,0:00:25.79,Sub,,0,0,0,,そのまま、
+Dialogue: 0,0:00:25.89,0:00:29.79,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:29.89,0:00:33.79,Sub,,0,0,0,,伸ばしてー、
+Dialogue: 0,0:00:33.89,0:00:34.79,Sub,,0,0,0,,そのまま、
+Dialogue: 0,0:00:34.89,0:00:38.79,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:38.98,0:00:43.88,Sub,,0,0,0,,吸ってー、
+Dialogue: 0,0:00:43.98,0:00:48.88,Sub,,0,0,0,,吐いてー。
+Dialogue: 0,0:00:00.00,0:00:52.44,Title,,0,0,0,,起きたら 背伸びと深呼吸
+Dialogue: 0,0:00:00.00,0:00:52.44,Title2,,0,0,0,,背伸び3回 → 深呼吸1回
+Dialogue: 0,0:00:00.00,0:00:52.44,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:52.44,Foot2,,0,0,0,,本編は 朝起きてすぐ10分
+Dialogue: 0,0:00:00.00,0:00:48.94,Note,,0,0,0,,肩が痛い方は、上がるところまで
+Dialogue: 0,0:00:48.64,0:00:52.54,End1,,0,0,0,,{\fad(250,0)}続きは10分の本編で
+Dialogue: 0,0:00:48.64,0:00:52.54,End2,,0,0,0,,{\fad(250,0)}▼ 画面の下の文字を押してね
