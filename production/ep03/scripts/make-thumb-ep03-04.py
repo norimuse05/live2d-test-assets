@@ -14,7 +14,8 @@ EP = sys.argv[1]
 P = {  # 素材, 秒, 切り抜く横の範囲, テーマ語の行（文字, 大きさ）
     "ep03": ("reports/ep03-motion/video/knee-right-6s-1080p.mp4", 2.5, (560, 1500), [("膝を", 196), ("いたわる", 136)]),
     "ep04": ("reports/ep04-motion/video/backstretch-9s-1080p.mp4", 4.5, (640, 1300), [("朝起きて", 150), ("すぐ", 180)]),
-    "ep05": ("reports/ep05-motion/clips/sidebend-right-arm-10s.mp4", 5.0, (600, 1380), [("腰まわりを", 140), ("ゆっくり", 170)]),
+    # 第5本目: 傾き途中の0.9秒。1.5秒以降は上げた手が絵の枠（y=36）で切れる
+    "ep05": ("reports/ep05-motion/clips/sidebend-right-arm-10s.mp4", 0.9, (600, 1380), [("腰まわりを", 140), ("ゆっくり", 170)]),
 }[EP]
 OUTD = os.path.join(REPO, "production", EP, "thumbnail")
 
