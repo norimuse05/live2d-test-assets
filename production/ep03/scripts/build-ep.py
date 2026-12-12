@@ -86,14 +86,14 @@ else:
          + R("grip", 2, "s04-hands-02", digits=False)
          + S("s04-hands-03", "s04-hands-04") + R("wrist-r", 4, window=True, counts=True)
          + S("s04-hands-05") + R("wrist-l", 4, window=True, counts=True) + [("pose", "idle"), ("clipsay", "wrist-out", "s04-hands-06", 0.3)]),
-        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(6.0)),
+        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
         ("背伸び", "背伸び", S("s06-stretch-01", "s06-stretch-02") + R("stretch", 4, "s06-stretch-cue")
          + S("s06-stretch-rest") + G(3.0) + S("s06-stretch-03") + R("stretch", 3, "s06-stretch-cue")),
         ("小話2", None, T(2)),
         ("足踏み", "足踏み", S("s07-march-01") + R("march", 8, "s07-march-cue", digits=False) + S("s07-march-02")
          + R("march", 5, "s07-march-cue", digits=False) + S("s07-march-03")),
         ("小話3", None, T(3)),
-        ("肩の上げ下げ", "肩の上げ下げ", S("s08-shrug-01") + R("shrug", 8, "s08-shrug-cue")),
+        ("肩の上げ下げ", "肩の上げ下げ", S("s08-shrug-01") + R("shrug", 9, "s08-shrug-cue")),
         ("クールダウン", "深呼吸", S("s09-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s09-cooldown-02")),
         ("締め", None, S(*[f"s10-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
