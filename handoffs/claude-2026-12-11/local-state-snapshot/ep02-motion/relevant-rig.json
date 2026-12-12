@@ -1,0 +1,63 @@
+[
+  {
+    "guid": "808b0458-54f3-42de-b17a-6d138874db64",
+    "name": "Head_small_turn",
+    "parameter_ids": [
+      "ParamAngleX"
+    ]
+  },
+  {
+    "guid": "6dff4896-34cd-42dc-8f06-6cb249433c39",
+    "name": "Ep01_HeadYaw",
+    "parameter_ids": [
+      "ParamAngleX",
+      "ParamAngleY"
+    ]
+  },
+  {
+    "guid": "38a7c2eb-0b00-4f47-8d2f-dfaf280ad4a6",
+    "name": "Ep01_elbow_circle",
+    "parameter_ids": [
+      "ExShoulderCircleX",
+      "ExShoulderCircleY"
+    ]
+  },
+  {
+    "guid": "eac99a90-58de-4c50-ac7b-8e5474c499a6",
+    "name": "Ep01_hand_circle_R",
+    "parameter_ids": [
+      "ExWristPitchR",
+      "ExWristRollR"
+    ]
+  },
+  {
+    "guid": "f7ffbad4-8d48-4153-ab4d-13a35ff78b0f",
+    "name": "Ep01_hand_circle_L",
+    "parameter_ids": [
+      "ExWristPitchL",
+      "ExWristRollL"
+    ]
+  },
+  {
+    "guid": "b101b7db-96d2-49b0-8885-4ff8f38e7a82",
+    "name": "MR2_ShoulderShrug",
+    "parameter_ids": [
+      "ExShoulderShrug"
+    ]
+  },
+  {
+    "guid": "0ac86907-e339-4c2c-923e-b0a4bdcfa7b4",
+    "name": "R7_Follow_Head",
+    "parameter_ids": [
+      "ExTorsoTwist"
+    ]
+  },
+  {
+    "guid": "ec3bf8f0-34ab-468e-b172-fe64917b662d",
+    "name": "R7_Follow_Neck",
+    "parameter_ids": [
+      "ExTorsoTwist",
+      "ExTwistFaceDetail"
+    ]
+  }
+]

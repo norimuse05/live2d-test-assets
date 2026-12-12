@@ -1,0 +1,9 @@
+{
+  "uid": "3184fa31e0b843dc91c98c4a07ef61bd",
+  "shoulder_field": "smoothstep(y500..670), Gaussian x602/x1189 sigma200, amplitudes42/32 Native pixels",
+  "saved_copy": "C:\\live2d-test\\ep01-v3-zoom-windows\\secchan_zoom_step03_smooth_circle.cmo3",
+  "protected_after": {
+    "8f05f74a-9828-40b2-bb72-86200cfbad3e": "834471d08411568db09d9df8350970801aa2f2a1b92847f8873217fbe4076da7",
+    "b101b7db-96d2-49b0-8885-4ff8f38e7a82": "01156ebbd518a2e984207d8887844cc5cf31eac362a36dda4a4c3717c1c0be9d"
+  }
+}

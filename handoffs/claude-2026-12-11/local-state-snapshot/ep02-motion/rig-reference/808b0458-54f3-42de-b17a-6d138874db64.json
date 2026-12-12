@@ -1,0 +1,59 @@
+{
+  "guid": "808b0458-54f3-42de-b17a-6d138874db64",
+  "id": "Rotation3",
+  "name": "Head_small_turn",
+  "type": "CRotationDeformerSource",
+  "parent_guid": "f3b2ad27-859b-4b82-a95e-bf6992546efb",
+  "visible": true,
+  "visible_in_hierarchy": true,
+  "parent_part_guid": "6559ef49-287d-4b5d-a05c-e251af81b47f",
+  "keyform_count": 3,
+  "default_form_guid": "42e24a4d-0ba5-482e-ac2a-81c90aba7363",
+  "forms": [
+    {
+      "guid": "08345a15-6f87-4a2d-b041-b392dc855dc5",
+      "keys": [
+        {
+          "ParamAngleX": 0.0
+        }
+      ],
+      "positions": null,
+      "rotation": {
+        "angle": 0.0,
+        "origin_x": 3.2812505,
+        "origin_y": 0.49545455,
+        "scale": 1.0
+      }
+    },
+    {
+      "guid": "42e24a4d-0ba5-482e-ac2a-81c90aba7363",
+      "keys": [
+        {
+          "ParamAngleX": -30.0
+        }
+      ],
+      "positions": null,
+      "rotation": {
+        "angle": 0.09099646,
+        "origin_x": 3.2922688,
+        "origin_y": 0.4954547,
+        "scale": 1.0
+      }
+    },
+    {
+      "guid": "a3c98b87-4445-470d-a924-cc433ad9ce03",
+      "keys": [
+        {
+          "ParamAngleX": 30.0
+        }
+      ],
+      "positions": null,
+      "rotation": {
+        "angle": 0.09099646,
+        "origin_x": 3.2922688,
+        "origin_y": 0.4954547,
+        "scale": 1.0
+      }
+    }
+  ]
+}

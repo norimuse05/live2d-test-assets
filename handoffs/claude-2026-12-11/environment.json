@@ -1,0 +1,38 @@
+{
+  "original_script_cwd": "C:\\Users\\seita\\OneDrive\\Documents\\ChatGPT\\楽しい動画作成",
+  "local_paths": [
+    {
+      "path": "C:\\live2d-test\\native-mcp\\Cubism53-Native-MCP\\runtime\\python\\python.exe",
+      "exists": true
+    },
+    {
+      "path": "C:\\live2d-test\\native-mcp\\Cubism53-Native-MCP\\app\\launcher.py",
+      "exists": true
+    },
+    {
+      "path": "C:\\live2d-test\\config\\Cubism53MCP\\profiles\\default\\settings.json",
+      "exists": true
+    },
+    {
+      "path": "C:\\live2d-test\\tools\\gh\\bin\\gh.exe",
+      "exists": true
+    },
+    {
+      "path": "C:\\live2d-test\\tools\\material-python",
+      "exists": true
+    },
+    {
+      "path": "C:\\live2d-test\\ep02-motion\\audit-input\\audit\\front-mesh-topology.json",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\seita\\OneDrive\\Documents\\ChatGPT\\楽しい動画作成\\tmp\\video-tools",
+      "exists": true
+    },
+    {
+      "path": "C:\\Users\\seita\\OneDrive\\Documents\\ChatGPT\\楽しい動画作成\\tmp\\video-tools\\imageio_ffmpeg\\binaries",
+      "exists": true
+    }
+  ],
+  "snapshots_are_historical": true
+}

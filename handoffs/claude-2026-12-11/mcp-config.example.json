@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cubism53-native-mcp": {
+      "type": "stdio",
+      "command": "C:/live2d-test/native-mcp/Cubism53-Native-MCP/runtime/python/python.exe",
+      "args": [
+        "-B",
+        "C:/live2d-test/native-mcp/Cubism53-Native-MCP/app/launcher.py",
+        "serve",
+        "--profile-file",
+        "C:/live2d-test/config/Cubism53MCP/profiles/default/settings.json"
+      ]
+    }
+  }
+}

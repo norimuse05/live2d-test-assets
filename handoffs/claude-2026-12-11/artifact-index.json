@@ -1,0 +1,958 @@
+[
+  {
+    "path": "reports/ep01-motions/report.md",
+    "size": 12954
+  },
+  {
+    "path": "reports/ep01-production-render/report.md",
+    "size": 5126
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/report.md",
+    "size": 5957
+  },
+  {
+    "path": "reports/ep01-v3-retiming/report.md",
+    "size": 7839
+  },
+  {
+    "path": "reports/ep01-v3-zoom-windows/report.md",
+    "size": 8272
+  },
+  {
+    "path": "reports/ep02-motion/report.md",
+    "size": 3365
+  },
+  {
+    "path": "reports/ep03-motion/report.md",
+    "size": 4079
+  },
+  {
+    "path": "reports/ep04-motion/report.md",
+    "size": 4217
+  },
+  {
+    "path": "reports/ep04-trial/report.md",
+    "size": 9798
+  },
+  {
+    "path": "reports/full-body/report.md",
+    "size": 6917
+  },
+  {
+    "path": "reports/model-round2/report.md",
+    "size": 806
+  },
+  {
+    "path": "reports/trial-a-v3.1/report.md",
+    "size": 9288
+  },
+  {
+    "path": "reports/trial-a-v3.2/report.md",
+    "size": 5870
+  },
+  {
+    "path": "reports/trial-b/report.md",
+    "size": 12935
+  },
+  {
+    "path": "reports/trial-b/r2/report.md",
+    "size": 5880
+  },
+  {
+    "path": "reports/trial-b/r3/report.md",
+    "size": 12625
+  },
+  {
+    "path": "reports/trial-a-v3.1/evidence/secchan_trialA_v31_5sec.motion3.json",
+    "size": 489
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/report.md",
+    "size": 7870
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/secchan_round2_R7.cmo3",
+    "size": 40129502
+  },
+  {
+    "path": "reports/model-round2/final-B-R6/report.md",
+    "size": 3961
+  },
+  {
+    "path": "reports/model-round2/final-B-R6/secchan_round2_R6.cmo3",
+    "size": 39481203
+  },
+  {
+    "path": "reports/model-round2/step01-chair/report.md",
+    "size": 5244
+  },
+  {
+    "path": "reports/model-round2/step01-chair-color/report.md",
+    "size": 8145
+  },
+  {
+    "path": "reports/model-round2/step02-trunk/report.md",
+    "size": 7992
+  },
+  {
+    "path": "reports/model-round2/step02-trunk-corrected/report.md",
+    "size": 6613
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/report.md",
+    "size": 10495
+  },
+  {
+    "path": "reports/model-round2/step03-shrug/report.md",
+    "size": 4978
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/models/secchan_twist_resculpt_r5.cmo3",
+    "size": 39480901
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/motions/twist-body-12sec.can3",
+    "size": 62320
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/motions/twist-body-12sec.motion3.json",
+    "size": 72661
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/motions/twist-face-12sec.can3",
+    "size": 70256
+  },
+  {
+    "path": "reports/model-round2/step02-twist-resculpt/motions/twist-face-12sec.motion3.json",
+    "size": 73860
+  },
+  {
+    "path": "reports/model-round2/step02-trunk-corrected/models/secchan_round2_step02_trunk_corrected.cmo3",
+    "size": 39479575
+  },
+  {
+    "path": "reports/model-round2/step02-trunk/models/secchan_round2_step02_front_polished.cmo3",
+    "size": 39614981
+  },
+  {
+    "path": "reports/model-round2/step01-chair-color/models/secchan_round2_step01_color_final_front.cmo3",
+    "size": 39564936
+  },
+  {
+    "path": "reports/model-round2/step01-chair-color/models/secchan_round2_step01_color_left.cmo3",
+    "size": 5281166
+  },
+  {
+    "path": "reports/model-round2/step01-chair-color/models/secchan_round2_step01_color_right.cmo3",
+    "size": 5209243
+  },
+  {
+    "path": "reports/model-round2/step01-chair/models/secchan_round2_step01_front.cmo3",
+    "size": 39421053
+  },
+  {
+    "path": "reports/model-round2/step01-chair/models/secchan_round2_step01_left.cmo3",
+    "size": 5165871
+  },
+  {
+    "path": "reports/model-round2/step01-chair/models/secchan_round2_step01_right.cmo3",
+    "size": 5093073
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/motions/twist-body-12sec.can3",
+    "size": 64905
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/motions/twist-body-12sec.motion3.json",
+    "size": 72677
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/motions/twist-face-12sec.can3",
+    "size": 82908
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/motions/twist-face-12sec.motion3.json",
+    "size": 75896
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/sdk/secchan_round2_R7.model3.json",
+    "size": 852
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/sdk/motions/twist-body-12sec.motion3.json",
+    "size": 72677
+  },
+  {
+    "path": "reports/model-round2/final-A-R7/sdk/motions/twist-face-12sec.motion3.json",
+    "size": 75896
+  },
+  {
+    "path": "reports/full-body/phase1/report.md",
+    "size": 9031
+  },
+  {
+    "path": "reports/full-body/phase2/report.md",
+    "size": 2041
+  },
+  {
+    "path": "reports/full-body/phase2/secchan_fullbody_validated.cmo3",
+    "size": 3835385
+  },
+  {
+    "path": "reports/full-body/phase3/report.md",
+    "size": 1773
+  },
+  {
+    "path": "reports/full-body/shoulder-polish/report.md",
+    "size": 1698
+  },
+  {
+    "path": "reports/full-body/phase2/motions/secchan_fullbody_check_10sec.can3",
+    "size": 13568
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExAnkleL.can3",
+    "size": 10138
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExAnkleR.can3",
+    "size": 10184
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExArmFrontL.can3",
+    "size": 10179
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExArmFrontR.can3",
+    "size": 10207
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExArmRaiseL.can3",
+    "size": 10213
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExArmRaiseR.can3",
+    "size": 10190
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExElbowL.can3",
+    "size": 10203
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExElbowR.can3",
+    "size": 10188
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExKneeL.can3",
+    "size": 10179
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ExKneeR.can3",
+    "size": 10193
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamAngleX.can3",
+    "size": 10004
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamBodyAngleX.can3",
+    "size": 10111
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamBreath.can3",
+    "size": 10154
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamEyeLOpen.can3",
+    "size": 10083
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamEyeROpen.can3",
+    "size": 9980
+  },
+  {
+    "path": "reports/full-body/phase2/motions/test_ParamMouthOpenY.can3",
+    "size": 10117
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/secchan_fullbody.model3.json",
+    "size": 2597
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/secchan_fullbody_check.motion3.json",
+    "size": 4942
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExAnkleL.motion3.json",
+    "size": 485
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExAnkleR.motion3.json",
+    "size": 485
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExArmFrontL.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExArmFrontR.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExArmRaiseL.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExArmRaiseR.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExElbowL.motion3.json",
+    "size": 485
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExElbowR.motion3.json",
+    "size": 485
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExKneeL.motion3.json",
+    "size": 484
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ExKneeR.motion3.json",
+    "size": 484
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamAngleX.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamBodyAngleX.motion3.json",
+    "size": 492
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamBreath.motion3.json",
+    "size": 486
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamEyeLOpen.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamEyeROpen.motion3.json",
+    "size": 488
+  },
+  {
+    "path": "reports/full-body/phase2/sdk/test_ParamMouthOpenY.motion3.json",
+    "size": 490
+  },
+  {
+    "path": "reports/full-body/phase1/materials/DRAFT_NOT_APPROVED_secchan_fullbody_cubism.psd",
+    "size": 14502498
+  },
+  {
+    "path": "reports/full-body/phase1/materials/DRAFT_NOT_APPROVED_secchan_fullbody_manuscript.psd",
+    "size": 16181950
+  },
+  {
+    "path": "reports/full-body/phase1/r2/report.md",
+    "size": 1656
+  },
+  {
+    "path": "reports/full-body/phase1/r2/materials/secchan_fullbody_final_cubism.psd",
+    "size": 14521418
+  },
+  {
+    "path": "reports/full-body/phase1/r2/materials/secchan_fullbody_final_manuscript.psd",
+    "size": 16362686
+  },
+  {
+    "path": "reports/ep04-trial/models/secchan_ep04_trial_only_not_for_production.cmo3",
+    "size": 40127170
+  },
+  {
+    "path": "reports/ep04-trial/motions/ankle.can3",
+    "size": 93796
+  },
+  {
+    "path": "reports/ep04-trial/motions/ankle.motion3.json",
+    "size": 94940
+  },
+  {
+    "path": "reports/ep04-trial/motions/stretch.can3",
+    "size": 162136
+  },
+  {
+    "path": "reports/ep04-trial/motions/stretch.motion3.json",
+    "size": 195502
+  },
+  {
+    "path": "reports/ep04-trial/step2/report.md",
+    "size": 7784
+  },
+  {
+    "path": "reports/ep04-trial/step3/report.md",
+    "size": 7360
+  },
+  {
+    "path": "reports/ep04-trial/step4/report.md",
+    "size": 9333
+  },
+  {
+    "path": "reports/ep04-trial/step4/models/secchan_ep04_step4_original_trial_only.cmo3",
+    "size": 40277796
+  },
+  {
+    "path": "reports/ep04-trial/step4/motions/shoulder40-9s.can3",
+    "size": 160446
+  },
+  {
+    "path": "reports/ep04-trial/step4/motions/shoulder40-9s.motion3.json",
+    "size": 188748
+  },
+  {
+    "path": "reports/ep04-trial/step4/addendum/stage1/report.md",
+    "size": 1915
+  },
+  {
+    "path": "reports/ep04-trial/step3/models/secchan_ep04_step3_trial_only.cmo3",
+    "size": 40277796
+  },
+  {
+    "path": "reports/ep04-trial/step2/models/secchan_ep04_step2_trial_only.cmo3",
+    "size": 40153586
+  },
+  {
+    "path": "reports/ep02-motion/01-neck-turn/neck-turn-40s.can3",
+    "size": 348811
+  },
+  {
+    "path": "reports/ep02-motion/01-neck-turn/neck-turn-40s.motion3.json",
+    "size": 546616
+  },
+  {
+    "path": "reports/ep02-motion/01-neck-turn/report.md",
+    "size": 1246
+  },
+  {
+    "path": "reports/ep02-motion/02-neck-tilt/neck-tilt-40s.can3",
+    "size": 348664
+  },
+  {
+    "path": "reports/ep02-motion/02-neck-tilt/neck-tilt-40s.motion3.json",
+    "size": 546184
+  },
+  {
+    "path": "reports/ep02-motion/02-neck-tilt/report.md",
+    "size": 1362
+  },
+  {
+    "path": "reports/ep02-motion/02-neck-tilt/secchan_ep02_step02_neck_tilt.cmo3",
+    "size": 40154105
+  },
+  {
+    "path": "reports/ep02-motion/03-mirror-route/report.md",
+    "size": 1381
+  },
+  {
+    "path": "reports/ep02-motion/04-shrug/report.md",
+    "size": 1216
+  },
+  {
+    "path": "reports/ep02-motion/04-shrug/shrug-hold.can3",
+    "size": 312077
+  },
+  {
+    "path": "reports/ep02-motion/04-shrug/shrug-hold.motion3.json",
+    "size": 489768
+  },
+  {
+    "path": "reports/ep02-motion/04-shrug/shrug-normal.can3",
+    "size": 404197
+  },
+  {
+    "path": "reports/ep02-motion/04-shrug/shrug-normal.motion3.json",
+    "size": 653794
+  },
+  {
+    "path": "reports/ep02-motion/05-circle-slow/circle-slow-45s.can3",
+    "size": 462282
+  },
+  {
+    "path": "reports/ep02-motion/05-circle-slow/circle-slow-45s.motion3.json",
+    "size": 721476
+  },
+  {
+    "path": "reports/ep02-motion/05-circle-slow/report.md",
+    "size": 1460
+  },
+  {
+    "path": "reports/ep02-motion/06-shoulder-amp-x3/report.md",
+    "size": 3655
+  },
+  {
+    "path": "reports/ep02-motion/07-shoulder-x3-v2/circle-normal-x3.motion3.json",
+    "size": 542894
+  },
+  {
+    "path": "reports/ep02-motion/07-shoulder-x3-v2/circle-slow-x3.motion3.json",
+    "size": 459653
+  },
+  {
+    "path": "reports/ep02-motion/07-shoulder-x3-v2/report.md",
+    "size": 7604
+  },
+  {
+    "path": "reports/ep02-motion/08-idle-neck-shrug/neck-tilt-40s-idle.motion3.json",
+    "size": 348165
+  },
+  {
+    "path": "reports/ep02-motion/08-idle-neck-shrug/neck-turn-40s-idle.motion3.json",
+    "size": 348565
+  },
+  {
+    "path": "reports/ep02-motion/08-idle-neck-shrug/report.md",
+    "size": 2922
+  },
+  {
+    "path": "reports/ep02-motion/08-idle-neck-shrug/shrug-hold-36s-idle.motion3.json",
+    "size": 311751
+  },
+  {
+    "path": "reports/ep02-motion/08-idle-neck-shrug/shrug-normal-48s-idle.motion3.json",
+    "size": 416723
+  },
+  {
+    "path": "reports/ep02-motion/09-idle-bridge-v2-1/report.md",
+    "size": 3524
+  },
+  {
+    "path": "reports/ep02-motion/10-breath-arms-v2-2/report.md",
+    "size": 2781
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage01-plan/report.md",
+    "size": 2431
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/report.md",
+    "size": 1945
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/01_breath.can3",
+    "size": 55401
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/01_breath.motion3.json",
+    "size": 34440
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/02_neck.can3",
+    "size": 115553
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/02_neck.motion3.json",
+    "size": 90945
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/03_shoulders.can3",
+    "size": 97756
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/03_shoulders.motion3.json",
+    "size": 74962
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/04_wrists_grip.can3",
+    "size": 133315
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/04_wrists_grip.motion3.json",
+    "size": 109081
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/05_forward_raise.can3",
+    "size": 85451
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/05_forward_raise.motion3.json",
+    "size": 52301
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/06_elbows.can3",
+    "size": 66108
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/06_elbows.motion3.json",
+    "size": 39576
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/07_ankle_pumps.can3",
+    "size": 126481
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/07_ankle_pumps.motion3.json",
+    "size": 83210
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/08_knee_left.can3",
+    "size": 50594
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/08_knee_left.motion3.json",
+    "size": 29845
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/08_knee_right.can3",
+    "size": 50598
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/08_knee_right.motion3.json",
+    "size": 28812
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/09_heel_march.can3",
+    "size": 94954
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/09_heel_march.motion3.json",
+    "size": 62118
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/10_cooldown.can3",
+    "size": 119721
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/10_cooldown.motion3.json",
+    "size": 77852
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/closing.can3",
+    "size": 39207
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/closing.motion3.json",
+    "size": 23137
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/intro.can3",
+    "size": 84885
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage03-render/motions/intro.motion3.json",
+    "size": 65808
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/01_breath.can3",
+    "size": 41790
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/01_breath.motion3.json",
+    "size": 25525
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/02_neck.can3",
+    "size": 115553
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/02_neck.motion3.json",
+    "size": 90945
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/03_shoulders.can3",
+    "size": 97756
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/03_shoulders.motion3.json",
+    "size": 74962
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/04_wrists_grip.can3",
+    "size": 133315
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/04_wrists_grip.motion3.json",
+    "size": 109081
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/05_forward_raise.can3",
+    "size": 85451
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/05_forward_raise.motion3.json",
+    "size": 52301
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/06_elbows.can3",
+    "size": 66108
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/06_elbows.motion3.json",
+    "size": 39576
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/07_ankle_pumps.can3",
+    "size": 126481
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/07_ankle_pumps.motion3.json",
+    "size": 83210
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/08_knee_left.can3",
+    "size": 50594
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/08_knee_left.motion3.json",
+    "size": 29845
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/08_knee_right.can3",
+    "size": 50598
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/08_knee_right.motion3.json",
+    "size": 28812
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/09_heel_march.can3",
+    "size": 94954
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/09_heel_march.motion3.json",
+    "size": 62118
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/10_cooldown.can3",
+    "size": 119721
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/10_cooldown.motion3.json",
+    "size": 77852
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/closing.can3",
+    "size": 39207
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/closing.motion3.json",
+    "size": 23137
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/intro.can3",
+    "size": 84885
+  },
+  {
+    "path": "reports/ep01-v3-retiming/stage02-motions/motions/intro.motion3.json",
+    "size": 65808
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage01-plan/report.md",
+    "size": 2056
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage02-motions/report.md",
+    "size": 1883
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage02-motions/motions/01_breath.can3",
+    "size": 134013
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage02-motions/motions/01_breath.motion3.json",
+    "size": 91095
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage02-motions/motions/10_cooldown.can3",
+    "size": 123275
+  },
+  {
+    "path": "reports/ep01-v3-breath-fix/stage02-motions/motions/10_cooldown.motion3.json",
+    "size": 80609
+  },
+  {
+    "path": "reports/ep01-motions/models/secchan_ep01_front.cmo3",
+    "size": 39345132
+  },
+  {
+    "path": "reports/ep01-motions/models/secchan_ep01_left.cmo3",
+    "size": 5105579
+  },
+  {
+    "path": "reports/ep01-motions/models/secchan_ep01_right.cmo3",
+    "size": 5031717
+  },
+  {
+    "path": "reports/ep01-motions/source/secchan_ep01_material_supplement.psd",
+    "size": 11328938
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/secchan_ep01_front.model3.json",
+    "size": 2045
+  },
+  {
+    "path": "reports/ep01-motions/sdk/left/secchan_ep01_left.model3.json",
+    "size": 612
+  },
+  {
+    "path": "reports/ep01-motions/sdk/right/secchan_ep01_right.model3.json",
+    "size": 617
+  },
+  {
+    "path": "reports/ep01-motions/sdk/right/motions/08_knee_right.motion3.json",
+    "size": 19880
+  },
+  {
+    "path": "reports/ep01-motions/sdk/left/motions/08_knee_left.motion3.json",
+    "size": 19670
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/01_breath.motion3.json",
+    "size": 16513
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/02_neck.motion3.json",
+    "size": 31138
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/03_shoulders.motion3.json",
+    "size": 33673
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/04_wrists_grip.motion3.json",
+    "size": 47941
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/05_forward_raise.motion3.json",
+    "size": 35979
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/06_elbows.motion3.json",
+    "size": 32602
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/07_ankle_pumps.motion3.json",
+    "size": 50995
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/09_heel_march.motion3.json",
+    "size": 38787
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/10_cooldown.motion3.json",
+    "size": 43116
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/closing.motion3.json",
+    "size": 19061
+  },
+  {
+    "path": "reports/ep01-motions/sdk/front/motions/intro.motion3.json",
+    "size": 40504
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/01_breath.can3",
+    "size": 26878
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/01_breath.motion3.json",
+    "size": 11880
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/02_neck.can3",
+    "size": 35380
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/02_neck.motion3.json",
+    "size": 22189
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/03_shoulders.can3",
+    "size": 37506
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/03_shoulders.motion3.json",
+    "size": 23946
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/04_wrists_grip.can3",
+    "size": 49168
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/04_wrists_grip.motion3.json",
+    "size": 34108
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/05_forward_raise.can3",
+    "size": 39058
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/05_forward_raise.motion3.json",
+    "size": 25434
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/06_elbows.can3",
+    "size": 36214
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/06_elbows.motion3.json",
+    "size": 23091
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/07_ankle_pumps.can3",
+    "size": 49346
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/07_ankle_pumps.motion3.json",
+    "size": 35954
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/08_knee_left.can3",
+    "size": 23773
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/08_knee_left.motion3.json",
+    "size": 13859
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/08_knee_right.can3",
+    "size": 23914
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/08_knee_right.motion3.json",
+    "size": 13997
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/09_heel_march.can3",
+    "size": 40500
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/09_heel_march.motion3.json",
+    "size": 27454
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/10_cooldown.can3",
+    "size": 50609
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/10_cooldown.motion3.json",
+    "size": 30595
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/closing.can3",
+    "size": 26089
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/closing.motion3.json",
+    "size": 13660
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/intro.can3",
+    "size": 41014
+  },
+  {
+    "path": "reports/ep01-motions/motions/native/intro.motion3.json",
+    "size": 28540
+  }
+]
