@@ -4,6 +4,7 @@
 素材は第2本目の本編（全編PC描画 v2-3）の映像（build/ep02-main-silent.mp4、鏡映し済み）と正規化音声をそのまま使う。
 使い方: python3 make-shorts-daily-ep02.py neck|shrug|arms"""
 import json, os, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(HERE))
 B = os.path.join(REPO, "production/ep02/build")
@@ -69,16 +70,18 @@ Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ass = os.path.join(HERE, "build", f"{name}.ass"); os.makedirs(os.path.dirname(ass), exist_ok=True)
+    ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
-    out = os.path.join(HERE, "daily", f"{name}.mp4"); os.makedirs(os.path.dirname(out), exist_ok=True)
-    fl = (f"[0:v]trim={T0}:{T1},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos[hero];"
-          f"color=c=0x4A3626:s=1080x1920:r=30:d={DUR}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v];"
+    out = endcard.out_name(os.path.join(HERE, "daily", f"{name}.mp4")); os.makedirs(os.path.dirname(out), exist_ok=True)
+    fl = (f"[0:v]trim={T0}:{T1},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos[hero0];" + endcard.hero("[hero0]", "[hero]", DUR) + ";"
+          f"color=c=0x4A3626:s=1080x1920:r=30:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v];"
           f"[1:a]atrim={T0}:{T1},asetpts=PTS-STARTPTS,afade=t=out:st={DUR - 0.4}:d=0.4[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(B, "ep02-main-silent.mp4"), "-i", os.path.join(B, "ep02-audio-norm.wav"),
-                    "-filter_complex", fl, "-map", "[v]", "-map", "[a]", "-t", str(DUR), "-c:v", "libx264", "-preset", "medium",
+                    "-filter_complex", fl, "-map", "[v]", "-map", "[a]", "-t", str(endcard.total(DUR)), "-c:v", "libx264", "-preset", "medium",
                     "-crf", "18", "-r", "30", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                     "-movflags", "+faststart", out], check=True)
-    print("wrote", out, DUR, "s", len(ev), "events")
+    endcard.finish(out, DUR)
+    print("wrote", out, endcard.total(DUR), "s", len(ev), "events")
 
 if __name__ == "__main__":
     main(sys.argv[1])

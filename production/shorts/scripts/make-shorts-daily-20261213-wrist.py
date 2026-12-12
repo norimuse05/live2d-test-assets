@@ -11,16 +11,17 @@ v1〜v4 の指摘（動きが小さい／自前矢印が汚い・窓が重複／
 - 向きは「前に回す」「後ろに回す」の大きい文字札で区間ごとに示す。カウント数字は見本の右下に大きく。
 - 声は第1本目の完成音声（production/ep01-v3/build/ep01-audio-norm-v3.wav）の 193.2〜240.0秒をそのまま使う（切らない）。
 - 向きは第1本目のまま（第1本目は鏡映し前の公開版なので反転しない）。"""
-import json, os, subprocess
+import json, os, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.path.dirname(os.path.dirname(HERE))
-T0, T1 = 241.3, 282.8
+T0, T1 = 241.3, 282.7  # 2026-12-12: 282.8 だと次の行「指も、グーパー…」の頭0.05秒が入るので 282.7 に（v1 は 282.8）
 DUR = round(T1 - T0, 3)
 CLEAN = os.path.join(REPO, "reports/ep01-v3-zoom-windows/video/04_wrists_grip-clean-2048.mp4")  # ローカル秒 = 本編秒 − 242
 OV = os.path.join(REPO, "reports/ep01-v3-zoom-windows/overlays/04_wrists_grip-g%d-integrated.png")
 AUDIO = os.path.join(REPO, "production/ep01-v3/build/ep01-audio-norm-v3.wav")
 PLAN = json.load(open(os.path.join(REPO, "production/ep01-v3/build/plan-v3.json")))
-OUT = os.path.join(HERE, "daily", "20261213-wrist.mp4")
+OUT = endcard.out_name(os.path.join(HERE, "daily", "20261213-wrist.mp4"))
 ASS = os.path.join(HERE, "build", "shorts-wrist-20261213.ass")
 CROP = (300, 200, 1448, 1448)   # 2048 上の切り出し（顔〜両手の先まで入る幅）
 HERO_Y = 330
@@ -86,6 +87,7 @@ Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     os.makedirs(os.path.dirname(ASS), exist_ok=True)
+    ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
     open(ASS, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
     return ev
 
@@ -112,15 +114,16 @@ def main():
     fl = (f"[0:v]tpad=start_mode=clone:start_duration={lead},trim=0:{DUR},setpts=PTS-STARTPTS[c];"
           f"[1:v]format=rgba[a1];[2:v]format=rgba[a2];"
           f"[c][a1]overlay=0:0:enable='between(t,{f1a},{f1b})'[c1];[c1][a2]overlay=0:0:enable='between(t,{b1a},{b1b})',"
-          f"crop={w}:{h}:{x}:{y},hflip,scale=1080:1080:flags=lanczos[hero];"
-          f"color=c=0x4A3626:s=1080x1920:r=30:d={DUR}[bg];[bg][hero]overlay=0:{HERO_Y},"
+          f"crop={w}:{h}:{x}:{y},hflip,scale=1080:1080:flags=lanczos[hero0];" + endcard.hero("[hero0]", "[hero]", DUR) + ";"
+          f"color=c=0x4A3626:s=1080x1920:r=30:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},"
           f"subtitles='{ASS}',format=yuv420p[v];"
           f"[3:a]atrim={T0}:{T1},asetpts=PTS-STARTPTS[aout]")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", CLEAN, "-loop", "1", "-i", arrows[0], "-loop", "1", "-i", arrows[1],
-                    "-i", AUDIO, "-filter_complex", fl, "-map", "[v]", "-map", "[aout]", "-t", str(DUR),
+                    "-i", AUDIO, "-filter_complex", fl, "-map", "[v]", "-map", "[aout]", "-t", str(endcard.total(DUR)),
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", OUT], check=True)
+    endcard.finish(OUT, DUR)
     print("wrote", OUT, len(ev), "events")
 
 if __name__ == "__main__":
