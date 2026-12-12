@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1
+Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:04.88,Sub,,0,0,0,,座ったまま、足踏みをします。\N足を少し上げて、右、左。
+Dialogue: 0,0:00:05.38,0:00:06.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:06.38,0:00:07.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:07.38,0:00:08.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:08.38,0:00:09.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:09.38,0:00:10.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:10.38,0:00:11.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:11.38,0:00:12.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:12.38,0:00:13.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:13.38,0:00:14.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:14.38,0:00:15.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:15.38,0:00:16.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:16.38,0:00:17.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:17.38,0:00:18.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:18.38,0:00:19.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:19.38,0:00:20.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:20.38,0:00:21.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:21.38,0:00:22.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:22.38,0:00:23.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:23.38,0:00:24.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:24.38,0:00:25.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:25.38,0:00:26.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:26.38,0:00:27.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:27.38,0:00:28.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:28.38,0:00:29.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:29.38,0:00:30.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:30.38,0:00:31.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:31.38,0:00:32.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:32.38,0:00:33.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:33.38,0:00:34.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:34.38,0:00:35.28,Sub,,0,0,0,,左、
+Dialogue: 0,0:00:35.38,0:00:36.28,Sub,,0,0,0,,右、
+Dialogue: 0,0:00:36.38,0:00:37.28,Sub,,0,0,0,,左。
+Dialogue: 0,0:00:00.00,0:00:40.85,Title,,0,0,0,,朝の 座ったまま足踏み
+Dialogue: 0,0:00:00.00,0:00:40.85,Title2,,0,0,0,,右、左 で 32歩
+Dialogue: 0,0:00:00.00,0:00:40.85,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:40.85,Foot2,,0,0,0,,本編は 朝起きてすぐ10分
+Dialogue: 0,0:00:00.00,0:00:37.35,Note,,0,0,0,,イスの座面を持っても大丈夫
+Dialogue: 0,0:00:37.05,0:00:40.95,End1,,0,0,0,,{\fad(250,0)}続きは10分の本編で
+Dialogue: 0,0:00:37.05,0:00:40.95,End2,,0,0,0,,{\fad(250,0)}▼ 画面の下の文字を押してね

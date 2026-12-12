@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1
+Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:04.30,Sub,,0,0,0,,私の朝は、まずカーテンを開け\Nるところから始まります。
+Dialogue: 0,0:00:04.80,0:00:08.34,Sub,,0,0,0,,お日さまが見えると、\Nなんだか得をした気分になりま
+Dialogue: 0,0:00:08.34,0:00:08.64,Sub,,0,0,0,,す。
+Dialogue: 0,0:00:09.14,0:00:12.02,Sub,,0,0,0,,曇りの日は、まあ、\N明日に期待です。
+Dialogue: 0,0:00:12.52,0:00:16.68,Sub,,0,0,0,,晴れた日は、窓ぎわで少しだけ、\Nひなたぼっこもします。
+Dialogue: 0,0:00:17.18,0:00:21.18,Sub,,0,0,0,,雨の日は、雨の音を聞きながら、\Nお茶をいれます。
+Dialogue: 0,0:00:21.68,0:00:24.56,Sub,,0,0,0,,みなさんの朝いちばんは、\N何をしますか。
+Dialogue: 0,0:00:25.04,0:00:28.77,Sub,,0,0,0,,足から起こしていきます。\Nかかとを床につけたまま、
+Dialogue: 0,0:00:28.77,0:00:30.64,Sub,,0,0,0,,つま先を上げ下げします。
+Dialogue: 0,0:00:31.14,0:00:33.54,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:33.64,0:00:36.04,Sub,,0,0,0,,下げてー。
+Dialogue: 0,0:00:00.00,0:00:39.70,Title,,0,0,0,,セッちゃんの朝
+Dialogue: 0,0:00:00.00,0:00:39.70,Title2,,0,0,0,,最後に 足首を1回
+Dialogue: 0,0:00:00.00,0:00:39.70,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:39.70,Foot2,,0,0,0,,本編は 朝起きてすぐ10分
+Dialogue: 0,0:00:35.90,0:00:39.80,End1,,0,0,0,,{\fad(250,0)}続きは10分の本編で
+Dialogue: 0,0:00:35.90,0:00:39.80,End2,,0,0,0,,{\fad(250,0)}▼ 画面の下の文字を押してね
