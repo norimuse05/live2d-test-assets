@@ -23,3 +23,11 @@
 - v2は上部（首の付け根〜肩先）+中部だけ赤。案A=正面斜め・上から肩の斜面、案B=背面・首〜肩先＋上向き矢印。両案とも矢印つき、帯「肩の上」維持。
 - ファイル: muscle-shrug-still-v2a.png / v2b.png、比較 muscle-shrug-compare-v2.png（v1|A|B）。判定待ち。
 - 制作: ~/workspace/tools/z-anatomy/work/torso_panels/render_shrug_v2.py / render_shrug_v2a.py / comp_shrug_v2.py
+
+## 動画化 v1（2026-12-13）
+- ユーザー判定: 肩の上は案B採用（「bだな」）、他4枚はv1静止画採用。
+- 出力: production/materials/muscle/muscle-<動き>-v1.mp4（800x800、24fps、無音、ループ可）
+  - pelvic-tilt 6秒 / trunk-twist 10秒 / side-bend 10秒 / shrug 6秒（案B、矢印は上げに連動） / arm-raise 9秒
+- 光らせ方: ピークは承認静止画そのまま。赤は入れる段で濃く、青は止める段で濃く、休止は薄く（v3.6系の明滅の型）。
+- 骨盤の背面カットは入れていない（おなか側のみ）。
+- 制作: ~/workspace/tools/z-anatomy/work/torso_panels/animate_panels.py
