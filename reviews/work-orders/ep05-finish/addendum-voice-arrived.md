@@ -14,3 +14,7 @@ production/materials/muscle/ に5本（800×800・24fps・ループ可）:
 muscle-pelvic-tilt-v1.mp4（6秒）/ muscle-trunk-twist-v1.mp4（10秒）/ muscle-side-bend-v1.mp4（10秒・青）/ muscle-shrug-v1.mp4（6秒・案B背面＋矢印、ユーザー採用）/ muscle-arm-raise-v1.mp4（9秒・青）
 骨盤の背面カットは今回はなし（おなか側のみ）。
 追加TTS24行（小話18＋パネル一言5＋録り直し1）は生成中。
+
+## 追加TTS24行 完了（2026-12-13、commit 4365fc7）
+小話18行（計75.04秒）＋パネル一言5行（16.64秒）＋s07-sidebend-01録り直し（7.04秒、差し替え済み）。24行全ゲート通過。
+これで VER=v1 組み立て（筋肉パネル5枚入り）に進める。12/21腰まわりShorts切り出しもお願いします。
