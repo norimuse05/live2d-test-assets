@@ -88,23 +88,24 @@ if EP == "ep03":
         ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
 elif EP == "ep05":
-    TW = ["s06-twist-right", "s06-hold", "s06-twist-back"]; TWL = ["s06-twist-left", "s06-hold", "s06-twist-back"]
-    SD = ["s07-side-tilt", "s06-hold", "s07-side-back"]
+    # 声のファイル名はノリの line_inventory.csv（3b2c269）に合わせる
+    TW = ["s06-twist-r", "s06-twist-hold", "s06-twist-return"]; TWL = ["s06-twist-l", "s06-twist-hold", "s06-twist-return"]
+    SD = ["s07-sidebend-cue", "s07-sidebend-hold", "s07-sidebend-return"]
     BLOCKS = [
         ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
         ("お約束", None, S(*[f"s01-cautions-0{i}" for i in range(1, 8)])),
         ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
-        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01") + R("shrug", 6, "s03-shrug-cue")),
+        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01", "s03-shrug-02") + R("shrug", 6, "s03-shrug-cue")),
         ("小話1", None, T(1)),
-        ("骨盤の前後", "骨盤の前後ゆらし", S("s04-pelvis-01", "s04-pelvis-02", "s04-pelvis-03") + R("pelvis", 10, "s04-pelvis-cue")),
+        ("骨盤の前後", "骨盤の前後ゆらし", S("s04-pelvis-01", "s04-pelvis-02", "s04-pelvis-03", "s04-pelvis-04") + R("pelvis", 10, "s04-pelvis-cue")),
         ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
-        ("体のひねり", "体のひねり", S("s06-twist-01", "s06-twist-02") + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)
+        ("体のひねり", "体のひねり", S("s06-twist-01", "s06-twist-02", "s06-twist-03") + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)
          + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False) + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)),
         ("小話2", None, T(2)),
-        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-side-01", 0.3)] + S("s07-side-02") + R("side-r", 2, SD)
-         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-side-03", 0.3)] + R("side-l", 2, SD)
-         + [("pose", "idle"), ("clipsay", "side-l-out", "s07-side-04", 0.3)]),
-        ("背伸び", "背伸び", S("s08-stretch-01") + R("stretch", 3, "s08-stretch-cue")),
+        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-sidebend-01", 0.3)] + S("s07-sidebend-02", "s07-sidebend-05") + R("side-r", 2, SD)
+         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD)
+         + [("pose", "idle"), ("clipsay", "side-l-out", "s07-sidebend-04", 0.3)]),
+        ("背伸び", "背伸び", S("s08-stretch-01", "s08-stretch-02") + R("stretch", 3, "s08-stretch-cue")),
         ("小話3", None, T(3)),
         ("クールダウン", "深呼吸", S("s09-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s09-cooldown-02")),
         ("締め", None, S(*[f"s10-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
@@ -197,7 +198,19 @@ def onset(path):
     env = np.array([np.abs(x[i:i + hop]).max() for i in range(0, len(x), hop)])
     return np.argmax(env > 10 ** (-35 / 20)) * 0.01
 
+EXTRA05 = {  # 第5本目: 声がまだ無い追加行（筋肉パネルの一言、2026-12-13）
+    "s03-shrug-02": "肩の上に、力が入っているのを感じてください。", "s04-pelvis-04": "おなかと腰の後ろを、交互に使っています。",
+    "s06-twist-03": "わき腹に、力が入っています。", "s07-sidebend-05": "傾けた反対側の、体の横が伸びています。",
+    "s08-stretch-02": "脇の下から、体の横が伸びています。"}
+
+def disp(t):
+    for a, b in DISPLAY: t = t.replace(a, b)
+    return t
+
 def texts():
+    if EP == "ep05":  # 声の読み文（line_inventory.csv）を表記に戻して使う。声が無い行は EXTRA05
+        out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
+        out.update(EXTRA05); TEXTS.update(out); return out
     """表示文言: 確定台本（script-<ep>-final.md の本文）の「」行を順に、BLOCKS の声ファイルの初出順に対応させる"""
     import re
     md = open(P(f"reviews/work-orders/week-20261214/script-{EP}-final.md")).read().split("\n---\n")[1]
