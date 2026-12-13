@@ -50,6 +50,13 @@ PHASE = {"breath": (10, [0.0, 5.0]), "breath-cool": (10, [0.0, 5.0]), "ankle": (
 PANEL = {"ankle": ("muscle-ankle-pump-front-v3.1.mp4", False), "heel": ("muscle-heel-raise-v3.6.mp4", False),
          "knee-r": ("muscle-knee-extension-v3.6.mp4", True), "knee-l": ("muscle-knee-extension-v3.6.mp4", False)}
 LABEL_BOX = (22, 22, 510, 152)
+# 第5本目〜の筋肉パネル（ノリ Blender、production/materials/muscle/、800x800・文字入り＝帯は付けない）
+# 右向きの動き（-r）はそのまま、左（-l）は反転して左上の文字だけ元に戻す。骨盤は右上に横向き小窓があるので左上に出す
+MUSCLE = {"pelvis": ("muscle-pelvic-tilt-v1.mp4", False), "twist-r": ("muscle-trunk-twist-v1.mp4", False),
+          "twist-l": ("muscle-trunk-twist-v1.mp4", True), "side-r": ("muscle-side-bend-v1.mp4", False),
+          "side-l": ("muscle-side-bend-v1.mp4", True), "shrug": ("muscle-shrug-v1.mp4", False), "stretch": ("muscle-arm-raise-v1.mp4", False)}
+MUSCLE_LABEL = (0, 0, 800, 182)
+PANEL_POS = {"pelvis": (40, 40)}
 WINDOW = {"wrist-r": M4 + "wrist-right-4s-zoom-clean-2048.mp4", "wrist-l": M4 + "wrist-left-4s-zoom-clean-2048.mp4"}
 DISPLAY = [("せつちゃん", "セッちゃん"), ("せつこ", "節子"), ("じゅっぷん", "10分"), ("さんかい", "三回"), ("よんかい", "四回"),
            ("ふしとも", "ふし友"), ("げつ・すい・きんのあさしちじ", "月・水・金の朝7時")]
@@ -95,17 +102,17 @@ elif EP == "ep05":
         ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
         ("お約束", None, S(*[f"s01-cautions-0{i}" for i in range(1, 8)])),
         ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
-        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01", "s03-shrug-02") + R("shrug", 6, "s03-shrug-cue")),
+        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01", "s03-shrug-02") + R("shrug", 6, "s03-shrug-cue", panel=True)),
         ("小話1", None, T(1)),
-        ("骨盤の前後", "骨盤の前後ゆらし", S("s04-pelvis-01", "s04-pelvis-02", "s04-pelvis-03", "s04-pelvis-04") + R("pelvis", 10, "s04-pelvis-cue")),
+        ("骨盤の前後", "骨盤の前後ゆらし", S("s04-pelvis-01", "s04-pelvis-02", "s04-pelvis-03", "s04-pelvis-04") + R("pelvis", 10, "s04-pelvis-cue", panel=True)),
         ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
-        ("体のひねり", "体のひねり", S("s06-twist-01", "s06-twist-02", "s06-twist-03") + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)
-         + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False) + R("twist-r", 1, TW, digits=False) + R("twist-l", 1, TWL, digits=False)),
+        ("体のひねり", "体のひねり", S("s06-twist-01", "s06-twist-02", "s06-twist-03") + R("twist-r", 1, TW, digits=False, panel=True) + R("twist-l", 1, TWL, digits=False, panel=True)
+         + R("twist-r", 1, TW, digits=False, panel=True) + R("twist-l", 1, TWL, digits=False, panel=True) + R("twist-r", 1, TW, digits=False, panel=True) + R("twist-l", 1, TWL, digits=False, panel=True)),
         ("小話2", None, T(2)),
-        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-sidebend-01", 0.3)] + S("s07-sidebend-02", "s07-sidebend-05") + R("side-r", 2, SD)
-         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD)
+        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-sidebend-01", 0.3)] + S("s07-sidebend-02", "s07-sidebend-05") + R("side-r", 2, SD, panel=True)
+         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD, panel=True)
          + [("pose", "idle"), ("clipsay", "side-l-out", "s07-sidebend-04", 0.3)]),
-        ("背伸び", "背伸び", S("s08-stretch-01", "s08-stretch-02") + R("stretch", 3, "s08-stretch-cue")),
+        ("背伸び", "背伸び", S("s08-stretch-01", "s08-stretch-02") + R("stretch", 3, "s08-stretch-cue", panel=True)),
         ("小話3", None, T(3)),
         ("クールダウン", "深呼吸", S("s09-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s09-cooldown-02")),
         ("締め", None, S(*[f"s10-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
@@ -210,7 +217,9 @@ def disp(t):
 def texts():
     if EP == "ep05":  # 声の読み文（line_inventory.csv）を表記に戻して使う。声が無い行は EXTRA05
         out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
-        out.update(EXTRA05); TEXTS.update(out); return out
+        out.update(EXTRA05)
+        out["s07-sidebend-01"] = "次は、体の横を伸ばします。右手を上に上げて、左手は、イスの横に下ろします。"  # 録り直し（4365fc7）。inventory の文は旧版のまま
+        TEXTS.update(out); return out
     """表示文言: 確定台本（script-<ep>-final.md の本文）の「」行を順に、BLOCKS の声ファイルの初出順に対応させる"""
     import re
     md = open(P(f"reviews/work-orders/week-20261214/script-{EP}-final.md")).read().split("\n---\n")[1]
@@ -436,8 +445,24 @@ def build_overlays(pl):
     band("今ここを使ってます", bp); band("動かし方の見本", bw)
     mat = P("production/ep01-v3/materials"); meta = []
     x0, y0, x1, y1 = LABEL_BOX
+    ends = [g["onsets"][-1] + g["period"] for g in pl["panels"]]
     for i, g in enumerate(pl["panels"]):
-        f, flip = PANEL[g["m"]]; per = g["period"]; pv = 1.5; n = len(g["onsets"])
+        per = g["period"]; n = len(g["onsets"])
+        # 直前のパネルと続く（ひねりの右左交互など）ときは予告の1.5秒を付けない
+        pv = 0.0 if any(abs(e - g["onsets"][0]) < 0.6 for e in ends[:i]) else 1.5
+        if EP == "ep05":
+            f, flip = MUSCLE[g["m"]]; src = P("production/materials/muscle", f); a0, b0, a1, b1 = MUSCLE_LABEL
+            # 反転: 上の帯（文字の段、体は首と肩の頭だけでほぼ左右対称）は元の絵のまま、下だけ反転する
+            lab = (f"[0:v]split[a][b];[a]hflip[f];[b]crop=800:{b1}:0:0[top];[f][top]overlay=0:0," if flip else "[0:v]")
+            fl = (f"{lab}fps={FPS},trim=0:{per},setpts=PTS-STARTPTS,split=2[c][s];"
+                  f"[s]trim=end_frame=1,tpad=stop_mode=clone:stop_duration={max(pv, 0.04)},trim=0:{max(pv, 0.04)},setpts=PTS-STARTPTS[pv];"
+                  f"[c]loop=loop={n - 1}:size={round(per * FPS)},setpts=N/{FPS}/TB[r];"
+                  + (f"[pv][r]concat=n=2:v=1:a=0," if pv > 0 else "[pv]nullsink;[r]") + "scale=460:460:flags=lanczos,format=yuv420p[out]")
+            out = os.path.join(od, f"panel-{i + 1:02d}-{g['m']}.mp4")
+            ff(["-i", src, "-filter_complex", fl, "-map", "[out]", "-c:v", "libx264", "-crf", "16", "-r", str(FPS), out])
+            meta.append({"file": out, "start": round(g["onsets"][0] - pv, 3), "end": round(g["onsets"][-1] + per, 3), "pos": PANEL_POS.get(g["m"], (1420, 40))})
+            continue
+        f, flip = PANEL[g["m"]]
         src = os.path.join(mat, f)
         lab = (f"[0:v]split[a][b];[a]hflip[f];[b]crop={x1 - x0}:{y1 - y0}:{x0}:{y0}[lab];[f][lab]overlay={800 - x1}:{y0}," if flip else "[0:v]")
         fl = (f"{lab}fps={FPS},trim=0:{per},setpts=PTS-STARTPTS,split=2[c][s];"
@@ -474,7 +499,8 @@ def build_final(pl, ov, ass, norm, main):
     for i, w in enumerate(ov):
         s, e = w["start"], w["end"]; d = e - s
         fl.append(f"[{i + 2}:v]format=yuva420p,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st={d - 0.3:.3f}:d=0.3:alpha=1,setpts=PTS-STARTPTS+{s}/TB[o{i}]")
-        fl.append(f"{prev}[o{i}]overlay=1420:40:eof_action=pass:enable='between(t,{s},{e})'[v{i}]"); prev = f"[v{i}]"
+        px, py = w.get("pos", (1420, 40))
+        fl.append(f"{prev}[o{i}]overlay={px}:{py}:eof_action=pass:enable='between(t,{s},{e})'[v{i}]"); prev = f"[v{i}]"
     extra = []
     if pl.get("arrows"):  # 6秒周期: 0〜3 前へ、3〜6 後ろへ（各段の0.2秒後から2.6秒）
         od = os.path.join(BUILD, "overlays"); n0 = len(ov) + 2
