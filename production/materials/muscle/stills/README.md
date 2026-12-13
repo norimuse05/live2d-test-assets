@@ -17,3 +17,9 @@
 - 左右反転はClaude側（panel-flip-table.md のルール）。
 - 素材: Z-Anatomy (CC-BY-SA 4.0) / BodyParts3D (CC-BY-SA 2.1 Japan)。クレジットは概要欄側。
 - 制作スクリプト: ~/workspace/tools/z-anatomy/work/torso_panels/render_torso.py
+
+## 肩の上 v2（2026-12-13、ユーザー「よくわからん」受け作り直し）
+- v1の原因: 僧帽筋の下部まで赤く、背中の大きな三角に見えた（Z-Anatomyの部位名が上下逆: "Ascending part"メッシュが上部）。
+- v2は上部（首の付け根〜肩先）+中部だけ赤。案A=正面斜め・上から肩の斜面、案B=背面・首〜肩先＋上向き矢印。両案とも矢印つき、帯「肩の上」維持。
+- ファイル: muscle-shrug-still-v2a.png / v2b.png、比較 muscle-shrug-compare-v2.png（v1|A|B）。判定待ち。
+- 制作: ~/workspace/tools/z-anatomy/work/torso_panels/render_shrug_v2.py / render_shrug_v2a.py / comp_shrug_v2.py
