@@ -1,0 +1,11 @@
+VoxCPM2 ep05/ep06 narration production ledger
+date: 2026-12-13T06:26:52.508464
+episode_dir: ep05-lines (24 line files; shared/repeated lines are one take copied)
+script: script-ep05-draft-v1.md (draft, pre-generation) / script-ep06-draft-v1.md (decided 2026-12-12); lines identical to existing takes are reused locally, not generated
+ref_source: reference-voice-v2.wav = secchan_greeting_i_official_raw.wav (user-approved take)
+ref_text: おはようございます。セッちゃんのイス体操です。今日も一緒にやりましょう。無理せんでええよ、できた分だけ。
+ref_F0: 187.9 Hz, ref_dur: 7.85s
+params: cfg=2.0, timesteps=10, denoise=False, seeds=[42, 101, 202, 303, 404]
+mode: Hi-Fi cloning (reference_wav_path + prompt_wav_path + prompt_text), seed via torch.manual_seed
+gates: F0 169.0-207.0 Hz; rate 5.6-6.9 mora/s (target 6.24); ECAPA >= 0.6
+unique lines: 24/24 generated; fallback lines (no full-gate pass): []
