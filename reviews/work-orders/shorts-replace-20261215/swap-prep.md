@@ -67,10 +67,10 @@
 
 | 公開日時 | 旧ID | 新ID | 新ファイル | 予約確認 | 旧非公開化 | 関連動画 |
 |---|---|---|---|---|---|---|
-| 2026-12-17 20:00 | auUMoSQnZdg | | | | | |
-| 2026-12-18 20:00 | pZzCTRAVZBY | | | | | |
-| 2026-12-24 20:00 | RqX6cjZO7yg | | | | | |
-| 2026-12-25 20:00 | IcHqa-lb-VQ | | | | | |
+| 2026-12-17 20:00 | auUMoSQnZdg | hcDNG6kxvH4 | 20261217-ankle-pump-zoom-v3.mp4 | 済 | 済 | 第3本目公開後（12/16ジョブ） |
+| 2026-12-18 20:00 | pZzCTRAVZBY | Kuktg35WI1M | 20261218-heel-step-zoom-v3.mp4 | 済 | 済 | 第3本目公開後（12/16ジョブ） |
+| 2026-12-24 20:00 | RqX6cjZO7yg | tFy5u6hknsY | 20261224-tv-ankle-heel-zoom-v3.mp4 | 済 | 済 | 12/21ジョブで第3本目 |
+| 2026-12-25 20:00 | IcHqa-lb-VQ | lDj5yKML8Oc | 20261225-arm-grip-v3.mp4 | 済 | 済 | 第1本目設定済み |
 
 ## 実施記録（2026-12-15）
 - 12/17 足首 新ID hcDNG6kxvH4、旧 auUMoSQnZdg 非公開化
