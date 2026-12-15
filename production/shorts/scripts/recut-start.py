@@ -4,14 +4,18 @@
 最初の説明の一文（静止）を外して、動きの合図から始める。字幕は元の build/<name>.ass をずらして使い、締め（ENDCARD）は付け直す。
   neck-tilt: 12/23 20:00 首を横に倒す（sWPTJJxi-4I）。説明 0〜9.5秒（安全の注意は補足テロップに常時出ている）を外し「右へ倒して」から
   march    : 12/26 07:30 足踏み（0NB3GkIve9g、-fix-v3 の掛け声修正版がもと）。説明 0〜5.1秒を外し「右、」から
-使い方: ENDCARD=3.5 python3 recut-start.py neck-tilt|march"""
+使い方: ENDCARD=3.5 python3 recut-start.py neck-tilt|march|twist"""
 import os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRESETS = {  # 元ファイル, 元のass, 元の尺（締めの前）, 切る秒, 出力名
     "neck-tilt": ("20261223-neck-tilt-v3.mp4", "20261223-neck-tilt.ass", 366.0 - 317.46, 327.0 - 317.46, "20261223-neck-tilt-start"),
     "march": ("20261226-march-fix-v3.mp4", "20261226-march.ass", 399.25 - 361.9, 367.0 - 361.9, "20261226-march-start"),
+    # 2026-12-15 せい「よい」: 12/21 20:00 ひねりも同じやり方で。説明 0〜16秒を外し「右へひねって」から。
+    # 外した説明のうち安全の2つ（息は止めずに・膝は内側に倒さない）は、主役の左上に札で最初の8秒出す（お尻の注意は補足テロップに常時）
+    "twist": ("20261221-trunk-twist-v3.mp4", "20261221-trunk-twist.ass", 59.566667 - 3.5, 15.8, "20261221-trunk-twist-start"),
 }
+EXTRA = {"twist": [(0, 8.0, "Side2", "息は止めずに\\N膝は内側に倒さない")]}
 HERO_Y = 330
 STATIC = ("Title", "Title2", "Foot", "Foot2", "Note")
 
@@ -35,6 +39,9 @@ def main(key):
         if st in STATIC: ev.append((0, DUR, st, tx)); continue
         if b <= cut + 0.05 or a >= D0: continue
         ev.append((max(0, a - cut), min(b, D0) - cut, st, tx))
+    if key in EXTRA:
+        ev += EXTRA[key]
+        hdr = hdr.replace("[Events]", "Style: Side2,Noto Sans CJK JP,56,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,7,30,30,350,1\n\n[Events]", 1)
     ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
     ass = os.path.join(HERE, "build", f"{name}.ass")
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{s2t(a)},{s2t(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
