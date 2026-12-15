@@ -25,3 +25,4 @@
 実施（2026-12-15）: 膝Shorts修正版入れ替え 新ID 3nVS0VWmAOE（旧oKxdw5yEblg）。後処理ジョブ secchan-ep03-publish-followup-20261216 の本文を新IDに置換、関連動画=新EP03 4iz9MVLp2jw設定対象に含めた。
 実施（2026-12-15）: かかと新ID gDWUDIZpolY（旧Kuktg35WI1M）、テレビ足首新ID dulfiiV466I（旧tFy5u6hknsY）を後処理ジョブ secchan-ep03-publish-followup-20261216 / secchan-ep05-publish-followup-20261221 本文へ反映しview確認済み。
 注意: EP03新ID 4iz9MVLp2jw のブラウザ報告タイトル「足・腰をゆっくり動かす10分」は資料と不一致。資料正本は ep03-publish-pack.md「膝をいたわる日に｜座ったままイス体操」、台本 script-ep03-final.md「膝をいたわる日に」。Studio実タイトル確認・修正要。
+実施（2026-12-15）: 残り修正5本入れ替え EP04新ID Ob0NEmCfjE8（旧5Av6eIAFQDE）、EP05新ID aB1FHRD93y0（旧3aHr_vxkehk）、カーテン新ID OVKHxwFFq4w（旧uS1-LMALkhQ）、足踏み新ID 0NB3GkIve9g（旧KJLJsNjUgfI）、靴下新ID qpIu2ZEMLZg（旧49PQ9p6-Fh8）。後処理ジョブ secchan-ep04-publish-followup-20261218 / secchan-ep05-publish-followup-20261221 本文へ反映しview確認済み（secchan-ep03-publish-followup-20261216 には該当旧IDなし、変更不要）。EP05ジョブに「EP05概要欄目次をpublish-pack最新版（v1-1実測）に差し替え」を追加。
