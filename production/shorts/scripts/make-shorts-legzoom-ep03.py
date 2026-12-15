@@ -3,7 +3,10 @@
 素材は第3本目の字幕なし中間物（/tmp/build-cache/ep03、無ければ EP03_BUILD。作り方は build-ep.py の plan→build_audio→build_video）。
 区間: [テレビの一言（ノリTTS 04f549d）を待機の上に] → つま先3回（107.2〜122.46）→ かかとの説明＋かかと3回（381.2〜405.9）。0.3秒クロスフェード。
 一言の間も下段の横から見た足は動かしておく（冒頭から動きが見える）。
-使い方: ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py"""
+使い方: ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py
+2026-12-15 dot監査: 第3本目の足首の掛け声「下げて」が語の途中で切れていた（build-ep.py split_points が 1.085 秒で分割）。
+  修正版は分割点 0.835 秒の音声（ea059cc 以降の build-ep.py で作り直した中間物）を使い、NAME=20261224-tv-ankle-heel-zoom-fix で書き出す:
+  EP03_BUILD=<作り直した中間物> NAME=20261224-tv-ankle-heel-zoom-fix ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 import importlib.util
@@ -16,7 +19,7 @@ PL = json.load(open(os.path.join(REPO, "production/ep03/build/plan.json")))
 CLIPMAP = {"ankle": "ankle-front", "heel": "heel"}
 INTRO = (os.path.join(HERE, "voice-20261221", "intro-1224tv.wav"), "テレビを見ながら、足首を動かしましょう。")
 SEGS = [(107.2, 122.46), (381.2, 405.9)]
-NAME, TITLE, TITLE2, NOTE, FOOT2 = "20261224-tv-ankle-heel-zoom", "テレビを見ながら 足首", "つま先 → かかと 各3回", "イスの座面を持っても大丈夫", "本編は 膝をいたわる10分"
+NAME, TITLE, TITLE2, NOTE, FOOT2 = os.environ.get("NAME", "20261224-tv-ankle-heel-zoom"), "テレビを見ながら 足首", "つま先 → かかと 各3回", "イスの座面を持っても大丈夫", "本編は 膝をいたわる10分"
 XF = 0.3
 BUILD = lz.BUILD
 

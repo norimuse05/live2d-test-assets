@@ -9,7 +9,7 @@ work-orders/shorts-replace-20261215/addendum-ankle-heel.md）-> production/short
   ＋ 下段に大きい矢印（上げ＝赤↑、下げ＝青↓）、上段右に大きいカウント。
   heel は最後の足踏みだけ、下半身を大きく1枚で見せる。
 音声は元の Shorts（-v3 ではない版、本編の同じ区間）から取る。
-使い方: ENDCARD=3.5 python3 make-shorts-legzoom.py ankle|heel"""
+使い方: ENDCARD=3.5 python3 make-shorts-legzoom.py ankle|heel|heel-fix"""
 import json, os, subprocess, sys
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
@@ -30,9 +30,12 @@ PRESETS = {
               "痛くないところまで、ゆっくり", None),
     "heel": ("20261218-heel-step-zoom", 496.9, 537.6, "20261218-heel-step.mp4", "かかと上げ と 足踏み", "かかと4回 → 足踏み",
              "イスの座面を持っても大丈夫", 522.0),
+    # 2026-12-15 dot監査: 足踏みの「右・左」が足とずれる（00:30〜38）→ 足踏みを外し、かかと4回だけで終える
+    "heel-fix": ("20261218-heel-zoom-fix", 496.9, 521.0, "20261218-heel-step.mp4", "座ったまま かかと上げ", "かかと 4回",
+                 "イスの座面を持っても大丈夫", None),
 }
 HERO_Y = 330
-AUD0 = {"ankle": 373.5, "heel": 491.3}  # 元の Shorts の頭（本編秒）
+AUD0 = {"ankle": 373.5, "heel": 491.3, "heel-fix": 491.3}  # 元の Shorts の頭（本編秒）
 
 def ass_time(s):
     s = max(0.0, s); h = int(s // 3600); m = int(s % 3600 // 60); sec = s % 60
@@ -44,6 +47,10 @@ def wrap(text, n=14):
         cut = [i + 1 for i, ch in enumerate(text[:n + 1]) if ch in "、。"]
         k = cut[-1] if cut and cut[-1] >= n // 2 else n
         lines.append(text[:k]); text = text[k:]
+    if lines and 0 < len(text) <= 2:  # 「す。」だけの行を作らない（dot監査 12/24）: 最後の2行を助詞の後で分け直す
+        t = lines.pop() + text; ks = [i + 1 for i, ch in enumerate(t[:-3]) if ch in "はがをにもでと"]
+        k = min(ks, key=lambda i: abs(i - len(t) / 2)) if ks else len(t) // 2
+        lines.append(t[:k]); text = t[k:]
     return lines + ([text] if text else [])
 
 def arrow(path, up, color):
