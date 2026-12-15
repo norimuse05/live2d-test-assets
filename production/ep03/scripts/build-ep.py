@@ -167,6 +167,10 @@ def wav(path):
 def dur(path):
     with wave.open(path) as w: return w.getnframes() / w.getframerate()
 
+# 語間に無音が無く自動判定が外れる掛け声の分割点上書き（秒）。s03-ankle-cue「上げてー、下げてー。」は
+# 語境界0.83〜0.84秒の浅い谷しか無く、自動判定が語中の1.085秒を選んで「下げ」が切れた（2026-12-15監査）。
+SPLIT_OVERRIDE = {"s03-ankle-cue": [0.835]}
+
 def split_points(path, n):
     if os.path.dirname(path) == PH_DIR:  # 仮の無音: 等分、立ち上がりは各区切りの頭
         d = dur(path); return [(round(d * i / n, 3), round(d * (i + 1) / n, 3), 0.0) for i in range(n)]
@@ -194,6 +198,8 @@ def split_points(path, n):
     gaps = sorted(sorted(gaps, reverse=True)[:n - 1], key=lambda g: g[1])
     assert len(gaps) == n - 1, (path, n, gaps)
     cuts = [0.0] + [(g[1] + g[2]) / 2 * 0.01 for g in gaps] + [len(x) / sr]
+    ov = SPLIT_OVERRIDE.get(os.path.splitext(os.path.basename(path))[0])
+    if ov and len(ov) == n - 1: cuts = [0.0] + ov + [len(x) / sr]
     out = []
     for a, b in zip(cuts, cuts[1:]):
         i = int(a * 100); on = i + np.argmax(loud[i:int(b * 100)])
