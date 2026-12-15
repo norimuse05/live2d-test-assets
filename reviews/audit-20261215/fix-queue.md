@@ -21,3 +21,5 @@
 方針（2026-12-15 12:37 ユーザー承認）: 公開前不良を先に潰す。EP03・膝最優先、次EP04・12/18かかと、12/21 EP05矢印。直らなければ公開保留あり。合図音声は一語ずつ別素材で同期、声作り直しなし。既公開は触らない。首は後屈のみ禁止。Shortsはv5型維持・全部肩に寄せない。数字は+2/10/24/72h記録。制作ホールドは修正分だけ解除。
 
 実施記録（2026-12-15）: EP03新ID 4iz9MVLp2jw（旧eRSoFFOhP0A）、EP04新ID 5Av6eIAFQDE（旧a0iIY0dxYKI）へ予約入れ替え。後処理ジョブ secchan-ep03/ep04/ep05-publish-followup の関連動画先・固定コメント先を新IDへ更新しview確認済み。
+
+実施（2026-12-15）: 膝Shorts修正版入れ替え 新ID 3nVS0VWmAOE（旧oKxdw5yEblg）。後処理ジョブ secchan-ep03-publish-followup-20261216 の本文を新IDに置換、関連動画=新EP03 4iz9MVLp2jw設定対象に含めた。
