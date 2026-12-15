@@ -13,12 +13,16 @@ AUD = os.path.join(REPO, "production/ep01-v3/build/ep01-audio-norm-v3.wav")
 PLAN = json.load(open(os.path.join(REPO, "production/ep01-v3/build/plan-v3.json")))
 SUBS = [{"text": u[0], "start": u[1], "end": u[2]} for s in PLAN["subtitles"] for u in s["units"]]
 PRESETS = {
-    "knee": ("20261216-knee", 431.2, 485.6, (480, 110, 960, 960), "座ったまま 膝伸ばし", "右4回 → 左4回", "膝の裏が痛い方は、伸ばし切らなくて大丈夫"),
+    "knee": ("20261216-knee", 431.2, 485.6, (480, 110, 960, 960), "座ったまま 膝伸ばし", "右3回 → 左3回", "膝の裏が痛い方は、伸ばし切らなくて大丈夫"),
     "ankle": ("20261217-ankle-pump", 373.5, 425.3, (480, 110, 960, 960), "冬の足首パンプ", "つま先 → かかと 各4回", "痛くないところまで、ゆっくり"),
     "heel-step": ("20261218-heel-step", 491.3, 537.6, (480, 110, 960, 960), "かかと上げ と 足踏み", "座ったまま、足をしっかり", "イスの座面を持っても大丈夫"),
     "breath": ("20261220-breath", 99.1, 134.0, (440, 0, 1040, 1040), "寝る前に 深呼吸3回", "鼻から吸って、口から吐く", None),
 }
 HERO_Y = 330
+# 途中から鏡映し帯を使わず元映像のまま切り抜く（Shorts内の秒: 鏡映しの終わり, 元映像の使い始め, 切り抜き）。
+# 膝の左区間は伸ばした足先が x≈1630 まで出て反転帯の外にはみ出すため（2026-12-15 監査 verification.md §2）。
+# 元映像は28.5〜29.0秒で左向き→右向きに座り直すので、その0.5秒は29.0秒のコマで止めて向きの往復を見せない
+SPLIT = {"knee": (28.5, 29.0, (700, 110, 960, 960))}
 
 def ass_time(s):
     s = max(0.0, s); h = int(s // 3600); m = int(s % 3600 // 60); sec = s % 60
@@ -73,7 +77,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
     out = endcard.out_name(os.path.join(HERE, "daily", f"{name}.mp4")); os.makedirs(os.path.dirname(out), exist_ok=True)
-    fl = (f"[0:v]trim={T0}:{T1},setpts=PTS-STARTPTS,split[p][q];[q]crop=880:1080:520:0,hflip[f];[p][f]overlay=520:0,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos[hero0];" + endcard.hero("[hero0]", "[hero]", DUR) + ";"
+    if key in SPLIT:
+        S, S2, (x2, y2, w2, h2) = SPLIT[key]; TS = round(T0 + S, 3); TS2 = round(T0 + S2, 3)
+        heroes = (f"[0:v]split[v1][v2];[v1]trim={T0}:{TS},setpts=PTS-STARTPTS,split[p][q];[q]crop=880:1080:520:0,hflip[f];"
+                  f"[p][f]overlay=520:0,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos[ha];"
+                  f"[v2]trim={TS2}:{T1},setpts=PTS-STARTPTS,tpad=start_duration={S2 - S:.3f}:start_mode=clone,crop={w2}:{h2}:{x2}:{y2},scale=1080:1080:flags=lanczos[hb];[ha][hb]concat=n=2:v=1:a=0[hero0];")
+    else:
+        heroes = f"[0:v]trim={T0}:{T1},setpts=PTS-STARTPTS,split[p][q];[q]crop=880:1080:520:0,hflip[f];[p][f]overlay=520:0,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos[hero0];"
+    fl = (heroes + endcard.hero("[hero0]", "[hero]", DUR) + ";"
           f"color=c=0x4A3626:s=1080x1920:r=30:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v];"
           f"[1:a]atrim={T0}:{T1},asetpts=PTS-STARTPTS,afade=t=out:st={DUR - 0.4}:d=0.4[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", SRC, "-i", AUD,
