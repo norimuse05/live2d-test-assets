@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 round: 3
 reviewers: [claude, codex, gemini, dot]
 ---
