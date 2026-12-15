@@ -4,7 +4,8 @@
   1) 腕を前に上げる×4（第1本目 v3-2 本編 305.9〜330.0、上半身を大きく。冒頭から動いている）
   2) グーパー×4（第1本目の拡大窓用 2048 素材 04_wrists_grip-clean-2048、顔と両手を大きく。本編 282.5〜295.0）
 音声は第1本目 v3-2 完成版（production/ep01-v3/ep01-assembled-v3-2.mp4）の同じ区間。0.3秒クロスフェード。
-使い方: ENDCARD=3.5 python3 make-shorts-arm-grip.py"""
+使い方: ENDCARD=3.5 python3 make-shorts-arm-grip.py（予約版 -v3）
+締めの新しい型の見本: ENDCARD=3.5 ENDCARD_STYLE=v4 python3 make-shorts-arm-grip.py（-v4、最後のグーパー1往復を締めの下で続ける）"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -58,13 +59,13 @@ def main():
             f"{HERO_Y + 20},1\n")
     hdr += "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
     ass = os.path.join(HERE, "build", f"{NAME}.ass")
-    ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
+    ev = endcard.events(ev, DUR, promise="本編は 肩も足も 全身10分"); hdr = endcard.styles(hdr)
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
     out = endcard.out_name(os.path.join(HERE, "daily", f"{NAME}.mp4"))
     fl = [f"[0:v]trim={A[0]}:{A[1]},setpts=PTS-STARTPTS,split[p][q];[q]crop=880:1080:520:0,hflip[f];[p][f]overlay=520:0,"
           f"crop=640:640:640:90,scale=1080:1080:flags=lanczos,fps={FPS},format=yuv420p[va]",
           f"[1:v]trim={G[0] - GRIP_LOCAL0}:{G[1] - GRIP_LOCAL0},setpts=PTS-STARTPTS,crop=760:760:644:260,hflip,scale=1080:1080:flags=lanczos,fps={FPS},format=yuv420p[vg]",
-          f"[va][vg]xfade=transition=fade:duration={XF}:offset={og:.3f}[hero0]", endcard.hero("[hero0]", "[hero]", DUR),
+          f"[va][vg]xfade=transition=fade:duration={XF}:offset={og:.3f}[hero0]", endcard.hero("[hero0]", "[hero]", DUR, loop_from=(og + 8.7) if endcard.STYLE == "v4" else None),
           f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]",
           f"[2:a]atrim=0:{LA},asetpts=PTS-STARTPTS[aa];[3:a]atrim=0:{LG},asetpts=PTS-STARTPTS[ag];"
           f"[aa][ag]acrossfade=d={XF},afade=t=out:st={DUR - 0.4}:d=0.4[a]"]
