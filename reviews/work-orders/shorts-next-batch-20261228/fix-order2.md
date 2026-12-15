@@ -1,5 +1,5 @@
 ---
-status: open
+status: delivered
 reviewers: [claude]
 ---
 # dot再検品 修正2
