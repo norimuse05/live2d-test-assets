@@ -1,6 +1,7 @@
 {
  "ep": "ep03",
  "total": 595.86,
+ "arrows": [],
  "video": [
   {
    "kind": "idle",
@@ -506,13 +507,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 107.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 109.965,
    "label": "s03-ankle-cue"
@@ -520,13 +521,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 112.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 114.965,
    "label": "s03-ankle-cue"
@@ -534,13 +535,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 117.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 119.965,
    "label": "s03-ankle-cue"
@@ -548,13 +549,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 122.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 124.965,
    "label": "s03-ankle-cue"
@@ -562,13 +563,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 127.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 129.965,
    "label": "s03-ankle-cue"
@@ -576,13 +577,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 132.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 134.965,
    "label": "s03-ankle-cue"
@@ -590,13 +591,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 137.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 139.965,
    "label": "s03-ankle-cue"
@@ -604,13 +605,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 142.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 144.965,
    "label": "s03-ankle-cue"
@@ -618,13 +619,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 147.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 149.965,
    "label": "s03-ankle-cue"
@@ -632,13 +633,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 152.12,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 154.965,
    "label": "s03-ankle-cue"
@@ -919,13 +920,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 339.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 341.985,
    "label": "s03-ankle-cue"
@@ -933,13 +934,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 344.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 346.985,
    "label": "s03-ankle-cue"
@@ -947,13 +948,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 349.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 351.985,
    "label": "s03-ankle-cue"
@@ -961,13 +962,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 354.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 356.985,
    "label": "s03-ankle-cue"
@@ -975,13 +976,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 359.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 361.985,
    "label": "s03-ankle-cue"
@@ -989,13 +990,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 364.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 366.985,
    "label": "s03-ankle-cue"
@@ -1003,13 +1004,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 369.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 371.985,
    "label": "s03-ankle-cue"
@@ -1017,13 +1018,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 374.14,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 376.985,
    "label": "s03-ankle-cue"
@@ -1199,13 +1200,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 473.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 476.205,
    "label": "s03-ankle-cue"
@@ -1213,13 +1214,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 478.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 481.205,
    "label": "s03-ankle-cue"
@@ -1227,13 +1228,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 483.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 486.205,
    "label": "s03-ankle-cue"
@@ -1241,13 +1242,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 488.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 491.205,
    "label": "s03-ankle-cue"
@@ -1255,13 +1256,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 493.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 496.205,
    "label": "s03-ankle-cue"
@@ -1269,13 +1270,13 @@
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 498.36,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep03/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 501.205,
    "label": "s03-ankle-cue"
