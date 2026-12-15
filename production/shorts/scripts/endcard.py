@@ -11,12 +11,17 @@
 ENDCARD_STYLE を付けなければ従来（v3型）のまま。出力名は v4 型なら -v4.mp4。"""
 import os, subprocess
 STYLE = os.environ.get("ENDCARD_STYLE", "v3")
+# 2026-12-16 dot検品（shorts-next-batch-20261228/fix-order.md、せい「顔に文字がかかるところは文字の位置をずらしてよい」）:
+# ENDCARD_POS=low で v4 の3段を主役の映像の下側（ひざ〜座面のあたり、y≈1100〜1420）へ。通常・寄りとも同じ位置で鼻・口にかからない
+POS = os.environ.get("ENDCARD_POS", "high")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = float(os.environ.get("ENDCARD", "0") or 0)
 VOICE = os.path.join(HERE, "voice-endcard", "endcard-01.wav")
 STYLES_V4 = ("Style: End1,Noto Sans CJK JP,100,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,22,0,8,60,60,700,1\n"
              "Style: End2,Noto Sans CJK JP,74,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,836,1\n"
              "Style: End3,Noto Sans CJK JP,62,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,16,0,8,60,60,944,1\n")
+if POS == "low":
+    STYLES_V4 = STYLES_V4.replace(",700,1\n", ",1100,1\n").replace(",836,1\n", ",1236,1\n").replace(",944,1\n", ",1336,1\n")
 STYLES = ("Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1\n"
           "Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1\n")
 

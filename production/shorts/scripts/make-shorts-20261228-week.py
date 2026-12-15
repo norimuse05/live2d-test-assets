@@ -9,7 +9,12 @@
 - 変えるのは画角だけ: 比較の組 A=体側伸ばし（12/28 通常 ↔ 1/1 寄り）、B=背伸び（12/30 通常 ↔ 1/3 寄り）。どちらも夜20:00枠・同じ区間・同じ尺
 素材: 第3〜5本目は build-ep.py の字幕なし中間物（/tmp/build-cache/ep0N、EP0N_BUILD で変更可、鏡映し済み）。
       第1本目は reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4（帯 x=520〜1400 を反転して鏡映し）＋音は完成版 v3-2。
-使い方: ENDCARD=3.5 ENDCARD_STYLE=v4 python3 make-shorts-20261228-week.py <key>|all"""
+使い方: ENDCARD=3.5 ENDCARD_STYLE=v4 python3 make-shorts-20261228-week.py <key>|all
+2026-12-16 dot検品の修正（work-orders/shorts-next-batch-20261228/fix-order.md）: FIX=1 で <name>-fix-v4.mp4 を書く（ENDCARD_POS=low と一緒に）
+- 締めで反復を繰り返さない: 最後の区間の映像を本編の続き（戻し→待機）のまま ENDCARD 秒延ばす（音は元の終わりで切る）
+- A組の方向: 前半は右手を上げて左へ、後半は左手を上げて右へ（上帯と左上の札を声に合わせる）
+- 寄り CLOSE_UP を 880角に（体側の横に振る手・背伸びの横に開く手が切れない）。通常は 1040角のまま
+- 1/2朝ひねりは右・左を2回ずつ（305.8〜345.7）、1/3朝は深呼吸をやめて第2本目のゆっくり肩回し（前2回→後ろ2回）"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,12 +25,14 @@ EP01_A = os.path.join(REPO, "production/ep01-v3/ep01-assembled-v3-2.mp4")
 HERO_Y, XF, FPS = 330, 0.3, 30
 FULL = (440, 0, 1040, 1040)      # 通常（全身。上げた手が切れない）
 STD = (480, 110, 960, 960)       # 通常（これまでの全身の画角）
-CLOSE_UP = (600, 0, 720, 720)    # 寄り（上半身。上げた手まで入る）
+CLOSE_UP = (510, 0, 880, 880)    # 寄り（2026-12-16 dot: 720角は体側の切替・背伸びの横開きで手先が切れた -> 880角）
+FIX = os.environ.get("FIX") == "1"
+EP02_B = os.path.join(REPO, "production/ep02/build")  # build-audio-ep02.py / build-video-ep02.py で作る（コミットしない）
 # 膝（横向き）は伸ばした足先まで入るよう、体と足の範囲で切る（右足は画面右へ、左足は画面左へ伸びる）
 # key: (出力名, 回, [(t0, t1), ...], crop, 題字, 2行目, 補足テロップ, 左上の札, 下の本編名, 締めの続きの中身, 締めの下で続ける反復の頭（出力の秒）)
 PRESETS = {
-    "1228": ("20261228-sidebend", "ep05", [(395.9, 444.0)], FULL, "座ったまま 体の横のばし", "右に2回 → 左に2回",
-             "反対側のお尻は浮かさない", "傾けて・止めて・戻す", "本編は 腰まわりをゆっくり10分", "本編は ひねりと背伸びも一緒に", 0.2),
+    "1228": ("20261228-sidebend", "ep05", [(395.9, 444.0)], FULL, "座ったまま 体の横のばし", "左へ2回 → 右へ2回",
+             "反対側のお尻は浮かさない", None, "本編は 腰まわりをゆっくり10分", "本編は ひねりと背伸びも一緒に", 0.2),
     "1229am": ("20261229-morning-breath", "ep03", [(69.6, 99.84)], STD, "朝の 深呼吸", "腕を広げて 3回",
                "肩が痛い方は、上がるところまで", None, "本編は 膝をいたわる10分", "本編は 膝と足首も一緒に", 0.2),
     "1229": ("20261229-knee-right", "ep03", [(208.9, 239.3)], (600, 90, 900, 900), "座ったまま 膝伸ばし", "右足 5回",
@@ -36,16 +43,20 @@ PRESETS = {
                "膝の裏が痛い方は、伸ばし切らなくて大丈夫", None, "本編は 膝をいたわる10分", "本編は 右足とかかとも一緒に", 0.3),
     "1231": ("20261231-elbow", "ep01", [(343.9, 367.9)], (500, 20, 920, 920), "座ったまま 肘の曲げ伸ばし", "曲げて・伸ばす 4回",
              "肩が痛い方は、小さく動かして大丈夫", None, "本編は 座ったまま全身10分", "本編は 首・肩・足まで一緒に", 0.1),
-    "0101": ("20270101-sidebend-close", "ep05", [(395.9, 444.0)], CLOSE_UP, "座ったまま 体の横のばし", "右に2回 → 左に2回",
-             "反対側のお尻は浮かさない", "傾けて・止めて・戻す", "本編は 腰まわりをゆっくり10分", "本編は ひねりと背伸びも一緒に", 0.2),
-    "0102am": ("20270102-morning-twist", "ep05", [(285.6, 305.8), (335.6, 345.8)], STD, "朝の 体のひねり", "右 → 左",
+    "0101": ("20270101-sidebend-close", "ep05", [(395.9, 444.0)], CLOSE_UP, "座ったまま 体の横のばし", "左へ2回 → 右へ2回",
+             "反対側のお尻は浮かさない", None, "本編は 腰まわりをゆっくり10分", "本編は ひねりと背伸びも一緒に", 0.2),
+    "0102am": ("20270102-morning-twist", "ep05", [(305.6, 345.8)], STD, "朝の 体のひねり", "右・左 2回ずつ",
                "お尻はイスにつけたまま", "息は止めずに\\N膝は内側に倒さない", "本編は 腰まわりをゆっくり10分", "本編は 骨盤と体の横も一緒に", 0.2),
     "0103": ("20270103-backstretch-close", "ep05", [(457.2, 484.4)], CLOSE_UP, "座ったまま 背伸び", "伸ばして・止めて・下ろす 3回",
              "肩が痛い方は、上がるところまで", None, "本編は 腰まわりをゆっくり10分", "本編は 体の横のばしも一緒に", 0.2),
-    "0103am": ("20270103-morning-breath-cool", "ep04", [(520.1, 550.3)], STD, "朝の ゆっくり深呼吸", "腕を広げて 3回",
-               "肩が痛い方は、上がるところまで", None, "本編は 朝起きてすぐ10分", "本編は 足・手・背中・肩の順に", 0.2),
+    "0103am": ("20270103-morning-shoulder-slow", "ep02", [(489.2, 521.3)], (500, 20, 920, 920), "朝の ゆっくり肩回し", "前に2回 → 後ろに2回",
+               "痛い方は、小さく回して大丈夫", None, "本編は 肩と首をゆっくり動かす10分", "本編は 首を向ける・倒すも一緒に", 0.2),
 }
-EXTRA_DIGITS = {"1231": [(str(i + 1), 344.03 + 6 * i, 349.85 + 6 * i) for i in range(4)]}  # 第1本目の肘は plan に数字が無い
+# 左上の札（区間の頭からの秒）: A組は声「今度は、左手を上に上げて、右へ傾けます」（出力23.5秒）で切り替える
+SIDES = {k: [(0, 23.5, "右手を上げて　左へ"), (23.5, 99, "左手を上げて　右へ")] for k in ("1228", "0101")}
+SIDES["0103am"] = [(0, 13.7, "前に回す"), (13.7, 99, "後ろに回す")]  # 「前に、二回」の声の前（静止気味）は外して「いち」から。後ろは声「後ろに、二回」で切替
+EXTRA_DIGITS = {"1229am": [(str(i + 1), 69.84 + 10 * i, 79.74 + 10 * i) for i in range(3)],  # 深呼吸も大きい連番（dot 2026-12-16）
+                "1231": [(str(i + 1), 344.03 + 6 * i, 349.85 + 6 * i) for i in range(4)]}  # 第1本目の肘は plan に数字が無い
 # 1/2 20:00 は足首（横から見た2段構成）: make-shorts-legzoom-ep04.py（別スクリプト）
 
 def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
@@ -66,6 +77,9 @@ def wrap(text, n=14):
     return lines + ([text] if text else [])
 
 def plan(ep):
+    if ep == "ep02":
+        p = json.load(open(os.path.join(EP02_B, "plan-ep02.json")))
+        return p["subtitles"], p["digits"]
     if ep == "ep01":
         p = json.load(open(os.path.join(REPO, "production/ep01-v3/build/plan-v3.json")))
         subs = [{"text": u[0], "start": u[1], "end": u[2]} for s in p["subtitles"] for u in s["units"]]
@@ -75,11 +89,13 @@ def plan(ep):
 
 def main(key):
     name, ep, segs, (x, y, w, h), title, title2, note, side, foot2, promise, loop0 = PRESETS[key]
+    if FIX and key != "0103am": name += "-fix"
     subs, digits = plan(ep)
     digits = digits + [{"text": a, "start": b, "end": c} for a, b, c in EXTRA_DIGITS.get(key, [])]
     ev, ins, fl, off, n = [], [], [], 0.0, len(segs)
     for i, (t0, t1) in enumerate(segs):
         L = round(t1 - t0, 3)
+        LV = L + (endcard.EXT + 0.4 if FIX and i == n - 1 else 0)  # 締めは本編の続き（戻し→待機）をそのまま見せる
         for s in subs:
             if t0 - 0.05 <= s["start"] < t1 - 0.15:
                 lines = wrap(s["text"]); tot = sum(len(l) for l in lines)
@@ -90,13 +106,14 @@ def main(key):
         for d in digits:
             if t0 - 0.05 <= d["start"] < t1 - 0.3: ev.append((max(0, d["start"] - t0) + off, min(d["end"], t1) - t0 + off, "Digit", d["text"]))
         if ep == "ep01":
-            ins += ["-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", EP01_V, "-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", EP01_A]
-            fl.append(f"[{2 * i}:v]trim=0:{L:.3f},setpts=PTS-STARTPTS,split[p{i}][q{i}];[q{i}]crop=880:1080:520:0,hflip[f{i}];[p{i}][f{i}]overlay=520:0,"
+            ins += ["-ss", str(t0), "-t", f"{LV + 0.5:.3f}", "-i", EP01_V, "-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", EP01_A]
+            fl.append(f"[{2 * i}:v]trim=0:{LV:.3f},setpts=PTS-STARTPTS,split[p{i}][q{i}];[q{i}]crop=880:1080:520:0,hflip[f{i}];[p{i}][f{i}]overlay=520:0,"
                       f"crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos,fps={FPS}[v{i}]")
         else:
-            ins += ["-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", os.path.join(B[ep], f"{ep}-main-silent.mp4"),
-                    "-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", os.path.join(B[ep], f"{ep}-audio-norm.wav")]
-            fl.append(f"[{2 * i}:v]trim=0:{L:.3f},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos,fps={FPS}[v{i}]")
+            bd = EP02_B if ep == "ep02" else B[ep]
+            ins += ["-ss", str(t0), "-t", f"{LV + 0.5:.3f}", "-i", os.path.join(bd, f"{ep}-main-silent.mp4"),
+                    "-ss", str(t0), "-t", f"{L + 0.5:.3f}", "-i", os.path.join(bd, f"{ep}-audio-norm.wav")]
+            fl.append(f"[{2 * i}:v]trim=0:{LV:.3f},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale=1080:1080:flags=lanczos,fps={FPS}[v{i}]")
         fl.append(f"[{2 * i + 1}:a]atrim=0:{L:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=mono[a{i}]")
         sg = off; off += L - (XF if i < n - 1 else 0)
         if i == 0: vl, al = "[v0]", "[a0]"
@@ -106,6 +123,7 @@ def main(key):
     DUR = round(off, 3)
     ev += [(0, DUR, "Title", title), (0, DUR, "Title2", title2), (0, DUR, "Foot", "セッちゃんのイス体操"), (0, DUR, "Foot2", foot2), (0, DUR, "Note", note)]
     if side: ev.append((0, min(10.0, DUR), "Side2", side))
+    for a, b, tx in SIDES.get(key, []): ev.append((a, min(b, DUR), "Side2", tx))
     hdr = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "make-shorts-daily-ep01.py")).read()
     hdr = hdr[hdr.index('"""[Script Info]') + 3: hdr.index('[Events]\nFormat')]
     hdr += ("Style: Side2,Noto Sans CJK JP,56,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,7,30,30,"
@@ -115,7 +133,7 @@ def main(key):
     ev = endcard.events(ev, DUR, promise=promise); hdr = endcard.styles(hdr)
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
     out = endcard.out_name(os.path.join(HERE, "daily", f"{name}.mp4"))
-    fl.append(f"{vl}null[hero0]"); fl.append(endcard.hero("[hero0]", "[hero]", DUR, loop_from=loop0))
+    fl.append(f"{vl}null[hero0]"); fl.append("[hero0]null[hero]" if FIX else endcard.hero("[hero0]", "[hero]", DUR, loop_from=loop0))
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]")
     fl.append(f"{al}afade=t=in:d=0.05,afade=t=out:st={DUR - 0.4:.3f}:d=0.4[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]",

@@ -8,7 +8,10 @@
 使い方: ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py
 2026-12-15 dot監査: 第3本目の足首の掛け声「下げて」が語の途中で切れていた（build-ep.py split_points が 1.085 秒で分割）。
   修正版は分割点 0.835 秒の音声（ea059cc 以降の build-ep.py で作り直した中間物）を使い、NAME=20261224-tv-ankle-heel-zoom-fix で書き出す:
-  EP03_BUILD=<作り直した中間物> NAME=20261224-tv-ankle-heel-zoom-fix ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py"""
+  EP03_BUILD=<作り直した中間物> NAME=20261224-tv-ankle-heel-zoom-fix ENDCARD=3.5 python3 make-shorts-legzoom-ep03.py
+2026-12-16 dot検品（work-orders/shorts-next-batch-20261228/fix-order.md）: FIX=1（ENDCARD_POS=low と一緒に）で 20270102-ankle-zoom-fix-v4.mp4:
+  締めは7回目に見える反復をやめ、最後の「下げて」の後の止まった足を見せる（矢印・カウントは締めの前に消す）。
+  「上げてー」の後ろに残る「下げ」の頭の息（スッ）を、各「上げてー」の 0.76〜0.84 秒（声ファイル内）で消す。"""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
 import importlib.util
@@ -25,6 +28,8 @@ NAME, TITLE, TITLE2, NOTE, FOOT2 = "20270102-ankle-zoom", "座ったまま 足�
 PROMISE, LOOP = "本編は 手・背中・肩も一緒に", 0.3
 XF = 0.3
 BUILD = lz.BUILD
+FIX = os.environ.get("FIX") == "1"
+if FIX: NAME += "-fix"
 
 def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
 
@@ -47,6 +52,7 @@ def seg_hero(i, src_t0, L, groups, preview_clip=None):
         arrows = []
     else:
         pt, arrows = lz.panel_track(src_t0, src_t0 + L, groups)
+        if FIX: arrows = [(a, min(b, L - 0.75), k, c) for a, b, k, c in arrows if a < L - 1.0]
     up, dn = os.path.join(BUILD, "arrow-up.png"), os.path.join(BUILD, "arrow-down.png")
     fl = [f"[0:v]trim={src_t0}:{src_t0 + L:.3f},setpts=PTS-STARTPTS,crop=600:300:660:680,scale=1080:540:flags=lanczos[top]",
           "[1:v]setpts=PTS-STARTPTS[bot]", "[top][bot]vstack[s0]"]
@@ -104,7 +110,15 @@ def main():
     al = "[a0]"
     for k in range(1, len(heroes)):
         fl.append(f"{al}[a{k}]acrossfade=d={XF}[ax{k}]"); al = f"[ax{k}]"
-    fl.append(f"{vl}null[hero0]"); fl.append(endcard.hero("[hero0]", "[hero]", DUR, loop_from=LOOP))
+    if FIX:  # 締め: 最後のコマ（足を下ろしたところ）で止めて延ばす
+        fl.append(f"{vl}trim=0:{DUR - 0.7:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={endcard.EXT + 1.4}[hero]")  # 横図が終わる直前のコマで止める
+        mutes = [e["start"] - SEGS[0][0] for e in PL["audio"] if e["label"] == "s03-ankle-cue" and e["a"] == 0.0 and SEGS[0][0] - 0.5 <= e["start"] < SEGS[0][1]]
+        al2 = al
+        for k, m in enumerate(mutes):
+            fl.append(f"{al2}volume=0:enable='between(t,{max(0, m + 0.76):.3f},{m + 0.86:.3f})'[am{k}]"); al2 = f"[am{k}]"
+        al = al2
+    else:
+        fl.append(f"{vl}null[hero0]"); fl.append(endcard.hero("[hero0]", "[hero]", DUR, loop_from=LOOP))
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]")
     fl.append(f"{al}afade=t=out:st={DUR - 0.4}:d=0.4[a]")
     out = endcard.out_name(os.path.join(HERE, "daily", f"{NAME}.mp4"))
