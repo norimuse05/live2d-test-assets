@@ -66,7 +66,8 @@ CAUTION = {"s01-cautions-02": "痛いところはお休み。気分が悪けれ�
 if EP == "ep03":
     CAUTION["s01-cautions-04"] = "膝が痛む日・腫れている日は、見るだけで"
 elif EP == "ep05":
-    CAUTION["s01-cautions-04"] = "腰が痛む日は、動かす幅を小さく"; CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
+    # 痛い時の案内は「お休み」に統一（2026-12-15監査）。s01-cautions-04 は前半「今日は腰を動かします。」だけ使い、要約帯は出さない
+    CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
 else:
     CAUTION.pop("s01-cautions-05"); CAUTION["s00-opening-03"] = "めまい・ふらつきがある日はお休み"
 
@@ -100,7 +101,7 @@ elif EP == "ep05":
     SD = ["s07-sidebend-cue", "s07-sidebend-hold", "s07-sidebend-return"]
     BLOCKS = [
         ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
-        ("お約束", None, S(*[f"s01-cautions-0{i}" for i in range(1, 8)])),
+        ("お約束", None, S(*[f"s01-cautions-0{i}" if i != 4 else "s01-cautions-04-short" for i in range(1, 8)])),
         ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
         ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01", "s03-shrug-02") + R("shrug", 6, "s03-shrug-cue", panel=True)),
         ("小話1", None, T(1)),
@@ -142,6 +143,7 @@ else:
     ]
 LINE_GAP, BLOCK_GAP = 0.5, 2.0
 # 台本と声が違う行（声に合わせる）: 第3本目の笑いの一言は TTS が1文目だけ（01e6901）
+TELOP_LEFT = {"体の横のばし"} if EP == "ep05" else set()
 OVERRIDE = {"s05-rest-02": "私も、買い物袋を持って歩くと、膝が笑います。"} if EP == "ep03" else {}
 
 # ---------- 声 ----------
@@ -226,6 +228,7 @@ def texts():
     if EP == "ep05":  # 声の読み文（line_inventory.csv）を表記に戻して使う。声が無い行は EXTRA05
         out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
         out.update(EXTRA05)
+        out["s01-cautions-04-short"] = "今日は腰を動かします。"  # s01-cautions-04 の前半1.9秒（後半「腰が痛む日は小さく」は外した）
         out["s07-sidebend-01"] = "次は、体の横を伸ばします。右手を上に上げて、左手は、イスの横に下ろします。"  # 録り直し（4365fc7）。inventory の文は旧版のまま
         TEXTS.update(out); return out
     """表示文言: 確定台本（script-<ep>-final.md の本文）の「」行を順に、BLOCKS の声ファイルの初出順に対応させる"""
@@ -374,7 +377,9 @@ def build_ass(pl):
             lines = v2.wrap2(p); pe = tt + (t1 - t0) * w
             assert all(len(l) <= 20 for l in lines) and len(lines) <= 2, (lab, lines)
             ev.append((tt, pe, "Subtitle" if len(lines) == 2 else "Subtitle1", "\\N".join(v2.esc(l) for l in lines))); tt = pe
-    for x in pl["telops"]: ev.append((x["start"], x["end"], "ExerciseName", v2.esc(x["text"])))
+    for x in pl["telops"]:  # 腕を真上に上げる段は見出しが指先にかかるので左上へ（2026-12-15監査 06:42〜46）
+        pos = "{\\an7\\pos(80,36)}" if x["text"] in TELOP_LEFT else ""
+        ev.append((x["start"], x["end"], "ExerciseName", pos + v2.esc(x["text"])))
     for x in pl["notes"]: ev.append((x["start"], x["end"], "NeckNote", v2.esc(x["text"])))
     for x in pl["digits"]: ev.append((x["start"], x["end"], "CountDigit", x["text"]))
     ev.sort(key=lambda e: (e[0], e[2]))
@@ -489,12 +494,13 @@ def build_overlays(pl):
             f"[p][1:v]overlay=0:0,format=yuv420p[out]", "-map", "[out]", "-c:v", "libx264", "-crf", "16", "-r", str(FPS), out])
         meta.append({"file": out, "start": w["start"], "end": w["end"]})
     if pl.get("arrows"):
-        for name, txt, d in (("fwd", "前へ", 1), ("back", "後ろへ", -1)):
+        # 横向き小窓の見本は左向き（顔が画面左）なので、前＝左向きの矢印（2026-12-15監査 03:20/03:23 で逆と指摘）
+        for name, txt, d in (("fwd", "前へ", -1), ("back", "後ろへ", 1)):
             arrow(txt, d, os.path.join(od, f"arrow-{name}.png"))
     return meta
 
 def arrow(text, d, path):
-    """骨盤の前後の大きい矢印（横向き小窓のすぐ下、右＝顔の向き＝前）。幅 420"""
+    """骨盤の前後の大きい矢印（横向き小窓のすぐ下）。d=1 で右向き、-1 で左向き。幅 420"""
     W, H = 420, 170; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
     body = [(40, 55), (290, 55), (290, 20), (400, 85), (290, 150), (290, 115), (40, 115)]
     if d < 0: body = [(W - x, y) for x, y in body]
