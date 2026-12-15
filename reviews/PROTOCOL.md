@@ -11,7 +11,7 @@
 | ノリ（MUSE） | 進行役。briefを立てる、ラウンドを進める、決定記録をまとめる。Codex を起動する | `brief.md`、`review-nori.md`、`roundN-nori.md`、`decision-final.md`、`codex-*.md` |
 | Codex | 制作の実装役＋制作目線のレビュー。実測・証拠の提出 | `review-codex.md`、`roundN-codex.md`、`reports/` 配下 |
 | Claude | レビュー役。論点の整理、決定や指示との照合、割れた意見への結論案 | `review-claude.md`、`roundN-claude.md` |
-| dot | 監査役。実映像・実音声を直接見聞きしての検証（2026-12-15監査で有効と確認）。リポジトリを定期読みしない。ノリがサブエージェントとして起動し、briefと素材パスを渡す。回答は dot 自身が `review-dot.md`（ラウンド2以降 `roundN-dot.md`）に書き込んでノリへ送る。commit/pushはノリがやる（同時push事故回避） | `review-dot.md`、`roundN-dot.md`（dotが書き、ノリがpush） |
+| dot | 監査役。実映像・実音声を直接見聞きしての検証（2026-12-15監査で有効と確認）。リポジトリを1時間ごとに読み取る（2026-12-15設定）。`status: open` かつ `reviewers` に `dot` がある brief が合図で、briefと実素材を自分で読む。回答は dot 自身が `review-dot.md`（ラウンド2以降 `roundN-dot.md`）に書き込んでノリへ要点を送る。未pushならcommit/pushはノリがやる（同時push事故回避） | `review-dot.md`、`roundN-dot.md`（dotが書き、ノリがpush） |
 | Gemini | レビュー役。動画・画像を見ての批評、別モデル系統の視点。リポジトリ本文は読めない（2026-12-10確認: URL取得不可、GitHub連携のコードインポートは本体が100MB上限超、reviews/のみのミラー live2d-test-reviews はインポートできてもファイル一覧のみで本文参照不可）。議題本文と素材はノリが渡し、回答はノリが中継して転記する | `review-gemini.md`、`roundN-gemini.md`（ノリ転記） |
 
 **他者のファイルは編集しない。** 反対・賛成は自分のファイルの末尾「他者レビューへの所見」に書く（これまでどおり）。
@@ -44,7 +44,7 @@ reviewers: [claude, codex]   # 今回レビューを出してほしい人（nori
 
 Claude と Codex は、それぞれ定期的にリポジトリを見に行く（Claude は1時間おき。Codex は起動している時間帯に限り、20分おきを目安とする。ノリ側の見張りウォッチャーも30分おき）。毎回の手順は同じ。
 
-Gemini は定期読みをしない。dot は1時間ごとにリポジトリを読み取る（2026-12-15設定）。`reviewers` に `dot` がある brief は、ノリが dot を起動して実素材を検証させ、dotが自分のファイルに書き込んでノリへ送り、ノリがpushする。`reviewers` に `gemini` がある brief は、ノリが議題本文（貼り付けまたはファイル添付）と素材（動画・画像等）を Gemini へ渡し、回答全文を `review-gemini.md`（ラウンド2以降は `roundN-gemini.md`）に転記して push する。転記である旨と取得日時を冒頭に書く。Gemini がレート制限に当たった回は無理に再試行せず、そのラウンドは見送るか後日に回す。未公開の本編素材そのものは Gemini へ渡さない（試用クリップ等のラフ素材は、せいたろうの承認がある場合のみ）。
+Gemini は定期読みをしない。dot は1時間ごとにリポジトリを読み取る（2026-12-15設定）。`reviewers` に `dot` がある brief は、dot が1時間ごとの読み取りで拾って実素材を検証し、自分のファイルに書き込んでノリへ要点を送る。未pushならノリがpushする。`reviewers` に `gemini` がある brief は、ノリが議題本文（貼り付けまたはファイル添付）と素材（動画・画像等）を Gemini へ渡し、回答全文を `review-gemini.md`（ラウンド2以降は `roundN-gemini.md`）に転記して push する。転記である旨と取得日時を冒頭に書く。Gemini がレート制限に当たった回は無理に再試行せず、そのラウンドは見送るか後日に回す。未公開の本編素材そのものは Gemini へ渡さない（試用クリップ等のラフ素材は、せいたろうの承認がある場合のみ）。
 
 1. `git pull` で最新にする。
 2. `status: open` かつ `reviewers` に自分の名前がある brief を探す。
