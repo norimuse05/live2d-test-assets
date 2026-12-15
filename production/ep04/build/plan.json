@@ -1,6 +1,7 @@
 {
  "ep": "ep04",
  "total": 597.18,
+ "arrows": [],
  "video": [
   {
    "kind": "idle",
@@ -120,7 +121,8 @@
    "kind": "hold",
    "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
    "start": 190.16,
-   "dur": 6.76
+   "dur": 6.76,
+   "hold": 0.8
   },
   {
    "kind": "clip",
@@ -150,7 +152,8 @@
    "kind": "hold",
    "src": "reports/ep04-motion/video/grip-4s-1080p.mp4",
    "start": 212.92,
-   "dur": 2.58
+   "dur": 2.58,
+   "hold": 0.8
   },
   {
    "kind": "clip",
@@ -540,13 +543,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 95.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 98.245,
    "label": "s03-ankle-cue"
@@ -554,13 +557,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 100.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 103.245,
    "label": "s03-ankle-cue"
@@ -568,13 +571,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 105.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 108.245,
    "label": "s03-ankle-cue"
@@ -582,13 +585,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 110.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 113.245,
    "label": "s03-ankle-cue"
@@ -596,13 +599,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 115.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 118.245,
    "label": "s03-ankle-cue"
@@ -610,13 +613,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 120.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 123.245,
    "label": "s03-ankle-cue"
@@ -624,13 +627,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 125.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 128.245,
    "label": "s03-ankle-cue"
@@ -638,13 +641,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 130.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 133.245,
    "label": "s03-ankle-cue"
@@ -652,13 +655,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 135.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 138.245,
    "label": "s03-ankle-cue"
@@ -666,13 +669,13 @@
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
    "a": 0.0,
-   "b": 1.085,
+   "b": 0.835,
    "start": 140.4,
    "label": "s03-ankle-cue"
   },
   {
    "file": "production/ep04/voice/s03-ankle-cue.wav",
-   "a": 1.085,
+   "a": 0.835,
    "b": 1.6,
    "start": 143.245,
    "label": "s03-ankle-cue"
@@ -1087,225 +1090,225 @@
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 367.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 368.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 368.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 369.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 369.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 370.285,
+   "start": 370.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 371.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 372.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 372.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 373.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 373.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 374.285,
+   "start": 374.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 375.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 376.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 376.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 377.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 377.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 378.285,
+   "start": 378.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 379.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 380.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 380.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 381.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 381.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 382.285,
+   "start": 382.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 383.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 384.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 384.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 385.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 385.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 386.285,
+   "start": 386.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 387.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 388.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 388.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 389.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 389.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 390.285,
+   "start": 390.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 391.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 392.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 392.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 393.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 393.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 394.285,
+   "start": 394.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 395.03,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 396.285,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 396.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 397.285,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 397.28,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 398.285,
+   "start": 398.28,
    "label": "s07-march-cue"
   },
   {
@@ -1318,141 +1321,141 @@
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 401.29,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 402.545,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 402.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 403.545,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 403.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 404.545,
+   "start": 404.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 405.29,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 406.545,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 406.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 407.545,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 407.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 408.545,
+   "start": 408.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 409.29,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 410.545,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 410.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 411.545,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 411.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 412.545,
+   "start": 412.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 413.29,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 414.545,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 414.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 415.545,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 415.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 416.545,
+   "start": 416.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
    "a": 0.0,
-   "b": 0.425,
+   "b": 0.6,
    "start": 417.29,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.425,
-   "b": 0.665,
-   "start": 418.545,
+   "a": 0.6,
+   "b": 1.02,
+   "start": 418.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 0.665,
-   "b": 1.345,
-   "start": 419.545,
+   "a": 1.02,
+   "b": 1.3,
+   "start": 419.54,
    "label": "s07-march-cue"
   },
   {
    "file": "production/ep04/voice/s07-march-cue.wav",
-   "a": 1.345,
+   "a": 1.3,
    "b": 1.92,
-   "start": 420.545,
+   "start": 420.54,
    "label": "s07-march-cue"
   },
   {
@@ -3056,12 +3059,12 @@
   {
    "m": "wrist-r",
    "start": 196.92,
-   "end": 200.92
+   "end": 212.92
   },
   {
    "m": "wrist-l",
    "start": 215.5,
-   "end": 219.5
+   "end": 231.5
   }
  ],
  "notes": [],

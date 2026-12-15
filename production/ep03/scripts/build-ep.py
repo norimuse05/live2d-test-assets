@@ -169,7 +169,9 @@ def dur(path):
 
 # 語間に無音が無く自動判定が外れる掛け声の分割点上書き（秒）。s03-ankle-cue「上げてー、下げてー。」は
 # 語境界0.83〜0.84秒の浅い谷しか無く、自動判定が語中の1.085秒を選んで「下げ」が切れた（2026-12-15監査）。
-SPLIT_OVERRIDE = {"s03-ankle-cue": [0.835]}
+# s07-march-cue「右、左、右、左」も自動判定が語中（0.425/0.665/1.345）で切って「み／ぎひ／だり」と割れた（2026-12-15監査）。
+# 包絡の谷: 右0.25〜0.59／左0.60〜1.01／右1.02〜1.29／左1.30〜1.75
+SPLIT_OVERRIDE = {"s03-ankle-cue": [0.835], "s07-march-cue": [0.60, 1.02, 1.30]}
 
 def split_points(path, n):
     if os.path.dirname(path) == PH_DIR:  # 仮の無音: 等分、立ち上がりは各区切りの頭
@@ -336,7 +338,8 @@ def plan():
                 if pn:
                     panels.append({"m": m, "onsets": [round(r0 + per * r, 3) for r in range(n)], "period": per})
                 if wn:
-                    windows.append({"m": m, "start": round(r0, 3), "end": round(r0 + per, 3)})
+                    # 見本の小窓は全回出し続ける（1回目だけで消えていた、2026-12-15監査 03:16.92/03:35.50）
+                    windows.append({"m": m, "start": round(r0, 3), "end": round(r0 + per * n, 3)})
         if tel:
             telops.append({"text": tel, "start": round(b0, 3), "end": round(t, 3)})
         blocks.append({"name": name, "start": round(b0, 2), "dur": round(t - b0, 2)})
@@ -481,7 +484,7 @@ def build_overlays(pl):
     for i, w in enumerate(pl["windows"]):
         d = w["end"] - w["start"]
         out = os.path.join(od, f"window-{i + 1:02d}-{w['m']}.mp4")
-        ff(["-i", P(WINDOW[w["m"]]), "-i", bw, "-filter_complex",
+        ff(["-stream_loop", "-1", "-i", P(WINDOW[w["m"]]), "-i", bw, "-filter_complex",
             f"[0:v]crop=1048:1048:500:330,scale=460:460:flags=lanczos,fps={FPS},trim=0:{d},setpts=PTS-STARTPTS,pad=460:516:0:56[p];"
             f"[p][1:v]overlay=0:0,format=yuv420p[out]", "-map", "[out]", "-c:v", "libx264", "-crf", "16", "-r", str(FPS), out])
         meta.append({"file": out, "start": w["start"], "end": w["end"]})
@@ -532,6 +535,9 @@ if __name__ == "__main__":
     if "--reuse-video" in sys.argv:  # 字幕・音声だけ直したとき（映像の並びが同じ場合のみ）
         main = os.path.join(BUILD, f"{EP}-main-silent.mp4"); od = os.path.join(BUILD, "overlays")
         ov = json.load(open(os.path.join(BUILD, "overlays.json")))
+    elif "--reuse-main" in sys.argv:  # 本体映像は同じで、小窓・パネルだけ作り直すとき
+        main = os.path.join(BUILD, f"{EP}-main-silent.mp4"); ov = build_overlays(pl)
+        json.dump(ov, open(os.path.join(BUILD, "overlays.json"), "w"), indent=1)
     else:
         main = build_video(pl); ov = build_overlays(pl); json.dump(ov, open(os.path.join(BUILD, "overlays.json"), "w"), indent=1)
     print("wrote", build_final(pl, ov, ass, norm, main))
