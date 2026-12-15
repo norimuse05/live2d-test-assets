@@ -1,6 +1,6 @@
 ---
 status: open
-round: 2
+round: 3
 reviewers: [claude, codex, gemini, dot]
 ---
 
