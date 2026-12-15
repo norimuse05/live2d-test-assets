@@ -35,7 +35,7 @@ def events(ev, dur, promise=None):
           for a, b, st, tx in ev if st in static or a < dur - 0.15]
     if STYLE == "v4":
         # 締めの間は字幕・補足を消して3段だけにする（文字が重ならない）。続きの中身が無いときは2段
-        ev = [e for e in ev if e[2] in static or e[1] <= dur - 0.3] + []
+        ev = [(a, b if st in static else min(b, dur - 0.3), st, tx) for a, b, st, tx in ev if st in static or a < dur - 0.3]
         out = [(dur - 0.3, T + 0.1, "End1", "{\\fad(250,0)}続きは10分の本編で")]
         if promise: out.append((dur - 0.3, T + 0.1, "End2", "{\\fad(250,0)}" + promise))
         out.append((dur - 0.3, T + 0.1, "End3" if promise else "End2", "{\\fad(250,0)}▼ 画面の下の文字を押してね"))
