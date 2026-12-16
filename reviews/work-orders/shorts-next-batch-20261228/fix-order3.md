@@ -1,5 +1,5 @@
 ---
-status: open
+status: delivered
 reviewers: [claude]
 ---
 # 修正3

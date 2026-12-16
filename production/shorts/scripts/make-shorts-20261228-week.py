@@ -64,15 +64,21 @@ SIDES = {}
 TITLE2_SWITCH = {k: [(0, 23.5, "右手を上げて 左へ 2回"), (23.5, 99, "左手を上げて 右へ 2回")] for k in ("1228", "0101")}
 SIDES["0103am"] = [(0, 13.7, "前に回す"), (13.7, 16.1, "次は 後ろ"), (16.1, 99, "後ろに回す")]  # 「前に、二回」の声の前（静止気味）は外して「いち」から
 # 1/3朝: 置き直す数の声（本編の秒, ファイル）
-RECOUNT = {"0103am": [(489.3, "count-ichi"), (497.3, "count-ni"), (505.3, "count-ichi"), (513.3, "count-ni")]}
+RECOUNT = {"0103am": [(489.3, "talk-ichi"), (497.3, "count-ni"), (505.3, "talk-ichi", 6), (513.3, "count-ni")]}  # 3つ目の数字: 仕上げの loudnorm（動的）でここだけ約6dB下がるので先に上げておく
+# 2026-12-16 dot round3: 語頭を持ち上げても count-ichi は「ち」に聞こえる（この声の「い」は「ち」より12dB弱い）
+# -> 「いち」は第5本目の小話「一枚一枚、…」（ep05/voice/s-talk2-05.wav）の文頭 0.27〜0.53秒（「い」と「ち」がほぼ同じ強さ、次の「ま」の前で切る）
+RECOUNT_SRC = {"talk-ichi": ("production/ep05/voice/s-talk2-05.wav", 0.27, 0.53, 0), "count-ni": ("production/ep02/voice/count-ni.wav", 0, None, 11),
+               "count-ichi": ("production/ep02/voice/count-ichi.wav", 0, None, 11)}
 
 def recount_wav(name):
     """count-ichi/ni の語頭（い／に の立ち上がり 0.13秒）を +11dB 持ち上げ、全体を話し声（有声部 RMS −9dBFS）にそろえる"""
     import numpy as np, wave
-    src = os.path.join(REPO, "production/ep02/voice", name + ".wav")
-    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "0", "-i", src, "-ac", "1", "-ar", "48000", "-f", "s16le", "-"], capture_output=True).stdout, np.int16).astype(float) / 32768
+    rel, ta, tb, boost = RECOUNT_SRC[name]
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "0", "-i", os.path.join(REPO, rel), "-ac", "1", "-ar", "48000", "-f", "s16le", "-"], capture_output=True).stdout, np.int16).astype(float) / 32768
+    x = x[int(ta * 48000): None if tb is None else int(tb * 48000)].copy(); fd = 480
+    x[:fd] *= np.linspace(0, 1, fd); x[-fd:] *= np.linspace(1, 0, fd)
     g = np.ones(len(x)); n0, n1 = int(0.09 * 48000), int(0.14 * 48000)
-    g[:n0] = 10 ** (11 / 20); g[n0:n1] = np.linspace(10 ** (11 / 20), 1, n1 - n0); x = x * g
+    g[:n0] = 10 ** (boost / 20); g[n0:n1] = np.linspace(10 ** (boost / 20), 1, n1 - n0); x = x * g
     w = 480; r = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)]); act = r[r > r.max() * 0.3]
     x *= 10 ** (-9 / 20) / np.sqrt(np.mean(act ** 2)); x *= min(1.0, 0.85 / np.abs(x).max())
     out = os.path.join(HERE, "build", f"recount-{name}.wav")
@@ -162,11 +168,11 @@ def main(key):
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]")
     if key in RECOUNT:
         t0 = segs[0][0]; k0 = ins.count("-i")
-        for j, (tc, nm) in enumerate(RECOUNT[key]):
+        for j, (tc, nm, *gd) in enumerate(RECOUNT[key]):
             c = tc - t0
             fl.append(f"{al}volume=0:enable='between(t,{max(0, c - 0.05):.3f},{c + 1.0:.3f})'[rm{j}]"); al = f"[rm{j}]"
             ins += ["-i", recount_wav(nm)]; ms = int(round(c * 1000))
-            fl.append(f"[{k0 + j}:a]aresample=48000,aformat=channel_layouts=mono,adelay={ms}[rc{j}]")
+            fl.append(f"[{k0 + j}:a]aresample=48000,aformat=channel_layouts=mono,volume={gd[0] if gd else 0}dB,adelay={ms}[rc{j}]")
         fl.append(f"{al}" + "".join(f"[rc{j}]" for j in range(len(RECOUNT[key]))) + f"amix=inputs={len(RECOUNT[key]) + 1}:normalize=0:duration=first[rcx]"); al = "[rcx]"
     fl.append(f"{al}afade=t=in:d=0.05,afade=t=out:st={DUR - 0.4:.3f}:d=0.4[a]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]",
