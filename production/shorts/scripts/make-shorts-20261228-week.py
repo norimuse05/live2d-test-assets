@@ -90,13 +90,15 @@ EXTRA_DIGITS = {"1229am": [(str(i + 1), 69.84 + 10 * i, 79.74 + 10 * i) for i in
 # 2026-12-17 差し替え（work-orders/shorts-swap-20261217）: 12/19 腕を横に上げる・12/20 深呼吸。前置きの説明を外し最初の「上げてー」「吸ってー」から。
 # FIX=1 ENDCARD=3.5 ENDCARD_STYLE=v4 ENDCARD_POS=low で <name>-v4.mp4（-fix は付けない）。
 # 12/19 は次の「上げてー」が下ろした2秒後に来るので、締めは続きを見せず最後のコマ（腕を下ろした待機）で止めて延ばす（FREEZE）
-PRESETS["1219"] = ("20261219-arms-side-swap", "ep02", [(261.1, 307.5)], FULL, "座ったまま 腕を横に上げる", "上げて・下ろす 8回",
+PRESETS["1219"] = ("20261219-arms-side-swap-fix", "ep02", [(261.1, 307.5)], FULL, "座ったまま 腕を横に上げる", "上げて・下ろす 8回",
                    "痛い方は、上がるところまで", None, "本編は 肩と首をゆっくり動かす10分", "本編は 首を向ける・倒すも一緒に", 0.2)
 PRESETS["1220"] = ("20261220-breath-swap", "ep01", [(105.5, 130.8)], FULL, "寝る前に 深呼吸", "腕を広げて 3回",
                    "肩が痛い方は、上がるところまで", None, "本編は 座ったまま全身10分", "本編は 首・肩・足まで一緒に", 0.2)
 EXTRA_DIGITS["1219"] = [(str(i + 1), 261.27 + 6 * i, 266.9 + 6 * i) for i in range(8)]
 EXTRA_DIGITS["1220"] = [(str(i + 1), 105.73 + 8 * i, 113.6 + 8 * i) for i in range(3)]
 NOFIX = ("0103am", "1219", "1220"); FREEZE = ("1219",)
+# dot 2026-12-17（shorts-swap-20261217/fix-order.md）: 8回目の「下ろしてー」の途中で止めていた -> 映像だけ手が膝に戻るところ（区間の終わり+1.55秒）まで進めてから止める
+FREEZE_AT = {"1219": 1.55}
 # 1/2 20:00 は足首（横から見た2段構成）: make-shorts-legzoom-ep04.py（別スクリプト）
 
 def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "0", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
@@ -135,7 +137,7 @@ def main(key):
     ev, ins, fl, off, n = [], [], [], 0.0, len(segs)
     for i, (t0, t1) in enumerate(segs):
         L = round(t1 - t0, 3)
-        LV = L + (endcard.EXT + 0.4 if FIX and i == n - 1 and key not in FREEZE else 0)  # 締めは本編の続き（戻し→待機）をそのまま見せる
+        LV = L + (endcard.EXT + 0.4 if FIX and i == n - 1 and key not in FREEZE else FREEZE_AT.get(key, 0) if i == n - 1 else 0)  # 締めは本編の続き（戻し→待機）をそのまま見せる
         for s in subs:
             if t0 - 0.05 <= s["start"] < t1 - 0.15:
                 lines = wrap(s["text"]); tot = sum(len(l) for l in lines)

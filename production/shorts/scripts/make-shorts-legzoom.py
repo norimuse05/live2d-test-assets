@@ -35,9 +35,10 @@ PRESETS = {
                  "イスの座面を持っても大丈夫", None),
 }
 # 2026-12-17 差し替え（work-orders/shorts-swap-20261217、決定 shorts-direction-20261216）: 締めv4（ENDCARD_STYLE=v4 ENDCARD_POS=low）。
-# 冒頭はどちらも0.13秒目の「上げてー」から（変えない）。締めは無合図の反復を出さず、最後のコマで止めて延ばす（legzoom-ep04 の FIX と同じ）。
-PRESETS["ankle-swap"] = ("20261217-ankle-pump-swap",) + PRESETS["ankle"][1:]
-PRESETS["heel-swap"] = ("20261218-heel-swap",) + PRESETS["heel-fix"][1:]
+# 冒頭はどちらも0.13秒目の「上げてー」から（変えない）。締めは無合図の反復を出さず、最後のコマで止めて延ばす。
+# dot 2026-12-17（fix-order.md）: 最後のかかと／つま先が床に戻り切ったコマ（区間の終わり）で止める（DUR-0.7 で止めると接地の手前だった）
+PRESETS["ankle-swap"] = ("20261217-ankle-pump-swap-fix",) + PRESETS["ankle"][1:]
+PRESETS["heel-swap"] = ("20261218-heel-swap-fix", 496.9, 521.1) + PRESETS["heel-fix"][3:]  # 区間の終わりを0.1秒延ばし、横図のかかとが床に着いた静止のコマで止める
 PROMISE = {"ankle-swap": "本編は 首・肩・腕まで一緒に", "heel-swap": "本編は 首・肩・腕まで一緒に"}
 HERO_Y = 330
 AUD0 = {"ankle": 373.5, "heel": 491.3, "heel-fix": 491.3, "ankle-swap": 373.5, "heel-swap": 491.3}  # 元の Shorts の頭（本編秒）
@@ -46,7 +47,10 @@ def ass_time(s):
     s = max(0.0, s); h = int(s // 3600); m = int(s % 3600 // 60); sec = s % 60
     return f"{h}:{m:02d}:{sec:05.2f}"
 
+WRAP_FIX = {"次は反対に、つま先を床につけて、かかとを上げ下げします。": ["次は反対に、つま先を床につけて、", "かかとを上げ下げします。"]}  # dot 2026-12-17: 語の途中で改行しない
+
 def wrap(text, n=14):
+    if text in WRAP_FIX: return list(WRAP_FIX[text])
     lines = []
     while len(text) > n:
         cut = [i + 1 for i, ch in enumerate(text[:n + 1]) if ch in "、。"]
@@ -164,7 +168,7 @@ def main(key):
         fl.append(f"[sa][mb]xfade=transition=fade:duration=0.3:offset={split_end - 0.3:.3f}[hero0]")
     else:
         fl.append(f"{lay}fps={FPS},format=yuv420p[hero0]")
-    if SW: fl[-1] = fl[-1].replace("[hero0]", f",trim=0:{DUR - 0.7:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={endcard.EXT + 1.4}[hero]")
+    if SW: fl[-1] = fl[-1].replace("[hero0]", f",trim=0:{DUR:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={endcard.EXT + 0.4}[hero]")
     else: fl.append(endcard.hero("[hero0]", "[hero]", DUR))
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]")
     fl.append(f"[2:a]atrim={T0 - AUD0[key]:.3f}:{T0 - AUD0[key] + DUR:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={DUR - 0.4:.3f}:d=0.4[a]")
