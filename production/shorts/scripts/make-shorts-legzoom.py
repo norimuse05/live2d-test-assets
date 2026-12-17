@@ -34,8 +34,13 @@ PRESETS = {
     "heel-fix": ("20261218-heel-zoom-fix", 496.9, 521.0, "20261218-heel-step.mp4", "座ったまま かかと上げ", "かかと 4回",
                  "イスの座面を持っても大丈夫", None),
 }
+# 2026-12-17 差し替え（work-orders/shorts-swap-20261217、決定 shorts-direction-20261216）: 締めv4（ENDCARD_STYLE=v4 ENDCARD_POS=low）。
+# 冒頭はどちらも0.13秒目の「上げてー」から（変えない）。締めは無合図の反復を出さず、最後のコマで止めて延ばす（legzoom-ep04 の FIX と同じ）。
+PRESETS["ankle-swap"] = ("20261217-ankle-pump-swap",) + PRESETS["ankle"][1:]
+PRESETS["heel-swap"] = ("20261218-heel-swap",) + PRESETS["heel-fix"][1:]
+PROMISE = {"ankle-swap": "本編は 首・肩・腕まで一緒に", "heel-swap": "本編は 首・肩・腕まで一緒に"}
 HERO_Y = 330
-AUD0 = {"ankle": 373.5, "heel": 491.3, "heel-fix": 491.3}  # 元の Shorts の頭（本編秒）
+AUD0 = {"ankle": 373.5, "heel": 491.3, "heel-fix": 491.3, "ankle-swap": 373.5, "heel-swap": 491.3}  # 元の Shorts の頭（本編秒）
 
 def ass_time(s):
     s = max(0.0, s); h = int(s // 3600); m = int(s % 3600 // 60); sec = s % 60
@@ -103,6 +108,8 @@ def main(key):
     DUR = round(T1 - T0, 3); split_end = (march - T0) if march else DUR
     groups = [g for g in PLAN["panels"] if g["clip"] in CLIPS]
     ptrack, arrows = panel_track(T0, T0 + split_end, groups)
+    SW = key in PROMISE
+    if SW: arrows = [(a, min(b, DUR - 0.75), k, c) for a, b, k, c in arrows if a < DUR - 1.0]
     up, dn = os.path.join(BUILD, "arrow-up.png"), os.path.join(BUILD, "arrow-down.png")
     arrow(up, True, (0xE5, 0x39, 0x35, 255)); arrow(dn, False, (0x1E, 0x6F, 0xD9, 255))
     ev = []
@@ -141,7 +148,7 @@ def main(key):
             f"{HERO_Y + 20},1\n")
     hdr += "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
     ass = os.path.join(BUILD, f"{name}.ass")
-    ev = endcard.events(ev, DUR); hdr = endcard.styles(hdr)
+    ev = endcard.events(ev, DUR, promise=PROMISE.get(key)); hdr = endcard.styles(hdr)
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev) + "\n")
     out = endcard.out_name(os.path.join(HERE, "daily", f"{name}.mp4"))
     # 上段: ひざから下（x 600〜1320 は鏡映しの帯の中で左右対称なので、切ってから反転すれば鏡映し）
@@ -157,7 +164,8 @@ def main(key):
         fl.append(f"[sa][mb]xfade=transition=fade:duration=0.3:offset={split_end - 0.3:.3f}[hero0]")
     else:
         fl.append(f"{lay}fps={FPS},format=yuv420p[hero0]")
-    fl.append(endcard.hero("[hero0]", "[hero]", DUR))
+    if SW: fl[-1] = fl[-1].replace("[hero0]", f",trim=0:{DUR - 0.7:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={endcard.EXT + 1.4}[hero]")
+    else: fl.append(endcard.hero("[hero0]", "[hero]", DUR))
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={endcard.total(DUR)}[bg];[bg][hero]overlay=0:{HERO_Y},subtitles='{ass}',format=yuv420p[v]")
     fl.append(f"[2:a]atrim={T0 - AUD0[key]:.3f}:{T0 - AUD0[key] + DUR:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={DUR - 0.4:.3f}:d=0.4[a]")
     run(["-i", SRC, "-i", ptrack, "-i", os.path.join(HERE, "daily", aud), "-loop", "1", "-i", up, "-loop", "1", "-i", dn,
