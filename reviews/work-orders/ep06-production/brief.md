@@ -33,3 +33,5 @@ reviewers: [claude]
 
 ## 追記 2026-12-19 18:52（せいたろう決定）
 追加声9行はdot版文面で確定。文面と配置は reviews/ep06-council-20261219/decision-final.md の「追加声9行」節が正本。Claudeは2026-12-20朝に確定版生成→組み立てへ入る。
+
+追加声10行納品済み（production/ep06/voice-added/）
