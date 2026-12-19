@@ -67,8 +67,7 @@ SIDES["0103am"] = [(0, 13.7, "前に回す"), (13.7, 16.1, "次は 後ろ"), (16
 RECOUNT = {"0103am": [(489.3, "talk-ichi"), (497.3, "count-ni"), (505.3, "talk-ichi", 6), (513.3, "count-ni")]}  # 3つ目の数字: 仕上げの loudnorm（動的）でここだけ約6dB下がるので先に上げておく
 # 2026-12-16 dot round3: 語頭を持ち上げても count-ichi は「ち」に聞こえる（この声の「い」は「ち」より12dB弱い）
 # -> 「いち」は第5本目の小話「一枚一枚、…」（ep05/voice/s-talk2-05.wav）の文頭 0.27〜0.53秒（「い」と「ち」がほぼ同じ強さ、次の「ま」の前で切る）
-RECOUNT_SRC = {"talk-ichi": ("production/ep05/voice/s-talk2-05.wav", 0.27, 0.53, 0), "count-ni": ("production/ep02/voice/count-ni.wav", 0, None, 11),
-               "count-ichi": ("production/ep02/voice/count-ichi.wav", 0, None, 11)}
+RECOUNT_SRC = {"talk-ichi": ("production/ep05/voice/s-talk2-05.wav", 0.27, 0.53, 0), "count-ni": ("production/ep02/voice/count-ni.wav", 0, None, 11)}  # count-ichi は再利用不可（production/voice-reuse-ng.md）
 
 def recount_wav(name):
     """count-ichi/ni の語頭（い／に の立ち上がり 0.13秒）を +11dB 持ち上げ、全体を話し声（有声部 RMS −9dBFS）にそろえる"""
