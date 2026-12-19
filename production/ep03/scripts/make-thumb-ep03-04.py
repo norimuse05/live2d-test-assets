@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """第3本目・第4本目サムネイル（1280x720）。型・色・書体は第2本目（production/ep02/thumbnail/make-thumb-ep02.py）と同じ:
 左に文字（上「座ったまま」・大きいテーマ語・若草色バッジ「10分」）、右に全身（PC描画・鏡映し済みの1コマを背景との差で切り抜き）。
-使い方: python3 make-thumb-ep03-04.py ep03|ep04|ep05 -> production/<ep>/thumbnail/thumb-<ep>-A.png（＋320px版）"""
+使い方: python3 make-thumb-ep03-04.py ep03|ep04|ep05|ep06 -> production/<ep>/thumbnail/thumb-<ep>-A.png（＋320px版）"""
 import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -16,6 +16,8 @@ P = {  # 素材, 秒, 切り抜く横の範囲, テーマ語の行（文字, 大
     "ep04": ("reports/ep04-motion/video/backstretch-9s-1080p.mp4", 4.5, (640, 1300), [("朝起きて", 150), ("すぐ", 180)]),
     # 第5本目: 傾き途中の0.9秒。1.5秒以降は上げた手が絵の枠（y=36）で切れる
     "ep05": ("reports/ep05-motion/clips/sidebend-right-arm-10s.mp4", 0.9, (600, 1380), [("腰まわりを", 140), ("ゆっくり", 170)]),
+    # 第6本目: 背伸びの上げ切り（4.5秒、第4本目と同じ素材・同じ時刻）
+    "ep06": ("reports/ep04-motion/video/backstretch-9s-1080p.mp4", 4.5, (640, 1300), [("背中と", 170), ("姿勢", 196)]),
 }[EP]
 OUTD = os.path.join(REPO, "production", EP, "thumbnail")
 

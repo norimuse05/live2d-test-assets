@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """第3本目・第4本目の組み立て（全編PC描画、鏡映し済み素材のみ）。
-使い方（リポジトリ直下）: python3 production/ep03/scripts/build-ep.py ep03|ep04|ep05 [--plan-only]
+使い方（リポジトリ直下）: python3 production/ep03/scripts/build-ep.py ep03|ep04|ep05|ep06 [--plan-only]
+- 第6本目（背中と姿勢）: 確定版 production/ep06/script-ep06-final.md。prep()が下ごしらえ（build/prep/）を作る:
+  声の前半切り出し、腕上げ（前）= 第1本目E 306〜312 を1.5倍速（4秒）＋人物帯の反転、肩回しの切替用の溶かし。
+  追加声9行（s-add-01〜09）は voice/ に届くまで仮の無音（v0）。
 - 第5本目（腰まわり）: 声が voice/ に無い行は、文字数からの見積もり秒の無音（build/placeholder/）で仮に通す（v0）。
   骨盤の前後は大きい矢印（前へ／後ろへ）を周期に合わせて重ねる（せいたろう判定）。
 出力: production/<ep>/build/（plan.json・字幕・音声・映像）→ production/<ep>/<ep>-assembled-<VER>.mp4（VER 既定 v0）
@@ -39,6 +42,14 @@ CLIP.update({"pelvis": M5 + "pelvic-tilt-6s.mp4", "twist-r": M5 + "twist-right-1
              "side-r": M5 + "sidebend-right-arm-10s.mp4", "side-l": M5 + "sidebend-left-arm-10s.mp4",
              "side-r-in": M5 + "sidebend-right-arm-in-3s.mp4", "side-r-out": M5 + "sidebend-right-arm-out-3s.mp4",
              "side-l-in": M5 + "sidebend-left-arm-in-3s.mp4", "side-l-out": M5 + "sidebend-left-arm-out-3s.mp4"})
+M7 = M2 + "07-shoulder-x3-v2/"; PREP = "production/ep06/build/prep/"
+if EP == "ep06":
+    CLIP.update({"arms-front": PREP + "arms-front-4s.mp4", "arms-in": PREP + "arms-in.mp4", "arms-out": PREP + "arms-out.mp4",
+                 "sh-setup": M7 + "setup-normal-8s-1080p.mp4", "sh-setup-b": PREP + "sh-setup-to-back.mp4",
+                 "sh-return-f": PREP + "sh-front-to-return.mp4", "sh-return": M7 + "return-normal-5s-1080p.mp4",
+                 # 肩回しは1周5秒。前4周 = 入り＋定常3周、後ろ4周 = 定常3周＋抜け（rep ごとに別クリップ）
+                 "sh-front": [M7 + "normal-in-5s-1080p.mp4", PREP + "sh-front-a.mp4", PREP + "sh-front-b.mp4", PREP + "sh-front-a.mp4"],
+                 "sh-back": [PREP + "sh-back-a.mp4", PREP + "sh-back-b.mp4", PREP + "sh-back-a.mp4", M7 + "normal-out-5s-1080p.mp4"]})
 # 手を上げたまま話す所: 動きクリップの頭 H 秒（ほぼ静止）を行き来する
 HOLD = {"front": ("grip", 0.8), "armup-r": ("side-r", 0.3), "armup-l": ("side-l", 0.3)}
 # 周期と、掛け声の各区切りの立ち上がりを置く位相（秒）
@@ -46,7 +57,8 @@ PHASE = {"breath": (10, [0.0, 5.0]), "breath-cool": (10, [0.0, 5.0]), "ankle": (
          "knee-r": (6, [0.0, 3.0]), "knee-l": (6, [0.0, 3.0]), "stretch": (9, [0.0, 4.0, 5.0]), "shrug": (6, [0.0, 2.6]),
          "march": (4, [0.0, 1.0, 2.0, 3.0]), "grip": (4, [0.0, 2.0]), "wrist-r": (4, []), "wrist-l": (4, []),
          "pelvis": (6, [0.0, 3.0]), "twist-r": (10, [0.0, 3.0, 7.0]), "twist-l": (10, [0.0, 3.0, 7.0]),
-         "side-r": (10, [0.0, 4.0, 6.0]), "side-l": (10, [0.0, 4.0, 6.0])}
+         "side-r": (10, [0.0, 4.0, 6.0]), "side-l": (10, [0.0, 4.0, 6.0]),
+         "arms-front": (4, [0.0, 2.0]), "sh-front": (5, []), "sh-back": (5, [])}
 PANEL = {"ankle": ("muscle-ankle-pump-front-v3.1.mp4", False), "heel": ("muscle-heel-raise-v3.6.mp4", False),
          "knee-r": ("muscle-knee-extension-v3.6.mp4", True), "knee-l": ("muscle-knee-extension-v3.6.mp4", False)}
 LABEL_BOX = (22, 22, 510, 152)
@@ -54,9 +66,12 @@ LABEL_BOX = (22, 22, 510, 152)
 # 右向きの動き（-r）はそのまま、左（-l）は反転して左上の文字だけ元に戻す。骨盤は右上に横向き小窓があるので左上に出す
 MUSCLE = {"pelvis": ("muscle-pelvic-tilt-v1.mp4", False), "twist-r": ("muscle-trunk-twist-v1.mp4", False),
           "twist-l": ("muscle-trunk-twist-v1.mp4", True), "side-r": ("muscle-side-bend-v1.mp4", False),
-          "side-l": ("muscle-side-bend-v1.mp4", True), "shrug": ("muscle-shrug-v1.mp4", False), "stretch": ("muscle-arm-raise-v1.mp4", False)}
+          "side-l": ("muscle-side-bend-v1.mp4", True), "shrug": ("muscle-shrug-v1.mp4", False), "stretch": ("muscle-arm-raise-v1.mp4", False),
+          "arms-front": ("muscle-arm-raise-v1.mp4", False)}
 MUSCLE_LABEL = (0, 0, 800, 182)
 PANEL_POS = {"pelvis": (40, 40)}
+# 第2本目の肩回しの窓（第1本目の窓素材＋矢印、反転・5秒/周に合わせ済み、20秒）。ep02 の build-video-ep02.py で再生成できる
+WINDOW_PRE = {"sh-front": "production/ep02/build/windows/window-02-shoulder.mp4", "sh-back": "production/ep02/build/windows/window-03-shoulder.mp4"}
 WINDOW = {"wrist-r": M4 + "wrist-right-4s-zoom-clean-2048.mp4", "wrist-l": M4 + "wrist-left-4s-zoom-clean-2048.mp4"}
 DISPLAY = [("せつちゃん", "セッちゃん"), ("せつこ", "節子"), ("じゅっぷん", "10分"), ("さんかい", "三回"), ("よんかい", "四回"),
            ("ふしとも", "ふし友"), ("げつ・すい・きんのあさしちじ", "月・水・金の朝7時")]
@@ -68,6 +83,9 @@ if EP == "ep03":
 elif EP == "ep05":
     # 痛い時の案内は「お休み」に統一（2026-12-15監査）。s01-cautions-04 は前半「今日は腰を動かします。」だけ使い、要約帯は出さない
     CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
+elif EP == "ep06":
+    CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
+    CAUTION["s-add-09"] = "動くと痛む種目はお休み。痛みのない範囲で"
 else:
     CAUTION.pop("s01-cautions-05"); CAUTION["s00-opening-03"] = "めまい・ふらつきがある日はお休み"
 
@@ -118,6 +136,32 @@ elif EP == "ep05":
         ("クールダウン", "深呼吸", S("s09-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s09-cooldown-02")),
         ("締め", None, S(*[f"s10-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
+elif EP == "ep06":
+    SD = ["s07-sidebend-cue", "s07-sidebend-hold", "s07-sidebend-return"]
+    # 区間の秒（decision-final: 締め75→50、背伸び55→65、姿勢見直し20→35、計600）。足りない分は区間の終わりを待機でうめる
+    BLOCKS = [
+        ("挨拶", None, S("s00-opening-01", "s-add-01", "s00-opening-02", "s00-opening-03", "s00-opening-04")),
+        ("お約束", None, S("s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s01-cautions-04-short", "s-add-09",
+                         "s01-cautions-05", "s01-cautions-06", "s01-cautions-07")),
+        ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
+        ("肩すくめ", "肩の上げ下げ", S("s03-shrug-01") + R("shrug", 6, "s03-shrug-cue", panel=True) + S("s-add-04")),
+        # 肩回し: 前4周 → いったん腕を下ろす（dot round2）→ 後ろ4周 → 下ろす。「大きな円」の後半は使わない
+        ("肩回し", "肩回し", S("s04-shoulders-01-short", "s-add-03") + [("clipsay", "sh-setup", "s04-shoulders-02", 5.8)]
+         + R("sh-front", 4, window=True, counts=True) + [("clipsay", "sh-return-f", "s04-shoulders-04", 0.6)]
+         + S("s04-shoulders-03") + C("sh-setup-b") + R("sh-back", 4, window=True, counts=True)
+         + [("clipsay", "sh-return", "s04-shoulders-04", 0.6)] + S("s-add-05")),
+        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
+        ("腕を前から上へ", "腕を前に上げる", S("s06-arms-01", "s06-arms-02") + C("arms-in") + R("arms-front", 8, "s06-arms-cue")
+         + C("arms-out") + S("s-add-06")),
+        ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-sidebend-01", 0.3)] + S("s07-sidebend-02") + R("side-r", 2, SD, panel=True)
+         + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD, panel=True)
+         + [("pose", "idle"), ("clipsay", "side-l-out", "s07-sidebend-04", 0.3)] + S("s-add-07")),
+        ("背伸び", "背伸び", S("s08-stretch-01", "s-add-02") + R("stretch", 4, "s08-stretch-cue", panel=True) + S("s-add-08")),
+        ("姿勢の見直し", "座り直し", S("s09-posture-01", "s09-posture-02-short") + [("textonly", "今の座り心地を、確かめてみましょう。", 4.0)]),
+        ("クールダウン", "深呼吸", S("s10-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s10-cooldown-02")),
+        ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
+    ]
+    TARGET = [35, 60, 40, 45, 80, 25, 50, 70, 65, 35, 45, 50]
 else:
     BLOCKS = [
         ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
@@ -143,7 +187,8 @@ else:
     ]
 LINE_GAP, BLOCK_GAP = 0.5, 2.0
 # 台本と声が違う行（声に合わせる）: 第3本目の笑いの一言は TTS が1文目だけ（01e6901）
-TELOP_LEFT = {"体の横のばし"} if EP == "ep05" else set()
+TELOP_LEFT = {"体の横のばし", "背伸び"} if EP == "ep06" else ({"体の横のばし"} if EP == "ep05" else set())
+TITLE = ("背中と姿勢の10分", 0.0, 10.0) if EP == "ep06" else None  # 冒頭10秒の題名（Gemini round2）
 OVERRIDE = {"s05-rest-02": "私も、買い物袋を持って歩くと、膝が笑います。"} if EP == "ep03" else {}
 
 # ---------- 声 ----------
@@ -151,7 +196,10 @@ PH_DIR = os.path.join(BUILD, "placeholder"); PH = set()
 def vpath(fid, text=None):
     """声ファイル。無ければ（第5本目の v0）文字数から見積もった長さの無音を置く"""
     f = os.path.join(VOICE, fid + ".wav")
-    if os.path.exists(f) or EP != "ep05": return f
+    if EP == "ep06" and fid in VOICE06:
+        g = P(VOICE06[fid]) if not VOICE06[fid].startswith("prep:") else P(PREP, VOICE06[fid][5:] + ".wav")
+        return g
+    if os.path.exists(f) or EP not in ("ep05", "ep06"): return f
     os.makedirs(PH_DIR, exist_ok=True); g = os.path.join(PH_DIR, fid + ".wav"); PH.add(fid)
     if not os.path.exists(g):
         tx = text or TEXTS[fid]; d = len(tx.replace("ー", "")) * 0.165 + 0.3 + 0.35 * tx.count("ー")
@@ -159,6 +207,23 @@ def vpath(fid, text=None):
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"\0\0" * int(d * SR))
     return g
 TEXTS = {}
+# 第6本目: 声の差し替え（第5本目の録り直し版を使う行）と、前半だけ使う行（prep で切り出す: 元ファイル, 終わり秒）
+VOICE06 = {"s07-sidebend-01": "production/ep05/voice/s07-sidebend-01.wav",  # 「左手は、イスの横に下ろします」版（体側素材の手と一致）
+           "s08-stretch-01": "production/ep05/voice/s08-stretch-01.wav",    # 「両手を上に」版（背伸び素材は手を組まない）
+           "s01-cautions-04-short": "prep:s01-cautions-04-short", "s04-shoulders-01-short": "prep:s04-shoulders-01-short",
+           "s09-posture-02-short": "prep:s09-posture-02-short"}
+CUT06 = {"s01-cautions-04-short": ("s01-cautions-04", 1.95), "s04-shoulders-01-short": ("s04-shoulders-01", 2.12),
+         "s09-posture-02-short": ("s09-posture-02", 5.70)}
+EXTRA06 = {  # 追加声9行（decision-final、dot版で確定 2026-12-19 18:52）。ファイル名は仮（s-add-NN.wav が voice/ に届けばそのまま本番）
+    "s-add-01": "短い動画から見てくださった方も、ありがとうございます。",
+    "s-add-02": "腰を反らしすぎないよう、お尻はイスにしっかり乗せたままいきましょう。",
+    "s-add-03": "息を吐きながら、小さな円で大丈夫ですよ。",
+    "s-add-04": "肩のまわりの動きに、少し意識を向けてみましょう。",
+    "s-add-05": "背中のあたりが動くのを感じられたら、それで大丈夫です。",
+    "s-add-06": "腕や背中の上のほうに、少し意識を向けてみましょう。",
+    "s-add-07": "脇から体の横にかけて、伸びる感じがあれば十分です。",
+    "s-add-08": "背中が伸びる感じがあれば、そこで十分です。",
+    "s-add-09": "動くと痛む種目はお休み。痛みのない範囲で、小さな動きから。"}
 
 def wav(path):
     with wave.open(path) as w:
@@ -225,6 +290,15 @@ def disp(t):
     return t
 
 def texts():
+    if EP == "ep06":
+        out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
+        out.update(EXTRA06)
+        out["s01-cautions-04-short"] = "今日は背中を動かします。"
+        out["s04-shoulders-01-short"] = "次は、肩を回します。"
+        out["s09-posture-02-short"] = "お尻をイスの奥まで入れて、頭のてっぺんを、上から糸で引っぱられるように。"
+        out["s07-sidebend-01"] = "次は、体の横を伸ばします。右手を上に上げて、左手は、イスの横に下ろします。"
+        out["s08-stretch-01"] = "最後に、背伸びです。両手を上に、ゆっくり伸ばします。"
+        TEXTS.update(out); return out
     if EP == "ep05":  # 声の読み文（line_inventory.csv）を表記に戻して使う。声が無い行は EXTRA05
         out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
         out.update(EXTRA05)
@@ -264,6 +338,22 @@ def talks():
     return out
 
 # ---------- 計画 ----------
+PAD = {}  # 第6本目: 区間ごとの足し秒（plan06 が決める）。{bi: (行間に足す秒, 区間の終わりに足す秒)}
+SPREAD = {"挨拶", "お約束", "ひと休み", "締め"}  # 話だけの区間は、足し秒を行間に散らす（無言の待ちを作らない）
+
+def plan06():
+    """1回目は足し秒なしで各区間の素の長さを測り、TARGET との差を全体600秒に合う割合で足す"""
+    PAD.clear(); pl = plan(); nat = [b["dur"] for b in pl["blocks"]]
+    gaps = BLOCK_GAP * (len(BLOCKS) - 1); deficit = [max(0.0, T - (BLOCK_GAP if i < len(BLOCKS) - 1 else 0) - n) for i, (T, n) in enumerate(zip(TARGET, nat))]
+    room = 600.0 - sum(nat) - gaps; k = min(1.0, room / sum(deficit)) if sum(deficit) > 0 else 0
+    for i, (name, _, items) in enumerate(BLOCKS):
+        add = deficit[i] * k; nsay = sum(1 for it in items if it[0] == "say")
+        if name in SPREAD and nsay > 1:
+            per = min(2.0, add / (nsay - 1)); PAD[i] = (per, add - per * (nsay - 1))
+        else:
+            PAD[i] = (0.0, add)
+    return plan()
+
 def plan():
     TX = texts(); TK = talks()
     t = 0.0; audio, subs, video, digits, telops, panels, windows, notes, blocks = [], [], [], [], [], [], [], [], []
@@ -284,12 +374,14 @@ def plan():
         subs.append({"label": fid, "text": text or TX[fid], "start": round(s, 4), "end": round(s + d, 4)})
         return d
     for bi, (name, tel, items) in enumerate(BLOCKS):
-        b0 = t
+        b0 = t; lp, ep_ = PAD.get(bi, (0.0, 0.0)); ns = sum(1 for it in items if it[0] == "say"); k_ = 0
         for it in items:
             if it[0] == "say":
-                d = say(it[1]); vid("idle", d + LINE_GAP)
+                d = say(it[1]); k_ += 1; vid("idle", d + LINE_GAP + (lp if k_ < ns else 0.0))
             elif it[0] == "gap":
                 vid("idle", it[1])
+            elif it[0] == "textonly":  # 声なしの字幕だけ（追加声が無い行）
+                subs.append({"label": "textonly", "text": it[1], "start": round(t, 4), "end": round(t + it[2], 4)}); vid("idle", it[2] + LINE_GAP)
             elif it[0] == "pose":
                 pose[0] = it[1]
             elif it[0] == "clipsay":
@@ -320,7 +412,7 @@ def plan():
                     parts = [p + (cue,) for p in split_points(vpath(cue), 4)]
                 for r in range(n):
                     c0 = t
-                    vid("clip", per, CLIP[m])
+                    vid("clip", per, CLIP[m][r] if isinstance(CLIP[m], list) else CLIP[m])
                     if m == "grip":
                         for (a, b, on, cf), off in zip(parts[2 * r:2 * r + 2], ph):
                             audio.append({"file": os.path.relpath(vpath(cf), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cf})
@@ -343,6 +435,7 @@ def plan():
                 if wn:
                     # 見本の小窓は全回出し続ける（1回目だけで消えていた、2026-12-15監査 03:16.92/03:35.50）
                     windows.append({"m": m, "start": round(r0, 3), "end": round(r0 + per * n, 3)})
+        if ep_ > 0.01: vid("idle", ep_)
         if tel:
             telops.append({"text": tel, "start": round(b0, 3), "end": round(t, 3)})
         blocks.append({"name": name, "start": round(b0, 2), "dur": round(t - b0, 2)})
@@ -355,6 +448,8 @@ def plan():
             k = min(range(len(ps)), key=lambda i: abs(ps[i][0] - a))
             s["text"] = pcs[k] + ("。" if k == len(pcs) - 1 else "、")
     arrows = []
+    if TITLE: telops.insert(0, {"text": TITLE[0], "start": TITLE[1], "end": TITLE[2]})
+    if EP == "ep06" and PH: notes.append({"text": f"v0: 声は仮の無音（{len(PH)}行が音声待ち）", "start": 0.0, "end": round(t, 3)})
     if EP == "ep05":
         for v in video:
             if v["src"] == CLIP["pelvis"]: arrows.append(v["start"])
@@ -464,7 +559,7 @@ def build_overlays(pl):
         per = g["period"]; n = len(g["onsets"])
         # 直前のパネルと続く（ひねりの右左交互など）ときは予告の1.5秒を付けない
         pv = 0.0 if any(abs(e - g["onsets"][0]) < 0.6 for e in ends[:i]) else 1.5
-        if EP == "ep05":
+        if EP in ("ep05", "ep06"):
             f, flip = MUSCLE[g["m"]]; src = P("production/materials/muscle", f); a0, b0, a1, b1 = MUSCLE_LABEL
             # 反転: 上の帯（文字の段、体は首と肩の頭だけでほぼ左右対称）は元の絵のまま、下だけ反転する
             lab = (f"[0:v]split[a][b];[a]hflip[f];[b]crop=800:{b1}:0:0[top];[f][top]overlay=0:0," if flip else "[0:v]")
@@ -488,6 +583,8 @@ def build_overlays(pl):
         meta.append({"file": out, "start": round(g["onsets"][0] - pv, 3), "end": round(g["onsets"][-1] + per, 3)})
     for i, w in enumerate(pl["windows"]):
         d = w["end"] - w["start"]
+        if w["m"] in WINDOW_PRE:
+            meta.append({"file": P(WINDOW_PRE[w["m"]]), "start": w["start"], "end": w["end"]}); continue
         out = os.path.join(od, f"window-{i + 1:02d}-{w['m']}.mp4")
         ff(["-stream_loop", "-1", "-i", P(WINDOW[w["m"]]), "-i", bw, "-filter_complex",
             f"[0:v]crop=1048:1048:500:330,scale=460:460:flags=lanczos,fps={FPS},trim=0:{d},setpts=PTS-STARTPTS,pad=460:516:0:56[p];"
@@ -532,8 +629,44 @@ def build_final(pl, ov, ass, norm, main):
               "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out])
     return out
 
+def prep06():
+    """第6本目の下ごしらえ -> production/ep06/build/prep/（既にあれば作らない）"""
+    d = P(PREP); os.makedirs(d, exist_ok=True)
+    E = P("reports/ep01-v3-breath-fix/ep01-v3-2-retimed-1080p.mp4")  # 第1本目 v3-2 の字幕なし本体（人物は反転前）
+    FL = "split[ea][eb];[eb]crop=880:1080:520:0,hflip[ef];[ea][ef]overlay=520:0"  # 人物の帯だけ反転＝鏡映し（第2本目と同じ）
+    idle0 = f"[1:v]fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration=1,trim=0:0.5,setpts=PTS-STARTPTS,format=yuv420p"
+    enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-an", "-r", str(FPS)]
+    def mk(name, args):
+        out = os.path.join(d, name)
+        if not os.path.exists(out): ff(args + enc + [out])
+    for k, (src, b) in CUT06.items():
+        out = os.path.join(d, k + ".wav")
+        if not os.path.exists(out):
+            x, sr = wav(os.path.join(VOICE, src + ".wav")); y = x[:int(b * sr)].copy(); n = int(0.03 * sr); y[-n:] *= np.linspace(1, 0, n)
+            with wave.open(out, "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((y * 32767).astype(np.int16).tobytes())
+    # 腕を前から上へ: E 306〜312（上げ2・止め1・下ろし3）を1.5倍速 = 4秒（上げ1.33・止め0.67・下ろし2、せいたろう決定の4秒周期）
+    mk("arms-front-4s.mp4", ["-ss", "306.0", "-t", "6.0", "-i", E, "-filter_complex", f"[0:v]fps={FPS},{FL},setpts=PTS/1.5,fps={FPS},format=yuv420p", "-frames:v", "120"])
+    # 太もも→体の横（E 302.8〜304.6）。頭0.5秒でPC待機の絵から溶かす（Eと待機の絵がわずかに違うため）
+    mk("arms-in.mp4", ["-ss", "302.8", "-t", "1.8", "-i", E, "-i", P(IDLE), "-filter_complex",
+                       f"{idle0}[a];[0:v]fps={FPS},{FL},format=yuv420p,setpts=PTS-STARTPTS[b];[a][b]xfade=transition=fade:duration=0.5:offset=0,format=yuv420p", "-frames:v", "54"])
+    # 体の横→太もも（E 330.4〜331.6 を0.5倍速 = 2.4秒、Eでは0.4秒で速すぎる）。終わり0.5秒でPC待機へ溶かす
+    mk("arms-out.mp4", ["-ss", "330.4", "-t", "1.2", "-i", E, "-i", P(IDLE), "-filter_complex",
+                        f"{idle0}[b];[0:v]fps={FPS},{FL},setpts=2*PTS,fps={FPS},format=yuv420p,tpad=stop_mode=clone:stop_duration=1[a];[a][b]xfade=transition=fade:duration=0.5:offset=1.9,format=yuv420p", "-frames:v", "72"])
+    for nm, src, a in (("sh-front-a", "normal-front-10s", 0), ("sh-front-b", "normal-front-10s", 5), ("sh-back-a", "normal-back-10s", 0), ("sh-back-b", "normal-back-10s", 5)):
+        mk(nm + ".mp4", ["-i", P(M7, src + "-1080p.mp4"), "-vf", f"fps={FPS},trim={a}:{a + 5},setpts=PTS-STARTPTS,format=yuv420p", "-frames:v", "150"])
+    # 前回しの終わり（円の上）→ 戻り。前回しの「抜け」素材が無いので、頭0.4秒で溶かす（差 0.7/255）
+    mk("sh-front-to-return.mp4", ["-ss", "4.966", "-i", P(M7, "normal-front-10s-1080p.mp4"), "-i", P(M7, "return-normal-5s-1080p.mp4"), "-filter_complex",
+                                  f"[0:v]fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration=1,trim=0:0.4,setpts=PTS-STARTPTS,format=yuv420p[a];"
+                                  f"[1:v]fps={FPS},format=yuv420p[b];[a][b]xfade=transition=fade:duration=0.4:offset=0,format=yuv420p", "-frames:v", "150"])
+    # 準備（太もも→肩）→ 後ろ回し。後ろの「入り」素材が無いので、準備の終わり0.4秒で後ろ回しの頭の絵へ溶かす
+    mk("sh-setup-to-back.mp4", ["-i", P(M7, "setup-normal-8s-1080p.mp4"), "-i", P(M7, "normal-back-10s-1080p.mp4"), "-filter_complex",
+                                f"[0:v]fps={FPS},format=yuv420p[a];[1:v]fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration=1,trim=0:0.5,setpts=PTS-STARTPTS,format=yuv420p[b];"
+                                f"[a][b]xfade=transition=fade:duration=0.4:offset=7.6,format=yuv420p", "-frames:v", "240"])
+
 if __name__ == "__main__":
-    pl = plan(); json.dump(pl, open(os.path.join(BUILD, "plan.json"), "w"), ensure_ascii=False, indent=1)
+    if EP == "ep06": prep06()
+    pl = plan06() if EP == "ep06" else plan(); json.dump(pl, open(os.path.join(BUILD, "plan.json"), "w"), ensure_ascii=False, indent=1)
     for b in pl["blocks"]: print(f"| {int(b['start'] // 60)}:{b['start'] % 60:05.2f} | {b['dur']:6.1f} | {b['name']} |")
     print("TOTAL", pl["total"], "talk placeholders:", len(pl["notes"]))
     if "--plan-only" in sys.argv: sys.exit()
