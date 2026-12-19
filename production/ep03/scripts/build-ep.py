@@ -157,7 +157,7 @@ elif EP == "ep06":
          + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD, panel=True)
          + [("pose", "idle"), ("clipsay", "side-l-out", "s07-sidebend-04", 0.3)] + S("s-add-07")),
         ("背伸び", "背伸び", S("s08-stretch-01", "s-add-02") + R("stretch", 4, "s08-stretch-cue", panel=True) + S("s-add-08")),
-        ("姿勢の見直し", "座り直し", S("s09-posture-01", "s09-posture-02-short") + [("textonly", "今の座り心地を、確かめてみましょう。", 4.0)]),
+        ("姿勢の見直し", "座り直し", S("s09-posture-01", "s09-posture-02-short", "s-add-10")),
         ("クールダウン", "深呼吸", S("s10-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s10-cooldown-02")),
         ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
@@ -223,7 +223,13 @@ EXTRA06 = {  # 追加声9行（decision-final、dot版で確定 2026-12-19 18:52
     "s-add-06": "腕や背中の上のほうに、少し意識を向けてみましょう。",
     "s-add-07": "脇から体の横にかけて、伸びる感じがあれば十分です。",
     "s-add-08": "背中が伸びる感じがあれば、そこで十分です。",
-    "s-add-09": "動くと痛む種目はお休み。痛みのない範囲で、小さな動きから。"}
+    "s-add-09": "動くと痛む種目はお休み。痛みのない範囲で、小さな動きから。",
+    "s-add-10": "今の座り心地を、確かめてみましょう。"}  # 10行目（2026-12-20 せいたろう「する」）
+# 追加声はノリ納品（71832c5、production/ep06/voice-added/、irodori 予備声）。届いていれば使い、無ければ仮の無音
+ADD06 = ["welcome", "senobi-mae", "katamawashi-mae", "katashibume", "katamawashi", "udeage", "taisoku", "senobi", "anzen", "suwarinaoshi"]
+for _i, _n in enumerate(ADD06, 1):
+    _f = f"production/ep06/voice-added/add{_i:02d}-{_n}.wav"
+    if os.path.exists(P(_f)): VOICE06[f"s-add-{_i:02d}"] = _f
 
 def wav(path):
     with wave.open(path) as w:

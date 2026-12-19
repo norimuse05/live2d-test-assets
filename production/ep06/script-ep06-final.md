@@ -2,7 +2,7 @@
 
 公開: 2026-12-23（水）07:00 JST
 根拠: reviews/ep06-council-20261219/decision-final.md（統合案で確定、追加声9行は dot 版、2026-12-19 18:52 せいたろう決定）、ドラフト reviews/work-orders/week-20261214/script-ep06-draft-v1.md
-組み立て: `python3 production/ep03/scripts/build-ep.py ep06`（VER=v0 は追加声が仮の無音。s-add-01〜09.wav が production/ep06/voice/ に届けば、同じコマンドで本番になる）
+組み立て: `VER=v1 python3 production/ep03/scripts/build-ep.py ep06`（追加声10行はノリ納品 production/ep06/voice-added/add01〜10、71832c5。v1 = ep06-assembled-v1.mp4）
 表記・左右: 第3〜5本目と同じ（鏡映し、「右」は視聴者の右＝赤バンド）。年齢表記なし、効き目の言い切りなし。
 
 ## ドラフトv1からの変更点
@@ -115,7 +115,7 @@
 
 「では、もう一度、座り直してみましょう。」
 「お尻をイスの奥まで入れて、頭のてっぺんを、上から糸で引っぱられるように。」
-（字幕のみ）「今の座り心地を、確かめてみましょう。」
+【追加10】「今の座り心地を、確かめてみましょう。」（2026-12-20 せいたろう「する」で声に）
 
 ## クールダウン
 
