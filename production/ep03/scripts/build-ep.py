@@ -491,6 +491,13 @@ def build_audio(pl):
                    check=True, stdout=subprocess.DEVNULL)
     for i, n in enumerate(["ichi", "ni", "san", "shi"], 1):
         os.replace(os.path.join(tmp, f"count-{i:02d}-{n}.wav"), os.path.join(BUILD, "count-beats", f"count-{i:02d}.wav"))
+    if EP == "ep06":
+        # count-master の「いち」は「い」が12dB弱く「ち」に聞こえる（production/voice-reuse-ng.md、dot round4）。
+        # 第5本目の小話「一枚…」の文頭 0.27〜0.53秒の「いち」に差し替え。数の声と同じ ×4 で置く（実測で他の数と同じ大きさ）
+        x, sr = wav(P("production/ep05/voice/s-talk2-05.wav")); y = x[int(0.27 * sr):int(0.53 * sr)].copy(); n = int(0.01 * sr)
+        y[:n] *= np.linspace(0, 1, n); y[-n:] *= np.linspace(1, 0, n)
+        with wave.open(os.path.join(BUILD, "count-beats", "count-01.wav"), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((y * 32767).astype(np.int16).tobytes())
     buf = np.zeros(int(pl["total"] * SR) + SR); fade = int(0.005 * SR)
     for e in pl["audio"]:
         x, sr = wav(P(e["file"]))
