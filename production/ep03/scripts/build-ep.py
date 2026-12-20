@@ -51,15 +51,24 @@ if EP == "ep06":
                  # 肩回しは1周5秒。前4周 = 入り＋定常3周、後ろ4周 = 定常3周＋抜け（rep ごとに別クリップ）
                  "sh-front": [M7 + "normal-in-5s-1080p.mp4", PREP + "sh-front-a.mp4", PREP + "sh-front-b.mp4", PREP + "sh-front-a.mp4"],
                  "sh-back": [PREP + "sh-back-a.mp4", PREP + "sh-back-b.mp4", PREP + "sh-back-a.mp4", M7 + "normal-out-5s-1080p.mp4"]})
+if EP == "ep07":
+    PREP = "production/ep07/build/prep/"; B7 = "reports/ep07-ball/"
+    CLIP.update({"ball": B7 + "ball-press-6s.mp4", "grip-slow": PREP + "grip-8s.mp4",
+                 # ボールの出入りと肘は PC 書き出し待ち（production/ep07/pc-render-request.md）。無い間は prep07 の仮（溶かし）
+                 "ball-in": B7 + "ball-in-3s.mp4" if os.path.exists(P(B7, "ball-in-3s.mp4")) else PREP + "ball-in-tmp.mp4",
+                 "ball-out": B7 + "ball-out-3s.mp4" if os.path.exists(P(B7, "ball-out-3s.mp4")) else PREP + "ball-out-tmp.mp4"})
+    ELBOW = os.path.exists(P(B7, "elbow-6s.mp4"))
+    if ELBOW: CLIP.update({"elbow": B7 + "elbow-6s.mp4", "elbow-in": B7 + "elbow-in-2s.mp4", "elbow-out": B7 + "elbow-out-2s.mp4"})
 # 手を上げたまま話す所: 動きクリップの頭 H 秒（ほぼ静止）を行き来する
-HOLD = {"front": ("grip", 0.8), "armup-r": ("side-r", 0.3), "armup-l": ("side-l", 0.3)}
+HOLD = {"front": ("grip", 0.8), "ball": ("ball", 0.3), "elbow": ("elbow", 0.3), "armup-r": ("side-r", 0.3), "armup-l": ("side-l", 0.3)}
 # 周期と、掛け声の各区切りの立ち上がりを置く位相（秒）
 PHASE = {"breath": (10, [0.0, 5.0]), "breath-cool": (10, [0.0, 5.0]), "ankle": (5, [0.0, 2.5]), "heel": (6, [0.0, 3.0]),
          "knee-r": (6, [0.0, 3.0]), "knee-l": (6, [0.0, 3.0]), "stretch": (9, [0.0, 4.0, 5.0]), "shrug": (6, [0.0, 2.6]),
          "march": (4, [0.0, 1.0, 2.0, 3.0]), "grip": (4, [0.0, 2.0]), "wrist-r": (4, []), "wrist-l": (4, []),
          "pelvis": (6, [0.0, 3.0]), "twist-r": (10, [0.0, 3.0, 7.0]), "twist-l": (10, [0.0, 3.0, 7.0]),
          "side-r": (10, [0.0, 4.0, 6.0]), "side-l": (10, [0.0, 4.0, 6.0]),
-         "arms-front": (4, [0.0, 2.0]), "arms-side": (6, [0.05, 3.0]), "sh-front": (5, []), "sh-back": (5, [])}
+         "arms-front": (4, [0.0, 2.0]), "arms-side": (6, [0.05, 3.0]),
+         "ball": (6, [1.0, 3.0, 4.5]), "grip-slow": (8, [0.0, 4.0]), "elbow": (6, [0.0, 3.0]), "sh-front": (5, []), "sh-back": (5, [])}
 PANEL = {"ankle": ("muscle-ankle-pump-front-v3.1.mp4", False), "heel": ("muscle-heel-raise-v3.6.mp4", False),
          "knee-r": ("muscle-knee-extension-v3.6.mp4", True), "knee-l": ("muscle-knee-extension-v3.6.mp4", False)}
 LABEL_BOX = (22, 22, 510, 152)
@@ -84,6 +93,9 @@ if EP == "ep03":
 elif EP == "ep05":
     # 痛い時の案内は「お休み」に統一（2026-12-15監査）。s01-cautions-04 は前半「今日は腰を動かします。」だけ使い、要約帯は出さない
     CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
+elif EP == "ep07":
+    CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
+    CAUTION["s-add-09"] = "動くと痛む種目はお休み。痛みのない範囲で"
 elif EP == "ep06":
     CAUTION["s01-cautions-05"] = "ぐらぐらしないイスで。お水を近くに"
     CAUTION["s-add-09"] = "動くと痛む種目はお休み。痛みのない範囲で"
@@ -164,6 +176,30 @@ elif EP == "ep06":
         ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
     ]
     TARGET = [35, 60, 40, 45, 80, 25, 50, 70, 65, 35, 45, 50]
+elif EP == "ep07":
+    # production/ep07/script-ep07-final.md の600秒表。手を前に出したまま話す所は「前で待機」（grip-4s の頭）
+    BALL = ["s07-ball-push", "s07-ball-hold", "s07-ball-release"]
+    ELB = ((S("s07-elbows-01") + [("pose", "elbow")] + C("elbow-in") + R("elbow", 6, "s07-elbows-02") + [("pose", "idle")] + C("elbow-out") + S("s07-elbows-03"))
+           if ELBOW else (S("s03-shrug-01") + R("shrug", 6, "s03-shrug-cue", panel=True)))  # 肘のPC素材が無い間は肩の上げ下げ（台本の差し替え案）
+    BLOCKS = [
+        ("挨拶", None, S("s00-opening-01", "s00-opening-02", "s00-opening-03", "s00-opening-04")),
+        ("お約束", None, S("s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s-add-09", "s01-cautions-05", "s01-cautions-06", "s01-cautions-07")),
+        ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False)),
+        ("グーパー", "グーパー", [("pose", "front"), ("clipsay", "wrist-in", "s03-grip-01", 0.3)] + R("grip", 8, "s04-hands-02") + S("s03-grip-loc")),
+        ("手首回し", "手首回し", S("s04-wrist-01", "s04-hands-04") + R("wrist-r", 4, window=True, counts=True)
+         + S("s04-hands-05") + R("wrist-l", 4, window=True, counts=True) + [("pose", "idle"), ("clipsay", "wrist-out", "s04-hands-06", 0.3)] + S("s04-wrist-loc")),
+        ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
+        ("肘の曲げ伸ばし" if ELBOW else "肩の上げ下げ", "肘の曲げ伸ばし" if ELBOW else "肩の上げ下げ", ELB),
+        ("ボール", "ボールはさみ押し", S("s07-ball-01", "s07-ball-02") + [("pose", "ball")] + C("ball-in") + R("ball", 6, BALL)
+         + S("s07-ball-03") + R("ball", 6, BALL) + [("pose", "idle")] + C("ball-out") + S("s07-ball-loc")),
+        ("グーパー2", "グーパー", S("s08-grip2-01") + [("pose", "front")] + C("wrist-in") + R("grip", 4, "s04-hands-02")
+         + S("s08-grip2-02") + R("grip-slow", 3, "s08-grip2-slow-cue")),
+        ("手首回し2", "手首回し", S("s09-wrist2-01", "s04-hands-04") + R("wrist-r", 4, window=True, counts=True)
+         + S("s04-hands-05") + R("wrist-l", 4, window=True, counts=True) + [("pose", "idle"), ("clipsay", "wrist-out", "s04-hands-06", 0.3)]),
+        ("クールダウン", "深呼吸", S("s10-cooldown-01") + R("breath-cool", 3, "s02-breath-cue", digits=False) + S("s10-cooldown-02")),
+        ("締め", None, S(*[f"s11-closing-0{i}" for i in range(1, 8)]) + G(1.0)),
+    ]
+    TARGET = [35, 55, 40, 50, 60, 25, 55, 75, 50, 40, 45, 70]
 else:
     BLOCKS = [
         ("挨拶", None, S(*[f"s00-opening-0{i}" for i in range(1, 5)])),
@@ -190,7 +226,7 @@ else:
 LINE_GAP, BLOCK_GAP = 0.5, 2.0
 # 台本と声が違う行（声に合わせる）: 第3本目の笑いの一言は TTS が1文目だけ（01e6901）
 TELOP_LEFT = {"体の横のばし", "背伸び"} if EP == "ep06" else ({"体の横のばし"} if EP == "ep05" else set())
-TITLE = ("背中と姿勢の10分", 0.0, 10.0) if EP == "ep06" else None  # 冒頭10秒の題名（Gemini round2）
+TITLE = ("背中と姿勢の10分", 0.0, 10.0) if EP == "ep06" else (("手と指の10分", 0.0, 10.0) if EP == "ep07" else None)  # 冒頭10秒の題名（Gemini round2）
 OVERRIDE = {"s05-rest-02": "私も、買い物袋を持って歩くと、膝が笑います。"} if EP == "ep03" else {}
 
 # ---------- 声 ----------
@@ -198,6 +234,9 @@ PH_DIR = os.path.join(BUILD, "placeholder"); PH = set()
 def vpath(fid, text=None):
     """声ファイル。無ければ（第5本目の v0）文字数から見積もった長さの無音を置く"""
     f = os.path.join(VOICE, fid + ".wav")
+    if EP == "ep07":
+        if os.path.exists(f): return f
+        return P(VOICE07[fid])
     if EP == "ep06" and fid in VOICE06:
         g = P(VOICE06[fid]) if not VOICE06[fid].startswith("prep:") else P(PREP, VOICE06[fid][5:] + ".wav")
         return g
@@ -209,6 +248,17 @@ def vpath(fid, text=None):
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"\0\0" * int(d * SR))
     return g
 TEXTS = {}
+# 第7本目: production/ep07/voice/ に無い行は既存の声（voice-request.md の「既存を使う行」）
+_E6 = "production/ep06/voice/"
+VOICE07 = {**{k: _E6 + k + ".wav" for k in ["s00-opening-01", "s00-opening-04", "s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s01-cautions-05",
+                                              "s01-cautions-06", "s01-cautions-07", "s02-breath-01", "s02-breath-cue", "s05-rest-01", "s10-cooldown-01",
+                                              "s10-cooldown-02", "s11-closing-03", "s11-closing-04", "s11-closing-05", "s03-shrug-01", "s03-shrug-cue"]},
+           "s-add-09": "production/ep06/voice-added/add09-anzen.wav",
+           **{f"s04-hands-0{i}": f"production/ep04/voice/s04-hands-0{i}.wav" for i in (2, 4, 5, 6)},
+           **{f"s07-elbows-0{i}": f"production/ep01-v2/materials/voice-lines/s07-elbows-0{i}.wav" for i in (1, 2, 3)}}
+TEXT07 = {"s04-hands-02": "開いて、握って。開いて、握って。", "s04-hands-04": "右回りに四回。", "s04-hands-05": "左回りに四回。", "s04-hands-06": "手を太ももに戻します。",
+          "s07-elbows-01": "肘を曲げて、手を肩に近づけます。次に、前にすっと伸ばします。", "s07-elbows-02": "曲げてー、伸ばしてー。", "s07-elbows-03": "指先まで、気持ちよく伸ばしましょう。",
+          "s07-ball-push": "押してー。", "s07-ball-hold": "そのまま。", "s07-ball-release": "放してー。"}
 # 第6本目: 声の差し替え（第5本目の録り直し版を使う行）と、前半だけ使う行（prep で切り出す: 元ファイル, 終わり秒）
 VOICE06 = {"s06-arms-side-01": "production/ep02/voice/s06-arms-01.wav",  # 第2本目の腕上げ（横）の説明
            "s07-sidebend-01": "production/ep05/voice/s07-sidebend-01.wav",  # 「左手は、イスの横に下ろします」版（体側素材の手と一致）
@@ -299,6 +349,15 @@ def disp(t):
     return t
 
 def texts():
+    if EP == "ep07":
+        import re
+        out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(P("production/ep06/voice/line_inventory.csv")))}
+        for line in open(P("production/ep07/voice-request.md")):
+            m = re.match(r"\| (s[\w-]+)\.wav \| (.+?) \|", line)
+            if m: out[m.group(1)] = disp(m.group(2))
+        out["s-add-09"] = EXTRA06["s-add-09"]; out.update(TEXT07)
+        out["s08-grip2-slow-cue"] = "ひらいてー、にぎってー。"
+        TEXTS.update(out); return out
     if EP == "ep06":
         out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
         out.update(EXTRA06)
@@ -424,7 +483,7 @@ def plan():
                     c0 = t
                     vid("clip", per, CLIP[m][r] if isinstance(CLIP[m], list) else CLIP[m])
                     if m == "grip":
-                        for (a, b, on, cf), off in zip(parts[2 * r:2 * r + 2], ph):
+                        for (a, b, on, cf), off in zip(parts[(2 * r) % 4:(2 * r) % 4 + 2], ph):
                             audio.append({"file": os.path.relpath(vpath(cf), REPO), "a": a, "b": b, "start": round(c0 + off - on, 4), "label": cf})
                             subs.append({"label": cue, "text": None, "start": round(c0 + off, 4), "end": round(c0 + off + per / 2 - 0.1, 4), "part": [a, b]})
                     else:
@@ -459,6 +518,7 @@ def plan():
             s["text"] = pcs[k] + ("。" if k == len(pcs) - 1 else "、")
     arrows = []
     if TITLE: telops.insert(0, {"text": TITLE[0], "start": TITLE[1], "end": TITLE[2]})
+    if EP == "ep07" and not ELBOW: notes.append({"text": "v0: 肘はPC素材待ち（仮に肩の上げ下げ）", "start": 0.0, "end": round(t, 3)})
     if EP == "ep06" and PH: notes.append({"text": f"v0: 声は仮の無音（{len(PH)}行が音声待ち）", "start": 0.0, "end": round(t, 3)})
     if EP == "ep05":
         for v in video:
@@ -478,7 +538,15 @@ def build_ass(pl):
         if lab in CAUTION:
             ev.append((t0, t1, "Caution", v2.esc(CAUTION[lab]))); continue  # 注意の行は濃緑帯の要約だけ（第2本目と同じ）
         tt = t0
-        for p, w in v2.split_long(text):
+        units = v2.split_long(text)
+        if EP == "ep07":  # 2文で40字ちょうど等の単位は文ごとに出す（語の途中で折れないように）
+            u2 = []
+            for x, w in units:
+                if len(x) > 36 and "。" in x[:-1]:
+                    ss = [y + "。" for y in x.split("。") if y]; u2 += [(y, w * len(y) / len(x)) for y in ss]
+                else: u2.append((x, w))
+            units = u2
+        for p, w in units:
             lines = v2.wrap2(p); pe = tt + (t1 - t0) * w
             assert all(len(l) <= 20 for l in lines) and len(lines) <= 2, (lab, lines)
             ev.append((tt, pe, "Subtitle" if len(lines) == 2 else "Subtitle1", "\\N".join(v2.esc(l) for l in lines))); tt = pe
@@ -501,7 +569,7 @@ def build_audio(pl):
                    check=True, stdout=subprocess.DEVNULL)
     for i, n in enumerate(["ichi", "ni", "san", "shi"], 1):
         os.replace(os.path.join(tmp, f"count-{i:02d}-{n}.wav"), os.path.join(BUILD, "count-beats", f"count-{i:02d}.wav"))
-    if EP == "ep06":
+    if EP in ("ep06", "ep07"):
         # count-master の「いち」は「い」が12dB弱く「ち」に聞こえる（production/voice-reuse-ng.md、dot round4）。
         # 第5本目の小話「一枚…」の文頭 0.27〜0.53秒の「いち」に差し替え。数の声と同じ ×4 で置く（実測で他の数と同じ大きさ）
         x, sr = wav(P("production/ep05/voice/s-talk2-05.wav")); y = x[int(0.27 * sr):int(0.53 * sr)].copy(); n = int(0.01 * sr)
@@ -576,7 +644,7 @@ def build_overlays(pl):
         per = g["period"]; n = len(g["onsets"])
         # 直前のパネルと続く（ひねりの右左交互など）ときは予告の1.5秒を付けない
         pv = 0.0 if any(abs(e - g["onsets"][0]) < 0.6 for e in ends[:i]) else 1.5
-        if EP in ("ep05", "ep06"):
+        if EP in ("ep05", "ep06", "ep07"):
             f, flip = MUSCLE[g["m"]]; src = P("production/materials/muscle", f); a0, b0, a1, b1 = MUSCLE_LABEL
             # 反転: 上の帯（文字の段、体は首と肩の頭だけでほぼ左右対称）は元の絵のまま、下だけ反転する
             lab = (f"[0:v]split[a][b];[a]hflip[f];[b]crop=800:{b1}:0:0[top];[f][top]overlay=0:0," if flip else "[0:v]")
@@ -625,6 +693,8 @@ def arrow(text, d, path):
 
 def build_final(pl, ov, ass, norm, main):
     fl, prev = [], "[0:v]"
+    props = P("production/ep07/materials/xmas-props-1920.png") if EP == "ep07" else None  # クリスマスの小物（全編、パネルより下。入力は最後＝小窓の次）
+    if props: fl.append(f"[0:v][{len(ov) + 2}:v]overlay=0:0[bg0]"); prev = "[bg0]"
     for i, w in enumerate(ov):
         s, e = w["start"], w["end"]; d = e - s
         fl.append(f"[{i + 2}:v]format=yuva420p,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st={d - 0.3:.3f}:d=0.3:alpha=1,setpts=PTS-STARTPTS+{s}/TB[o{i}]")
@@ -637,6 +707,7 @@ def build_final(pl, ov, ass, norm, main):
             en = "+".join(f"between(t,{a + ph0 + 0.2:.3f},{a + ph0 + 2.8:.3f})" for a in pl["arrows"])
             extra.append(os.path.join(od, f"arrow-{name}.png"))
             fl.append(f"{prev}[{n0 + j}:v]overlay=1470:495:enable='{en}'[ar{j}]"); prev = f"[ar{j}]"
+    if props: assert not extra; extra.append(props)
     fl.append(f"{prev}subtitles='{ass}'[vout]")
     out = P("production", EP, f"{EP}-assembled-{VER}.mp4")
     cmd = ["-i", main, "-i", norm]
@@ -681,9 +752,24 @@ def prep06():
                                 f"[0:v]fps={FPS},format=yuv420p[a];[1:v]fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration=1,trim=0:0.5,setpts=PTS-STARTPTS,format=yuv420p[b];"
                                 f"[a][b]xfade=transition=fade:duration=0.4:offset=7.6,format=yuv420p", "-frames:v", "240"])
 
+def prep07():
+    d = P(PREP); os.makedirs(d, exist_ok=True)
+    enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-an", "-r", str(FPS)]
+    def mk(name, args):
+        out = os.path.join(d, name)
+        if not os.path.exists(out): ff(args + enc + [out])
+    mk("grip-8s.mp4", ["-i", P(CLIP["grip"]), "-vf", f"fps={FPS},setpts=2*PTS,fps={FPS},format=yuv420p", "-frames:v", "240"])  # ゆっくりグーパー＝0.5倍
+    idle0 = f"fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration=1,trim=0:1.0,setpts=PTS-STARTPTS,format=yuv420p"
+    # 仮: 待機 ⇔ ボールをはさんだ絵を0.6秒で溶かす（PC の ball-in/out-3s が届けば使わない）
+    mk("ball-in-tmp.mp4", ["-i", P(IDLE), "-i", P(CLIP["ball"]), "-filter_complex",
+                           f"[0:v]{idle0}[a];[1:v]{idle0}[b];[a][b]xfade=transition=fade:duration=0.6:offset=0.2,format=yuv420p", "-frames:v", "36"])
+    mk("ball-out-tmp.mp4", ["-i", P(CLIP["ball"]), "-i", P(IDLE), "-filter_complex",
+                            f"[0:v]{idle0}[a];[1:v]{idle0}[b];[a][b]xfade=transition=fade:duration=0.6:offset=0.2,format=yuv420p", "-frames:v", "36"])
+
 if __name__ == "__main__":
     if EP == "ep06": prep06()
-    pl = plan06() if EP == "ep06" else plan(); json.dump(pl, open(os.path.join(BUILD, "plan.json"), "w"), ensure_ascii=False, indent=1)
+    if EP == "ep07": prep07()
+    pl = plan06() if EP in ("ep06", "ep07") else plan(); json.dump(pl, open(os.path.join(BUILD, "plan.json"), "w"), ensure_ascii=False, indent=1)
     for b in pl["blocks"]: print(f"| {int(b['start'] // 60)}:{b['start'] % 60:05.2f} | {b['dur']:6.1f} | {b['name']} |")
     print("TOTAL", pl["total"], "talk placeholders:", len(pl["notes"]))
     if "--plan-only" in sys.argv: sys.exit()
