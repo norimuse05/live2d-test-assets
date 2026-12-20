@@ -45,6 +45,7 @@ CLIP.update({"pelvis": M5 + "pelvic-tilt-6s.mp4", "twist-r": M5 + "twist-right-1
 M7 = M2 + "07-shoulder-x3-v2/"; PREP = "production/ep06/build/prep/"
 if EP == "ep06":
     CLIP.update({"arms-front": PREP + "arms-front-4s.mp4", "arms-in": PREP + "arms-in.mp4", "arms-out": PREP + "arms-out.mp4",
+                 "arms-side": M2 + "10-breath-arms-v2-2/arms-side-6s-1080p.mp4",
                  "sh-setup": M7 + "setup-normal-8s-1080p.mp4", "sh-setup-b": PREP + "sh-setup-to-back.mp4",
                  "sh-return-f": PREP + "sh-front-to-return.mp4", "sh-return": M7 + "return-normal-5s-1080p.mp4",
                  # 肩回しは1周5秒。前4周 = 入り＋定常3周、後ろ4周 = 定常3周＋抜け（rep ごとに別クリップ）
@@ -58,7 +59,7 @@ PHASE = {"breath": (10, [0.0, 5.0]), "breath-cool": (10, [0.0, 5.0]), "ankle": (
          "march": (4, [0.0, 1.0, 2.0, 3.0]), "grip": (4, [0.0, 2.0]), "wrist-r": (4, []), "wrist-l": (4, []),
          "pelvis": (6, [0.0, 3.0]), "twist-r": (10, [0.0, 3.0, 7.0]), "twist-l": (10, [0.0, 3.0, 7.0]),
          "side-r": (10, [0.0, 4.0, 6.0]), "side-l": (10, [0.0, 4.0, 6.0]),
-         "arms-front": (4, [0.0, 2.0]), "sh-front": (5, []), "sh-back": (5, [])}
+         "arms-front": (4, [0.0, 2.0]), "arms-side": (6, [0.05, 3.0]), "sh-front": (5, []), "sh-back": (5, [])}
 PANEL = {"ankle": ("muscle-ankle-pump-front-v3.1.mp4", False), "heel": ("muscle-heel-raise-v3.6.mp4", False),
          "knee-r": ("muscle-knee-extension-v3.6.mp4", True), "knee-l": ("muscle-knee-extension-v3.6.mp4", False)}
 LABEL_BOX = (22, 22, 510, 152)
@@ -151,8 +152,9 @@ elif EP == "ep06":
          + S("s04-shoulders-03") + C("sh-setup-b") + R("sh-back", 4, window=True, counts=True)
          + [("clipsay", "sh-return", "s04-shoulders-04", 0.6)] + S("s-add-05")),
         ("ひと休み", None, S("s05-rest-01", "s05-rest-02") + G(1.5)),
-        ("腕を前から上へ", "腕を前に上げる", S("s06-arms-01", "s06-arms-02") + C("arms-in") + R("arms-front", 8, "s06-arms-cue")
-         + C("arms-out") + S("s-add-06")),
+        # 腕上げ: 2026-12-20 せいたろう決定「第1本目E＋溶かしではなく別素材で」→ 第2本目の腕上げ（横）PC描画 6秒（上げ3・下ろし3、太もも→太もも）×6。
+        # 説明の声も第2本目（横から）に合わせる。ep06 の「前から」の2行は使わない
+        ("腕を横から上げる", "腕を横から上げる", S("s06-arms-side-01") + R("arms-side", 6, "s06-arms-cue") + S("s-add-06")),
         ("体側伸ばし", "体の横のばし", [("pose", "armup-r"), ("clipsay", "side-r-in", "s07-sidebend-01", 0.3)] + S("s07-sidebend-02") + R("side-r", 2, SD, panel=True)
          + [("pose", "idle")] + C("side-r-out") + [("pose", "armup-l"), ("clipsay", "side-l-in", "s07-sidebend-03", 0.3)] + R("side-l", 2, SD, panel=True)
          + [("pose", "idle"), ("clipsay", "side-l-out", "s07-sidebend-04", 0.3)] + S("s-add-07")),
@@ -208,7 +210,8 @@ def vpath(fid, text=None):
     return g
 TEXTS = {}
 # 第6本目: 声の差し替え（第5本目の録り直し版を使う行）と、前半だけ使う行（prep で切り出す: 元ファイル, 終わり秒）
-VOICE06 = {"s07-sidebend-01": "production/ep05/voice/s07-sidebend-01.wav",  # 「左手は、イスの横に下ろします」版（体側素材の手と一致）
+VOICE06 = {"s06-arms-side-01": "production/ep02/voice/s06-arms-01.wav",  # 第2本目の腕上げ（横）の説明
+           "s07-sidebend-01": "production/ep05/voice/s07-sidebend-01.wav",  # 「左手は、イスの横に下ろします」版（体側素材の手と一致）
            "s08-stretch-01": "production/ep05/voice/s08-stretch-01.wav",    # 「両手を上に」版（背伸び素材は手を組まない）
            "s01-cautions-04-short": "prep:s01-cautions-04-short", "s04-shoulders-01-short": "prep:s04-shoulders-01-short",
            "s09-posture-02-short": "prep:s09-posture-02-short"}
@@ -304,6 +307,7 @@ def texts():
         out["s09-posture-02-short"] = "お尻をイスの奥まで入れて、頭のてっぺんを、上から糸で引っぱられるように。"
         out["s07-sidebend-01"] = "次は、体の横を伸ばします。右手を上に上げて、左手は、イスの横に下ろします。"
         out["s08-stretch-01"] = "最後に、背伸びです。両手を上に、ゆっくり伸ばします。"
+        out["s06-arms-side-01"] = "腕を、体の横からゆっくり上げます。肩の高さまでで大丈夫です。痛い方は、上がるところまでにしましょう。"
         TEXTS.update(out); return out
     if EP == "ep05":  # 声の読み文（line_inventory.csv）を表記に戻して使う。声が無い行は EXTRA05
         out = {r["file"]: disp(r["text"]) for r in csv.DictReader(open(os.path.join(VOICE, "line_inventory.csv")))}
