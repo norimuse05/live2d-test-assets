@@ -25,8 +25,17 @@ if POS == "low":
 STYLES = ("Style: End1,Noto Sans CJK JP,84,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,1236,1\n"
           "Style: End2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,14,0,8,40,40,1352,1\n")
 
+# 2026-12-22 Instagram（reviews/instagram-20261222/decision-final.md）: ENDCARD_IG=1 で操作の行を「プロフィールのリンクから」に替え、
+# production/shorts/instagram/<name>-ig.mp4 に書く（Reelsには関連動画のリンクが無いため）。ほかはShortsの合格版と同じ
+IG = os.environ.get("ENDCARD_IG") == "1"
+OP = "▼ プロフィールのリンクから" if IG else "▼ 画面の下の文字を押してね"
+
 def out_name(path):
-    return path[:-4] + ("-v4.mp4" if STYLE == "v4" else "-v3.mp4") if EXT else path
+    if not EXT: return path
+    if IG:
+        d = os.path.join(HERE, "instagram"); os.makedirs(d, exist_ok=True)
+        return os.path.join(d, os.path.basename(path)[:-4] + "-ig.mp4")
+    return path[:-4] + ("-v4.mp4" if STYLE == "v4" else "-v3.mp4")
 
 def styles(hdr):
     return hdr.replace("\n[Events]", "\n" + (STYLES_V4 if STYLE == "v4" else STYLES) + "\n[Events]", 1) if EXT else hdr
@@ -43,9 +52,9 @@ def events(ev, dur, promise=None):
         ev = [(a, b if st in static else min(b, dur - 0.3), st, tx) for a, b, st, tx in ev if st in static or a < dur - 0.3]
         out = [(dur - 0.3, T + 0.1, "End1", "{\\fad(250,0)}続きは10分の本編で")]
         if promise: out.append((dur - 0.3, T + 0.1, "End2", "{\\fad(250,0)}" + promise))
-        out.append((dur - 0.3, T + 0.1, "End3" if promise else "End2", "{\\fad(250,0)}▼ 画面の下の文字を押してね"))
+        out.append((dur - 0.3, T + 0.1, "End3" if promise else "End2", "{\\fad(250,0)}" + OP))
         return ev + out
-    return ev + [(dur - 0.3, T + 0.1, "End1", "{\\fad(250,0)}続きは10分の本編で"), (dur - 0.3, T + 0.1, "End2", "{\\fad(250,0)}▼ 画面の下の文字を押してね")]
+    return ev + [(dur - 0.3, T + 0.1, "End1", "{\\fad(250,0)}続きは10分の本編で"), (dur - 0.3, T + 0.1, "End2", "{\\fad(250,0)}" + OP)]
 
 def hero(label_in, label_out, dur, loop_from=None):
     """'[hero0]' を受けて延長した '[hero]' を返すフィルタ片。loop_from を渡すと、その秒からの反復1回分を0.3秒で重ねてつなぐ（締めで止まらない）"""
