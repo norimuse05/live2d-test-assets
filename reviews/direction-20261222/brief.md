@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 reviewers: [claude, dot]
 topic: セッちゃん方向AI会議 2026-12-22
 ---
