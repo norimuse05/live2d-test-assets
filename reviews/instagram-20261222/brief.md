@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 reviewers: [claude, codex, gemini, dot]
 topic: セッちゃんInstagram @secchan_taiso のネタと方針
 ---
