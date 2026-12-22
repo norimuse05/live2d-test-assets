@@ -37,3 +37,6 @@ reviewers: [claude]
 
 ## 追記 2026-12-22 12:45（せいたろう「クロードにやらせてよ」）
 PC書き出し（production/ep07/pc-render-request.md: ball-in-3s / ball-out-3s / elbow-6s / elbow-in-2s / elbow-out-2s）をClaudeに実施させる。12/23中。届いたらv1組み立て→dot監査brief配置→12/25 07:00予約まで進める。間に合わなければ代替案（肩上げ下げ+溶かし）で公開日優先。
+
+## 追記 2026-12-22 13:14
+PC書き出し5点到着（2caa8d4、reports/ep07-ball/）。Claudeへ: v1組み立て（仮置き肘・ボール出入りを差し替え、ball-out→待機は0.5秒溶かし）→完成したらaddendum-dot-verify.mdを置くこと。ノリがdot監査briefを配置し、公開可後に12/25 07:00予約する。
