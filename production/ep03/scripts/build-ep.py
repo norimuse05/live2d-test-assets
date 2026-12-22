@@ -55,10 +55,11 @@ if EP == "ep07":
     PREP = "production/ep07/build/prep/"; B7 = "reports/ep07-ball/"
     CLIP.update({"ball": B7 + "ball-press-6s.mp4", "grip-slow": PREP + "grip-8s.mp4",
                  # ボールの出入りと肘は PC 書き出し待ち（production/ep07/pc-render-request.md）。無い間は prep07 の仮（溶かし）
-                 "ball-in": B7 + "ball-in-3s.mp4" if os.path.exists(P(B7, "ball-in-3s.mp4")) else PREP + "ball-in-tmp.mp4",
-                 "ball-out": B7 + "ball-out-3s.mp4" if os.path.exists(P(B7, "ball-out-3s.mp4")) else PREP + "ball-out-tmp.mp4"})
+                 # PC 書き出し（2caa8d4）は待機との境目を prep07 で短く溶かした版（*-pc.mp4）を使う。無ければ仮の溶かし
+                 "ball-in": PREP + "ball-in-pc.mp4" if os.path.exists(P(B7, "ball-in-3s.mp4")) else PREP + "ball-in-tmp.mp4",
+                 "ball-out": PREP + "ball-out-pc.mp4" if os.path.exists(P(B7, "ball-out-3s.mp4")) else PREP + "ball-out-tmp.mp4"})
     ELBOW = os.path.exists(P(B7, "elbow-6s.mp4"))
-    if ELBOW: CLIP.update({"elbow": B7 + "elbow-6s.mp4", "elbow-in": B7 + "elbow-in-2s.mp4", "elbow-out": B7 + "elbow-out-2s.mp4"})
+    if ELBOW: CLIP.update({"elbow": B7 + "elbow-6s.mp4", "elbow-in": PREP + "elbow-in-pc.mp4", "elbow-out": PREP + "elbow-out-pc.mp4"})
 # 手を上げたまま話す所: 動きクリップの頭 H 秒（ほぼ静止）を行き来する
 HOLD = {"front": ("grip", 0.8), "ball": ("ball", 0.3), "elbow": ("elbow", 0.3), "armup-r": ("side-r", 0.3), "armup-l": ("side-l", 0.3)}
 # 周期と、掛け声の各区切りの立ち上がりを置く位相（秒）
@@ -765,6 +766,17 @@ def prep07():
                            f"[0:v]{idle0}[a];[1:v]{idle0}[b];[a][b]xfade=transition=fade:duration=0.6:offset=0.2,format=yuv420p", "-frames:v", "36"])
     mk("ball-out-tmp.mp4", ["-i", P(CLIP["ball"]), "-i", P(IDLE), "-filter_complex",
                             f"[0:v]{idle0}[a];[1:v]{idle0}[b];[a][b]xfade=transition=fade:duration=0.6:offset=0.2,format=yuv420p", "-frames:v", "36"])
+    # PC 書き出しの出入り: 待機（ep03 idle）との境目を溶かす。ball-out はボールが残る→待機で消えるので 0.5 秒、ほかは 0.3 秒
+    B7 = "reports/ep07-ball/"
+    hold = lambda sec: f"fps={FPS},trim=end_frame=1,tpad=stop_mode=clone:stop_duration={sec},trim=0:{sec},setpts=PTS-STARTPTS,format=yuv420p"
+    for src, out, fade, n in (("ball-in-3s.mp4", "ball-in-pc.mp4", 0.3, 90), ("elbow-in-2s.mp4", "elbow-in-pc.mp4", 0.3, 60)):
+        if os.path.exists(P(B7, src)):  # 頭: 待機の絵 → クリップ
+            mk(out, ["-i", P(IDLE), "-i", P(B7, src), "-filter_complex",
+                     f"[0:v]{hold(fade)}[a];[1:v]fps={FPS},format=yuv420p[b];[a][b]xfade=transition=fade:duration={fade}:offset=0,format=yuv420p", "-frames:v", str(n)])
+    for src, out, fade, n in (("ball-out-3s.mp4", "ball-out-pc.mp4", 0.5, 90), ("elbow-out-2s.mp4", "elbow-out-pc.mp4", 0.3, 60)):
+        if os.path.exists(P(B7, src)):  # 尻: クリップ → 待機の絵
+            mk(out, ["-i", P(B7, src), "-i", P(IDLE), "-filter_complex",
+                     f"[0:v]fps={FPS},format=yuv420p[a];[1:v]{hold(1)}[b];[a][b]xfade=transition=fade:duration={fade}:offset={n / FPS - fade},format=yuv420p", "-frames:v", str(n)])
 
 if __name__ == "__main__":
     if EP == "ep06": prep06()
