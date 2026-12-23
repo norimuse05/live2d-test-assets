@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+
+Style: End1,Noto Sans CJK JP,100,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,22,0,8,60,60,1100,1
+Style: End2,Noto Sans CJK JP,74,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,1236,1
+Style: End3,Noto Sans CJK JP,62,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,16,0,8,60,60,1336,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:04.40,Sub,,0,0,0,,右手を上に上げて、左手は、\Nイスの横に下ろします。
+Dialogue: 0,0:00:04.53,0:00:08.43,Sub,,0,0,0,,傾けてー。
+Dialogue: 0,0:00:08.53,0:00:10.43,Sub,,0,0,0,,そのまま。
+Dialogue: 0,0:00:10.53,0:00:14.43,Sub,,0,0,0,,戻します。
+Dialogue: 0,0:00:14.53,0:00:18.43,Sub,,0,0,0,,傾けてー。
+Dialogue: 0,0:00:18.53,0:00:20.43,Sub,,0,0,0,,そのまま。
+Dialogue: 0,0:00:20.53,0:00:24.43,Sub,,0,0,0,,戻します。
+Dialogue: 0,0:00:27.83,0:00:31.67,Sub,,0,0,0,,今度は、左手を上に上げて、\N右へ傾けます。
+Dialogue: 0,0:00:32.17,0:00:36.07,Sub,,0,0,0,,傾けてー。
+Dialogue: 0,0:00:36.17,0:00:38.07,Sub,,0,0,0,,そのまま。
+Dialogue: 0,0:00:38.17,0:00:42.07,Sub,,0,0,0,,戻します。
+Dialogue: 0,0:00:42.17,0:00:46.07,Sub,,0,0,0,,傾けてー。
+Dialogue: 0,0:00:46.17,0:00:48.07,Sub,,0,0,0,,そのまま。
+Dialogue: 0,0:00:48.17,0:00:52.07,Sub,,0,0,0,,戻します。
+Dialogue: 0,0:00:52.47,0:00:53.62,Sub,,0,0,0,,両手を下ろします。
+Dialogue: 0,0:00:04.53,0:00:14.43,Digit,,0,0,0,,1
+Dialogue: 0,0:00:14.53,0:00:24.43,Digit,,0,0,0,,2
+Dialogue: 0,0:00:32.17,0:00:42.07,Digit,,0,0,0,,1
+Dialogue: 0,0:00:42.17,0:00:48.15,Digit,,0,0,0,,2
+Dialogue: 0,0:00:00.00,0:00:57.07,Title,,0,0,0,,座ったまま 体の横のばし
+Dialogue: 0,0:00:00.00,0:00:57.07,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:57.07,Foot2,,0,0,0,,本編は 背中と姿勢の10分
+Dialogue: 0,0:00:00.00,0:00:48.15,Note,,0,0,0,,反対側のお尻は浮かさない
+Dialogue: 0,0:00:56.77,0:00:57.07,Note,,0,0,0,,{\fad(200,0)}反対側のお尻は浮かさない
+Dialogue: 0,0:00:00.00,0:00:27.85,Title2,,0,0,0,,右手を上げて 左へ 2回
+Dialogue: 0,0:00:27.85,0:00:52.45,Title2,,0,0,0,,左手を上げて 右へ 2回
+Dialogue: 0,0:00:52.45,0:00:57.07,Title2,,0,0,0,,左右 2回ずつ
+Dialogue: 0,0:00:48.15,0:00:56.77,End1,,0,0,0,,{\fad(250,300)}続きは10分の本編で
+Dialogue: 0,0:00:48.15,0:00:56.77,End2,,0,0,0,,{\fad(250,300)}本編は 背伸びと姿勢も一緒に
+Dialogue: 0,0:00:48.15,0:00:56.77,End3,,0,0,0,,{\fad(250,300)}▼ 画面の下の文字を押してね

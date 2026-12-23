@@ -43,31 +43,33 @@ P = {}
 def preset(key, **kw): P[key] = kw
 # 実験（冒頭A/B）。onsets は各回の頭（本編の秒）。end は最後に待機姿勢へ戻り切る秒
 for v in "AB":
-    preset(f"heel{v}", name=f"2027010{4 if v == 'A' else 6}-heel-{v}", ep="ep03", zoom="heel", onsets=[411.9, 417.9, 423.9, 429.9], period=6,
-           end=435.9, variant=v, delta=0.6, title="座ったまま かかと上げ", title2="かかと 4回", note="イスの座面を持っても大丈夫",
+    preset(f"heel{v}", name=f"2027010{4 if v == 'A' else 6}-heel-{v}-fix", ep="ep03", zoom="heel", onsets=[411.9, 417.9, 423.9, 429.9], period=6,
+           end=435.9, variant=v, ghost_at=2.0, title="座ったまま かかと上げ", title2="かかと 4回", note="イスの座面を持っても大丈夫",
            promise="本編は 膝と足首も一緒に")
-    preset(f"arms{v}", name=f"2027010{7 if v == 'A' else 5}-arms-side-{v}", ep="ep06", crop=FULL,
-           onsets=[298.46 + 6 * i for i in range(6)], period=6, end=334.46, variant=v, delta=1.0, title="座ったまま 腕を横に上げる",
+    preset(f"arms{v}", name=f"2027010{7 if v == 'A' else 5}-arms-side-{v}-fix", ep="ep06", crop=FULL,
+           onsets=[298.46 + 6 * i for i in range(6)], period=6, end=334.46, variant=v, ghost_at=3.0, title="座ったまま 腕を横に上げる",
            title2="上げて・下ろす 6回", note="痛い方は、上がるところまで", promise="本編は 背中の伸びと姿勢も一緒に",
            arrows=[(150, 520), (930, 520)])
 # 固定7本
 preset("back0105", name="20270105-morning-backstretch", ep="ep04", crop=FULL, onsets=[303.92, 312.92, 321.92], period=9, end=330.92,
        title="朝の 背伸び", title2="伸ばして・止めて・下ろす 3回", note="肩が痛い方は、上がるところまで", promise="本編は 足踏みと肩も一緒に")
-preset("march0107", name="20270107-morning-march", ep="ep04", crop=STD, onsets=[401.54 + 4 * i for i in range(5)], period=4, end=421.54,
+preset("march0107", name="20270107-morning-march-fix", ep="ep04", crop=STD, onsets=[401.54 + 4 * i for i in range(5)], period=4, end=421.54,
        title="朝の 座ったまま足踏み", title2="右、左 で 20歩", note="イスの座面を持っても大丈夫", promise="本編は 背伸びと肩も一緒に",
-       close_at=417.54)
-preset("side0108", name="20270108-sidebend", ep="ep06", crop=FULL_A, onsets=[354.18, 364.18, 381.82, 391.82], period=10, end=404.7,
-       title="座ったまま 体の横のばし", title2_switch=[(0, 377.5, "右手を上げて 左へ 2回"), (377.5, 999, "左手を上げて 右へ 2回")],
-       note="反対側のお尻は浮かさない", promise="本編は 背伸びと姿勢も一緒に", close_at=397.8, loop_fade=0.6)
-preset("knee0109", name="20270109-morning-knee-zoom", ep="ep03", zoom="knee", onsets=[209.16, 215.16, 221.16, 227.16], period=6, end=233.16,
-       title="朝の 膝伸ばし", title2="右足 4回", note="膝の裏が痛い方は、伸ばし切らなくて大丈夫", promise="本編は 足首とかかとも一緒に")
+       close_at=421.54)
+preset("side0108", name="20270108-sidebend-fix", ep="ep06", crop=FULL_A, onsets=[354.18, 364.18, 381.82, 391.82], period=10, end=404.7,
+       title="座ったまま 体の横のばし", title2_switch=[(0, 377.5, "右手を上げて 左へ 2回"), (377.5, 402.1, "左手を上げて 右へ 2回"), (402.1, 999, "左右 2回ずつ")],
+       note="反対側のお尻は浮かさない", promise="本編は 背伸びと姿勢も一緒に", close_at=397.8,
+       prefix={"v0": 341.42, "v1": 344.52, "L": 4.4, "voice": ("production/ep05/voice/s07-sidebend-01.wav", 2.85, 6.95),
+               "sub": "右手を上に上げて、左手は、イスの横に下ろします。"})
+preset("knee0109", name="20270109-morning-knee-zoom-fix", ep="ep03", zoom="knee", onsets=[209.16, 215.16, 221.16, 227.16], period=6, end=233.16,
+       title="朝の 膝伸ばし", title2="右足 4回", note="膝の裏が痛い方は、伸ばし切らなくて大丈夫", promise="本編は 足首とかかとも一緒に", hold=True, close_at=233.16)
 preset("back0109", name="20270109-backstretch", ep="ep06", crop=FULL, onsets=[423.0, 432.0, 441.0, 450.0], period=9, end=459.0,
        title="座ったまま 背伸び", title2="伸ばして・止めて・下ろす 4回", note="腰を反らしすぎない", promise="本編は 体の横のばしも一緒に")
-preset("shrug0110", name="20270110-morning-shrug", ep="ep05", crop=UPPER, onsets=[104.26 + 6 * i for i in range(6)], period=6, end=140.26,
-       title="朝の 肩すくめ", title2="上げて・ストン 6回", note="痛い方は、小さく動かして大丈夫", promise="本編は 骨盤とひねりも一緒に")
-preset("march0110", name="20270110-march-legs", ep="ep04", crop=(640, 400, 640, 640), onsets=[367.28 + 4 * i for i in range(6)], period=4,
+preset("shrug0110", name="20270110-morning-shrug-fix", ep="ep05", crop=UPPER, onsets=[104.26 + 6 * i for i in range(6)], period=6, end=140.26,
+       title="朝の 肩すくめ", title2="上げて・ストン 6回", note="痛みが出たら、お休みしましょう", promise="本編は 骨盤とひねりも一緒に")
+preset("march0110", name="20270110-march-legs-fix", ep="ep04", crop=(640, 400, 640, 640), onsets=[367.28 + 4 * i for i in range(6)], period=4,
        end=391.28, title="座ったまま 足踏み", title2="右、左 で 24歩", note="イスの座面を持っても大丈夫", promise="本編は 背伸びと肩も一緒に",
-       close_at=387.28)
+       close_at=391.28, hold=True)
 
 def run(a): subprocess.run(["ffmpeg", "-y", "-v", "error"] + a, check=True)
 def ass_time(s):
@@ -106,48 +108,50 @@ def main(key):
     c = P[key]; ep, onsets, per = c["ep"], c["onsets"], c["period"]; v = c.get("variant", "A")
     vid, aud = os.path.join(SRC[ep], f"{ep}-main-silent.mp4"), os.path.join(SRC[ep], f"{ep}-audio-norm.wav")
     pl = json.load(open(os.path.join(REPO, f"production/{ep}/build/plan.json")))
-    dl = c.get("delta", DELTA); s0 = onsets[0] + (dl if v == "B" else -0.13)
-    # 音: 区間の元の声。最後の合図の声が終わったところで切り、締めの声を置く
+    s0 = onsets[0] - 0.13   # A/B共通（dot 2026-12-23: Bも同じ時間軸。違いは0〜1秒の重ね表示だけ）
+    pre = c.get("prefix"); PRE = pre["L"] if pre else 0.0   # 冒頭の待機→腕を上げる部分（横のばし）
+    def T(t): return PRE + t - s0   # 本編の秒 -> 出力の秒
     last_cues = [s for s in pl["subtitles"] if onsets[-1] - 0.05 <= s["start"] < c["end"]]
     xa = load_audio(aud, s0, c["end"] + 0.5)
     lc0 = last_cues[-1]["start"] - s0; _, se = speech_bounds(xa[int(lc0 * 48000): int((c["end"] - s0) * 48000)])
     a_end = lc0 + (se if se is not None else 1.0) + 0.08
-    vstart = round(a_end + 0.12, 3); vlen = V1 - V0
-    L_motion = c["end"] - s0
-    DUR = round(max(L_motion + 0.4, vstart + vlen + 0.25) + c.get("loop_fade", LOOPX), 3)
-    if v == "B": DUR = round(DUR + dl + 0.13, 3)  # A/Bで尺をそろえる（Bは頭が DELTA+0.13 秒短い分、最後の待機を延ばす）
+    vstart = round(PRE + a_end + 0.12, 3); vlen = V1 - V0; fade = c.get("loop_fade", LOOPX)
+    DUR = round(max(T(c["end"]) + 0.4, vstart + vlen + 0.25) + fade, 3)
     assert DUR <= 59.5, DUR
     xa = xa[:int(a_end * 48000)].copy(); xa[-480:] *= np.linspace(1, 0, 480)
-    if v == "B":  # 最初の合図をまるごと0秒へ置き直す（元の、途中から始まる合図は消す）
-        xc = load_audio(aud, onsets[0] - 0.05, onsets[0] + 1.6); cs, ce = speech_bounds(xc)
-        cue = xc[int(cs * 48000): int((ce + 0.05) * 48000)].copy(); cue[:240] *= np.linspace(0, 1, 240); cue[-480:] *= np.linspace(1, 0, 480)
-        kill = int(max(0.0, onsets[0] - 0.05 + ce + 0.1 - s0) * 48000); xa[:kill] = 0; xa[:len(cue)] += cue
     xv = load_audio(VOICE, V0, V1); xv[:240] *= np.linspace(0, 1, 240); xv[-960:] *= np.linspace(1, 0, 960)
-    y = np.zeros(int(DUR * 48000), np.float32); y[:len(xa)] = xa[:len(y)]; k = int(vstart * 48000); y[k:k + len(xv)] += xv[:max(0, len(y) - k)]
+    y = np.zeros(int(DUR * 48000), np.float32); k0 = int(PRE * 48000); y[k0:k0 + len(xa)] = xa[:len(y) - k0]
+    if pre:
+        f, a, b = pre["voice"]; xp = load_audio(os.path.join(REPO, f), a, b); xp[:240] *= np.linspace(0, 1, 240); xp[-480:] *= np.linspace(1, 0, 480)
+        def act(x): r = np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, "same")); return np.sqrt(np.mean(x[r > r.max() * 0.3] ** 2))
+        xp *= act(xa) / act(xp)  # 声の元ファイルは未正規化なので、本編の声の大きさにそろえる
+        kp = int(0.1 * 48000); y[kp:kp + len(xp)] += xp
+    k = int(vstart * 48000); y[k:k + len(xv)] += xv[:max(0, len(y) - k)]
     rawwav = os.path.join(BUILD, f"{c['name']}-raw.wav")
     with wave.open(rawwav, "wb") as f:
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(48000); f.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
-    # 文字
+    # 文字。締めの3段は最後のループ溶かしが始まる前に消し終える（冒頭のコマに文字を混ぜない）
     close_at = c.get("close_at") or max([s["start"] for s in last_cues if s["start"] > onsets[-1] + 0.3] or [onsets[-1]])
-    cs_ = round(close_at - s0, 3)
+    cs_ = round(T(close_at), 3); eend = round(DUR - fade, 3)
     ev = []
+    if pre: ev.append((0.1, PRE, "Sub", "\\N".join(lz.wrap(pre["sub"]))))
     for s in pl["subtitles"]:
-        if min(s0, onsets[0]) - 0.3 <= s["start"] < c["end"] - 0.1:
+        if s0 - 0.3 <= s["start"] < c["end"] - 0.1:
             lines = lz.wrap(s["text"]); tot = sum(len(l) for l in lines)
             for j in range(0, len(lines), 2):
                 part = lines[j:j + 2]; n0 = sum(len(l) for l in lines[:j]); n1 = n0 + sum(len(l) for l in part)
                 a = s["start"] + (s["end"] - s["start"]) * n0 / tot; b = s["start"] + (s["end"] - s["start"]) * n1 / tot
-                ev.append((max(0, a - s0), min(b - s0, a_end), "Sub", "\\N".join(part)))
+                ev.append((max(PRE, T(a)), min(T(b), PRE + a_end), "Sub", "\\N".join(part)))
     ds = [d for d in pl["digits"] if onsets[0] - 0.05 <= d["start"] < c["end"] - 0.3]
     renum = bool(ds) and ds[0]["text"] != "1"  # 本編の途中の回から切るときは 1 から数え直す（例: かかと後半は本編では 5〜8）
     for i, d in enumerate(ds):
-        ev.append((max(0, d["start"] - s0), min(d["end"] - s0, cs_), "Digit", str(i + 1) if renum else d["text"]))
-    T = DUR
-    ev += [(0, T, "Title", c["title"]), (0, T, "Foot", "セッちゃんのイス体操"), (0, T, "Foot2", FOOT2[ep]), (0, cs_, "Note", c["note"])]
-    if "title2_switch" in c: ev += [(max(0, a - s0), min(T, b - s0), "Title2", tx) for a, b, tx in c["title2_switch"]]
-    else: ev.append((0, T, "Title2", c["title2"]))
-    ev += [(cs_, T, "End1", "{\\fad(250,300)}続きは10分の本編で"), (cs_, T, "End2", "{\\fad(250,300)}" + c["promise"]),
-           (cs_, T, "End3", "{\\fad(250,300)}" + endcard.OP)]
+        ev.append((T(max(d["start"], s0)), min(T(d["end"]), cs_), "Digit", str(i + 1) if renum else d["text"]))
+    ev += [(0, DUR, "Title", c["title"]), (0, DUR, "Foot", "セッちゃんのイス体操"), (0, DUR, "Foot2", FOOT2[ep]), (0, cs_, "Note", c["note"]),
+           (eend, DUR, "Note", "{\\fad(200,0)}" + c["note"])]  # 最後のコマを冒頭のコマ（補足あり）にそろえる
+    if "title2_switch" in c: ev += [(0 if a <= 0 else T(a), min(DUR, T(b)), "Title2", tx) for a, b, tx in c["title2_switch"]]  # 本編の秒で指定
+    else: ev.append((0, DUR, "Title2", c["title2"]))
+    ev += [(cs_, eend, "End1", "{\\fad(250,300)}続きは10分の本編で"), (cs_, eend, "End2", "{\\fad(250,300)}" + c["promise"]),
+           (cs_, eend, "End3", "{\\fad(250,300)}" + endcard.OP)]
     hdr = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "make-shorts-daily-ep01.py")).read()
     hdr = hdr[hdr.index('"""[Script Info]') + 3: hdr.index('[Events]\nFormat')]
     z = c.get("zoom")
@@ -155,39 +159,51 @@ def main(key):
         hdr = hdr.replace("Style: Digit,Noto Sans CJK JP,280,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,3,0,40,524,1",
                           f"Style: Digit,Noto Sans CJK JP,260,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,9,0,40,{HERO_Y + 10},1")
         hdr += f"Style: Side,Noto Sans CJK JP,60,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,7,30,30,{HERO_Y + 540 + 20},1\n"
-        ev.append((0, cs_, "Side", ZOOM[z][7]))
+        ev += [(0, cs_, "Side", ZOOM[z][7]), (eend, DUR, "Side", "{\\fad(200,0)}" + ZOOM[z][7])]
     hdr = endcard.styles(hdr + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ass = os.path.join(BUILD, f"{c['name']}.ass")
     open(ass, "w").write(hdr + "\n".join(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{tx}" for a, b, st, tx in ev if b > a + 0.02) + "\n")
-    # 映像（主役 1080x1080）。区間の後ろは本編の待機の続きをそのまま使い、最後の LOOPX 秒で冒頭のコマへ溶かす
-    LV = DUR; fade = c.get("loop_fade", LOOPX)
-    ins = ["-ss", f"{s0:.3f}", "-t", f"{LV + 1:.3f}", "-i", vid]; fl = []
+    # 映像（主役 1080x1080）。hold=True は区間の終わりのコマで止める（本編では次の回が続くので、合図のない動きを出さない）
+    LM = DUR - PRE; Lsrc = (c["end"] - s0) if c.get("hold") else LM
+    ins = ["-ss", f"{s0:.3f}", "-t", f"{Lsrc + 1:.3f}", "-i", vid]; fl = []
+    hold = f",tpad=stop_mode=clone:stop_duration={LM - Lsrc + 0.5:.3f}" if c.get("hold") else ""
     if z:
         f, cdur, pk, lo, py, (x, y_, w, h), ax, _ = ZOOM[z]
-        pt = os.path.join(BUILD, f"{c['name']}-panel.mp4"); zoom_panel(z, s0, LV, onsets, per, pt)
+        pt = os.path.join(BUILD, f"{c['name']}-panel.mp4"); zoom_panel(z, s0, LM, onsets, per, pt)
         up, dn = os.path.join(BUILD, "arrow-up.png"), os.path.join(BUILD, "arrow-down.png")
         lz.arrow(up, True, (0xE5, 0x39, 0x35, 255)); lz.arrow(dn, False, (0x1E, 0x6F, 0xD9, 255))
         ins += ["-i", pt, "-loop", "1", "-i", up, "-loop", "1", "-i", dn]
-        fl.append(f"[0:v]trim=0:{LV:.3f},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y_},scale=1080:540:flags=lanczos,fps={FPS}[top]")
+        fl.append(f"[0:v]trim=0:{Lsrc:.3f},setpts=PTS-STARTPTS{hold},trim=0:{LM:.3f},crop={w}:{h}:{x}:{y_},scale=1080:540:flags=lanczos,fps={FPS}[top]")
         fl.append(f"[1:v]setpts=PTS-STARTPTS,fps={FPS}[bot]"); fl.append("[top][bot]vstack[s0]"); lay = "[s0]"; n = 0
         for o in onsets:
             for (a, b, im) in ((o, o + lo, 2), (o + lo, o + per, 3)):
-                a, b = max(a - s0, 0), min(b - s0, cs_)
+                a, b = max(a - s0, 0), min(b - s0, cs_ - PRE)
                 if b - a < 0.1: continue
                 n += 1; fl.append(f"{lay}[{im}:v]overlay={ax - 100}:{540 + 120}:enable='between(t,{a:.3f},{b - 0.04:.3f})'[s{n}]"); lay = f"[s{n}]"
-        fl.append(f"{lay}fps={FPS},format=yuv420p[h0]")
+        fl.append(f"{lay}fps={FPS},format=yuv420p[m0]")
     else:
         x, y_, w, h = c["crop"]
-        fl.append(f"[0:v]trim=0:{LV:.3f},setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y_},scale=1080:1080:flags=lanczos,fps={FPS},format=yuv420p[h0]")
-        if v == "B" and c.get("arrows"):
-            up = os.path.join(BUILD, "arrow-up.png"); lz.arrow(up, True, (0xE5, 0x39, 0x35, 255)); ins += ["-loop", "1", "-i", up]
-            lay = "[h0]"
+        fl.append(f"[0:v]trim=0:{Lsrc:.3f},setpts=PTS-STARTPTS{hold},trim=0:{LM:.3f},crop={w}:{h}:{x}:{y_},scale=1080:1080:flags=lanczos,fps={FPS},format=yuv420p[m0]")
+    if pre:
+        x, y_, w, h = c["crop"]; ip = ins.count("-i")
+        ins += ["-ss", f"{pre['v0']:.3f}", "-t", f"{pre['v1'] - pre['v0'] + 0.5:.3f}", "-i", vid]
+        fl.append(f"[{ip}:v]trim=0:{pre['v1'] - pre['v0']:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={PRE:.3f},trim=0:{PRE:.3f},"
+                  f"crop={w}:{h}:{x}:{y_},scale=1080:1080:flags=lanczos,fps={FPS},format=yuv420p[pv];[pv][m0]concat=n=2:v=1:a=0[h0]")
+    else: fl.append("[m0]null[h0]")
+    # ループ: 最後の fade 秒で、重ね表示の無い冒頭のコマへ溶かす
+    fl.append(f"[h0]split[h1][h2];[h2]trim=start_frame=0:end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=2,trim=0:{fade + 0.5:.3f},setpts=PTS-STARTPTS[f0];"
+              f"[h1][f0]xfade=transition=fade:duration={fade:.3f}:offset={DUR - fade:.3f},trim=0:{DUR:.3f},setpts=PTS-STARTPTS[hl]")
+    if v == "B":  # B: 0〜1秒だけ、向きの手がかり（行き先の姿勢を薄く重ね、大矢印）。1秒で消し、以後はAと同じ画面
+        tp = T(onsets[0] + c["ghost_at"])
+        fl.append(f"[hl]split[hm][hg];[hg]trim={tp:.3f}:{tp + 0.04:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=1.2,format=rgba,"
+                  f"colorchannelmixer=aa=0.38,fade=t=out:st=0.75:d=0.25:alpha=1[gh];[hm][gh]overlay=0:0:enable='between(t,0.03,1.0)'[hb]")
+        lay = "[hb]"
+        if c.get("arrows"):
+            up = os.path.join(BUILD, "arrow-up.png"); lz.arrow(up, True, (0xE5, 0x39, 0x35, 255)); ia_ = ins.count("-i"); ins += ["-loop", "1", "-i", up]
             for j, (ax, ay) in enumerate(c["arrows"]):
-                fl.append(f"{lay}[1:v]overlay={ax - 100}:{ay - 150}:enable='between(t,0,1.5)'[ar{j}]"); lay = f"[ar{j}]"
-            fl.append(f"{lay}null[h0b]"); fl[-1] = fl[-1]; h0 = "[h0b]"
-    h0 = "[h0b]" if (not z and v == "B" and c.get("arrows")) else "[h0]"
-    fl.append(f"{h0}split[h1][h2];[h2]trim=start_frame=0:end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=2,trim=0:{fade + 0.5:.3f},setpts=PTS-STARTPTS[f0];"
-              f"[h1][f0]xfade=transition=fade:duration={fade:.3f}:offset={DUR - fade:.3f},trim=0:{DUR:.3f},setpts=PTS-STARTPTS[hero]")
+                fl.append(f"{lay}[{ia_}:v]overlay={ax - 100}:{ay - 150}:enable='between(t,0.03,0.96)'[ar{j}]"); lay = f"[ar{j}]"
+        fl.append(f"{lay}null[hero]")
+    else: fl.append("[hl]null[hero]")
     ia = ins.count("-i"); ins += ["-i", rawwav]
     fl.append(f"color=c=0x4A3626:s=1080x1920:r={FPS}:d={DUR}[bg];[bg][hero]overlay=0:{HERO_Y}:shortest=1,subtitles='{ass}',format=yuv420p[v]")
     fl.append(f"[{ia}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,atrim=0:{DUR:.3f}[a]")
