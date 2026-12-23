@@ -39,6 +39,9 @@ FOOT2 = {"ep03": "本編は 膝をいたわる10分", "ep04": "本編は 朝起�
 # 寄り2段: (筋肉パネル, パネルの長さ, 頂点, 下げ始め, パネルの切り出し y, 上段の切り出し (x, y, w, h), 下段の矢印の中心x, 横の札)
 ZOOM = {"heel": ("muscle-heel-raise-v3.6.mp4", 6.0, 2.0, 3.0, 320, (660, 680, 600, 300), 830, "横から見ると　かかとを上げる"),
         "knee": ("muscle-knee-extension-v3.6.mp4", 6.0, 2.0, 3.0, 150, (600, 520, 920, 460), 250, "筋肉で見ると　太ももの前")}
+# 矢印の出る区間（回の頭からの秒）。膝は伸ばした足を2〜4秒止めるので、止めの間は矢印なし（dot 2026-12-23: 戻りの矢印が早い）
+ARROW_PH = {"heel": ((0, 3.0), (3.0, 6.0)), "knee": ((0, 2.0), (4.0, 6.0))}
+MIN_CLOSE = 2.0   # 締め文字を全部読める時間（dot 2026-12-23: 膝は0.85秒しか出ていなかった）
 P = {}
 def preset(key, **kw): P[key] = kw
 # 実験（冒頭A/B）。onsets は各回の頭（本編の秒）。end は最後に待機姿勢へ戻り切る秒
@@ -46,9 +49,9 @@ for v in "AB":
     preset(f"heel{v}", name=f"2027010{4 if v == 'A' else 6}-heel-{v}-fix", ep="ep03", zoom="heel", onsets=[411.9, 417.9, 423.9, 429.9], period=6,
            end=435.9, variant=v, ghost_at=2.0, title="座ったまま かかと上げ", title2="かかと 4回", note="イスの座面を持っても大丈夫",
            promise="本編は 膝と足首も一緒に")
-    preset(f"arms{v}", name=f"2027010{7 if v == 'A' else 5}-arms-side-{v}-fix", ep="ep06", crop=FULL,
+    preset(f"arms{v}", name=f"2027010{7 if v == 'A' else 5}-arms-side-{v}-fix2", ep="ep06", crop=FULL,
            onsets=[298.46 + 6 * i for i in range(6)], period=6, end=334.46, variant=v, ghost_at=3.0, title="座ったまま 腕を横に上げる",
-           title2="上げて・下ろす 6回", note="痛い方は、上がるところまで", promise="本編は 背中の伸びと姿勢も一緒に",
+           title2="上げて・下ろす 6回", note="痛みが出たら、お休みしましょう", promise="本編は 背中の伸びと姿勢も一緒に",
            arrows=[(150, 520), (930, 520)])
 # 固定7本
 preset("back0105", name="20270105-morning-backstretch", ep="ep04", crop=FULL, onsets=[303.92, 312.92, 321.92], period=9, end=330.92,
@@ -61,8 +64,8 @@ preset("side0108", name="20270108-sidebend-fix", ep="ep06", crop=FULL_A, onsets=
        note="反対側のお尻は浮かさない", promise="本編は 背伸びと姿勢も一緒に", close_at=397.8,
        prefix={"v0": 341.42, "v1": 344.52, "L": 4.4, "voice": ("production/ep05/voice/s07-sidebend-01.wav", 2.85, 6.95),
                "sub": "右手を上に上げて、左手は、イスの横に下ろします。"})
-preset("knee0109", name="20270109-morning-knee-zoom-fix", ep="ep03", zoom="knee", onsets=[209.16, 215.16, 221.16, 227.16], period=6, end=233.16,
-       title="朝の 膝伸ばし", title2="右足 4回", note="膝の裏が痛い方は、伸ばし切らなくて大丈夫", promise="本編は 足首とかかとも一緒に", hold=True, close_at=233.16)
+preset("knee0109", name="20270109-morning-knee-zoom-fix2", ep="ep03", zoom="knee", onsets=[209.16, 215.16, 221.16, 227.16], period=6, end=233.16,
+       title="朝の 膝伸ばし", title2="右足 4回", note="痛みが出たら、お休みしましょう", promise="本編は 足首とかかとも一緒に", hold=True, close_at=233.16)
 preset("back0109", name="20270109-backstretch", ep="ep06", crop=FULL, onsets=[423.0, 432.0, 441.0, 450.0], period=9, end=459.0,
        title="座ったまま 背伸び", title2="伸ばして・止めて・下ろす 4回", note="腰を反らしすぎない", promise="本編は 体の横のばしも一緒に")
 preset("shrug0110", name="20270110-morning-shrug-fix", ep="ep05", crop=UPPER, onsets=[104.26 + 6 * i for i in range(6)], period=6, end=140.26,
@@ -117,6 +120,8 @@ def main(key):
     a_end = lc0 + (se if se is not None else 1.0) + 0.08
     vstart = round(PRE + a_end + 0.12, 3); vlen = V1 - V0; fade = c.get("loop_fade", LOOPX)
     DUR = round(max(T(c["end"]) + 0.4, vstart + vlen + 0.25) + fade, 3)
+    close_at = c.get("close_at") or max([s["start"] for s in last_cues if s["start"] > onsets[-1] + 0.3] or [onsets[-1]])
+    DUR = round(max(DUR, T(close_at) + MIN_CLOSE + 0.3 + fade), 3)
     assert DUR <= 59.5, DUR
     xa = xa[:int(a_end * 48000)].copy(); xa[-480:] *= np.linspace(1, 0, 480)
     xv = load_audio(VOICE, V0, V1); xv[:240] *= np.linspace(0, 1, 240); xv[-960:] *= np.linspace(1, 0, 960)
@@ -176,7 +181,7 @@ def main(key):
         fl.append(f"[0:v]trim=0:{Lsrc:.3f},setpts=PTS-STARTPTS{hold},trim=0:{LM:.3f},crop={w}:{h}:{x}:{y_},scale=1080:540:flags=lanczos,fps={FPS}[top]")
         fl.append(f"[1:v]setpts=PTS-STARTPTS,fps={FPS}[bot]"); fl.append("[top][bot]vstack[s0]"); lay = "[s0]"; n = 0
         for o in onsets:
-            for (a, b, im) in ((o, o + lo, 2), (o + lo, o + per, 3)):
+            for (a, b, im) in ((o + ARROW_PH[z][0][0], o + ARROW_PH[z][0][1], 2), (o + ARROW_PH[z][1][0], o + ARROW_PH[z][1][1], 3)):
                 a, b = max(a - s0, 0), min(b - s0, cs_ - PRE)
                 if b - a < 0.1: continue
                 n += 1; fl.append(f"{lay}[{im}:v]overlay={ax - 100}:{540 + 120}:enable='between(t,{a:.3f},{b - 0.04:.3f})'[s{n}]"); lay = f"[s{n}]"
