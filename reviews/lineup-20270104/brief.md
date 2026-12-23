@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 reviewers: [nori, claude, codex, gemini, dot]
 ---
 # 1/4以降Shorts編成の確定方針AI会議（2026-12-23、せいたろう指示）
