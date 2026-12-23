@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Noto Sans CJK JP,96,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,30,30,80,1
+Style: Title2,Noto Sans CJK JP,68,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,40,40,206,1
+Style: Note,Noto Sans CJK JP,54,&H00FFFFFF,&H000000FF,&H00000000,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,8,40,40,1430,1
+Style: Digit,Noto Sans CJK JP,260,&H001F39E5,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,12,0,9,0,40,340,1
+Style: Sub,Noto Sans CJK JP,76,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,40,40,1530,1
+Style: Foot,Noto Sans CJK JP,64,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,40,40,120,1
+Style: Foot2,Noto Sans CJK JP,52,&H0000E6FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,40,40,56,1
+
+Style: Side,Noto Sans CJK JP,60,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,12,0,7,30,30,890,1
+
+Style: End1,Noto Sans CJK JP,100,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,22,0,8,60,60,1100,1
+Style: End2,Noto Sans CJK JP,74,&H0000E6FF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,1236,1
+Style: End3,Noto Sans CJK JP,62,&H00FFFFFF,&H000000FF,&H0030422F,&H0030422F,-1,0,0,0,100,100,0,0,3,16,0,8,60,60,1336,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:03.03,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:03.13,0:00:06.03,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:06.13,0:00:09.03,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:09.13,0:00:12.03,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:12.13,0:00:15.03,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:15.13,0:00:18.03,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:18.13,0:00:21.03,Sub,,0,0,0,,上げてー、
+Dialogue: 0,0:00:21.13,0:00:21.81,Sub,,0,0,0,,下ろしてー。
+Dialogue: 0,0:00:00.13,0:00:06.03,Digit,,0,0,0,,1
+Dialogue: 0,0:00:06.13,0:00:12.03,Digit,,0,0,0,,2
+Dialogue: 0,0:00:12.13,0:00:18.03,Digit,,0,0,0,,3
+Dialogue: 0,0:00:18.13,0:00:21.13,Digit,,0,0,0,,4
+Dialogue: 0,0:00:00.00,0:00:25.26,Title,,0,0,0,,座ったまま かかと上げ
+Dialogue: 0,0:00:00.00,0:00:25.26,Foot,,0,0,0,,セッちゃんのイス体操
+Dialogue: 0,0:00:00.00,0:00:25.26,Foot2,,0,0,0,,本編は 膝をいたわる10分
+Dialogue: 0,0:00:00.00,0:00:21.13,Note,,0,0,0,,イスの座面を持っても大丈夫
+Dialogue: 0,0:00:00.00,0:00:25.26,Title2,,0,0,0,,かかと 4回
+Dialogue: 0,0:00:21.13,0:00:25.26,End1,,0,0,0,,{\fad(250,300)}続きは10分の本編で
+Dialogue: 0,0:00:21.13,0:00:25.26,End2,,0,0,0,,{\fad(250,300)}本編は 膝と足首も一緒に
+Dialogue: 0,0:00:21.13,0:00:25.26,End3,,0,0,0,,{\fad(250,300)}▼ 画面の下の文字を押してね
+Dialogue: 0,0:00:00.00,0:00:21.13,Side,,0,0,0,,横から見ると　かかとを上げる
