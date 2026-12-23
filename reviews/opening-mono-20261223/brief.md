@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 reviewers: [nori, claude, codex, gemini, dot]
 ---
 # セッちゃんShorts冒頭を「ものづくり型」で見直す（2026-12-23、せいたろう指示）
