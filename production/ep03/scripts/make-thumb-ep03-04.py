@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """第3本目・第4本目サムネイル（1280x720）。型・色・書体は第2本目（production/ep02/thumbnail/make-thumb-ep02.py）と同じ:
 左に文字（上「座ったまま」・大きいテーマ語・若草色バッジ「10分」）、右に全身（PC描画・鏡映し済みの1コマを背景との差で切り抜き）。
-使い方: python3 make-thumb-ep03-04.py ep03|ep04|ep05|ep06|ep07|ep09 -> production/<ep>/thumbnail/thumb-<ep>-A.png（＋320px版）"""
+使い方: python3 make-thumb-ep03-04.py ep03|ep04|ep05|ep06|ep07|ep09|ep10 -> production/<ep>/thumbnail/thumb-<ep>-A.png（＋320px版）"""
 import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -22,6 +22,8 @@ P = {  # 素材, 秒, 切り抜く横の範囲, テーマ語の行（文字, 大
     "ep07": ("reports/ep07-ball/ball-press-6s.mp4", 2.5, (600, 1380), [("手と指を", 150), ("動かす", 180)]),
     # 第9本目（足の裏）: かかとを上げ切ったところ（3.0秒）。足元まで全身
     "ep09": ("reports/ep03-motion/video/heel-raise-6s-1080p.mp4", 3.0, (600, 1380), [("足の裏を", 170), ("動かす", 180)]),
+    # 第10本目（総まとめ）: 肩をすくめて上げ切ったところ。商品・PRはサムネに入れない（イスは描いた絵のまま）
+    "ep10": ("reports/ep02-motion/08-idle-neck-shrug/shrug-normal-6s-1080p.mp4", 2.2, (600, 1380), [("今までの", 150), ("おさらい", 180)]),
 }[EP]
 OUTD = os.path.join(REPO, "production", EP, "thumbnail")
 
