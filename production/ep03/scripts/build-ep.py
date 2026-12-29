@@ -300,6 +300,8 @@ def vpath(fid, text=None):
     if EP == "ep07":
         if os.path.exists(f): return f
         return P(VOICE07[fid])
+    if EP == "ep10" and fid in TIGHT10 and os.path.exists(f):  # イス紹介は30秒以内: 頭尾と文中の長い無音を詰めた版
+        return tight10(fid, f)
     if EP in ("ep09", "ep10") and not os.path.exists(f) and fid in VOICEX:
         return P(VOICEX[fid])
     if EP == "ep06" and fid in VOICE06:
@@ -313,6 +315,24 @@ def vpath(fid, text=None):
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(b"\0\0" * int(d * SR))
     return g
 TEXTS = {}
+# 第10本目: イスの紹介3行（実声で合計約32秒）を30秒以内に収める。声そのものは変えず、頭0.05・尾0.1秒を残して無音を切り、
+# 文中の0.35秒を超える無音を0.35秒に詰める（-40dB 未満を無音とみなす、10ms 単位）
+TIGHT10 = {"s07-chair-01", "s07-chair-02", "s07-chair-03"}
+def tight10(fid, f):
+    out = os.path.join(BUILD, "prep", fid + "-tight.wav"); os.makedirs(os.path.dirname(out), exist_ok=True)
+    if os.path.exists(out) and os.path.getmtime(out) > os.path.getmtime(f): return out
+    x, sr = wav(f); h = sr // 100; n = len(x) // h
+    db = 20 * np.log10(np.array([np.sqrt(np.mean(x[i * h:(i + 1) * h] ** 2)) + 1e-9 for i in range(n)]))
+    on = np.where(db > -40)[0]; a, b = max(0, on[0] - 5), min(n, on[-1] + 11); keep, run = [], []
+    for i in range(a, b):
+        if db[i] > -40:
+            keep += run[:18] + run[-17:] if len(run) > 35 else run; run = []; keep.append(i)
+        else: run.append(i)
+    keep += run[:10]
+    y = np.concatenate([x[i * h:(i + 1) * h] for i in keep]); fd = int(0.005 * sr); y[:fd] *= np.linspace(0, 1, fd); y[-fd:] *= np.linspace(1, 0, fd)
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes())
+    return out
 # 第7本目: production/ep07/voice/ に無い行は既存の声（voice-request.md の「既存を使う行」）
 _E6 = "production/ep06/voice/"
 VOICE07 = {**{k: _E6 + k + ".wav" for k in ["s00-opening-01", "s00-opening-04", "s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s01-cautions-05",
@@ -822,7 +842,8 @@ def pr_card(kind, path):
     for t, n, c in rows: g.text((32, y), t, font=f(n), fill=c); y += n + 22
     g.line((24, y + 2, W - 24, y + 2), fill=(0xBB, 0xBB, 0xBB), width=2)
     g.text((32, y + 16), "制作者がふだん使っているイス", font=f(28), fill=(0x44, 0x44, 0x44))
-    g.text((32, y + 56), "仕様はメーカー表示", font=f(26), fill=(0x66, 0x66, 0x66)); im.save(path); return path
+    g.text((32, y + 56), "仕様はメーカー表示", font=f(26), fill=(0x66, 0x66, 0x66))
+    im.resize((int(W * 1.15), int(H * 1.15)), Image.LANCZOS).save(path); return path  # 小型スマホで読めるよう一段大きく（dot v0検品）
 
 def build_final(pl, ov, ass, norm, main):
     fl, prev = [], "[0:v]"
@@ -843,10 +864,10 @@ def build_final(pl, ov, ass, norm, main):
     if props: assert not extra; extra.append(props)
     if EP == "ep10":  # PR表記: 冒頭0〜10秒の左上、イスの紹介の間は左上「PR」＋右上の仕様カード（production/ep10/script-ep10-final.md）
         od = os.path.join(BUILD, "overlays"); os.makedirs(od, exist_ok=True); n0 = len(ov) + 2 + len(extra)
-        sub = {x["label"]: x for x in pl["subtitles"]}; c0 = sub["s07-chair-01"]["start"] - 0.3; c1 = sub["s07-chair-03"]["end"] + 0.5
+        sub = {x["label"]: x for x in pl["subtitles"]}; c0 = sub["s07-chair-01"]["start"] - 0.1; c1 = sub["s07-chair-03"]["end"] + 0.2
         for j, (png, xy, a, b) in enumerate(((pr_card("open", os.path.join(od, "pr-open.png")), (30, 150), 0.0, 10.0),
                                             (pr_card("badge", os.path.join(od, "pr-badge.png")), (30, 30), c0, c1),
-                                            (pr_card("spec", os.path.join(od, "pr-spec.png")), (1390, 40), c0, c1))):
+                                            (pr_card("spec", os.path.join(od, "pr-spec.png")), (1330, 30), c0, c1))):
             extra.append(png); fl.append(f"{prev}[{n0 + j}:v]overlay={xy[0]}:{xy[1]}:enable='between(t,{a:.3f},{b:.3f})'[pr{j}]"); prev = f"[pr{j}]"
     fl.append(f"{prev}subtitles='{ass}'[vout]")
     out = P("production", EP, f"{EP}-assembled-{VER}.mp4")
