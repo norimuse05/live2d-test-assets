@@ -1,0 +1,22 @@
+# ep09 voice 生成記録（2026-12-29、irodori確定レシピ、seed17-19から指標選別）
+
+- s02-breath-arms.wav seed17 5.96s F0194 attack11.2 IQR3.72 flat0.059
+- s00-opening-02.wav seed18 2.96s F0197 attack6.8 IQR2.72 flat0.059
+- s00-opening-03.wav seed18 8.76s F0190 attack9.9 IQR3.37 flat0.068
+- s01-cautions-04.wav seed17 7.24s F0196 attack9.3 IQR3.51 flat0.059
+- s02-sole-01.wav seed18 6.8s F0195 attack11.2 IQR3.5 flat0.064
+- s02-sole-02.wav seed18 7.92s F0203 attack11.8 IQR3.47 flat0.064
+- s03-heel-loc.wav seed18 4.16s F0201 attack8.5 IQR5.0 flat0.06
+- s03-heel-02.wav seed18 2.76s F0181 attack11.1 IQR2.8 flat0.068
+- s03-heel-03.wav seed17 3.4s F0192 attack9.9 IQR4.03 flat0.066
+- s04-toe-loc.wav seed18 4.16s F0198 attack10.5 IQR5.05 flat0.064
+- s04-toe-03.wav seed17 3.44s F0180 attack13.1 IQR2.53 flat0.067
+- s05-rest-02.wav seed18 6.0s F0195 attack10.9 IQR3.33 flat0.066
+- s05-rest-03.wav seed18 4.68s F0193 attack7.7 IQR3.54 flat0.063
+- s06-march-loc.wav seed19 4.96s F0195 attack9.5 IQR3.3 flat0.067
+- s07-finish-01.wav seed19 3.92s F0200 attack12.3 IQR3.16 flat0.061
+- s07-finish-02.wav seed18 5.04s F0192 attack9.9 IQR5.55 flat0.063
+- s09-closing-01.wav seed17 4.64s F0195 attack10.4 IQR2.97 flat0.073
+- s09-closing-02.wav seed18 7.84s F0193 attack11.9 IQR3.49 flat0.057
+- s09-closing-06.wav seed18 11.92s F0196 attack8.6 IQR3.94 flat0.07
+- s09-closing-07.wav seed18 5.56s F0189 attack9.9 IQR4.38 flat0.058
