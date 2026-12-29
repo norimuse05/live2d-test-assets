@@ -226,7 +226,7 @@ elif EP == "ep09":
         ("挨拶", None, S("s00-opening-01", "s00-opening-02", "s00-opening-03", "s00-opening-04")),
         ("お約束", None, S("s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s01-cautions-04", "s-add-09",
                          "s01-cautions-05", "s01-cautions-06", "s01-cautions-07")),
-        ("深呼吸と足の裏", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False) + S("s02-sole-01", "s02-sole-02") + G(6.0)),
+        ("深呼吸と足の裏", "深呼吸", S("s02-breath-01", "s02-breath-arms") + R("breath", 3, "s02-breath-cue", digits=False) + S("s02-sole-01", "s02-sole-02") + G(6.0)),
         ("かかと上げ", "かかと上げ", S("s08-heel-01") + R("heel", 4, "s08-heel-cue", panel=True, window=True) + S("s03-heel-loc", "s03-heel-02")
          + R("heel", 4, "s08-heel-cue", panel=True, window=True) + S("s03-heel-03") + R("heel", 4, "s08-heel-cue", panel=True, window=True)),
         ("つま先上げ", "つま先の上げ下げ", S("s03-ankle1-01") + R("ankle", 4, "s03-ankle-cue", panel=True, window=True) + S("s04-toe-loc", "s07-ankle2-01")
@@ -246,7 +246,7 @@ elif EP == "ep10":
         ("挨拶", None, S("s00-opening-01", "s00-opening-02", "s00-opening-03", "s00-opening-05", "s00-opening-04")),
         ("お約束", None, S("s01-cautions-01", "s01-cautions-02", "s01-cautions-03", "s-add-09", "s01-cautions-05", "s01-chair-01",
                          "s01-cautions-06", "s01-cautions-07")),
-        ("深呼吸", "深呼吸", S("s02-breath-01") + R("breath", 3, "s02-breath-cue", digits=False) + S("s02-breath-02")),
+        ("深呼吸", "深呼吸", S("s02-breath-01", "s02-breath-arms") + R("breath", 3, "s02-breath-cue", digits=False) + S("s02-breath-02")),
         ("肩すくめ", "肩すくめ", S("s03-shrug-01") + R("shrug", 6, "s03-shrug-cue", panel=True) + S("s-add-04", "s03-shrug-02")
          + R("shrug", 6, "s03-shrug-cue", panel=True)),
         ("グーパー", "グーパー", [("pose", "front"), ("clipsay", "wrist-in", "s04-grip-01", 0.3)] + R("grip", 8, "s04-hands-02")
