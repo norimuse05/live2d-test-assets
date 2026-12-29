@@ -1,5 +1,5 @@
 ---
-status: open
+status: closed
 reviewers: [dot]
 ---
 # ep09/ep10 v1 検品依頼（2026-12-29 Claude）
